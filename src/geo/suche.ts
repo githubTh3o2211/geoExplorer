@@ -1,0 +1,30 @@
+import type { Kontinent } from '../content/schema';
+import { ART, KONTINENTNAME, type Land } from '../content/laender';
+import { ganz, grob, suchform } from './format';
+import { koordinaten, liesKoordinaten } from './geodaesie';
+
+export type Ort = [name: string, lon: number, lat: number, einwohner: number, rang: number, staat: string, art: 0 | 1 | 2];
+export type Gipfel = [name: string, lon: number, lat: number, m: number, zoom: number];
+export interface Treffer { url: string; titel: string; art: string; info: string }
+interface Eintrag extends Treffer { form: string; gewicht: number }
+
+export const kartenZiel = (lon: number, lat: number, zoom: number, name: string) => `/karte?ort=${lon.toFixed(4)},${lat.toFixed(4)},${zoom}&name=${encodeURIComponent(name)}`;
+
+/** Baut den Suchindex. Das Gewicht ordnet gleich gute Treffer: Kontinente und Staaten vor großen, diese vor kleinen Orten. */
+export function sucheAus(laender: Land[], kontinente: Kontinent[], orte: Ort[], gipfel: Gipfel[]) {
+  const name = new Map(laender.map((l) => [l.id, l.name])), e: Eintrag[] = [];
+  const nimm = (t: Treffer, gewicht: number, auch: string[] = []) => { for (const n of [t.titel, ...auch]) e.push({ ...t, form: suchform(n), gewicht }); };
+  for (const k of kontinente) nimm({ url: `/kontinent/${k.id}`, titel: k.name, art: 'Kontinent', info: k.satz }, 60);
+  for (const l of laender) nimm({ url: `/land/${l.id}`, titel: l.name, art: l.art === 'gebiet' ? 'Gebiet' : 'Staat', info: [l.art === 'gebiet' ? ART.gebiet : KONTINENTNAME[l.kontinent], l.hauptstadt[0] && `Hauptstadt ${l.hauptstadt.map((h) => h.name).join(', ')}`].filter(Boolean).join('. ') }, l.art === 'gebiet' ? 40 : 50, [l.id]);
+  for (const o of orte) nimm({ url: kartenZiel(o[1], o[2], 6, o[0]), titel: o[0], art: o[6] === 1 ? 'Hauptstadt' : 'Ort', info: [name.get(o[5]), o[3] > 0 && `rund ${grob(o[3])} Einwohner im Ballungsraum`].filter(Boolean).join(', ') }, (o[6] === 1 ? 20 : 0) + Math.log10(Math.max(1, o[3])));
+  for (const g of gipfel) nimm({ url: kartenZiel(g[1], g[2], 7, g[0]), titel: g[0], art: 'Berg', info: `${ganz(g[3])} m` }, 5 + g[3] / 2000);
+  return (text: string, max = 8): Treffer[] => {
+    const q = suchform(text), punkt = liesKoordinaten(text), aus: Treffer[] = [];
+    if (punkt) aus.push({ url: kartenZiel(punkt[0], punkt[1], 6, ''), titel: koordinaten(punkt), art: 'Koordinaten', info: 'Auf der Karte zeigen' });
+    if (q.length < 2) return aus;
+    const gefunden = e.flatMap((x) => { const p = x.form === q ? 300 : x.form.startsWith(q) ? 200 : x.form.includes(` ${q}`) ? 100 : q.length > 2 && x.form.includes(q) && x.form !== q ? 50 : 0; return p ? [{ x, p: p + x.gewicht }] : []; }).sort((a, b) => b.p - a.p);
+    const schon = new Set<string>();
+    for (const { x } of gefunden) { if (aus.length >= max) break; if (schon.has(x.url)) continue; schon.add(x.url); aus.push({ url: x.url, titel: x.titel, art: x.art, info: x.info }); }
+    return aus;
+  };
+}

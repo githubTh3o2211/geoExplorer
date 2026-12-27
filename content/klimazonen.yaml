@@ -1,0 +1,31 @@
+# Klassen nach Köppen und Geiger in der Fassung von Beck et al. (2023). Farben nach deren Legende.
+- { nr: 1, code: Af, gruppe: A, farbe: '#0000ff', name: Tropisches Regenwaldklima, kurz: Ganzjährig heiß und feucht. In jedem Monat fallen mindestens 60 mm Regen. }
+- { nr: 2, code: Am, gruppe: A, farbe: '#0078ff', name: Tropisches Monsunklima, kurz: 'Ganzjährig heiß, mit kurzer Trockenzeit und sehr starker Regenzeit.' }
+- { nr: 3, code: Aw, gruppe: A, farbe: '#46aafa', name: Savannenklima, kurz: Ganzjährig heiß mit ausgeprägter Trockenzeit. }
+- { nr: 4, code: BWh, gruppe: B, farbe: '#ff0000', name: Heißes Wüstenklima, kurz: Sehr trocken und im Jahresmittel mindestens 18 °C warm. }
+- { nr: 5, code: BWk, gruppe: B, farbe: '#ff9696', name: Kaltes Wüstenklima, kurz: Sehr trocken und im Jahresmittel unter 18 °C. }
+- { nr: 6, code: BSh, gruppe: B, farbe: '#f5a500', name: Heißes Steppenklima, kurz: 'Trocken, aber feuchter als Wüste. Im Jahresmittel mindestens 18 °C.' }
+- { nr: 7, code: BSk, gruppe: B, farbe: '#ffdc64', name: Kaltes Steppenklima, kurz: 'Trocken, aber feuchter als Wüste. Im Jahresmittel unter 18 °C.' }
+- { nr: 8, code: Csa, gruppe: C, farbe: '#ffff00', name: Mittelmeerklima mit heißem Sommer, kurz: Milder Winter und trockener Sommer. Der wärmste Monat hat mindestens 22 °C. }
+- { nr: 9, code: Csb, gruppe: C, farbe: '#c8c800', name: Mittelmeerklima mit warmem Sommer, kurz: Milder Winter und trockener Sommer. Der wärmste Monat bleibt unter 22 °C. }
+- { nr: 10, code: Csc, gruppe: C, farbe: '#969600', name: Gemäßigtes Klima mit trockenem kühlem Sommer, kurz: Selten. Weniger als vier Monate sind wärmer als 10 °C. }
+- { nr: 11, code: Cwa, gruppe: C, farbe: '#96ff96', name: Gemäßigtes Klima mit trockenem Winter und heißem Sommer, kurz: 'Regen fällt vor allem im Sommer, oft durch den Monsun.' }
+- { nr: 12, code: Cwb, gruppe: C, farbe: '#64c864', name: Gemäßigtes Klima mit trockenem Winter und warmem Sommer, kurz: Häufig in tropischen und subtropischen Hochländern. }
+- { nr: 13, code: Cwc, gruppe: C, farbe: '#329632', name: Gemäßigtes Klima mit trockenem Winter und kühlem Sommer, kurz: Selten. Kommt in großer Höhe der Tropen vor. }
+- { nr: 14, code: Cfa, gruppe: C, farbe: '#c8ff50', name: Feuchtes subtropisches Klima, kurz: 'Milder Winter, heißer Sommer, das ganze Jahr Niederschlag.' }
+- { nr: 15, code: Cfb, gruppe: C, farbe: '#64ff50', name: Ozeanisches Klima, kurz: 'Milder Winter, mäßig warmer Sommer, das ganze Jahr Niederschlag.' }
+- { nr: 16, code: Cfc, gruppe: C, farbe: '#32c800', name: Subpolares ozeanisches Klima, kurz: 'Kühl und feucht. Nur ein bis drei Monate sind wärmer als 10 °C.' }
+- { nr: 17, code: Dsa, gruppe: D, farbe: '#ff00ff', name: Kontinentales Klima mit trockenem heißem Sommer, kurz: 'Kalter Winter, trockener und heißer Sommer.' }
+- { nr: 18, code: Dsb, gruppe: D, farbe: '#c800c8', name: Kontinentales Klima mit trockenem warmem Sommer, kurz: 'Kalter Winter, trockener und mäßig warmer Sommer.' }
+- { nr: 19, code: Dsc, gruppe: D, farbe: '#963296', name: Kontinentales Klima mit trockenem kühlem Sommer, kurz: 'Kalter Winter, kurzer, trockener und kühler Sommer.' }
+- { nr: 20, code: Dsd, gruppe: D, farbe: '#966496', name: Kontinentales Klima mit trockenem Sommer und extrem kaltem Winter, kurz: Der kälteste Monat liegt unter −38 °C. }
+- { nr: 21, code: Dwa, gruppe: D, farbe: '#aaafff', name: Kontinentales Klima mit trockenem Winter und heißem Sommer, kurz: 'Kalter, trockener Winter und heißer, feuchter Sommer.' }
+- { nr: 22, code: Dwb, gruppe: D, farbe: '#5a78dc', name: Kontinentales Klima mit trockenem Winter und warmem Sommer, kurz: 'Kalter, trockener Winter und mäßig warmer, feuchter Sommer.' }
+- { nr: 23, code: Dwc, gruppe: D, farbe: '#4b50b4', name: Subarktisches Klima mit trockenem Winter, kurz: 'Langer, trockener Winter und kurzer, kühler Sommer.' }
+- { nr: 24, code: Dwd, gruppe: D, farbe: '#320087', name: Subarktisches Klima mit trockenem und extrem kaltem Winter, kurz: Der kälteste Monat liegt unter −38 °C. }
+- { nr: 25, code: Dfa, gruppe: D, farbe: '#00ffff', name: Feuchtes Kontinentalklima mit heißem Sommer, kurz: 'Kalter Winter, heißer Sommer, das ganze Jahr Niederschlag.' }
+- { nr: 26, code: Dfb, gruppe: D, farbe: '#37c8ff', name: Feuchtes Kontinentalklima mit warmem Sommer, kurz: 'Kalter Winter, mäßig warmer Sommer, das ganze Jahr Niederschlag.' }
+- { nr: 27, code: Dfc, gruppe: D, farbe: '#007d7d', name: Subarktisches Klima, kurz: 'Langer, kalter Winter und kurzer, kühler Sommer. Das Klima der Taiga.' }
+- { nr: 28, code: Dfd, gruppe: D, farbe: '#00465f', name: Subarktisches Klima mit extrem kaltem Winter, kurz: Der kälteste Monat liegt unter −38 °C. }
+- { nr: 29, code: ET, gruppe: E, farbe: '#b2b2b2', name: Tundrenklima, kurz: Der wärmste Monat liegt zwischen 0 und 10 °C. Bäume wachsen hier nicht. }
+- { nr: 30, code: EF, gruppe: E, farbe: '#666666', name: Eisklima, kurz: 'Kein Monat ist im Mittel wärmer als 0 °C.' }

@@ -1,0 +1,15 @@
+import { expect, type Page } from '@playwright/test';
+
+/** Gibt der Seite einen festen Stand und schreibt nichts auf den gemeinsamen Testserver. */
+export async function mitStand(page: Page, stand: Record<string, unknown> = {}) {
+  await page.route('**/api/nutzer', (r) => (r.request().method() === 'GET' ? r.fulfill({ json: { version: 1, ...stand } }) : r.fulfill({ status: 204 })));
+}
+/** Sammelt Konsolenfehler und jede Anfrage, die nicht an den eigenen Server geht. */
+export function fehlerliste(page: Page) {
+  const fehler: string[] = [];
+  page.on('console', (m) => m.type() === 'error' && fehler.push(m.text())); page.on('pageerror', (e) => fehler.push(e.message));
+  page.on('request', (r) => { if (!/^(http:\/\/127\.0\.0\.1:\d+|data:|blob:)/.test(r.url())) fehler.push(`Fremde Adresse: ${r.url()}`); });
+  return fehler;
+}
+/** Wartet, bis Globus oder Karte zum ersten Mal vollständig gezeichnet sind. */
+export async function bildFertig(page: Page) { for (const l of await page.locator('.relief, .karten-flaeche').all()) await expect(l).toHaveAttribute('data-bereit', 'ja', { timeout: 60_000 }); }

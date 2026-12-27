@@ -1,0 +1,65 @@
+# Entwicklung
+
+## Vorbereitung
+
+In PowerShell zuerst `. .\scripts\env.ps1` ausführen. Das leitet npm, TEMP und Playwright nach `.cache` um. Die npm-Befehle unten leiten TEMP über `scripts/lauf.mjs` auch selbst um, `npm ci` aber nicht.
+
+## Befehle
+
+| Befehl | Zweck |
+|---|---|
+| `npm run dev` | Entwicklungsserver auf Port 5573 |
+| `npm run build` | Typprüfung und Bau nach `dist` |
+| `npm start` | Server auf Port 4573, mit `PORT` änderbar |
+| `npm test` | Unit-Tests: Geodäsie, Raster, Daten, Karte, Schnittstelle |
+| `npm run test:e2e` | Browsertests, braucht `dist`, `geodaten` und installiertes Chrome |
+| `npm run daten:holen` | Rohdaten laden und entpacken, vorhandene Dateien bleiben |
+| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`) |
+| `npm run doku` | `docs/DATA_SOURCES.md` und `public/drittlizenzen.txt` erzeugen |
+| `npm run check:quellen` | Links in `content/` prüfen |
+| `npm run check:speicherort` | Speicherorte prüfen |
+
+## Tests
+
+- `rauch.spec.ts` öffnet 14 Adressen in drei Breiten. Konsolenfehler, fremde Zugriffe und seitliches Überlaufen lassen den Test scheitern. Bilder landen in `.cache/bilder`.
+- `bedienung.spec.ts` prüft Abläufe wie Auswählen, Messen, Speichern, Exportieren und Suchen.
+- `barrierefrei.spec.ts` prüft jede Seitenart mit axe, hell und dunkel.
+
+Die Browsertests zeichnen ohne Grafikkarte und brauchen dafür viel Rechenzeit. In Teilen parallel geht es schneller, jeder Teil braucht einen eigenen Port. In Git Bash:
+
+```bash
+export E2E_WORKERS=2
+E2E_PORT=4601 npm run test:e2e -- rauch -g "Desktop|Handy" &
+E2E_PORT=4602 npm run test:e2e -- bedienung &
+E2E_PORT=4603 npm run test:e2e -- barrierefrei &
+wait
+```
+
+Mehr als sechs Browser zugleich bremsen sich auf acht Kernen aus.
+
+## Daten erneuern
+
+1. Betroffene Dateien in `.cache/roh` löschen, bei `factbook.tgz` und `koppen.zip` auch den gleichnamigen Ordner.
+2. `npm run daten:holen`, dann `npm run daten:bauen`.
+3. `npm test`. Die Datentests melden unplausible Werte. Ausnahmen gehören mit Begründung in `tests/unit/daten.test.ts`, Korrekturen in `config/staaten.yaml`.
+4. Datenstand in `content/quellen.yaml` anpassen, dann `npm run doku`.
+
+Der Bau braucht rund 8 GB freien Arbeitsspeicher.
+
+## Docker
+
+```powershell
+$env:DOCKER_CONFIG = "$PWD\.cache\docker"; $env:BUILDX_CONFIG = "$PWD\.cache\buildx"
+docker compose -f docker/compose.yaml up --build
+```
+
+Die beiden Variablen halten die Dateien des Befehlszeilenprogramms auf F:. `geodaten` muss vorher gebaut sein, der Container bindet den Ordner ein.
+
+## Regeln
+
+- Keine Zahl ohne Quelle und Jahr. Fehlt ein Wert, steht das da.
+- Umstrittenes als umstritten zeigen.
+- Kein Bedienelement ohne Funktion.
+- Rechenmodelle nennen Annahmen und Grenzen.
+- Keine Zugriffe auf fremde Server zur Laufzeit.
+- Farben von Diagrammen kommen aus `--reihe-1` bis `--reihe-5`. Drei davon haben auf hellem Grund wenig Kontrast, deshalb gehören Legende und Tabelle immer dazu.

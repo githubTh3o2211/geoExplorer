@@ -1,0 +1,1 @@
+SELECT ?iso3 ?berg ?hoehe ?einheit WHERE { ?s wdt:P298 ?iso3 ; wdt:P610 ?b . ?b rdfs:label ?berg FILTER(LANG(?berg)="de") OPTIONAL { ?b p:P2044/psv:P2044 [ wikibase:quantityAmount ?hoehe ; wikibase:quantityUnit ?einheit ] } }

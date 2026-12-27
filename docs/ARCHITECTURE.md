@@ -1,0 +1,59 @@
+# Architektur
+
+## Überblick
+
+```
+Rohdaten im Internet ──(daten:holen)──> .cache/roh ──(daten:bauen)──> geodaten/
+content/*.yaml ──(Prüfung mit zod beim Bauen)──> dist/
+                                                              │
+Browser <── backend/server.mjs ── dist/, /geo/ (geodaten), /api/nutzer (data/nutzer.json)
+```
+
+Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine React-Anwendung im Browser. Keine Datenbank, kein Dienst im Internet.
+
+| Ordner | Inhalt |
+|---|---|
+| `src/geo` | Rechnen und Laden ohne Oberfläche: Geodäsie, Raster, Staaten, Suche, Höhen |
+| `src/globus` | Reliefglobus auf Three.js, Meeresspiegel, Farben |
+| `src/karte` | `Kartenwerk` kapselt MapLibre, `ausfuhr` erzeugt Exportdateien |
+| `src/pages`, `src/components` | Seiten und Bausteine |
+| `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
+| `src/app` | Rahmen der Anwendung und Nutzerdaten |
+| `content` | Texte, Klimazonen und Quellen als YAML |
+| `config` | Redaktionelle Korrekturen an Quelldaten |
+| `scripts/daten` | Datenkette |
+| `backend` | Server und Speicher-Schnittstelle |
+| `geodaten`, `data`, `.cache`, `dist` | Erzeugt, nicht für die Versionsverwaltung |
+
+## Entscheidungen
+
+**Zwei Darstellungen statt einer.** Die Weltkarte nutzt MapLibre GL, weil Zoomen, Beschriftung, Ebenen und Messen dort ausgereift sind. Es kann auch als Kugel zeichnen. Der Meeresspiegel braucht dagegen einen eigenen Shader, der jede Zelle mit ihrer Überflutungsschwelle vergleicht. Dafür gibt es einen eigenen Globus auf Three.js. Beide laden ihre großen Bibliotheken erst auf ihrer Seite. CesiumJS schied aus, weil es deutlich größer ist und auf Online-Gelände ausgelegt.
+
+**Alle Daten lokal.** Karten- und Höhendaten werden einmal geholt, verkleinert und mit ausgeliefert. Das hält die Anwendung offline nutzbar und verhindert, dass Kartendienste Bewegungen auf der Karte sehen. Der Preis ist eine begrenzte Auflösung: Für Straßen und Gebäude reicht sie nicht.
+
+**Datenkette nur mit Node.** GDAL oder PostGIS wären nützlich, müssten aber zusätzlich installiert werden. Für die jetzigen Rechenschritte genügen `geotiff`, TopoJSON und eigene Worker.
+
+**Überflutung mit Verbindung zum Ozean.** Eine Zelle gilt erst dann als überflutet, wenn ein Weg zum Weltmeer besteht. Die Schwelle wird vorab berechnet (Priority Flood). Meerengen, die im 10-km-Raster zu schmal sind, stehen mit ihrer Tiefe in `config/meerengen.yaml`. Senken ohne Verbindung bleiben auf dem Globus trocken. Hebung, Gezeiten und das Verhalten der Eisschilde sind nicht berücksichtigt, die Anwendung sagt das dazu.
+
+**Messen auf dem Ellipsoid.** Strecken und Flächen rechnet GeographicLib auf WGS 84. Die Projektion der Karte beeinflusst das Ergebnis nicht.
+
+**Auswahl aus den Geodaten.** Welches Land unter dem Zeiger liegt, berechnet die Anwendung aus den Umrissen, nicht aus dem gerade gezeichneten Bild. So stimmt die Auswahl auch, solange noch Kacheln laden.
+
+**Nutzerdaten als Datei.** Wie in den anderen Explorern liegt alles in `data/nutzer.json`. Der Browser speichert nichts, auch keinen Zwischenspeicher (`no-store`).
+
+**Inhalte als geprüftes YAML.** Fehlt ein Pflichtfeld oder ist eine Adresse ungültig, bricht der Bau ab.
+
+**Ansicht in der Adresse.** Ebenen, Kartenbild, gewähltes Land und Meeresspiegel stehen in der URL und lassen sich als Lesezeichen ablegen. Den Kartenausschnitt selbst speichern die eigenen Ansichten.
+
+## Sicherheit
+
+- Der Server hört nur auf 127.0.0.1. Die Speicher-Schnittstelle prüft Host und einen eigenen Header, nimmt höchstens 200 kB an und bereinigt den Inhalt beim Laden.
+- Die Content Security Policy erlaubt nur Verbindungen zum eigenen Server. Fremde Adressen sind damit technisch gesperrt.
+- Es gibt noch keinen Dateiimport. Die Anforderungen dafür stehen in [GIS_FORMATS.md](GIS_FORMATS.md).
+- Der Container läuft ohne Administratorrechte, `geodaten` ist schreibgeschützt eingebunden.
+
+## Erweitern
+
+- **Neue Kennzahl:** Weltbank-Code in `scripts/daten/indikatoren.mjs`, Name und Erklärung in `src/content/kennzahlen.ts`, danach Daten neu holen und bauen.
+- **Neue Kartenebene:** Datei in der Datenkette erzeugen, in `Kartenwerk.ts` unter `EBENEN`, `ORDNUNG` und `TEILE` eintragen, Quelle in `content/quellen.yaml` ergänzen.
+- **Neues Modul:** eigene Seite in `src/pages`, erst bei Aufruf geladen. Rechenmodelle gehören ohne Oberfläche in einen eigenen Ordner und bekommen Unit-Tests.

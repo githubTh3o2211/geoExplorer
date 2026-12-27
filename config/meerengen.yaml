@@ -1,0 +1,9 @@
+# Meerengen, die im 10-km-Raster des Globus zu schmal sind. Die Tiefe ist die flachste Stelle des Durchgangs (Schwelle) in Metern, gerundet.
+# Werte aus der ozeanografischen Literatur, redaktionell zusammengestellt. Ohne sie wären Schwarzes Meer und Ostsee vom Ozean abgetrennt.
+- { name: Gibraltar, von: [-6.4, 35.9], nach: [-5.0, 36.0], tiefe: -280 }
+- { name: Dardanellen, von: [25.8, 40.0], nach: [27.2, 40.6], tiefe: -65 }
+- { name: Bosporus, von: [28.9, 40.8], nach: [29.2, 41.5], tiefe: -35 }
+- { name: Straße von Kertsch, von: [36.5, 44.8], nach: [36.7, 45.7], tiefe: -5 }
+- { name: Großer Belt, von: [10.8, 56.4], nach: [10.9, 54.6], tiefe: -18 }
+- { name: Darßer Schwelle, von: [10.9, 54.6], nach: [13.2, 54.9], tiefe: -18 }
+- { name: Bab al-Mandab, von: [42.6, 13.6], nach: [43.6, 12.3], tiefe: -137 }

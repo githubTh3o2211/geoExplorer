@@ -1,0 +1,9 @@
+SELECT ?s ?iso3 ?iso2 ?m49 ?name (GROUP_CONCAT(DISTINCT ?hs;separator="|") AS ?hauptstadt) (GROUP_CONCAT(DISTINCT ?spr;separator="|") AS ?sprachen) (GROUP_CONCAT(DISTINCT ?wae;separator="|") AS ?waehrung) (GROUP_CONCAT(DISTINCT ?form;separator="|") AS ?staatsform) (GROUP_CONCAT(DISTINCT ?un;separator="|") AS ?unseit) WHERE {
+  ?s wdt:P298 ?iso3 . OPTIONAL { ?s wdt:P297 ?iso2 } OPTIONAL { ?s wdt:P2082 ?m49 }
+  OPTIONAL { ?s rdfs:label ?name FILTER(LANG(?name)="de") }
+  OPTIONAL { ?s wdt:P36 ?h . ?h rdfs:label ?hs FILTER(LANG(?hs)="de") }
+  OPTIONAL { ?s wdt:P37 ?sp . ?sp rdfs:label ?spr FILTER(LANG(?spr)="de") }
+  OPTIONAL { ?s wdt:P38 ?w . ?w rdfs:label ?wae FILTER(LANG(?wae)="de") }
+  OPTIONAL { ?s wdt:P122 ?f . ?f rdfs:label ?form FILTER(LANG(?form)="de") }
+  OPTIONAL { ?s p:P463 ?ms . ?ms ps:P463 wd:Q1065 . FILTER NOT EXISTS { ?ms pq:P582 ?ende } OPTIONAL { ?ms pq:P580 ?un } }
+} GROUP BY ?s ?iso3 ?iso2 ?m49 ?name

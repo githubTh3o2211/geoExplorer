@@ -1,0 +1,50 @@
+# Geography Explorer
+
+Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
+
+Stand 0.1.0: Der Geografie-Kern ist fertig. Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+
+## Was es gibt
+
+- **Globus** mit Relief über und unter Wasser. Der Meeresspiegel lässt sich von −11 000 bis +80 m verschieben. Dazu kommen Klimazonen, Platten, Erdbeben, Vulkane und ein Höhenprofil entlang jedes Breitenkreises.
+- **Weltkarte** mit 15 Ebenen, drei Kartenbildern, Kugelansicht und räumlichem Gelände. Sie misst Strecken und Flächen auf dem Ellipsoid, zeigt Höhe und Koordinaten, färbt Länder nach Kennzahlen, speichert Punkte und Ansichten und exportiert PNG und GeoJSON.
+- **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
+- **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln und Koordinaten.
+
+## Installation
+
+Benötigt wird Node.js ab Version 22, zum Holen der Daten einmal Internet.
+
+```powershell
+. .\scripts\env.ps1      # leitet Zwischenspeicher in den Projektordner um
+npm ci
+npm run daten:holen      # rund 800 MB nach .cache/roh, nur beim ersten Mal
+npm run daten:bauen      # erzeugt geodaten/, rund 320 MB
+npm run build
+```
+
+Auf diesem Rechner sind alle Schritte schon erledigt.
+
+## Starten
+
+Doppelklick auf `Geography Explorer starten.cmd`, unter Linux und macOS `./geography-explorer-starten.sh`. Oder `npm start` und dann <http://localhost:4573> öffnen. Mit Docker: `docker compose -f docker/compose.yaml up --build`.
+
+Alles, was man speichert, liegt in `data/nutzer.json`. Diese Datei zu löschen setzt die Anwendung zurück.
+
+## Dokumentation
+
+| Datei | Inhalt |
+|---|---|
+| [BESTANDSAUFNAHME.md](docs/BESTANDSAUFNAHME.md) | Ausgangslage, Referenzprojekte, Werkzeuge, Risiken |
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Aufbau und Entscheidungen |
+| [ROADMAP.md](docs/ROADMAP.md) | Stand der zehn Phasen, offene Punkte |
+| [DEVELOPMENT.md](docs/DEVELOPMENT.md) | Entwickeln, Testen, Daten erneuern |
+| [DATA_SOURCES.md](docs/DATA_SOURCES.md) | Alle Datensätze mit Stand und Einschränkungen |
+| [DATA_LICENSES.md](docs/DATA_LICENSES.md) | Lizenzen und Pflichten |
+| [GIS_FORMATS.md](docs/GIS_FORMATS.md) | Unterstützte und interne Formate |
+| [PRIVACY.md](docs/PRIVACY.md) | Datenschutz und Internetzugriffe |
+| [CHANGELOG.md](CHANGELOG.md) | Änderungen |
+
+## Lizenz
+
+Quelltext unter MIT ([LICENSE](LICENSE)), Texte unter CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Für Geodaten gelten die Lizenzen der Anbieter.

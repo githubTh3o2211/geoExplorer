@@ -1,0 +1,142 @@
+# Fläche, Bevölkerung, mittlere Höhe und Klimaanteile stehen nicht hier, sie werden aus den Geodaten berechnet.
+- id: europa
+  name: Europa
+  satz: Der westliche Teil Eurasiens, zerlappt von Meeren und dicht besiedelt.
+  blick: [15, 54, 3]
+  einfach: Europa ist der zweitkleinste Kontinent. Fast überall ist das Meer nah. Im Norden ist es kühl mit vielen Wäldern und Seen, im Süden am Mittelmeer sind die Sommer heiß und trocken. In der Mitte liegen die Alpen.
+  lage: Europa bildet mit Asien eine zusammenhängende Landmasse. Als Grenze gelten nach verbreiteter Übereinkunft das Uralgebirge, der Uralfluss, das Kaspische Meer und der Kaukasus. Eine natürliche Trennlinie ist das nicht, deshalb legen Fachleute sie im Kaukasus verschieden fest. Im Norden grenzt Europa an das Nordpolarmeer, im Westen an den Atlantik, im Süden an das Mittelmeer.
+  landschaft: Vier Großräume prägen den Kontinent. Im Nordwesten liegen alte, abgetragene Gebirge von Skandinavien bis Schottland. Daran schließt das Europäische Tiefland an, das von Frankreich bis zum Ural reicht. Die Mittelgebirge ziehen sich durch die Mitte. Im Süden stehen junge Hochgebirge wie Alpen, Pyrenäen und Karpaten, aufgefaltet durch die Annäherung der Afrikanischen an die Eurasische Platte.
+  gewaesser: Die Wolga ist der längste Fluss und mündet in das Kaspische Meer. Donau, Rhein, Elbe und Rhone entspringen in der Mitte des Kontinents und fließen in verschiedene Meere. Viele Seen in Nordeuropa haben Gletscher der letzten Eiszeit ausgeschürft.
+  klima: Der Nordatlantikstrom und Westwinde bringen milde, feuchte Luft weit nach Osten. Westeuropa ist deshalb im Winter viel wärmer als Orte gleicher Breite in Nordamerika. Nach Osten werden die Unterschiede zwischen Sommer und Winter größer. Am Mittelmeer fällt der meiste Regen im Winter.
+  leben: Von Norden nach Süden folgen Tundra, Nadelwald, Laub- und Mischwald und die immergrünen Hartlaubgewächse des Mittelmeerraums aufeinander, im Südosten die Steppe. Große Teile der ursprünglichen Wälder wurden gerodet. Zur Tierwelt gehören Braunbär, Wolf, Luchs und Rentier.
+  wirtschaft: Dienstleistungen erbringen in fast allen Staaten den größten Teil der Wirtschaftsleistung. Industriezentren entstanden im 19. Jahrhundert oft bei Kohle und Erz. In der Nordsee werden Erdöl und Erdgas gefördert, Osteuropa hat besonders fruchtbare Schwarzerdeböden.
+  kultur: Die meisten Sprachen gehören zur indogermanischen Familie, vor allem zu den germanischen, romanischen und slawischen Gruppen. Ein breiter Gürtel mit vielen Großstädten reicht von England über die Rheinlande bis nach Norditalien.
+  gliederung: Viele Staaten arbeiten in der Europäischen Union zusammen. Russland liegt mit dem kleineren Teil seiner Fläche, aber dem größeren Teil seiner Bevölkerung in Europa. Die Statistik der Vereinten Nationen zählt das Land ganz zu Osteuropa, die Türkei und Zypern dagegen zu Westasien.
+  extreme:
+    - { was: Höchster Berg, wert: 'Elbrus im Kaukasus, 5642 m (je nach Grenzziehung). In den Alpen: Mont Blanc, rund 4806 m' }
+    - { was: Tiefster Punkt an Land, wert: 'Ufer des Kaspischen Meers, rund 28 m unter dem Meeresspiegel' }
+    - { was: Längster Fluss, wert: 'Wolga, rund 3500 km' }
+  quellen:
+    - { titel: 'National Geographic: Europe, Physical Geography', url: https://education.nationalgeographic.org/resource/europe-physical-geography/ }
+    - { titel: 'Vereinte Nationen: Einteilung der Weltregionen (M49)', url: https://unstats.un.org/unsd/methodology/m49/ }
+- id: asien
+  name: Asien
+  satz: Der größte Kontinent, mit den höchsten Gebirgen und mehr als der Hälfte der Menschheit.
+  blick: [90, 38, 2.3]
+  einfach: Asien ist der größte Kontinent. Hier leben mehr Menschen als auf allen anderen Kontinenten zusammen. Es gibt eisige Gegenden in Sibirien, heiße Wüsten in Arabien und Regenwälder in Indonesien. Im Himalaya steht der höchste Berg der Erde, der Mount Everest.
+  lage: Asien reicht vom Mittelmeer bis zum Pazifik und vom Nordpolarmeer bis über den Äquator. Im Westen geht es ohne Unterbrechung in Europa über, der Suezkanal trennt es von Afrika, die Beringstraße von Nordamerika.
+  landschaft: Im Inneren liegt das Hochland von Tibet, im Mittel mehr als 4500 m hoch. Es ist umgeben von Himalaya, Karakorum und Kunlun. Diese Gebirge entstanden, weil die Indische Platte seit rund 50 Millionen Jahren gegen die Eurasische drückt. Am Ostrand tauchen Platten in die Tiefe, deshalb gibt es von Japan bis Indonesien viele Vulkane und starke Beben. Im Norden dehnt sich das Westsibirische Tiefland.
+  gewaesser: Jangtse, Gelber Fluss, Mekong, Brahmaputra und Indus entspringen im Hochland von Tibet oder an seinem Rand. In ihren Tälern und Deltas leben Hunderte Millionen Menschen. Der Baikalsee ist mit rund 1640 m der tiefste See der Erde und enthält etwa ein Fünftel des flüssigen Süßwassers an der Oberfläche.
+  klima: Den Süden und Osten prägt der Monsun. Im Sommer bringt er vom Meer her Regen, im Winter weht trockene Luft vom Land. Zentralasien und Arabien sind trocken, weil sie weit vom Meer oder im Bereich absinkender Luft liegen. In Nordostsibirien liegen die Extreme von Winter und Sommer um mehr als 90 Grad auseinander.
+  leben: 'Die Zonen reichen von der Tundra über die Taiga, den größten zusammenhängenden Wald der Erde, über Steppen und Wüsten bis zum tropischen Regenwald. In Südostasien ist die Artenvielfalt besonders hoch und durch Rodung bedroht. Tiger, Asiatischer Elefant, Großer Panda und Orang-Utan leben wild nur in Asien.'
+  wirtschaft: 'China, Japan, Indien und Südkorea gehören zu den größten Volkswirtschaften der Erde. Am Persischen Golf liegen einige der größten Erdölvorkommen. Reis ist in Süd-, Ost- und Südostasien das wichtigste Grundnahrungsmittel. Zugleich gehören einzelne Staaten zu den ärmsten der Erde.'
+  kultur: In Asien entstanden frühe Städte an Euphrat, Tigris und Indus sowie mehrere Weltreligionen, darunter Judentum, Christentum, Islam, Hinduismus und Buddhismus. Am dichtesten besiedelt sind die Ebenen am Ganges, Ostchina und Java. Hochgebirge, Wüsten und Sibirien sind fast menschenleer.
+  gliederung: Üblich ist die Einteilung in Zentral-, Ost-, Südost-, Süd- und Westasien. Der asiatische Teil Russlands heißt Nordasien und erscheint in vielen Statistiken bei Europa. Mehrere Grenzen sind umstritten, etwa in Kaschmir.
+  extreme:
+    - { was: Höchster Berg, wert: 'Mount Everest, rund 8849 m, zugleich höchster Punkt der Erde' }
+    - { was: Tiefster Punkt an Land, wert: 'Ufer des Toten Meers, rund 430 m unter dem Meeresspiegel. Der Spiegel sinkt weiter' }
+    - { was: Längster Fluss, wert: 'Jangtse, rund 6300 km' }
+  quellen:
+    - { titel: 'National Geographic: Asia, Physical Geography', url: https://education.nationalgeographic.org/resource/asia/ }
+    - { titel: 'USGS: The Himalayas, Two continents collide', url: https://pubs.usgs.gov/gip/dynamic/himalaya.html }
+    - { titel: 'NASA Earth Observatory: Lake Baikal', url: https://earthobservatory.nasa.gov/images/8800/lake-baikal }
+- id: afrika
+  name: Afrika
+  satz: Der Kontinent am Äquator, fast spiegelbildlich nach Klimazonen gegliedert.
+  blick: [18, 2, 2.6]
+  einfach: Durch die Mitte Afrikas läuft der Äquator. Dort wächst Regenwald. Nach Norden und Süden wird es trockener, erst kommt die Savanne mit Löwen und Elefanten, dann die Wüste. Die Sahara ist die größte heiße Wüste der Erde.
+  lage: Afrika liegt etwa gleich weit nördlich und südlich des Äquators. Es ist vom Mittelmeer, vom Atlantik, vom Indischen Ozean und vom Roten Meer umgeben und nur am Isthmus von Suez mit Asien verbunden.
+  landschaft: Der größte Teil ist ein altes Hochland mit weiten Becken, zum Beispiel am Kongo und am Tschadsee. Im Osten reißt der Kontinent auseinander. Am Ostafrikanischen Graben entstehen tiefe Täler, lange Seen und Vulkane wie der Kilimandscharo. Junge Faltengebirge gibt es fast nur im Nordwesten, im Atlas.
+  gewaesser: Der Nil fließt vom Hochland Ostafrikas und Äthiopiens durch die Sahara zum Mittelmeer. Der Kongo führt nach dem Amazonas die größte Wassermenge aller Flüsse. Der Viktoriasee ist der größte See des Kontinents, der Tanganjikasee der zweittiefste der Erde.
+  klima: Am Äquator steigt feuchte Luft auf, dort regnet es das ganze Jahr. An den Wendekreisen sinkt sie wieder ab und ist trocken, so entstehen Sahara und Kalahari. Dazwischen wandert der Regen mit dem Sonnenstand, die Savanne hat deshalb Regen- und Trockenzeiten. Ganz im Norden und im Südwesten herrscht Mittelmeerklima.
+  leben: Vom Äquator aus folgen Regenwald, Feucht- und Trockensavanne, Halbwüste und Wüste. In den Savannen Ost- und Südafrikas leben noch große Herden wilder Huftiere. Madagaskar trennte sich früh ab, die meisten seiner Arten gibt es nirgends sonst.
+  wirtschaft: 'Afrika ist reich an Bodenschätzen, darunter Gold, Diamanten, Kobalt, Platin, Erdöl und Phosphat. Viele Staaten hängen von wenigen Rohstoffen ab und sind deshalb von Preisschwankungen betroffen. In den meisten Ländern südlich der Sahara arbeiten viele Menschen in der Landwirtschaft.'
+  kultur: Nach heutigem Forschungsstand entstand der moderne Mensch in Afrika. Auf dem Kontinent werden schätzungsweise 2000 Sprachen gesprochen. Seine Bevölkerung ist die jüngste und wächst am schnellsten. Lagos, Kairo und Kinshasa gehören zu den größten Ballungsräumen der Erde.
+  gliederung: Die meisten Grenzen gehen auf die Kolonialzeit zurück und nehmen wenig Rücksicht auf Sprachen und Lebensräume. Der größte Teil der Staaten wurde zwischen 1950 und 1980 unabhängig. Fast alle gehören der Afrikanischen Union an. Der Status der Westsahara ist ungeklärt.
+  extreme:
+    - { was: Höchster Berg, wert: 'Kilimandscharo, 5895 m' }
+    - { was: Tiefster Punkt an Land, wert: 'Assalsee in Dschibuti, rund 155 m unter dem Meeresspiegel' }
+    - { was: Längster Fluss, wert: 'Nil, rund 6650 km' }
+  quellen:
+    - { titel: 'National Geographic: Africa, Physical Geography', url: https://education.nationalgeographic.org/resource/africa-physical-geography/ }
+    - { titel: 'USGS: East Africa’s Great Rift Valley', url: https://pubs.usgs.gov/gip/dynamic/East_Africa.html }
+- id: nordamerika
+  name: Nordamerika
+  satz: Von der Arktis bis zu den Tropen, im Westen Gebirge, im Osten alte Rumpfgebirge und dazwischen weite Ebenen.
+  blick: [-98, 45, 2.3]
+  einfach: Nordamerika reicht vom eisigen Norden Kanadas bis zu den warmen Stränden der Karibik. Im Westen stehen hohe Gebirge, in der Mitte liegen riesige flache Ebenen mit vielen Feldern. Auch Mexiko, die Länder Mittelamerikas und Grönland gehören dazu.
+  lage: Nordamerika liegt zwischen Atlantik und Pazifik. Der schmale Isthmus von Panama verbindet es mit Südamerika. Zum Kontinent zählen auch Grönland, Mittelamerika und die Inseln der Karibik.
+  landschaft: 'Drei Zonen verlaufen von Nord nach Süd. Im Westen liegen die Kordilleren mit Rocky Mountains, Hochbecken und Küstengebirgen. In der Mitte folgen die Great Plains und das Mississippi-Tiefland. Im Osten stehen die Appalachen, ein sehr altes und stark abgetragenes Gebirge. Im Nordosten liegt der Kanadische Schild mit einigen der ältesten Gesteine der Erde.'
+  gewaesser: Missouri und Mississippi entwässern den größten Teil der Mitte zum Golf von Mexiko. Die fünf Großen Seen hinterließen Gletscher der letzten Eiszeit, der Obere See ist nach Fläche der größte Süßwassersee der Erde. Grönland trägt den zweitgrößten Eisschild.
+  klima: Es gibt kein Gebirge in Ost-West-Richtung. Deshalb können kalte Luft aus der Arktis und feuchtwarme Luft vom Golf ungehindert aufeinandertreffen. Das begünstigt Blizzards und macht die Great Plains zu dem Gebiet mit den meisten Tornados der Erde. Der Südwesten ist trocken, Mittelamerika und die Karibik sind tropisch und von Hurrikanen betroffen.
+  leben: Auf die Tundra folgen der boreale Nadelwald, Laubwälder im Osten und Grasland in der Mitte, im Süden Wüsten und tropische Wälder. Der Bison zog einst in Millionen Tieren über die Prärie und wurde im 19. Jahrhundert fast ausgerottet. Grizzly, Elch und Kojote sind weit verbreitet.
+  wirtschaft: 'Die Vereinigten Staaten sind nach Marktwert die größte Volkswirtschaft der Erde und eng mit Kanada und Mexiko verflochten. Die Ebenen liefern große Mengen Mais, Weizen und Soja. Erdöl, Erdgas, Kohle, Kupfer und Uran werden im großen Maßstab gefördert.'
+  kultur: Indigene Völker leben hier seit weit über 10 000 Jahren, in Mesoamerika entstanden Hochkulturen wie die der Maya und Azteken. Europäische Kolonisation, der Handel mit versklavten Menschen aus Afrika und spätere Einwanderung prägen Sprachen und Städte bis heute.
+  gliederung: Den Großteil der Fläche nehmen Kanada, die Vereinigten Staaten, Mexiko und Grönland ein, das zum Königreich Dänemark gehört. Dazu kommen sieben Staaten in Mittelamerika und dreizehn in der Karibik.
+  extreme:
+    - { was: Höchster Berg, wert: 'Denali in Alaska, rund 6190 m' }
+    - { was: Tiefster Punkt an Land, wert: 'Badwater im Death Valley, rund 86 m unter dem Meeresspiegel' }
+    - { was: Längstes Flusssystem, wert: 'Mississippi mit Missouri, rund 6000 km' }
+  quellen:
+    - { titel: 'National Geographic: North America, Physical Geography', url: https://education.nationalgeographic.org/resource/north-america-physical-geography/ }
+    - { titel: 'NOAA: Tornado Alley', url: https://www.ncei.noaa.gov/access/monitoring/tornadoes/ }
+- id: suedamerika
+  name: Südamerika
+  satz: Die Anden im Westen, der Amazonas in der Mitte und kaum ein Ort ohne den Einfluss von beiden.
+  blick: [-60, -22, 2.6]
+  einfach: In Südamerika liegen der größte Regenwald und das längste Gebirge an Land. Der Regenwald wächst am Amazonas, einem riesigen Fluss. Das Gebirge heißt Anden und zieht sich die ganze Westküste entlang. Dort gibt es auch die Atacama, eine der trockensten Wüsten der Erde.
+  lage: Südamerika liegt zum größten Teil südlich des Äquators zwischen Pazifik und Atlantik. Im Norden verbindet es der Isthmus von Panama mit Nordamerika, im Süden trennt die Drakestraße den Kontinent von der Antarktis.
+  landschaft: Die Anden sind mit rund 7000 km die längste Gebirgskette an Land. Sie entstehen, weil die Nazca-Platte unter die Südamerikanische Platte abtaucht, daher kommen auch Vulkane und schwere Erdbeben. Im Osten liegen die alten Bergländer von Guayana und Brasilien, dazwischen die Tiefländer von Orinoco, Amazonas und Paraná.
+  gewaesser: 'Der Amazonas führt mehr Wasser als jeder andere Fluss, etwa ein Fünftel des Süßwassers, das weltweit aus Flüssen ins Meer strömt. Der Titicacasee liegt auf rund 3800 m Höhe. In Venezuela fällt der Salto Ángel fast 1000 m tief, er ist der höchste Wasserfall der Erde.'
+  klima: Der Norden ist tropisch und feucht. Der kalte Humboldtstrom und die Anden halten Regen von der Westküste fern, so entsteht die Atacama. Alle paar Jahre erwärmt El Niño den Pazifik und bringt der Küste Perus Starkregen, anderen Gebieten Dürre. Der Süden ist kühl und windig.
+  leben: Das Amazonasgebiet ist der größte tropische Regenwald und eines der artenreichsten Gebiete der Erde. Dazu kommen Savannen wie der Cerrado, das Feuchtgebiet Pantanal, Hochgrasländer in den Anden und die Pampa. Jaguar, Faultier, Ameisenbär und Lama sind typische Tiere. Rodung für Weiden und Äcker verkleinert den Wald.
+  wirtschaft: 'Chile und Peru fördern besonders viel Kupfer, Chile, Argentinien und Bolivien haben große Lithiumvorkommen in Salzseen. Venezuela besitzt sehr große Erdölreserven. Brasilien und Argentinien gehören zu den wichtigsten Exporteuren von Soja und Rindfleisch, Kolumbien und Brasilien von Kaffee.'
+  kultur: In den Anden entstanden mehrere Hochkulturen, zuletzt das Reich der Inka. Nach der Eroberung durch Spanien und Portugal setzten sich deren Sprachen durch, daneben werden Quechua, Guaraní und Aymara gesprochen. Die Bevölkerung lebt überwiegend in Städten nahe der Küste, São Paulo ist einer der größten Ballungsräume der Erde.
+  gliederung: Zwölf Staaten teilen sich den Kontinent, Brasilien nimmt fast die Hälfte der Fläche ein. Französisch-Guayana ist ein Übersee-Département Frankreichs. Zwischen Venezuela und Guyana ist die Region Essequibo umstritten, die Falklandinseln werden von Argentinien beansprucht.
+  extreme:
+    - { was: Höchster Berg, wert: 'Aconcagua in Argentinien, rund 6960 m' }
+    - { was: Tiefster Punkt an Land, wert: 'Laguna del Carbón in Argentinien, rund 105 m unter dem Meeresspiegel' }
+    - { was: Längster Fluss, wert: 'Amazonas, rund 6400 km' }
+  quellen:
+    - { titel: 'National Geographic: South America, Physical Geography', url: https://education.nationalgeographic.org/resource/south-america-physical-geography/ }
+    - { titel: 'USGS: Understanding plate motions', url: https://pubs.usgs.gov/gip/dynamic/understanding.html }
+- id: ozeanien
+  name: Australien und Ozeanien
+  satz: Ein trockener Kontinent und Tausende Inseln, verstreut über den größten Ozean.
+  blick: [145, -22, 2.4]
+  einfach: Australien ist der kleinste Kontinent und zum großen Teil Wüste und trockenes Grasland. Hier leben Kängurus und Koalas. Zu Ozeanien gehören außerdem Neuseeland, Neuguinea und viele kleine Inseln im Pazifik.
+  lage: Der Kontinent Australien umfasst das australische Festland, Tasmanien und Neuguinea. Ozeanien ist eine weiter gefasste Region und schließt Neuseeland und die Inselgruppen Melanesiens, Mikronesiens und Polynesiens ein. Die Inseln verteilen sich über einen großen Teil des Pazifiks.
+  landschaft: Australien liegt mitten auf seiner Platte und ist flach und geologisch alt. Im Osten zieht sich die Great Dividing Range an der Küste entlang. Neuseeland und Neuguinea liegen dagegen auf Plattengrenzen und haben junge Hochgebirge, Vulkane und Erdbeben. Viele kleine Inseln sind Vulkane oder Atolle, also Korallenriffe auf versunkenen Vulkanen.
+  gewaesser: 'Murray und Darling bilden das größte Flusssystem Australiens. Viele Flüsse und Seen im Landesinneren führen nur zeitweise Wasser, auch der Eyresee. Vor der Nordostküste erstreckt sich über rund 2300 km das Great Barrier Reef, das größte Korallenriffsystem der Erde.'
+  klima: In der Mitte Australiens sinkt trockene Luft ab, dort fällt wenig Regen. Der Norden hat eine Regenzeit im Sommer, der Südosten und Neuseeland haben ein gemäßigtes Klima, der Südwesten Mittelmeerklima. Die Inseln im Pazifik sind meist tropisch warm und teils von Wirbelstürmen bedroht.
+  leben: Australien ist seit vielen Millionen Jahren vom Rest der Welt getrennt. Deshalb haben sich dort Beuteltiere und eierlegende Säugetiere wie das Schnabeltier erhalten. In Neuseeland gab es vor der Ankunft der Menschen außer Fledermäusen und Meeressäugern keine Säugetiere. Eingeschleppte Arten wie Kaninchen und Ratten richten großen Schaden an.
+  wirtschaft: 'Australien exportiert Eisenerz, Kohle, Erdgas, Gold und Lithium, dazu Fleisch, Wolle und Weizen. In Neuseeland spielt die Milchwirtschaft eine große Rolle. Viele Inselstaaten leben von Fischfang, Tourismus und Geldsendungen von Verwandten im Ausland.'
+  kultur: Aboriginal People leben seit mindestens 50 000 Jahren in Australien. Polynesische Seefahrer besiedelten später die Inseln bis Hawaii, zur Osterinsel und nach Neuseeland. In Papua-Neuguinea werden über 800 Sprachen gesprochen, mehr als in jedem anderen Staat. Die meisten Menschen in Australien leben in Städten an der Küste.
+  gliederung: Vierzehn unabhängige Staaten gehören zu Ozeanien, dazu zahlreiche Gebiete der Vereinigten Staaten, Frankreichs, Neuseelands und des Vereinigten Königreichs. Die Insel Neuguinea ist geteilt, der Westen gehört zu Indonesien.
+  extreme:
+    - { was: Höchster Berg, wert: 'Puncak Jaya auf Neuguinea, 4884 m. Auf dem Festland: Mount Kosciuszko, 2228 m' }
+    - { was: Tiefster Punkt an Land, wert: 'Eyresee in Australien, rund 15 m unter dem Meeresspiegel' }
+    - { was: Längster Fluss, wert: 'Murray, rund 2500 km' }
+  quellen:
+    - { titel: 'National Geographic: Australia and Oceania, Physical Geography', url: https://education.nationalgeographic.org/resource/oceania-physical-geography/ }
+    - { titel: 'NOAA: Great Barrier Reef', url: https://oceanservice.noaa.gov/facts/gbrlargeststructure.html }
+- id: antarktis
+  name: Antarktis
+  satz: Der kälteste, trockenste und windigste Kontinent, fast ganz unter Eis.
+  blick: [0, -84, 2]
+  einfach: Die Antarktis liegt rund um den Südpol. Fast alles ist von sehr dickem Eis bedeckt. Dort wohnt niemand dauerhaft, nur Forscherinnen und Forscher arbeiten auf Stationen. An der Küste leben Pinguine und Robben. Eisbären gibt es dort nicht, sie leben am Nordpol.
+  lage: Die Antarktis liegt fast vollständig südlich des Polarkreises und ist vom Südpolarmeer umgeben. Der nächste Kontinent ist Südamerika, getrennt durch die rund 800 km breite Drakestraße.
+  landschaft: Rund 98 % der Fläche liegen unter Eis. Der Eisschild ist im Mittel etwa 2 km dick, an der stärksten Stelle fast 5 km. Das Transantarktische Gebirge teilt den Kontinent in die große, hoch gelegene Ostantarktis und die kleinere Westantarktis, deren Felsuntergrund zu großen Teilen unter dem Meeresspiegel liegt. Der Mount Erebus ist ein aktiver Vulkan.
+  gewaesser: Im Eis sind rund 60 bis 70 % des Süßwassers der Erde gebunden. Würde es vollständig schmelzen, stiege der Meeresspiegel um etwa 58 m. Unter dem Eis liegen flüssige Seen, der größte bekannte ist der Wostoksee. An den Rändern schwimmen große Schelfeise auf dem Meer.
+  klima: Wegen der niedrigen Temperaturen enthält die Luft kaum Wasserdampf. Im Inneren fallen weniger als 50 mm Niederschlag im Jahr, die Antarktis ist damit eine Wüste. Kalte Luft fließt als kräftiger Fallwind zur Küste. Rund um den Südpol geht die Sonne im Sommer ein halbes Jahr nicht unter und im Winter ein halbes Jahr nicht auf.
+  leben: An Land wachsen vor allem Moose, Flechten und Algen, nur zwei Blütenpflanzen sind heimisch. Das Meer ist dagegen reich an Leben. Krill ist die Grundlage der Nahrungskette für Fische, Pinguine, Robben und Wale.
+  wirtschaft: Der Abbau von Bodenschätzen ist durch das Umweltschutzprotokoll zum Antarktisvertrag verboten. Wirtschaftlich genutzt wird das Gebiet durch Fischerei, vor allem auf Krill, und durch Tourismus.
+  kultur: Eine einheimische Bevölkerung gab es nie. Auf den Forschungsstationen vieler Länder leben im Sommer mehrere Tausend Menschen, im Winter rund Tausend. Deutschland betreibt die Station Neumayer III.
+  gliederung: Die Antarktis gehört keinem Staat. Sieben Länder erheben Ansprüche, die der Antarktisvertrag von 1959 ruhen lässt. Er erlaubt nur friedliche Nutzung und sichert die Freiheit der Forschung.
+  extreme:
+    - { was: Höchster Berg, wert: 'Mount Vinson, 4892 m' }
+    - { was: Tiefste gemessene Temperatur, wert: '−89,2 °C an der Station Wostok am 21. Juli 1983' }
+  quellen:
+    - { titel: 'National Geographic: Antarctica', url: https://education.nationalgeographic.org/resource/antarctica/ }
+    - { titel: 'WMO: Weltweite Wetterextreme', url: https://wmo.asu.edu/content/world-lowest-temperature }
+    - { titel: 'Sekretariat des Antarktisvertrags', url: https://www.ats.aq/e/antarctictreaty.html }

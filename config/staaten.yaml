@@ -1,0 +1,168 @@
+# Redaktionelle Korrekturen zu Wikidata und Natural Earth. Alles, was hier nicht steht, kommt unverändert aus den Quellen.
+# hauptstadt/sprachen/waehrung ersetzen den Wikidata-Wert, hinweis erscheint neben der Angabe.
+status:
+  VAT: { art: beobachter, text: Ständiger Beobachter bei den Vereinten Nationen }
+  PSE: { art: beobachter, text: 'Beobachterstaat bei den Vereinten Nationen. Von der Mehrheit der UN-Mitglieder anerkannt, von anderen nicht.' }
+  XKX: { art: weitere, text: 'Unabhängig seit 2008. Rund die Hälfte der UN-Mitglieder erkennt Kosovo an, darunter Deutschland. Serbien betrachtet es als eigenes Gebiet.' }
+  TWN: { art: weitere, text: 'Eigene Regierung, die Volksrepublik China beansprucht die Insel. Nur wenige Staaten, darunter nicht Deutschland, unterhalten volle diplomatische Beziehungen.' }
+  ESH: { art: gebiet, text: 'Völkerrechtlicher Status ungeklärt. Marokko kontrolliert den größten Teil, die Frente Polisario beansprucht einen unabhängigen Staat.' }
+  ATA: { art: gebiet, text: 'Kein Staat. Der Antarktisvertrag von 1959 lässt Gebietsansprüche ruhen.' }
+namen:
+  NLD: Niederlande
+  CHN: China
+  NRU: Nauru
+  XKX: Kosovo
+  TWN: Taiwan
+  PSE: Palästina
+  ESH: Westsahara
+  ATA: Antarktis
+  DNK: Dänemark
+  FSM: Mikronesien
+hauptstadt:
+  ATG: [Saint John’s]
+  NGA: [Abuja]
+  BOL: [Sucre]
+  LKA: [Sri Jayewardenepura Kotte]
+  YEM: [Sanaa]
+  XKX: [Pristina]
+  TWN: [Taipeh]
+  PSE: [Ramallah]
+  VAT: [Vatikanstadt]
+  DNK: [Kopenhagen]
+hauptstadtHinweis:
+  BOL: Regierungssitz ist La Paz.
+  LKA: Größte Stadt und Wirtschaftszentrum ist Colombo.
+  YEM: Die international anerkannte Regierung sitzt in Aden.
+  NLD: Regierungssitz ist Den Haag.
+  CHE: Rechtlich „Bundesstadt“, eine Hauptstadt ist nicht festgelegt.
+  ZAF: Pretoria ist Sitz der Regierung, Kapstadt des Parlaments, Bloemfontein des obersten Berufungsgerichts.
+  PSE: Sitz der Verwaltung. Beansprucht wird Ostjerusalem.
+  ISR: Der Status Jerusalems ist international umstritten. Die meisten Botschaften liegen in Tel Aviv.
+  MYS: Sitz der Regierung ist Putrajaya.
+  NRU: Sitz der Regierung, eine offizielle Hauptstadt gibt es nicht.
+  SWZ: Mbabane ist Sitz der Verwaltung, Lobamba des Königshauses und Parlaments.
+  IDN: Eine neue Hauptstadt, Nusantara, ist auf Borneo im Bau.
+sprachen:
+  AFG: [Dari, Paschtu]
+  ATG: [Englisch]
+  AUT: [Deutsch]
+  BRN: [Malaiisch]
+  CYP: [Griechisch, Türkisch]
+  DNK: [Dänisch]
+  DZA: [Arabisch, Tamazight]
+  GIN: [Französisch]
+  MEX: [Spanisch]
+  MRT: [Arabisch]
+  NOR: ['Norwegisch (Bokmål und Nynorsk)', Samisch]
+  PLW: [Palauisch, Englisch]
+  PRK: [Koreanisch]
+  PSE: [Arabisch]
+  SEN: [Französisch]
+  TWN: [Chinesisch]
+  URY: [Spanisch]
+  USA: [Englisch]
+  VAT: [Italienisch, Latein]
+  VEN: [Spanisch]
+  XKX: [Albanisch, Serbisch]
+nachbarnHinweis:
+  FRA: Brasilien und Suriname grenzen an Französisch-Guayana, das zu Frankreich gehört.
+  ESP: Marokko grenzt an die spanischen Städte Ceuta und Melilla in Nordafrika.
+  MAR: Der größte Teil Westsaharas wird von Marokko kontrolliert, der Status ist ungeklärt.
+  RUS: Polen und Litauen grenzen an das Gebiet Kaliningrad.
+sprachenHinweis:
+  BOL: Dazu kommen über 30 weitere indigene Amtssprachen.
+  IND: Auf Bundesebene. Die Bundesstaaten nutzen weitere Amtssprachen.
+  MEX: Spanisch wird überall verwendet, die indigenen Sprachen gelten daneben als Nationalsprachen.
+  TWN: Hochchinesisch wird überall verwendet, daneben sind weitere Nationalsprachen anerkannt.
+  USA: Amtssprache auf Bundesebene seit einem Erlass des Präsidenten von 2025.
+waehrung:
+  BIH: [Konvertible Mark]
+  DNK: [Dänische Krone]
+  FRA: [Euro]
+  NLD: [Euro]
+  PER: [Sol]
+  PSE: [Schekel]
+  TLS: [US-Dollar]
+  TWN: [Neuer Taiwan-Dollar]
+  VAT: [Euro]
+  VEN: [Bolívar]
+  XKX: [Euro]
+  ZWE: [Simbabwe-Gold, US-Dollar]
+# Kontinent nach UN-Einteilung (M49), wo Natural Earth „offener Ozean“ nennt.
+kontinent: { MUS: afrika, SYC: afrika, SHN: afrika, IOT: afrika, MDV: asien, ATF: antarktis, HMD: antarktis, SGS: antarktis, CLP: nordamerika }
+staatsformFest: { PSE: Semipräsidentielle Republik }
+# Formulierungen des World Factbook („Government type“), Reihenfolge zählt: der erste Treffer gilt.
+staatsform:
+  - ['in transition|transitional|military regime|formerly, semi', Übergangs- oder Militärregierung]
+  - ['ecclesiastical elective', 'Absolute Wahlmonarchie, geführt vom Papst']
+  - ['federation of monarchies', Bundesstaat aus Monarchien]
+  - ['co-principality', Parlamentarisches Fürstentum mit zwei Staatsoberhäuptern]
+  - ['absolute monarchy', Absolute Monarchie]
+  - ['constitutional monarchy \(emirate\)', Konstitutionelles Emirat]
+  - ['federal parliamentary.*monarchy', Parlamentarische Monarchie (Bundesstaat)]
+  - ['parliamentary.*monarchy', Parlamentarische Monarchie]
+  - ['constitutional monarchy', Konstitutionelle Monarchie]
+  - ['theocratic republic', Islamische Republik]
+  - ['theocratic', Theokratisch geführte Regierung]
+  - ['communist', Einparteienstaat unter kommunistischer Führung]
+  - ['^Republic of Cyprus', Präsidentielle Republik]
+  - ['federal parliamentary (republic|democracy)', Parlamentarische Republik (Bundesstaat)]
+  - ['federal presidential|constitutional federal republic', Präsidentielle Republik (Bundesstaat)]
+  - ['federal republic \(formally a confederation\)', Bundesstaat mit Kollegialregierung]
+  - ['federal republic in free association', Republik (Bundesstaat) in freier Assoziierung mit den USA]
+  - ['in free association with the US', Republik in freier Assoziierung mit den USA]
+  - ['semi-presidential federation', Semipräsidentielle Republik (Bundesstaat)]
+  - ['semi-presidential', Semipräsidentielle Republik]
+  - ['presidential republic|presidential democracy|authoritarian', Präsidentielle Republik]
+  - ['parliamentary (democratic )?republic|parliamentary democracy', Parlamentarische Republik]
+rohstoffe:
+  - [rare earth, Seltene Erden]
+  - [lignite|brown coal, Braunkohle]
+  - [coal, Kohle]
+  - [petroleum|\boil\b(?! shale)|crude oil|hydrocarbon, Erdöl]
+  - [natural gas|\bgas\b, Erdgas]
+  - [oil shale|tar sands|shale oil, Ölschiefer und Ölsande]
+  - [iron, Eisenerz]
+  - [copper, Kupfer]
+  - [gold, Gold]
+  - [silver, Silber]
+  - [zinc, Zink]
+  - [lead\b, Blei]
+  - [tin\b|cassiterite, Zinn]
+  - [bauxite|alumin, Bauxit]
+  - [nickel, Nickel]
+  - [uranium, Uran]
+  - [manganese, Mangan]
+  - [chrom, Chrom]
+  - [cobalt, Kobalt]
+  - [tungsten|wolframite, Wolfram]
+  - [molybdenum, Molybdän]
+  - [tantal, Tantal]
+  - [niobium, Niob]
+  - [lithium, Lithium]
+  - [titanium|rutile, Titan]
+  - [vanadium, Vanadium]
+  - [antimony, Antimon]
+  - [mercury, Quecksilber]
+  - [platinum, Platin]
+  - [diamond, Diamanten]
+  - [emerald|gemstone|precious stone|\bgems\b|opal|amber, Edel- und Schmucksteine]
+  - [phosph, Phosphat]
+  - [potash, Kali]
+  - ['\bsalt\b', Salz]
+  - [gypsum, Gips]
+  - [limestone|chalk, Kalkstein]
+  - [marble, Marmor]
+  - [granite, Granit]
+  - [clay|kaolin, Ton und Kaolin]
+  - [graphite, Graphit]
+  - [sulfur|pyrite, Schwefel]
+  - [magnesi, Magnesit]
+  - [peat, Torf]
+  - [asbestos, Asbest]
+  - [timber|forest|hardwood|rare woods, Holz]
+  - ['fish|shrimp|lobster|krill|squid', Fischbestände]
+  - [arable|cropland|fertile|agricultural, Fruchtbares Ackerland]
+  - [hydropower|hydroelectric, Wasserkraft]
+  - [geothermal, Erdwärme]
+fluesse: { Rhine: Rhein, Danube: Donau, Nile: Nil, 'Blue Nile': Blauer Nil, 'White Nile': Weißer Nil, Vistula: Weichsel, Volga: Wolga, Dnieper: Dnepr, Tagus: Tajo, Loire: Loire, Yangtze: Jangtse, 'Chang Jiang': Jangtse, Huang: Gelber Fluss, Yellow: Gelber Fluss, 'Huang He': Gelber Fluss, Ganges: Ganges, Euphrates: Euphrat, Congo: Kongo, Zambezi: Sambesi, Amazon: Amazonas, 'Rio Grande': Rio Grande, Yenisey: Jenissei, Yenisei: Jenissei, Irtysh: Irtysch, Indus: Indus, Mekong: Mekong, Limpopo: Limpopo, Orange: Oranje, Elbe: Elbe, Oder: Oder, Colorado: Colorado, 'Saint Lawrence': Sankt-Lorenz-Strom, 'St. Lawrence': Sankt-Lorenz-Strom, Irrawaddy: Irawadi, Salween: Saluen, Syrdarya: Syrdarja, Amudarya: Amudarja, Dniester: Dnister }

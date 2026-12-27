@@ -1,0 +1,7 @@
+/node_modules/
+/dist/
+/.cache/
+/data/
+/geodaten/
+/test-results/
+/playwright-report/

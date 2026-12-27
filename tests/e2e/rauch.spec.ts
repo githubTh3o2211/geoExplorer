@@ -1,0 +1,14 @@
+import { expect, test } from '@playwright/test';
+import { bildFertig, fehlerliste, mitStand } from './hilfe.ts';
+
+/** Jede Seite muss ohne Konsolenfehler, ohne fremde Adressen und ohne seitliches Überlaufen erscheinen. */
+const seiten = ['/', '/globus', '/globus?ebenen=grenzen,platten,beben,vulkane&pegel=-11000', '/karte', '/karte?wert=dichte&stil=schlicht', '/laender', '/land/DEU', '/land/VAT', '/land/ATA', '/kontinente', '/kontinent/asien', '/vergleich', '/quellen', '/gibt/es/nicht'];
+for (const [name, breite] of [['Desktop', 1360], ['Tablet', 820], ['Handy', 390]] as const) for (const s of seiten) test(`${name} ${s}`, async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true, vergleich: ['DEU', 'BRA', 'NGA'] });
+  await page.setViewportSize({ width: breite, height: 860 }); await page.goto(s);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1); await expect(page.getByText(/geladen …/)).toHaveCount(0, { timeout: 60_000 }); await bildFertig(page); await page.waitForTimeout(400);
+  await expect(page.getByText(/ließ(en)? sich nicht laden/)).toHaveCount(0);
+  await page.screenshot({ path: `.cache/bilder/${name}${s.replace(/[^a-z0-9]+/gi, '_')}.png` });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+  expect(fehler).toEqual([]);
+});

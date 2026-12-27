@@ -1,0 +1,136 @@
+- id: natural-earth
+  anbieter: Natural Earth
+  datensatz: '1:10m Cultural und Physical Vectors, Version 5.1.2, Staatsgrenzen in der Sicht „DEU“'
+  url: https://www.naturalearthdata.com/
+  lizenz: Gemeinfrei
+  lizenzUrl: https://www.naturalearthdata.com/about/terms-of-use/
+  nennung: Made with Natural Earth
+  nutzung: Freie Nutzung ohne Bedingungen. Eine Nennung ist erwünscht.
+  stand: 'Version 5.1.2'
+  aktualisierung: unregelmäßig
+  aufloesung: Maßstab 1:10 000 000, für die Anwendung zusätzlich vereinfacht
+  art: karte
+  verwendet: 'Staaten, Verwaltungsgebiete, umstrittene Gebiete, Städte, Flüsse, Seen, Landschaften, Gipfel'
+  grenzen: 'Für den Überblick gedacht, nicht für Grundstücke oder Rechtsfragen. Die Einwohnerzahlen der Städte haben unterschiedliche Bezugsjahre. Verwaltungsgebiete können veraltet sein.'
+- id: weltbank
+  anbieter: Weltbank
+  datensatz: World Development Indicators
+  url: https://databank.worldbank.org/source/world-development-indicators
+  lizenz: CC BY 4.0
+  lizenzUrl: https://creativecommons.org/licenses/by/4.0/
+  nennung: 'World Bank, World Development Indicators'
+  nutzung: Nutzung und Bearbeitung frei, die Weltbank ist zu nennen.
+  stand: 'Abruf Dezember 2026, das Bezugsjahr steht bei jedem Wert'
+  aktualisierung: mehrmals im Jahr
+  aufloesung: je Staat und Jahr
+  art: schaetzung
+  verwendet: 'Bevölkerung, Wirtschaft, Umwelt und Infrastruktur auf Länderseiten, im Vergleich und auf der Karte'
+  grenzen: 'Viele Werte sind Schätzungen oder stammen aus Modellen. Länder melden unterschiedlich oft, daher weichen die Bezugsjahre voneinander ab. Für Taiwan führt die Weltbank keine eigenen Werte.'
+- id: factbook
+  anbieter: Central Intelligence Agency (USA)
+  datensatz: 'The World Factbook, maschinenlesbare Fassung des Projekts factbook.json'
+  url: https://github.com/factbook/factbook.json
+  lizenz: Gemeinfrei
+  nennung: The World Factbook
+  nutzung: Freie Nutzung ohne Bedingungen.
+  stand: 'Stand des Projekts: September 2026'
+  aktualisierung: eingestellt oder unregelmäßig
+  aufloesung: je Staat
+  art: zusammenstellung
+  verwendet: 'Staatsform, Nachbarstaaten mit Grenzlängen, Küstenlänge, höchster Punkt, Rohstoffe. Ersatzwerte für Fläche und Bevölkerung, wo die Weltbank nichts führt'
+  grenzen: 'Aus Sicht einer US-Behörde. Staatsformen und Rohstoffe sind für die Anwendung in einheitliche deutsche Begriffe übertragen und dabei vergröbert.'
+- id: wikidata
+  anbieter: Wikimedia Foundation und Freiwillige
+  datensatz: Wikidata
+  url: https://www.wikidata.org/
+  lizenz: CC0 1.0
+  lizenzUrl: https://creativecommons.org/publicdomain/zero/1.0/
+  nennung: Wikidata
+  nutzung: Freie Nutzung ohne Bedingungen.
+  stand: Abruf 27. Dezember 2026
+  aktualisierung: laufend
+  aufloesung: je Staat
+  art: zusammenstellung
+  verwendet: 'Deutsche Namen, Hauptstädte, Amtssprachen, Währungen, Jahr des UN-Beitritts'
+  grenzen: 'Gemeinschaftlich gepflegt und nicht amtlich. Erkennbare Fehler sind in config/staaten.yaml von Hand berichtigt.'
+- id: etopo
+  anbieter: 'NOAA National Centers for Environmental Information (USA)'
+  datensatz: 'ETOPO 2022, 60 Bogensekunden, Oberfläche einschließlich Eis'
+  url: https://doi.org/10.25921/fd45-gt74
+  lizenz: Gemeinfrei
+  nennung: 'NOAA NCEI, ETOPO 2022 15 Arc-Second Global Relief Model'
+  nutzung: Freie Nutzung ohne Bedingungen. NOAA bittet um Nennung.
+  stand: '2022'
+  aktualisierung: im Abstand von Jahren
+  aufloesung: 'rund 1,9 km am Äquator, in Kacheln bis 2,4 km, auf dem Globus rund 10 km'
+  art: modell
+  verwendet: 'Relief auf Globus und Karte, Höhenangaben, Überflutungsschwelle, mittlere Höhe der Staaten'
+  grenzen: 'Der Meeresboden ist zum größten Teil aus Schwerefeldmessungen von Satelliten abgeleitet, nicht ausgelotet. Gipfel erscheinen niedriger, weil jede Zelle einen Mittelwert enthält.'
+- id: koeppen
+  anbieter: 'Beck et al., GloH2O'
+  datensatz: 'High-resolution (1 km) Köppen-Geiger maps for 1901–2099, 0,1 Grad'
+  url: https://doi.org/10.1038/s41597-023-02549-6
+  lizenz: CC BY 4.0
+  lizenzUrl: https://creativecommons.org/licenses/by/4.0/
+  nennung: 'Beck, H. E. et al. (2023): High-resolution (1 km) Köppen-Geiger maps for 1901–2099 based on constrained CMIP6 projections. Scientific Data 10, 724'
+  nutzung: Nutzung und Bearbeitung frei, die Veröffentlichung ist zu nennen.
+  stand: 'Fassung 2, Januar 2026'
+  aktualisierung: unregelmäßig
+  aufloesung: rund 11 km am Äquator
+  art: modell
+  verwendet: 'Klimazonen auf Globus und Karte, Klimaanteile der Staaten und Kontinente'
+  grenzen: 'Karten ab 2041 sind Projektionen mit Klimamodellen für angenommene Szenarien, keine Vorhersagen. Kleine Inseln fehlen.'
+- id: platten
+  anbieter: 'Peter Bird, aufbereitet von Hugo Ahlenius (Nordpil)'
+  datensatz: PB2002, Modell der Plattengrenzen
+  url: https://github.com/fraxen/tectonicplates
+  lizenz: ODC-By 1.0
+  lizenzUrl: https://opendatacommons.org/licenses/by/1-0/
+  nennung: 'Bird, P. (2003): An updated digital model of plate boundaries. Geochemistry, Geophysics, Geosystems 4 (3). Aufbereitung: Hugo Ahlenius, Nordpil'
+  nutzung: Nutzung und Bearbeitung frei, die Urheber sind zu nennen.
+  stand: '2003'
+  aktualisierung: keine
+  aufloesung: 52 Platten und Mikroplatten
+  art: modell
+  verwendet: Tektonische Platten und ihre Grenzen
+  grenzen: 'Neuere Modelle ziehen einzelne Grenzen anders. Viele Grenzen sind breite Zonen, keine scharfen Linien.'
+- id: usgs
+  anbieter: 'U.S. Geological Survey'
+  datensatz: 'ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5, 1950 bis 2025'
+  url: https://earthquake.usgs.gov/earthquakes/search/
+  lizenz: Gemeinfrei
+  nennung: U.S. Geological Survey
+  nutzung: Freie Nutzung ohne Bedingungen. Der USGS bittet um Nennung.
+  stand: Abruf 27. Dezember 2026
+  aktualisierung: beim Neubau der Geodaten
+  aufloesung: einzelne Beben
+  art: messung
+  verwendet: Erdbeben auf Globus und Karte
+  grenzen: 'Ältere Beben sind ungenauer bestimmt. Die Karte zeigt vergangene Beben und eignet sich nicht für Vorhersagen.'
+- id: ncei-vulkane
+  anbieter: 'NOAA National Centers for Environmental Information (USA)'
+  datensatz: Volcano Location Database
+  url: https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/loc-search
+  lizenz: Gemeinfrei
+  nennung: 'NOAA NCEI/WDS Global Volcano Locations Database'
+  nutzung: Freie Nutzung ohne Bedingungen. NOAA bittet um Nennung.
+  stand: Abruf 27. Dezember 2026
+  aktualisierung: unregelmäßig
+  aufloesung: einzelne Vulkane
+  art: zusammenstellung
+  verwendet: 'Vulkane mit datiertem Ausbruch in den letzten rund 10 000 Jahren'
+  grenzen: 'Untermeerische Vulkane sind lückenhaft erfasst. Der Zeitraum des letzten Ausbruchs ist grob in Klassen angegeben.'
+- id: flaggen
+  anbieter: 'flag-icons, Panayiotis Lipiridis und Beitragende'
+  datensatz: Flaggen als SVG
+  url: https://github.com/lipis/flag-icons
+  lizenz: MIT
+  lizenzUrl: https://opensource.org/license/mit
+  nennung: flag-icons
+  nutzung: Nutzung und Bearbeitung frei, der Lizenztext ist beizulegen.
+  stand: Version 7.10
+  aktualisierung: mit neuen Versionen des Pakets
+  aufloesung: Vektorgrafik im Format 4 zu 3
+  art: zusammenstellung
+  verwendet: Flaggen der Staaten und Gebiete
+  grenzen: 'Das Seitenverhältnis ist einheitlich und weicht bei vielen Flaggen vom amtlichen ab.'

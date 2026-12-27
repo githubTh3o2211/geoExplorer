@@ -1,0 +1,98 @@
+import { expect, test, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { bildFertig, fehlerliste, mitStand } from './hilfe.ts';
+
+const flaeche = (p: Page) => p.locator('.karten-flaeche'), pult = (p: Page) => p.getByLabel('Einstellungen der Karte');
+/** Bildpunkt auf der flachen Karte zu einem Ort, bei bekannter Mitte und Zoomstufe */
+function stelle([mx, my]: [number, number], zoom: number, [lon, lat]: [number, number], b: { width: number; height: number }) { const w = 512 * 2 ** zoom, y = (f: number) => (0.5 - Math.log(Math.tan(Math.PI / 4 + (f * Math.PI) / 360)) / (2 * Math.PI)) * w; return { x: b.width / 2 + ((lon - mx) / 360) * w, y: b.height / 2 + y(lat) - y(my) }; }
+async function karte(page: Page, pfad: string, stand = {}) { await mitStand(page, { ruhig: true, ...stand }); await page.goto(pfad); await expect(page.getByText('Karte wird geladen')).toHaveCount(0); await bildFertig(page); await page.waitForTimeout(500); }
+async function klicke(page: Page, mitte: [number, number], zoom: number, ort: [number, number]) { await flaeche(page).click({ position: stelle(mitte, zoom, ort, (await flaeche(page).boundingBox())!) }); }
+
+test('Suche führt mit Tastatur zu Land, Ort und Koordinaten', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/quellen'); await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await page.keyboard.press('Control+k'); await page.keyboard.type('kenia'); await expect(page.getByRole('option').first()).toContainText('Kenia'); await page.keyboard.press('Enter'); await expect(page).toHaveURL(/\/land\/KEN$/); await expect(page.getByRole('heading', { level: 1 })).toHaveText('Kenia');
+  await page.keyboard.press('Control+k'); await page.keyboard.type('49,5 7,1'); await page.keyboard.press('Enter'); await expect(page).toHaveURL(/\/karte\?ort=7\.1000,49\.5000/);
+  await page.keyboard.press('Control+k'); await page.keyboard.type('xqzzy'); await expect(page.getByText('Nichts gefunden')).toBeVisible(); await page.keyboard.press('Escape'); await page.keyboard.press('Escape'); await expect(page.getByRole('dialog')).toBeHidden(); expect(fehler).toEqual([]);
+});
+test('Startseite: Pegel ändert Bild, Text und Anteil', async ({ page }) => {
+  await mitStand(page, { ruhig: true }); await page.goto('/'); await bildFertig(page); await expect(page.getByText('71 % der Erde unter Meer.')).toBeVisible(); const vor = await page.locator('.relief').screenshot();
+  await page.getByRole('button', { name: 'Ozean abgelassen' }).click(); await expect(page.getByText('0 % der Erde unter Meer.')).toBeVisible(); await expect(page.locator('.pegel output')).toHaveText('kein Wasser'); await page.waitForTimeout(900); expect((await page.locator('.relief').screenshot()).equals(vor)).toBe(false);
+  // Mit den Pfeiltasten darf der Regler an keiner Stelle hängen bleiben.
+  const r = page.getByRole('slider', { name: /Meeresspiegel/ }); await r.focus(); const werte = new Set<string>(); for (let i = 0; i < 70; i++) { await page.keyboard.press('ArrowRight'); werte.add(await r.inputValue()); } expect(werte.size).toBe(70);
+});
+test('Startseite: Höhenprofil nennt Höhe und Ort', async ({ page }) => {
+  await mitStand(page, { ruhig: true }); await page.goto('/'); const b = page.locator('.profil-bild'); await b.scrollIntoViewIfNeeded(); await expect(b.locator('svg')).toBeVisible(); const k = (await b.boundingBox())!;
+  await page.mouse.move(k.x + ((84 + 180) / 360) * k.width, k.y + 80); await expect(page.locator('.profil-wert')).toContainText('über dem Meeresspiegel'); await expect(page.locator('.profil-wert')).toContainText('Nepal');
+  await page.getByRole('button', { name: 'Südlicher Ozean' }).click(); await page.mouse.move(k.x + k.width / 2, k.y + 90); await expect(page.locator('.profil-wert')).toContainText('unter dem Meeresspiegel');
+});
+test('Globus: Klick wählt ein Land, Ebenen und Adresse stimmen überein', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/globus'); await bildFertig(page); const b = (await page.locator('.relief').boundingBox())!;
+  await expect(page.getByText('% der Erde liegen unter Meer.')).toBeVisible(); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await expect(page.locator('.lesezeile')).toContainText(/2[45],\d\d° N, 1[45],\d\d° O/); await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
+  await expect(page.getByRole('heading', { name: 'Libyen' })).toBeVisible(); await page.getByLabel('Starke Erdbeben seit 1950').check(); await expect(page).toHaveURL(/ebenen=[^&]*beben/); await expect(page.getByText('Tiefe der Erdbeben')).toBeVisible();
+  await page.getByLabel('Klimazonen', { exact: true }).check(); await expect(page.getByLabel('Zeitraum der Klimazonen')).toBeVisible(); await page.getByLabel('Zeitraum der Klimazonen').selectOption('2071-585'); await expect(page.getByText('keine Vorhersage')).toBeVisible(); await expect(page.getByText(/BWh/)).toBeVisible();
+  await page.getByRole('link', { name: 'Länderseite öffnen' }).click(); await expect(page).toHaveURL(/\/land\/LBY$/); expect(fehler).toEqual([]);
+});
+test('Karte: Auswahl zeigt Land, Stadt, Region, Höhe und Koordinaten', async ({ page }) => {
+  const fehler = fehlerliste(page), m: [number, number] = [10, 50]; await karte(page, '/karte?ort=10,50,5'); await klicke(page, m, 5, [11.4, 49.0]);
+  await expect(pult(page).getByRole('heading', { name: 'Deutschland' })).toBeVisible(); await expect(pult(page).getByText(/49° 0\d′/)).toBeVisible(); await expect(pult(page).getByText(/\d{3}\sm über dem Meeresspiegel/)).toBeVisible();
+  await pult(page).getByLabel('Verwaltungsgrenzen').check(); await page.waitForTimeout(1200); await klicke(page, m, 5, [11.4, 49.0]); await expect(pult(page).getByText('Bayern')).toBeVisible();
+  await klicke(page, m, 5, [2.35, 48.86]); await expect(pult(page).getByRole('heading', { name: 'Frankreich' })).toBeVisible(); await expect(pult(page).getByText('Paris', { exact: true })).toBeVisible(); expect(fehler).toEqual([]);
+});
+test('Karte: Strecke und Fläche messen', async ({ page }) => {
+  const m: [number, number] = [10, 50]; await karte(page, '/karte?ort=10,50,4.5'); await page.getByRole('button', { name: 'Strecke messen' }).click(); await klicke(page, m, 4.5, [13.4, 52.52]); await klicke(page, m, 4.5, [2.35, 48.86]);
+  // Berlin nach Paris: rund 878 km auf dem Ellipsoid. Ein Bildpunkt sind hier rund 2 km.
+  const km = Number((await page.locator('.messwert').textContent())!.replace(/[^\d]/g, '')); expect(km).toBeGreaterThan(868); expect(km).toBeLessThan(888); await page.getByRole('button', { name: 'Letzten Punkt entfernen' }).click(); await expect(page.locator('.messwert')).toHaveText(/^0/);
+  await page.getByRole('button', { name: 'Fläche messen' }).click(); for (const p of [[5, 47], [15, 47], [15, 54], [5, 54]] as [number, number][]) await klicke(page, m, 4.5, p);
+  const f = Number((await page.locator('.messwert').textContent())!.replace(/[^\d]/g, '')); expect(f).toBeGreaterThan(530_000); expect(f).toBeLessThan(570_000); await page.getByRole('button', { name: 'Messung beenden' }).click(); await expect(page.locator('.messwert')).toHaveCount(0);
+});
+test('Karte: Punkte setzen, benennen, ausgeben und löschen', async ({ page }) => {
+  await karte(page, '/karte?ort=7,49.5,6&land=DEU'); await page.getByRole('button', { name: 'Punkt setzen' }).click(); await klicke(page, [7, 49.5], 6, [7.07, 49.56]); await page.getByLabel('Name von Punkt 1').fill('Bostalsee');
+  const [d] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Daten (GeoJSON)' }).click()]), g = JSON.parse(readFileSync(await d.path(), 'utf8'));
+  expect(g.features.map((x: { geometry: { type: string } }) => x.geometry.type)).toEqual(['Point', 'MultiPolygon']); expect(g.features[0].properties.name).toBe('Bostalsee'); expect(g.features[0].geometry.coordinates[0]).toBeCloseTo(7.07, 1);
+  await page.getByRole('button', { name: 'Bostalsee löschen' }).click(); await expect(page.getByText('Noch keine. Wähle oben')).toBeVisible();
+});
+test('Karte: Ansicht speichern und wieder öffnen', async ({ page }) => {
+  await karte(page, '/karte?ort=7,49.5,6&wert=dichte&stil=schlicht'); await page.getByLabel('Name der Ansicht').fill('Saarland'); await page.getByRole('button', { name: 'Speichern', exact: true }).click(); await expect(page.getByText('„Saarland“ gespeichert.')).toBeVisible();
+  await page.getByLabel('Länder einfärben nach').selectOption(''); await page.getByRole('button', { name: 'Ganze Erde' }).click(); await page.getByRole('button', { name: 'Saarland öffnen' }).click(); await expect(page.getByLabel('Länder einfärben nach')).toHaveValue('dichte'); await expect(page.getByLabel('Kartenbild')).toHaveValue('schlicht'); await expect(page.locator('.maplibregl-ctrl-scale')).toHaveText('50 km');
+});
+test('Karte: Kartenbild mit Legende und Quellen', async ({ page }) => {
+  await karte(page, '/karte?wert=leben'); const [d] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Kartenbild (PNG)' }).click()]); await d.saveAs('.cache/bilder/export.png'); const b = readFileSync('.cache/bilder/export.png'), k = (await flaeche(page).boundingBox())!;
+  expect(b.subarray(1, 4).toString()).toBe('PNG'); expect(b.readUInt32BE(16)).toBe(Math.round(k.width)); expect(b.readUInt32BE(20)).toBeGreaterThan(k.height + 60); expect(b.length).toBeGreaterThan(60_000);
+});
+test('Karte: Kugel, Gelände, Stile und alle Ebenen ohne Fehler', async ({ page }) => {
+  const fehler = fehlerliste(page); await karte(page, '/karte?ort=10,46,4'); await page.getByLabel('Gelände räumlich zeigen').check(); await page.waitForTimeout(1500); await page.screenshot({ path: '.cache/bilder/gelaende.png' }); await page.getByLabel('Gelände räumlich zeigen').uncheck();
+  await page.getByLabel('Als Kugel zeigen').check(); await expect(page).toHaveURL(/kugel=1/); await page.getByRole('button', { name: 'Ganze Erde' }).click(); for (const e of await page.locator('.ebenen input').all()) await e.check(); await page.waitForTimeout(3000); await page.screenshot({ path: '.cache/bilder/kugel.png' });
+  await page.getByLabel('Als Kugel zeigen').uncheck(); await page.getByLabel('Kartenbild').selectOption('politisch'); for (const e of await page.locator('.ebenen input').all()) await e.uncheck(); await page.getByLabel('Staatsgrenzen').check(); await page.getByLabel('Tektonische Platten').check(); await page.waitForTimeout(1200); await page.screenshot({ path: '.cache/bilder/politisch.png' }); expect(fehler).toEqual([]);
+});
+test('Karte: Auswahl nur mit der Tastatur', async ({ page }) => { await karte(page, '/karte?ort=-55,-10,4'); await page.locator('.maplibregl-canvas').focus(); await page.keyboard.press('Enter'); await expect(pult(page).getByRole('heading', { name: 'Brasilien' })).toBeVisible(); });
+test('Länder: filtern, sortieren und Gebiete einblenden', async ({ page }) => {
+  await mitStand(page); await page.goto('/laender'); await expect(page.getByText('197 Einträge')).toBeVisible(); await page.getByRole('button', { name: 'Fläche' }).click(); await expect(page.locator('tbody tr').first()).toContainText('Russland');
+  await page.getByLabel('Kontinent').selectOption('suedamerika'); await expect(page.getByText('12 Einträge')).toBeVisible(); await page.getByLabel('Kontinent').selectOption(''); await page.getByLabel('Nach Land oder Hauptstadt filtern').fill('grönland'); await page.getByRole('button', { name: 'Auch Gebiete durchsuchen' }).click(); await expect(page.locator('tbody tr')).toHaveCount(1);
+});
+test('Vergleich: Link übernimmt Länder, Kennzahl wechselt, Entfernen wirkt', async ({ page }) => {
+  await mitStand(page); await page.goto('/vergleich?laender=DEU,BRA,XXX,NGA'); await expect(page.locator('.legende li')).toHaveText(['Deutschland', 'Brasilien', 'Nigeria']); await expect(page).toHaveURL(/\/vergleich$/); await page.getByLabel('Kennzahl', { exact: true }).selectOption('leben'); await expect(page.locator('.linien figcaption')).toContainText('Lebenserwartung');
+  const b = (await page.locator('.linien svg').boundingBox())!; await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await expect(page.locator('.tipp')).toContainText('Brasilien: '); await page.getByRole('button', { name: 'Brasilien entfernen' }).click(); await expect(page.locator('.legende li')).toHaveCount(2);
+});
+test('Einstellungen überstehen ein Neuladen auf dem echten Server', async ({ page }) => {
+  await page.goto('/land/JPN'); await page.getByRole('button', { name: 'Hell darstellen' }).click(); await Promise.all([page.waitForResponse((r) => r.request().method() === 'PUT' && r.ok()), page.getByRole('button', { name: 'Zum Vergleich hinzufügen' }).click()]); await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-darstellung', 'hell'); await expect(page.getByRole('link', { name: 'Zum Vergleich', exact: true })).toBeVisible();
+});
+test('Ein Ausfall der Geodaten wird erklärt', async ({ page }) => { await mitStand(page); await page.route('**/geo/laender.json', (r) => r.fulfill({ status: 500 })); await page.goto('/laender'); await expect(page.getByRole('alert')).toContainText('Prüfe, ob der lokale Server läuft'); });
+test('Suche bleibt offen, wenn sie direkt nach dem Schließen wieder aufgeht', async ({ page }) => {
+  await mitStand(page, { ruhig: true }); await page.goto('/quellen'); await expect(page.getByRole('heading', { level: 1 })).toBeVisible(); await page.keyboard.press('Control+k'); await expect(page.getByRole('dialog')).toBeVisible();
+  // Nur Microtasks abwarten: Das Fenster ist dann zu, sein close-Ereignis aber noch nicht eingetroffen.
+  const warZu = await page.evaluate(async () => {
+    const d = document.querySelector('dialog')!; [...document.querySelectorAll('button')].find((b) => b.textContent === 'Suche schließen')!.click();
+    for (let i = 0; i < 100 && d.open; i++) await null;
+    const zu = !d.open; dispatchEvent(new KeyboardEvent('keydown', { key: 'k', ctrlKey: true })); return zu;
+  });
+  expect(warZu).toBe(true);
+  await page.waitForTimeout(500); expect(await page.evaluate(() => document.querySelector('dialog')!.open)).toBe(true);
+});
+test('Fehlgeschlagenes Speichern wird gemeldet und nachgeholt', async ({ page }) => {
+  let versuche = 0; const gespeichert: string[] = [];
+  await page.route('**/api/nutzer', (r) => (r.request().method() === 'GET' ? r.fulfill({ json: { version: 1 } }) : ++versuche === 1 ? r.fulfill({ status: 500 }) : (gespeichert.push(r.request().postData()!), r.fulfill({ json: { ok: true } }))));
+  await page.goto('/quellen'); await page.getByLabel('Weniger Bewegung').check();
+  await expect(page.getByText('Der lokale Server speichert gerade nicht.')).toBeVisible(); await expect(page.getByText('liegen nur auf diesem Rechner')).toBeVisible();
+  expect(JSON.parse(gespeichert.at(-1)!).ruhig).toBe(true);
+});

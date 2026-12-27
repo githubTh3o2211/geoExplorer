@@ -1,0 +1,13 @@
+import { klimazonen, kontinente, quellen } from 'virtual:inhalte';
+import type { Datenart } from './schema';
+
+export { klimazonen, kontinente, quellen };
+export const klima = new Map(klimazonen.map((k) => [k.nr, k]));
+export const quelle = new Map(quellen.map((q) => [q.id, q]));
+export const DATENART: Record<Datenart, string> = { messung: 'Messwerte', schaetzung: 'Schätzungen', modell: 'Modellergebnis', prognose: 'Projektion', historisch: 'Historische Daten', karte: 'Kartendaten', zusammenstellung: 'Zusammenstellung' };
+export const KLIMAGRUPPE = { A: 'Tropisch', B: 'Trocken', C: 'Gemäßigt', D: 'Kontinental', E: 'Polar' } as const;
+/** Zeiträume der Klimakarten. Ab 2041 sind es Projektionen für angenommene Szenarien. */
+export const KLIMASTAENDE = [
+  { id: '1901', name: '1901 bis 1930', projektion: false }, { id: '1931', name: '1931 bis 1960', projektion: false }, { id: '1961', name: '1961 bis 1990', projektion: false }, { id: '1991', name: '1991 bis 2020', projektion: false },
+  ...(['2041', '2071'] as const).flatMap((z) => ([['126', 'niedriger Ausstoß, SSP1-2.6'], ['245', 'mittlerer Ausstoß, SSP2-4.5'], ['370', 'hoher Ausstoß, SSP3-7.0'], ['585', 'sehr hoher Ausstoß, SSP5-8.5']] as const).map(([s, n]) => ({ id: `${z}-${s}`, name: `${z === '2041' ? '2041 bis 2070' : '2071 bis 2099'}, ${n}`, projektion: true }))),
+];

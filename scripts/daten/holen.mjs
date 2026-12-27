@@ -1,0 +1,49 @@
+// Lädt die Rohdaten nach .cache/roh. Vorhandene Dateien bleiben. Aufruf: npm run daten:holen
+// Danach: npm run daten:bauen. Zugriff nur auf die Adressen in dieser Datei, übertragen wird nichts außer der Anfrage selbst.
+import { createWriteStream, existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
+import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
+import { ROH, WURZEL } from './werkzeug.mjs';
+import { INDIKATOREN } from './indikatoren.mjs';
+
+const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson', WB = 'https://api.worldbank.org/v2/country/all/indicator', NOAA = 'https://www.ngdc.noaa.gov', PLATTEN = 'https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON';
+const sparql = (f) => `https://query.wikidata.org/sparql?query=${encodeURIComponent(readFileSync(join(WURZEL, 'config', f), 'utf8'))}`;
+const dateien = {
+  ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'rivers_europe', 'rivers_lake_centerlines'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
+  ...Object.fromEntries(Object.values(INDIKATOREN).map((c) => [`wb/${c}.json`, `${WB}/${c}?format=json&per_page=20000&date=1960:2026`])),
+  ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [`vulkane-${i + 1}.json`, `${NOAA}/hazel/hazard-service/api/v1/volcanolocs?itemsPerPage=200&page=${i + 1}`])),
+  'beben.json': 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=6.5&starttime=1950-01-01&endtime=2026-01-01&orderby=magnitude',
+  'platten.json': `${PLATTEN}/PB2002_plates.json`, 'platten-grenzen.json': `${PLATTEN}/PB2002_boundaries.json`,
+  'wikidata.json': sparql('wikidata-staaten.rq'), 'wikidata-berg.json': sparql('wikidata-berge.rq'),
+  'factbook.tgz': 'https://codeload.github.com/factbook/factbook.json/tar.gz/refs/heads/master',
+  'koppen.zip': 'https://ndownloader.figshare.com/files/61012822',
+};
+const kopf = { Accept: 'application/sparql-results+json, application/json;q=0.9, */*;q=0.8', 'User-Agent': 'GeographyExplorer-build/0.1' };
+async function hole(name, url, headers = {}) {
+  const ziel = join(ROH, name); if (existsSync(ziel)) return false;
+  mkdirSync(dirname(ziel), { recursive: true });
+  for (let versuch = 1; ; versuch++) try {
+    const r = await fetch(url, { headers: { ...kopf, ...headers }, signal: AbortSignal.timeout(280_000) });
+    if (!r.ok) throw new Error(`${r.status}`);
+    await pipeline(Readable.fromWeb(r.body), createWriteStream(`${ziel}.teil`)); renameSync(`${ziel}.teil`, ziel); return true;
+  } catch (e) { if (versuch >= 4) throw new Error(`${name}: ${e.message}`); await new Promise((s) => setTimeout(s, 1500 * versuch)); }
+}
+const warte = Object.entries(dateien);
+await Promise.all(Array.from({ length: 6 }, async () => { for (let a; (a = warte.shift());) if (await hole(...a)) console.log('geladen', a[0]); }));
+
+// Das Höhenmodell ist 466 MB groß und kommt in Stücken, damit ein Abbruch nicht alles kostet.
+const GROSS = 465969062, STUECK = 8_000_000, etopo = join(ROH, 'etopo60s.tif');
+if (!existsSync(etopo)) {
+  const url = `${NOAA}/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif`, n = Math.ceil(GROSS / STUECK), offen = Array.from({ length: n }, (_, i) => i);
+  await Promise.all(Array.from({ length: 8 }, async () => { for (let i; (i = offen.shift()) !== undefined;) { await hole(`etopo/${i}`, url, { Range: `bytes=${i * STUECK}-${Math.min(GROSS, (i + 1) * STUECK) - 1}` }); console.log(`Höhenmodell, Stück ${i + 1} von ${n}`); } }));
+  writeFileSync(`${etopo}.teil`, Buffer.concat(Array.from({ length: n }, (_, i) => readFileSync(join(ROH, `etopo/${i}`)))));
+  if (statSync(`${etopo}.teil`).size !== GROSS) throw new Error('Das Höhenmodell ist unvollständig. Ordner .cache/roh/etopo löschen und neu starten.');
+  renameSync(`${etopo}.teil`, etopo);
+}
+for (const [ordner, eintraege, zielname] of [
+  ['factbook', () => ausTarGz(join(ROH, 'factbook.tgz')), (n) => /^[^/]+\/([a-z-]+\/[a-z-]+\.json)$/.exec(n)?.[1]],
+  ['koppen', () => ausZip(join(ROH, 'koppen.zip')), (n) => (/(^|\/)koppen_geiger_0p1\.tif$/.test(n) ? n : null)],
+]) if (!existsSync(join(ROH, ordner))) console.log(`${ordner}: ${entpacke(eintraege(), join(ROH, ordner), zielname)} Dateien entpackt`);
+console.log('Rohdaten vollständig. Weiter mit: npm run daten:bauen');
