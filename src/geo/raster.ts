@@ -1,7 +1,7 @@
 /** Gepackte Raster aus geodaten/ lesen. Gegenstück zu packe16 und packe8 in scripts/daten/werkzeug.mjs. */
 export interface Raster<T extends Int16Array | Uint8Array> { breite: number; hoehe: number; werte: T }
 
-async function entpacke(url: string): Promise<Uint8Array> {
+export async function entpacke(url: string): Promise<Uint8Array> {
   const r = await fetch(url);
   if (!r.ok || !r.body) throw new Error(`${url}: ${r.status}`);
   return new Uint8Array(await new Response(r.body.pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());

@@ -106,6 +106,91 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Verwendet für | Klimazonen auf Globus und Karte, Klimaanteile der Staaten und Kontinente |
 | Einschränkungen | Karten ab 2041 sind Projektionen mit Klimamodellen für angenommene Szenarien, keine Vorhersagen. Kleine Inseln fehlen. |
 
+## Karger et al., Eidgenössische Forschungsanstalt WSL: CHELSA V2.1, Klimatologien 1981 bis 2010, Temperatur und Niederschlag je Monat
+
+| | |
+|---|---|
+| Anbieter | Karger et al., Eidgenössische Forschungsanstalt WSL |
+| Datensatz | CHELSA V2.1, Klimatologien 1981 bis 2010, Temperatur und Niederschlag je Monat |
+| Adresse | <https://www.chelsa-climate.org/> |
+| Art der Daten | Modellwerte |
+| Lizenz | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Nutzungsbedingungen | Freie Nutzung ohne Bedingungen. Die Autoren bitten um Nennung. |
+| Nennung | Karger, D. N. et al. (2021): Climatologies at high resolution for the earth’s land surface areas. EnviDat, doi:10.16904/envidat.228 |
+| Datenstand | Version 2.1, Bezugszeitraum 1981 bis 2010 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | Original 30 Bogensekunden (rund 1 km), für die Anwendung auf 0,25 Grad gemittelt |
+| Verwendet für | Karten und Klimadiagramme zu Temperatur und Niederschlag |
+| Einschränkungen | Verfeinerung der Reanalyse ERA5 mit Gelände und Stationsdaten. Eine Zelle fasst bis zu 28 mal 28 km zusammen, einzelne Stationen weichen ab, vor allem im Gebirge. Nördlich von 84° fehlen Werte. |
+
+## Copernicus Climate Change Service, ECMWF: ERA5, Klimatologie 1990 bis 2019, aufbereitet für WeatherBench 2
+
+| | |
+|---|---|
+| Anbieter | Copernicus Climate Change Service, ECMWF |
+| Datensatz | ERA5, Klimatologie 1990 bis 2019, aufbereitet für WeatherBench 2 |
+| Adresse | <https://weatherbench2.readthedocs.io/en/latest/data-guide.html> |
+| Art der Daten | Modellwerte |
+| Lizenz | [Copernicus-Lizenz](https://apps.ecmwf.int/datasets/licences/copernicus/) |
+| Nutzungsbedingungen | Nutzung, Bearbeitung und Weitergabe frei, die Quelle und Änderungen sind zu nennen. |
+| Nennung | Enthält veränderte Informationen des Copernicus Climate Change Service [2023]. Hersbach et al. (2020), Rasp et al. (2024) |
+| Datenstand | Mittel 1990 bis 2019 |
+| Aktualisierung | keine |
+| Räumliche Auflösung | 1,5 Grad, rund 170 km am Äquator, zu Monatsmitteln zusammengefasst |
+| Verwendet für | Luftdruck auf Meereshöhe und Wind in 10 m Höhe |
+| Einschränkungen | Reanalyse, also ein Wettermodell, das mit Messungen abgeglichen wird. Örtliche Winde und einzelne Stürme sind nicht enthalten. Über hohem Gelände ist der Druck auf Meereshöhe nur eine Rechengröße. |
+
+## NASA Goddard Institute for Space Studies: GISTEMP v4, globale Land-Ozean-Temperatur
+
+| | |
+|---|---|
+| Anbieter | NASA Goddard Institute for Space Studies |
+| Datensatz | GISTEMP v4, globale Land-Ozean-Temperatur |
+| Adresse | <https://data.giss.nasa.gov/gistemp/> |
+| Art der Daten | Messwerte |
+| Lizenz | Gemeinfrei |
+| Nutzungsbedingungen | Freie Nutzung ohne Bedingungen. Die NASA bittet um Nennung. |
+| Nennung | GISTEMP Team: GISS Surface Temperature Analysis, version 4. NASA Goddard Institute for Space Studies |
+| Datenstand | Abruf 28. Dezember 2026, volle Jahre bis 2025 |
+| Aktualisierung | monatlich |
+| Räumliche Auflösung | weltweites Jahresmittel |
+| Verwendet für | Diagramm zur Erderwärmung |
+| Einschränkungen | Abweichung vom Mittel 1951 bis 1980, nicht von der vorindustriellen Zeit. Vor 1900 gab es deutlich weniger Messstationen. |
+
+## NOAA Global Monitoring Laboratory (USA): Kohlendioxid am Mauna Loa, Jahresmittel
+
+| | |
+|---|---|
+| Anbieter | NOAA Global Monitoring Laboratory (USA) |
+| Datensatz | Kohlendioxid am Mauna Loa, Jahresmittel |
+| Adresse | <https://gml.noaa.gov/ccgg/trends/> |
+| Art der Daten | Messwerte |
+| Lizenz | Gemeinfrei |
+| Nutzungsbedingungen | Freie Nutzung. Die Anbieter bitten um Nennung und um Rücksprache vor wissenschaftlichen Veröffentlichungen. |
+| Nennung | Lan, X. und Keeling, R., NOAA/GML und Scripps Institution of Oceanography |
+| Datenstand | Abruf 28. Dezember 2026, volle Jahre bis 2025 |
+| Aktualisierung | monatlich |
+| Räumliche Auflösung | eine Messstation auf Hawaii |
+| Verwendet für | Diagramm zum Treibhauseffekt |
+| Einschränkungen | Eine einzelne Station. Sie liegt hoch und fern von Quellen und steht deshalb gut für den weltweiten Verlauf, das weltweite Mittel weicht leicht ab. |
+
+## NOAA Climate Prediction Center (USA): Oceanic Niño Index
+
+| | |
+|---|---|
+| Anbieter | NOAA Climate Prediction Center (USA) |
+| Datensatz | Oceanic Niño Index |
+| Adresse | <https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt> |
+| Art der Daten | Messwerte |
+| Lizenz | Gemeinfrei |
+| Nutzungsbedingungen | Freie Nutzung ohne Bedingungen. NOAA bittet um Nennung. |
+| Nennung | NOAA Climate Prediction Center |
+| Datenstand | Abruf 28. Dezember 2026 |
+| Aktualisierung | monatlich |
+| Räumliche Auflösung | Mittel über das Seegebiet Niño 3.4 im zentralen Pazifik |
+| Verwendet für | Diagramm zu El Niño und La Niña |
+| Einschränkungen | Das Diagramm zeigt nur Dezember bis Februar. Der Bezugszeitraum wandert alle fünf Jahre mit, dadurch fließt die allgemeine Erwärmung nicht ein. |
+
 ## Peter Bird, aufbereitet von Hugo Ahlenius (Nordpil): PB2002, Modell der Plattengrenzen
 
 | | |

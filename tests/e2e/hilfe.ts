@@ -12,4 +12,4 @@ export function fehlerliste(page: Page) {
   return fehler;
 }
 /** Wartet, bis Globus oder Karte zum ersten Mal vollständig gezeichnet sind. */
-export async function bildFertig(page: Page) { for (const l of await page.locator('.relief, .karten-flaeche').all()) await expect(l).toHaveAttribute('data-bereit', 'ja', { timeout: 60_000 }); }
+export async function bildFertig(page: Page) { for (const l of await page.locator('.relief, .karten-flaeche, .klimakarte').all()) await expect(l).toHaveAttribute('data-bereit', 'ja', { timeout: 60_000 }); }

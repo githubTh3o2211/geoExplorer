@@ -4,6 +4,7 @@ import { createWriteStream, existsSync, mkdirSync, readFileSync, renameSync, sta
 import { dirname, join } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
+import { holeKlima } from './klimaquellen.mjs';
 import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
 import { ROH, WURZEL } from './werkzeug.mjs';
 import { INDIKATOREN } from './indikatoren.mjs';
@@ -17,6 +18,7 @@ const dateien = {
   'beben.json': 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=6.5&starttime=1950-01-01&endtime=2026-01-01&orderby=magnitude',
   'platten.json': `${PLATTEN}/PB2002_plates.json`, 'platten-grenzen.json': `${PLATTEN}/PB2002_boundaries.json`,
   'wikidata.json': sparql('wikidata-staaten.rq'), 'wikidata-berg.json': sparql('wikidata-berge.rq'),
+  'gistemp.csv': 'https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv', 'co2.csv': 'https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'oni.txt': 'https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt',
   'factbook.tgz': 'https://codeload.github.com/factbook/factbook.json/tar.gz/refs/heads/master',
   'koppen.zip': 'https://ndownloader.figshare.com/files/61012822',
 };
@@ -46,4 +48,5 @@ for (const [ordner, eintraege, zielname] of [
   ['factbook', () => ausTarGz(join(ROH, 'factbook.tgz')), (n) => /^[^/]+\/([a-z-]+\/[a-z-]+\.json)$/.exec(n)?.[1]],
   ['koppen', () => ausZip(join(ROH, 'koppen.zip')), (n) => (/(^|\/)koppen_geiger_0p1\.tif$/.test(n) ? n : null)],
 ]) if (!existsSync(join(ROH, ordner))) console.log(`${ordner}: ${entpacke(eintraege(), join(ROH, ordner), zielname)} Dateien entpackt`);
+await holeKlima();
 console.log('Rohdaten vollständig. Weiter mit: npm run daten:bauen');

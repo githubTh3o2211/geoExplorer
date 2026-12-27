@@ -44,6 +44,8 @@ Mehr als sechs Browser zugleich bremsen sich auf acht Kernen aus.
 3. `npm test`. Die Datentests melden unplausible Werte. Ausnahmen gehören mit Begründung in `tests/unit/daten.test.ts`, Korrekturen in `config/staaten.yaml`.
 4. Datenstand in `content/quellen.yaml` anpassen, dann `npm run doku`.
 
+Die Klimakarten von CHELSA umfassen über 4 GB. `scripts/daten/klimaquellen.mjs` lädt sie einzeln, mittelt sie auf 0,25 Grad und löscht das Original sofort wieder.
+
 Der Bau braucht rund 8 GB freien Arbeitsspeicher.
 
 ## Docker

@@ -88,3 +88,19 @@
 .eigenliste input, .feld { min-width: 0; min-height: 2.25rem; padding: 0.2rem 0.6rem; background: var(--nacht); border: 1px solid var(--leise); border-radius: 6px; } .feld { flex: 1 1 8rem; }
 .pult summary { cursor: pointer; color: var(--akzent); } .pult details .legende-block { margin-top: 0.6rem; }
 @media (max-width: 760px) { .buehne.gross .ansichten { right: 0.8rem; } .werkzeuge.oben-rechts { top: auto; bottom: 0.8rem; } .buehne.gross .buehne-bild:has(.karten-flaeche) .lesezeile { top: auto; bottom: 3.6rem; } .maplibregl-ctrl-bottom-left { bottom: 0.4rem; } }
+
+/* Klima */
+:root, .buehne, .dunkel { --waerme: #ef8a5a; --regen: #4e9fd8; } :root[data-darstellung='hell'] { --waerme: #c2410c; --regen: #2a78d6; }
+.buehne.klima { align-items: stretch; } .klima-bild { display: grid; align-content: center; gap: 0.8rem; padding: 1rem; min-width: 0; }
+.klimakarte { position: relative; min-height: 8rem; cursor: crosshair; touch-action: pan-y; } .klimakarte canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.klimamarke { position: absolute; width: 0.9rem; height: 0.9rem; translate: -50% -50%; border-radius: 50%; background: #fff; border: 3px solid #07161c; pointer-events: none; } .klimamarke b { position: absolute; left: 0.8rem; top: -1.3rem; padding: 0 0.45rem; background: #07161c; color: #fff; border-radius: 4px; font-size: 0.95rem; }
+.klimakreuz { position: absolute; width: 1.6rem; height: 1.6rem; translate: -50% -50%; pointer-events: none; background: linear-gradient(#07161c, #07161c) center / 3px 100% no-repeat, linear-gradient(#07161c, #07161c) center / 100% 3px no-repeat; outline: 2px solid #fff; border-radius: 50%; }
+.klima-zeit { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0.6rem 1.2rem; align-items: center; } .klima-zeit .regler { max-width: 34rem; width: 100%; justify-self: center; } @media (max-width: 620px) { .klima-zeit { grid-template-columns: 1fr 1fr; } .klima-zeit .regler { grid-row: 1; grid-column: 1 / -1; } }
+.klima-zeit .knopf { justify-content: center; text-align: center; }
+.klima-wert { min-height: 3em; font-variant-numeric: tabular-nums; }
+.seite > .abschnitt { padding-inline: 0; } .klima-orte { display: grid; gap: 1.2rem; } .klima-wahl { display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; align-items: center; } .klima-wahl .suche { flex: 1 1 18rem; max-width: 34rem; }
+.klima-paar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: 2.4rem 3.5rem; } .klima-ort { display: grid; gap: 1.2rem; align-content: start; min-width: 0; }
+.klimadiagramm { margin: 0; display: grid; gap: 0.7rem; min-width: 0; } .klimadiagramm svg { width: 100%; display: block; } .klimadiagramm text { font: 13px var(--schrift); fill: var(--leise); font-variant-numeric: tabular-nums; }
+.klimadiagramm .gitter { stroke: var(--linie); stroke-width: 0.6; opacity: 0.7; } .klimadiagramm .null { stroke: var(--leise); } .klimadiagramm .faden { stroke: var(--leise); stroke-dasharray: 4 4; } .klimadiagramm .regen { fill: var(--regen); } .klimadiagramm .waerme { fill: none; stroke: var(--waerme); stroke-width: 2.6; stroke-linejoin: round; } .klimadiagramm .waerme-punkt { fill: var(--waerme); stroke: var(--nacht); stroke-width: 1.5; }
+.klima-befund { display: grid; gap: 0.5rem; } .klima-befund h3 { font-size: 1.1rem; } .klima-befund ul { padding-left: 1.1rem; display: grid; gap: 0.25rem; } .klima-hinweis { max-width: 75ch; } .quellen.klein { font-size: 0.95rem; }
+.tabelle caption { text-align: left; padding-bottom: 0.5rem; font-weight: 600; }

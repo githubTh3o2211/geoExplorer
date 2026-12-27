@@ -5,7 +5,7 @@ import Start from '../pages/Start';
 import { aendere, useNutzer, useSpeicherbar } from './store';
 
 const Globus = lazy(() => import('../pages/Globus')), Karte = lazy(() => import('../pages/Karte')), Laender = lazy(() => import('../pages/Laender')), Land = lazy(() => import('../pages/Land'));
-const Kontinente = lazy(() => import('../pages/Kontinente')), Kontinent = lazy(() => import('../pages/Kontinent')), Vergleich = lazy(() => import('../pages/Vergleich')), Quellen = lazy(() => import('../pages/Quellen'));
+const Kontinente = lazy(() => import('../pages/Kontinente')), Kontinent = lazy(() => import('../pages/Kontinent')), Vergleich = lazy(() => import('../pages/Vergleich')), Quellen = lazy(() => import('../pages/Quellen')), Klima = lazy(() => import('../pages/Klima'));
 
 class SeitenGrenze extends Component<{ children: ReactNode; pfad: string }, { fehler: boolean }> {
   state = { fehler: false };
@@ -49,7 +49,7 @@ export function App() {
         </Link>
         <nav className={menue ? 'offen' : ''} id="hauptmenue" aria-label="Hauptmenü">
           <NavLink to="/globus">Globus</NavLink><NavLink to="/karte">Weltkarte</NavLink><NavLink to="/laender" className={({ isActive }) => (isActive || pathname.startsWith('/land/') ? 'active' : '')}>Länder</NavLink>
-          <NavLink to="/kontinente" className={({ isActive }) => (isActive || pathname.startsWith('/kontinent/') ? 'active' : '')}>Kontinente</NavLink><NavLink to="/vergleich">Vergleich</NavLink><NavLink to="/quellen">Quellen</NavLink>
+          <NavLink to="/kontinente" className={({ isActive }) => (isActive || pathname.startsWith('/kontinent/') ? 'active' : '')}>Kontinente</NavLink><NavLink to="/klima">Klima</NavLink><NavLink to="/vergleich">Vergleich</NavLink><NavLink to="/quellen">Quellen</NavLink>
         </nav>
         <button type="button" className="knopf klein" aria-label={darstellung === 'hell' ? 'Dunkel darstellen' : 'Hell darstellen'} onClick={() => aendere({ darstellung: darstellung === 'hell' ? 'dunkel' : 'hell' })}>{darstellung === 'hell' ? 'Dunkel' : 'Hell'}</button>
         <button type="button" className="knopf klein" onClick={() => setSucheOffen(true)} aria-keyshortcuts="Control+K /">Suchen</button>
@@ -66,7 +66,7 @@ export function App() {
               <Route path="/" element={<Start />} /><Route path="/globus" element={<Globus />} /><Route path="/karte" element={<Karte />} />
               <Route path="/laender" element={<Laender />} /><Route path="/land/:id" element={<Land />} />
               <Route path="/kontinente" element={<Kontinente />} /><Route path="/kontinent/:id" element={<Kontinent />} />
-              <Route path="/vergleich" element={<Vergleich />} /><Route path="/quellen" element={<Quellen />} />
+              <Route path="/klima" element={<Klima />} /><Route path="/vergleich" element={<Vergleich />} /><Route path="/quellen" element={<Quellen />} />
               <Route path="*" element={<NichtGefunden />} />
             </Routes>
           </Suspense>

@@ -2,12 +2,13 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern ist fertig. Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und der Klima-Explorer sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
 - **Globus** mit Relief über und unter Wasser. Der Meeresspiegel lässt sich von −11 000 bis +80 m verschieben. Dazu kommen Klimazonen, Platten, Erdbeben, Vulkane und ein Höhenprofil entlang jedes Breitenkreises.
 - **Weltkarte** mit 15 Ebenen, drei Kartenbildern, Kugelansicht und räumlichem Gelände. Sie misst Strecken und Flächen auf dem Ellipsoid, zeigt Höhe und Koordinaten, färbt Länder nach Kennzahlen, speichert Punkte und Ansichten und exportiert PNG und GeoJSON.
+- **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und zwölf Themen vom Passat bis zum Klimawandel.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln und Koordinaten.
 
@@ -18,8 +19,8 @@ Benötigt wird Node.js ab Version 22, zum Holen der Daten einmal Internet.
 ```powershell
 . .\scripts\env.ps1      # leitet Zwischenspeicher in den Projektordner um
 npm ci
-npm run daten:holen      # rund 800 MB nach .cache/roh, nur beim ersten Mal
-npm run daten:bauen      # erzeugt geodaten/, rund 320 MB
+npm run daten:holen      # lädt rund 5 GB, behält davon rund 1 GB in .cache/roh, nur beim ersten Mal
+npm run daten:bauen      # erzeugt geodaten/, rund 340 MB
 npm run build
 ```
 

@@ -96,3 +96,22 @@ test('Fehlgeschlagenes Speichern wird gemeldet und nachgeholt', async ({ page })
   await expect(page.getByText('Der lokale Server speichert gerade nicht.')).toBeVisible(); await expect(page.getByText('liegen nur auf diesem Rechner')).toBeVisible();
   expect(JSON.parse(gespeichert.at(-1)!).ruhig).toBe(true);
 });
+test('Klima: Monat, Kartenwahl, Ortssuche und Thema wirken auf Karte und Diagramm', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/klima'); await bildFertig(page); const karte = page.locator('.klimakarte'), grund = karte.locator('canvas').first();
+  await expect(grund).toHaveAttribute('data-stand', 't-1'); const vor = await grund.screenshot();
+  await page.getByLabel('Zeitraum').fill('7'); await expect(grund).toHaveAttribute('data-stand', 't-7'); expect((await grund.screenshot()).equals(vor)).toBe(false);
+  await page.getByLabel('Karte zeigt').selectOption('p'); await page.getByRole('button', { name: 'Ganzes Jahr' }).click(); await expect(grund).toHaveAttribute('data-stand', 'p-0'); await expect(page).toHaveURL(/feld=p/);
+  // Klick auf die Sahara: Ort A wird zur Wüste
+  const r = (await karte.boundingBox())!; await karte.click({ position: { x: r.width * 0.555, y: r.height * 0.33 } }); await expect(page.locator('.klima-befund').first()).toContainText('Wüste');
+  await page.getByRole('button', { name: 'Ort B ändern' }).click(); await page.getByLabel('Ort B suchen').fill('singapur'); await page.getByRole('listbox', { name: 'Suchergebnisse' }).getByRole('option').first().click();
+  await expect(page.locator('.klimadiagramm').nth(1)).toContainText('B: Singapur'); await expect(page.locator('.klima-befund').nth(1)).toContainText('Tropisches Regenwaldklima (Af)');
+  await page.locator('.klimadiagramm').nth(1).getByText('Als Tabelle').click(); await expect(page.locator('.klimadiagramm').nth(1).getByRole('row')).toHaveCount(13);
+  await page.getByRole('button', { name: /Auf der Karte zeigen: Bergen/ }).click(); await expect(grund).toHaveAttribute('data-stand', 't-1'); await expect(page.locator('.klimadiagramm').first()).toContainText('A: Bergen');
+  expect(fehler).toEqual([]);
+});
+test('Klima: Karte mit der Tastatur, Abspielen und einfache Fassung', async ({ page }) => {
+  await mitStand(page); await page.goto('/klima?a=0,0,Start&b=&monat=11'); await bildFertig(page); await page.locator('.klimakarte').focus(); for (let i = 0; i < 3; i++) await page.keyboard.press('Shift+ArrowUp'); await page.keyboard.press('Enter');
+  await expect(page.locator('.klimadiagramm').first()).toContainText('30,00° N'); const grund = page.locator('.klimakarte canvas').first();
+  await page.getByRole('button', { name: 'Jahr abspielen' }).click(); await expect(grund).toHaveAttribute('data-stand', 't-12'); await expect(grund).toHaveAttribute('data-stand', 't-1'); await page.getByRole('button', { name: 'Anhalten' }).click();
+  await expect(page.getByText('Wetter ist das, was gerade draußen passiert.')).toBeHidden(); await page.getByRole('button', { name: 'Einfach erklärt' }).click(); await expect(page.getByText('Wetter ist das, was gerade draußen passiert.')).toBeVisible();
+});

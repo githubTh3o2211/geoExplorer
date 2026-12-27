@@ -1,7 +1,7 @@
-import { klimazonen, kontinente, quellen } from 'virtual:inhalte';
+import { klimathemen, klimazonen, kontinente, quellen } from 'virtual:inhalte';
 import type { Datenart } from './schema';
 
-export { klimazonen, kontinente, quellen };
+export { klimathemen, klimazonen, kontinente, quellen };
 export const klima = new Map(klimazonen.map((k) => [k.nr, k]));
 export const quelle = new Map(quellen.map((q) => [q.id, q]));
 export const DATENART: Record<Datenart, string> = { messung: 'Messwerte', schaetzung: 'Schätzungen', modell: 'Modellergebnis', prognose: 'Projektion', historisch: 'Historische Daten', karte: 'Kartendaten', zusammenstellung: 'Zusammenstellung' };

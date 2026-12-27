@@ -13,11 +13,16 @@
 | Bird und Ahlenius, Plattengrenzen PB2002 | ODC-By 1.0 | Nennung |
 | USGS, Erdbebenkatalog | gemeinfrei | keine, Nennung erbeten |
 | NOAA NCEI, Vulkane | gemeinfrei | keine, Nennung erbeten |
+| CHELSA V2.1, Klimatologien | CC0 1.0 | keine, Nennung erbeten |
+| ERA5 über WeatherBench 2 | Copernicus-Lizenz | Nennung mit Hinweis auf Änderungen |
+| NASA GISTEMP | gemeinfrei | keine, Nennung erbeten |
+| NOAA GML, CO₂ am Mauna Loa | gemeinfrei | keine, Nennung erbeten |
+| NOAA CPC, Oceanic Niño Index | gemeinfrei | keine, Nennung erbeten |
 | flag-icons | MIT | Lizenztext beilegen |
 
 Den genauen Wortlaut der Nennungen enthält [DATA_SOURCES.md](DATA_SOURCES.md). Die Anwendung zeigt sie auf der Seite „Quellen“.
 
-**Änderungen an den Daten:** Umrisse sind vereinfacht, Höhen gemittelt, Klimaraster umgepackt, Kennzahlen gerundet dargestellt. Einzelne Angaben sind nach `config/staaten.yaml` berichtigt.
+**Änderungen an den Daten:** Umrisse sind vereinfacht, Höhen gemittelt, Klimaraster umgepackt oder auf gröbere Zellen gemittelt, Kennzahlen gerundet dargestellt. Einzelne Angaben sind nach `config/staaten.yaml` berichtigt.
 
 Wer `geodaten/` weitergibt, muss die Nennungen mitgeben. Karten im PNG-Export enthalten Daten derselben Quellen, bei Veröffentlichung gehören die Nennungen dazu.
 

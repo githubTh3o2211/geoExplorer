@@ -16,6 +16,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/geo` | Rechnen und Laden ohne Oberfläche: Geodäsie, Raster, Staaten, Suche, Höhen |
 | `src/globus` | Reliefglobus auf Three.js, Meeresspiegel, Farben |
 | `src/karte` | `Kartenwerk` kapselt MapLibre, `ausfuhr` erzeugt Exportdateien |
+| `src/klima` | Klimakarte auf Canvas, Klimadiagramm, Klassifikation nach Köppen |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |
@@ -38,6 +39,10 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Messen auf dem Ellipsoid.** Strecken und Flächen rechnet GeographicLib auf WGS 84. Die Projektion der Karte beeinflusst das Ergebnis nicht.
 
 **Auswahl aus den Geodaten.** Welches Land unter dem Zeiger liegt, berechnet die Anwendung aus den Umrissen, nicht aus dem gerade gezeichneten Bild. So stimmt die Auswahl auch, solange noch Kacheln laden.
+
+**Klimakarte ohne MapLibre.** Klimawerte sollen flächentreu erscheinen, damit Tropen und Polargebiete im richtigen Verhältnis stehen. MapLibre kennt nur Mercator und Kugel, deshalb zeichnet eine kleine Canvas-Karte in der Projektion Equal Earth.
+
+**Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
 
 **Nutzerdaten als Datei.** Wie in den anderen Explorern liegt alles in `data/nutzer.json`. Der Browser speichert nichts, auch keinen Zwischenspeicher (`no-store`).
 

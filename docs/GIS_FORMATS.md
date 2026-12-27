@@ -29,6 +29,9 @@ Anforderungen an jeden Import:
 | `relief/schwelle.dat` | Meeresspiegel in Metern, ab dem die Zelle überflutet ist, gleiches Raster |
 | `relief/maske.dat` | 0 Land oder Meer, 1 See, 2 Eis, gleiches Raster |
 | `klima/*.dat` | Köppen-Geiger-Klasse 1 bis 30, 0 für Wasser, 3600 × 1800. Dateiname: Anfangsjahr, bei Projektionen mit Szenario. |
+| `klima/monat/{t,p}-MM.dat` | 1440 × 720 Zellen (0,25 Grad). Temperatur in Zehntelgrad, Niederschlag in Zehntelmillimetern. MM = 00 ist das Jahr, dort steht der Niederschlag in ganzen Millimetern. −32 768 heißt ohne Wert. |
+| `klima/wind.dat` | Luftdruck in Zehntelhektopascal, Wind nach Osten und nach Norden in cm/s, je zwölf Monate mit 121 Breiten und 240 Längen (1,5 Grad), erste Spalte 180° West |
+| `klima/anteile.json`, `klima/reihen.json` | Flächenanteile der Klimagruppen je Zeitraum, Messreihen als Paare aus Jahr und Wert |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.
