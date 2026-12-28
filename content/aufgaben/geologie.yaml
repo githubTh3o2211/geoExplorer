@@ -1,6 +1,6 @@
 id: geologie
 titel: Geologie und Landschaftsformen
-satz: Platten, Vulkane, Erdbeben, Gesteine und die Formung der Oberfläche.
+satz: 'Platten, Vulkane, Erdbeben, Gesteine, Böden und die Formung der Oberfläche.'
 modul: /geologie
 aufgaben:
   - id: lava
@@ -107,3 +107,60 @@ aufgaben:
       - { text: 'Das Gebirge ist alt und inaktiv', warum: 'Eine Hebung von 5 Millimetern im Jahr spricht für rege Bewegung.' }
       - { text: 'Es gibt dort keine Erosion', warum: 'Ohne Abtragung würde das Gebirge in tausend Jahren im Mittel um 5 Meter höher.' }
     erklaerung: 'Die Höhe ergibt sich aus Hebung minus Abtragung. Halten sich beide die Waage, bleibt sie gleich, obwohl ständig neues Gestein nach oben kommt. Fachleute sprechen von einem Fließgleichgewicht.'
+  - id: humus
+    stufe: 1
+    thema: bodenbildung
+    art: wahl
+    frage: Woraus entsteht Humus?
+    antworten:
+      - { text: Aus Resten von Pflanzen und Tieren, richtig: true }
+      - { text: Aus Sand und kleinen Steinen vom Fluss, warum: 'Sand und Steine gehören zum Boden, sind aber kein Humus.' }
+      - { text: Aus Salz im Regenwasser, warum: 'Regenwasser enthält kaum Salz. Humus ist dunkel, weil er aus Lebendigem stammt.' }
+    erklaerung: 'Würmer, Pilze und Bakterien zersetzen Laub und andere Reste. Der dunkle Humus speichert Wasser und Nährstoffe.'
+  - id: horizonte
+    stufe: 2
+    thema: bodenbildung
+    art: folge
+    frage: Ordne die Lagen eines Bodens von oben nach unten.
+    von: oben
+    bis: unten
+    reihe: [Streu aus Laub, dunkler Oberboden mit Humus, verwitterter Unterboden, Ausgangsgestein]
+    erklaerung: 'Fachleute nennen die drei unteren Lagen A-, B- und C-Horizont. Nach unten nimmt der Humus ab, und das Gestein ist immer weniger verändert.'
+  - id: bodentyp-zuordnen
+    stufe: 3
+    thema: bodentypen
+    art: zuordnung
+    frage: Welcher Bodentyp entsteht unter diesen Bedingungen?
+    paare: [[Steppe auf Löss, Schwarzerde], ['Nadelwald auf Sand, kühl und feucht', Podsol], [Feuchte Tropen auf altem Gestein, Ferralsol], ['Laubwald in Mitteleuropa', Braunerde]]
+    erklaerung: 'In der Steppe sammelt sich Humus, weil Trockenheit und Kälte den Abbau bremsen. Unter Nadelwald wäscht saures Wasser den Oberboden aus. In den Tropen bleiben Eisen- und Aluminiumoxide zurück. In der Braunerde färbt Eisen den Unterboden.'
+  - id: boden-nachwachsen
+    stufe: 3
+    thema: bodenbildung
+    art: zahl
+    frage: Ein Meter Boden braucht 12.500 Jahre, um zu entstehen. Ein Starkregen spült auf einem Hang 4 Millimeter ab. Nach wie vielen Jahren wäre dieser Verlust ausgeglichen?
+    loesung: 50
+    toleranz: 1
+    einheit: Jahre
+    erklaerung: '1.000 Millimeter in 12.500 Jahren sind 0,08 Millimeter im Jahr. 4 geteilt durch 0,08 ergibt 50. Das Rechenbeispiel nimmt an, dass Boden gleichmäßig nachwächst.'
+  - id: austausch-tropen
+    stufe: 3
+    thema: bodenfruchtbarkeit
+    art: wahl
+    frage: Warum halten alte Böden der feuchten Tropen Nährstoffe schlecht fest?
+    antworten:
+      - { text: 'Ihr Ton besteht überwiegend aus Kaolinit, der wenige Nährstoffe bindet', richtig: true }
+      - { text: 'Sie enthalten überhaupt keinen Ton, sondern nur groben Sand und Kies', warum: 'Durch die starke Verwitterung sind sie oft sogar tonreich. Es kommt auf die Art des Tons an.' }
+      - { text: 'In der Wärme lösen sich alle Nährstoffe in Luft auf', warum: 'Kalium, Calcium und Magnesium verdunsten nicht. Regen wäscht sie aus.' }
+      - { text: 'Das Gestein darunter ist noch zu wenig verwittert', warum: 'Es ist umgekehrt: Die Verwitterung ist so weit fortgeschritten, dass kaum noch frische Minerale übrig sind.' }
+    erklaerung: 'Kaolinit hat nur zwei Schichten und eine geringe Austauschkapazität. Umso wichtiger ist der Humus.'
+  - id: humus-abbau
+    stufe: 4
+    thema: bodenfruchtbarkeit
+    art: wahl
+    frage: Ein tropischer Acker auf Ferralsol verliert die Hälfte seines Humus. Warum sinkt die Kationenaustauschkapazität hier stärker als bei gleichem Verlust auf einem smektitreichen Boden?
+    antworten:
+      - { text: 'Kaolinit trägt wenig bei, daher hängt sie dort vor allem am Humus', richtig: true }
+      - { text: 'Humus ist in den Tropen positiv, in Europa dagegen negativ geladen', warum: 'Huminstoffe sind in beiden Fällen überwiegend negativ geladen. Ihre Ladung hängt vom pH-Wert ab.' }
+      - { text: 'Smektit wandelt sich bei Verlust von Humus sofort in Kaolinit um', warum: 'Eine solche Umwandlung dauert sehr lange und folgt aus Verwitterung, nicht aus Humusverlust.' }
+      - { text: 'Eisenoxide geben ihre Kationen erst bei hohem Humusgehalt frei', warum: 'Eisenoxide binden im sauren Bereich eher Anionen und tragen wenig zum Austausch von Kationen bei.' }
+    erklaerung: 'Smektit hat eine dauerhafte, hohe negative Ladung. Fällt auf dem Ferralsol der Humus weg, bleiben Kaolinit und Oxide mit geringer Austauschkapazität.'

@@ -22,7 +22,7 @@ export const Klimazone = z.strictObject({ nr: z.number().int().min(1).max(30), c
 const Ort = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90), text]);
 const Beleg = z.strictObject({ titel: text, url: z.url({ protocol: /^https$/ }) });
 /** Was jedes Thema eines Fachmoduls hat: zwei Stufen und Quellen. `zeige` stellt die Karte des Moduls passend ein. */
-const Grundthema = z.strictObject({ id: slug, titel: text, einfach: text, text, quellen: z.array(Beleg).min(1) });
+const Grundthema = z.strictObject({ id: slug, titel: text, /** Fachbegriffe im Text, unter denen die Suche das Thema findet */ begriffe: z.array(text).min(1).optional(), einfach: text, text, quellen: z.array(Beleg).min(1) });
 /** `reihe` blendet eine Messreihe ein. */
 export const Klimathema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['t', 'p', 'druck']), monat: z.number().int().min(0).max(12), wind: z.boolean().optional(), orte: z.array(Ort).max(2).optional() }).optional(),
@@ -30,7 +30,7 @@ export const Klimathema = Grundthema.extend({
 });
 export const GeoEbene = z.enum(['grenzen', 'bewegung', 'beben', 'vulkane']);
 export const Geologiethema = Grundthema.extend({
-  gruppe: z.enum(['innen', 'aussen']),
+  gruppe: z.enum(['innen', 'aussen', 'boden']),
   zeige: z.strictObject({ text, ebenen: z.array(GeoEbene).min(1), schnitt: slug.optional(), punkt: Ort.optional() }).optional(),
   ort: z.strictObject({ name: text, lon: z.number().min(-180).max(180), lat: z.number().min(-90).max(90), zoom: z.number().min(1).max(10) }).optional(),
 });

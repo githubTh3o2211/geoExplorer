@@ -21,6 +21,7 @@ const EBENEN: Record<GeoEbene, string> = { grenzen: 'Plattengrenzen', bewegung: 
 const ALLE = Object.keys(EBENEN) as GeoEbene[]; // Reihenfolge im Bedienfeld und in der Adresse
 const ladeAlles = async () => { const [bewegung, platten, beben, vulkane, hoehe] = await Promise.all([ladeBewegung(), ladePlattenflaechen(), ladeTiefbeben(), ladeVulkane(), ladeHoehe()]); return { ...bewegung, platten, beben, vulkane, hoehe }; };
 type Alles = Awaited<ReturnType<typeof ladeAlles>>;
+const GRUPPE: Record<Geologiethema['gruppe'], string> = { innen: 'Kräfte aus dem Erdinneren', aussen: 'Kräfte an der Oberfläche', boden: 'Böden' };
 export const KUERZESTER = 200, LAENGSTER = 3500;
 /** „japan“ oder „140,38;130,42“ */
 function liesSchnitt(q: string | null) {
@@ -85,8 +86,8 @@ export default function Geologie() {
 
       <section className="abschnitt">
         <Stufenwahl titel="Geologie verstehen" />
-        {(['innen', 'aussen'] as const).map((g) => <div key={g} className="themengruppe"><h3>{g === 'innen' ? 'Kräfte aus dem Erdinneren' : 'Kräfte an der Oberfläche'}</h3>
-          <Koerper name={g === 'innen' ? 'Themen: Kräfte aus dem Erdinneren' : 'Themen: Kräfte an der Oberfläche'} teile={geologiethemen.filter((t) => t.gruppe === g).map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{(t.zeige || t.ort) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Ansehen: {t.zeige.text}</button>}{t.ort && <Link className="knopf klein" to={`/karte?ort=${t.ort.lon},${t.ort.lat},${t.ort.zoom}&name=${encodeURIComponent(t.ort.name)}`}>Auf der Weltkarte: {t.ort.name}</Link>}</div>}</Themenseite> }))} /></div>)}
+        {(Object.keys(GRUPPE) as (keyof typeof GRUPPE)[]).map((g) => <div key={g} className="themengruppe"><h3>{GRUPPE[g]}</h3>
+          <Koerper name={`Themen: ${GRUPPE[g]}`} teile={geologiethemen.filter((t) => t.gruppe === g).map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{(t.zeige || t.ort) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Ansehen: {t.zeige.text}</button>}{t.ort && <Link className="knopf klein" to={`/karte?ort=${t.ort.lon},${t.ort.lat},${t.ort.zoom}&name=${encodeURIComponent(t.ort.name)}`}>Auf der Weltkarte: {t.ort.name}</Link>}</div>}</Themenseite> }))} /></div>)}
       </section>
     </div>
   );

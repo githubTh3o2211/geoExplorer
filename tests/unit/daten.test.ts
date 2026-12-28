@@ -53,6 +53,7 @@ describe('Kontinente und Karten', () => {
 describe('Suche', () => {
   const finde = sucheAus(l, inhalte.kontinente, orte, json<Gipfel[]>('karten/gipfel.json'));
   it.each([['kenia', '/land/KEN'], ['DEU', '/land/DEU'], ['asien', '/kontinent/asien'], ['zurich', '/karte?ort=8.'], ['Österreich', '/land/AUT'], ['osterreich', '/land/AUT'], ['everest', '/karte?ort=86.8'], ['49,5 7,1', '/karte?ort=7.1000,49.5000']])('%s', (t, url) => expect(finde(t)[0]?.url).toContain(url));
+  it('findet Themen auch unter ihren Fachbegriffen', () => { const mit = sucheAus(l, inhalte.kontinente, orte, [], [{ pfad: '/geologie', titel: 'Geologie', themen: inhalte.geologiethemen }]); for (const b of ['Tschernosem', 'bodenerosion', 'Kationenaustauschkapazität']) expect(mit(b)[0]?.url, b).toMatch(/^\/geologie#boden/); });
   it('findet Hauptstädte vor gleichnamigen Orten', () => expect(finde('paris')[0]).toMatchObject({ titel: 'Paris', art: 'Hauptstadt' }));
   it('bleibt bei Unsinn leer und begrenzt die Liste', () => { expect(finde('xqzzy')).toEqual([]); expect(finde('a')).toEqual([]); expect(finde('san', 5).length).toBe(5); });
 });

@@ -54,7 +54,7 @@ Von 23 Inhalten sind 8 vorhanden, 12 teilweise, 3 fehlen.
 
 Lehrplan Erdkunde Leistungskurs von 2019, für die beiden letzten Schuljahre vor dem Abitur. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019](https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1)
 
-Von 75 Inhalten sind 14 vorhanden, 29 teilweise, 32 fehlen.
+Von 75 Inhalten sind 19 vorhanden, 29 teilweise, 27 fehlen.
 
 ### Klima (14 Stunden)
 
@@ -76,10 +76,10 @@ Von 75 Inhalten sind 14 vorhanden, 29 teilweise, 32 fehlen.
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Bodenbildung, Bodenhorizonte, Humus und Mineralisierung | fehlt | das ganze Thema |
-| Bodentypen: Braunerde, Schwarzerde, Podsol und tropische Roterden | fehlt | das ganze Thema |
-| Tonminerale, Austauschkapazität und Bodenfruchtbarkeit | fehlt | das ganze Thema |
-| Gefährdung und Schutz des Bodens | fehlt | das ganze Thema |
+| Bodenbildung, Bodenhorizonte, Humus und Mineralisierung | vorhanden |  |
+| Bodentypen: Braunerde, Schwarzerde, Podsol und tropische Roterden | vorhanden |  |
+| Tonminerale, Austauschkapazität und Bodenfruchtbarkeit | vorhanden |  |
+| Gefährdung und Schutz des Bodens | vorhanden |  |
 
 ### Die Tropen und Eingriffe des Menschen (14 Stunden)
 
@@ -110,7 +110,7 @@ Von 75 Inhalten sind 14 vorhanden, 29 teilweise, 32 fehlen.
 |---|---|---|
 | Formen der Vereisung von Rundhöcker bis Urstromtal | teilweise | Rundhöcker, Schären und die glaziale Serie |
 | Borealer Nadelwald, Tundra und Permafrost | vorhanden |  |
-| Podsol als Bodentyp kühler, feuchter Gebiete | fehlt | das ganze Thema |
+| Podsol als Bodentyp kühler, feuchter Gebiete | vorhanden |  |
 | Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels | teilweise | Forstwirtschaft und Strukturwandel in Finnland |
 
 ### Wirtschaftsräume im Wandel (10 Stunden)

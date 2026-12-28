@@ -67,10 +67,10 @@
       titel: Boden und Bodenbildung
       umfang: 8 Stunden
       inhalte:
-        - { text: 'Bodenbildung, Bodenhorizonte, Humus und Mineralisierung', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Bodentypen: Braunerde, Schwarzerde, Podsol und tropische Roterden', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Tonminerale, Austauschkapazität und Bodenfruchtbarkeit', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Gefährdung und Schutz des Bodens', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Bodenbildung, Bodenhorizonte, Humus und Mineralisierung', stand: da, pfade: ['/geologie#bodenbildung'] }
+        - { text: 'Bodentypen: Braunerde, Schwarzerde, Podsol und tropische Roterden', stand: da, pfade: ['/geologie#bodentypen'] }
+        - { text: 'Tonminerale, Austauschkapazität und Bodenfruchtbarkeit', stand: da, pfade: ['/geologie#bodenfruchtbarkeit'] }
+        - { text: 'Gefährdung und Schutz des Bodens', stand: da, pfade: ['/geologie#bodenschutz'] }
     - id: lk-tropen
       titel: Die Tropen und Eingriffe des Menschen
       umfang: 14 Stunden
@@ -98,7 +98,7 @@
       inhalte:
         - { text: 'Formen der Vereisung von Rundhöcker bis Urstromtal', stand: teils, pfade: ['/geologie#gletscher', '/erdgeschichte#eiszeiten', '/geologie#kuesten'], luecke: 'Rundhöcker, Schären und die glaziale Serie' }
         - { text: 'Borealer Nadelwald, Tundra und Permafrost', stand: da, pfade: ['/leben', '/geologie#permafrost'] }
-        - { text: 'Podsol als Bodentyp kühler, feuchter Gebiete', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Podsol als Bodentyp kühler, feuchter Gebiete', stand: da, pfade: ['/geologie#bodentypen'] }
         - { text: 'Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels', stand: teils, pfade: [{ text: 'Finnland', pfad: '/land/FIN' }, { text: 'Finnland, Schweden und Norwegen im Vergleich', pfad: '/vergleich?laender=FIN,SWE,NOR' }, '/klima#klimawandel'], luecke: 'Forstwirtschaft und Strukturwandel in Finnland' }
     - id: lk-wirtschaft
       titel: Wirtschaftsräume im Wandel

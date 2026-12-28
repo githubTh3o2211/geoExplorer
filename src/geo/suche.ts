@@ -11,12 +11,12 @@ interface Eintrag extends Treffer { form: string; gewicht: number }
 export const kartenZiel = (lon: number, lat: number, zoom: number, name: string) => `/karte?ort=${lon.toFixed(4)},${lat.toFixed(4)},${zoom}&name=${encodeURIComponent(name)}`;
 
 /** Baut den Suchindex. Das Gewicht ordnet gleich gute Treffer: Kontinente und Staaten vor großen, diese vor kleinen Orten. */
-export function sucheAus(laender: Land[], kontinente: Kontinent[], orte: Ort[], gipfel: Gipfel[], module: { pfad: string; titel: string; themen: { id: string; titel: string; einfach: string }[] }[] = [], simulationen: { id: string; titel: string; satz: string }[] = []) {
+export function sucheAus(laender: Land[], kontinente: Kontinent[], orte: Ort[], gipfel: Gipfel[], module: { pfad: string; titel: string; themen: { id: string; titel: string; einfach: string; begriffe?: string[] }[] }[] = [], simulationen: { id: string; titel: string; satz: string }[] = []) {
   const name = new Map(laender.map((l) => [l.id, l.name])), e: Eintrag[] = [];
   const nimm = (t: Treffer, gewicht: number, auch: string[] = []) => { for (const n of [t.titel, ...auch]) e.push({ ...t, form: suchform(n), gewicht }); };
   for (const k of kontinente) nimm({ url: `/kontinent/${k.id}`, titel: k.name, art: 'Kontinent', info: k.satz }, 60);
   for (const s of simulationen) nimm({ url: `/simulation/${s.id}`, titel: s.titel, art: 'Simulation', info: s.satz }, 41);
-  for (const m of module) for (const t of m.themen) nimm({ url: `${m.pfad}#${t.id}`, titel: t.titel, art: `Thema, ${m.titel}`, info: t.einfach.split('. ')[0].replace(/\.?$/, '.') }, 40);
+  for (const m of module) for (const t of m.themen) nimm({ url: `${m.pfad}#${t.id}`, titel: t.titel, art: `Thema, ${m.titel}`, info: t.einfach.split('. ')[0].replace(/\.?$/, '.') }, 40, t.begriffe);
   for (const l of laender) nimm({ url: `/land/${l.id}`, titel: l.name, art: l.art === 'gebiet' ? 'Gebiet' : 'Staat', info: [l.art === 'gebiet' ? ART.gebiet : KONTINENTNAME[l.kontinent], l.hauptstadt[0] && `Hauptstadt ${l.hauptstadt.map((h) => h.name).join(', ')}`].filter(Boolean).join('. ') }, l.art === 'gebiet' ? 40 : 50, [l.id]);
   for (const o of orte) nimm({ url: kartenZiel(o[1], o[2], 6, o[0]), punkt: [o[1], o[2]], titel: o[0], art: o[6] === 1 ? 'Hauptstadt' : 'Ort', info: [name.get(o[5]), o[3] > 0 && `rund ${grob(o[3])} Einwohner im Ballungsraum`].filter(Boolean).join(', ') }, (o[6] === 1 ? 20 : 0) + Math.log10(Math.max(1, o[3])));
   for (const g of gipfel) nimm({ url: kartenZiel(g[1], g[2], 7, g[0]), punkt: [g[1], g[2]], titel: g[0], art: 'Berg', info: `${ganz(g[3])} m` }, 5 + g[3] / 2000);
