@@ -115,3 +115,32 @@ test('Klima: Karte mit der Tastatur, Abspielen und einfache Fassung', async ({ p
   await page.getByRole('button', { name: 'Jahr abspielen' }).click(); await expect(grund).toHaveAttribute('data-stand', 't-12'); await expect(grund).toHaveAttribute('data-stand', 't-1'); await page.getByRole('button', { name: 'Anhalten' }).click();
   await expect(page.getByText('Wetter ist das, was gerade draußen passiert.')).toBeHidden(); await page.getByRole('button', { name: 'Einfach erklärt' }).click(); await expect(page.getByText('Wetter ist das, was gerade draußen passiert.')).toBeVisible();
 });
+test('Geologie: Ebenen, Ortsauskunft, Schnitte und eigene Linie', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/geologie'); await bildFertig(page); const karte = page.locator('.klimakarte'), grund = karte.locator('canvas'), p = page.getByLabel('Ebenen und gewählter Ort');
+  await expect(grund).toHaveAttribute('data-stand', /^grenzen,beben\|/); await p.getByLabel('Vulkane').check(); await expect(grund).toHaveAttribute('data-stand', /^grenzen,beben,vulkane\|/); await p.getByLabel(/Erdbeben ab/).uncheck(); await expect(page).toHaveURL(/ebenen=grenzen%2Cvulkane/);
+  const r = (await karte.boundingBox())!, bei = (x: number, y: number) => ({ position: { x: r.width * x, y: r.height * y } });
+  await karte.click(bei(0.83, 0.69)); await expect(p).toContainText('Australische Platte'); await expect(p).toContainText(/\d+\smm im Jahr nach (Norden|Nordosten)/);
+  await p.getByLabel('Ort auf der Plattenkarte suchen').fill('valparaíso'); await page.getByRole('listbox', { name: 'Suchergebnisse' }).getByRole('option').first().click(); await expect(p.getByRole('heading', { name: 'Valparaíso' })).toBeVisible(); await expect(p).toContainText('Nazca-Platte'); await expect(p).toContainText('nähern sich');
+  await page.getByRole('button', { name: 'Tonga', exact: true }).click(); const s = page.locator('.querschnitt'); await expect(s).toContainText('Schnitt Tonga'); expect(await s.locator('circle').count()).toBeGreaterThan(400); await s.getByText('Als Tabelle').click(); await expect(s.getByRole('row')).toHaveCount(8);
+  // Zu kurze Linie wird abgelehnt, danach gilt eine Linie quer durch Südamerika
+  await page.getByRole('button', { name: 'Eigenen Schnitt ziehen' }).click(); await karte.click(bei(0.28, 0.65)); await expect(page.getByText('Punkt A steht')).toBeVisible(); await karte.click(bei(0.281, 0.65)); await expect(page.getByText(/Wähle Punkt B neu/)).toBeVisible();
+  await karte.click(bei(0.345, 0.65)); await expect(page).toHaveURL(/schnitt=-?\d/); await expect(s).toContainText('Schnitt von A nach B'); await expect(s).toContainText('Südamerikanische Platte'); expect(fehler).toEqual([]);
+});
+test('Geologie: Regler bis zum Erdkern und Themen stellen die Karte ein', async ({ page }) => {
+  await mitStand(page, { ruhig: true }); await page.goto('/geologie'); await bildFertig(page); const a = page.locator('#erdaufbau'); await a.getByRole('slider').fill('6371'); await expect(a.getByRole('heading', { name: 'Innerer Erdkern' })).toBeVisible();
+  await a.getByRole('button', { name: 'Äußerer Erdkern' }).click(); await expect(a).toContainText('kommen in Flüssigkeit nicht voran');
+  await page.getByRole('button', { name: /Ansehen: Schnitt durch den Himalaya/ }).click(); await expect(page.locator('.querschnitt')).toContainText('Schnitt Himalaya'); await expect(page.locator('.klimakarte canvas')).toHaveAttribute('data-stand', /^grenzen,bewegung,beben\|/);
+});
+test('Erdgeschichte: Zeit, Ort, Zeitabschnitt, Ereignisse und Abspielen', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/erdgeschichte'); await bildFertig(page); const karte = page.locator('.klimakarte'), grund = karte.locator('canvas'), p = page.getByLabel('Zeitpunkt und Einstellungen');
+  await expect(grund).toHaveAttribute('data-stand', '250'); await expect(p).toContainText('Trias'); await page.getByLabel('Zeitpunkt', { exact: true }).focus(); await page.keyboard.press('ArrowRight'); await expect(grund).toHaveAttribute('data-stand', '245');
+  await p.getByLabel('Zeitabschnitt').selectOption({ label: 'Karbon' }); await expect(p).toContainText('Vor 330 Millionen Jahren'); await expect(grund).toHaveAttribute('data-stand', '330');
+  const r = (await karte.boundingBox())!; await karte.click({ position: { x: r.width * 0.1, y: r.height * 0.5 } }); await expect(p).toContainText('Ozeanboden, den es heute nicht mehr gibt');
+  await page.getByLabel('Heutigen Ort suchen').fill('mumbai'); await page.getByRole('listbox', { name: 'Suchergebnisse' }).getByRole('option').first().click(); await expect(page.locator('.klima-orte')).toContainText('Mumbai, vor 330 Millionen Jahren'); await expect(page.locator('.klima-orte')).toContainText(/° S/);
+  await page.getByLabel('Ereignisse').selectOption('sterben'); await expect(page.locator('.ereignisse li')).toHaveCount(5); await page.getByRole('button', { name: /Asteroid trifft/ }).click(); await expect(grund).toHaveAttribute('data-stand', '65');
+  await page.getByRole('button', { name: 'Bis heute abspielen' }).click(); await expect(grund).toHaveAttribute('data-stand', '0', { timeout: 20_000 }); await expect(p.getByText('Heute', { exact: true })).toBeVisible(); await expect(page.getByRole('button', { name: 'Bis heute abspielen' })).toBeVisible(); expect(fehler).toEqual([]);
+});
+test('Themen: Übersicht führt zum Abschnitt und die Suche findet Themen', async ({ page }) => {
+  await mitStand(page, { ruhig: true }); await page.goto('/themen'); await page.getByRole('link', { name: 'Hotspots' }).click(); await expect(page).toHaveURL(/\/geologie#hotspots$/); await expect(page.locator('#hotspots')).toBeInViewport();
+  await page.keyboard.press('Control+k'); await page.getByRole('dialog').getByRole('combobox').fill('superkontinente'); await expect(page.getByRole('option').first()).toContainText('Superkontinente'); await page.keyboard.press('Enter'); await expect(page).toHaveURL(/\/erdgeschichte#superkontinente$/);
+});

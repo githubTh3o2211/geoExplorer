@@ -159,11 +159,11 @@
   aktualisierung: keine
   aufloesung: 52 Platten und Mikroplatten
   art: modell
-  verwendet: Tektonische Platten und ihre Grenzen
-  grenzen: 'Neuere Modelle ziehen einzelne Grenzen anders. Viele Grenzen sind breite Zonen, keine scharfen Linien.'
+  verwendet: 'Tektonische Platten, Art der Grenzen und Bewegung der Platten. Die Bewegungen sind auf das Mittel aller Platten umgerechnet.'
+  grenzen: 'Die Bewegungen gelten im Mittel der letzten Jahrmillionen. Neuere Modelle ziehen einzelne Grenzen anders. Viele Grenzen sind breite Zonen, keine scharfen Linien.'
 - id: usgs
   anbieter: 'U.S. Geological Survey'
-  datensatz: 'ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5, 1950 bis 2025'
+  datensatz: 'ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5 von 1950 bis 2025 und ab 5,5 von 1980 bis 2025'
   url: https://earthquake.usgs.gov/earthquakes/search/
   lizenz: Gemeinfrei
   nennung: U.S. Geological Survey
@@ -172,8 +172,8 @@
   aktualisierung: beim Neubau der Geodaten
   aufloesung: einzelne Beben
   art: messung
-  verwendet: Erdbeben auf Globus und Karte
-  grenzen: 'Ältere Beben sind ungenauer bestimmt. Die Karte zeigt vergangene Beben und eignet sich nicht für Vorhersagen.'
+  verwendet: 'Erdbeben auf Globus und Karte (ab 6,5), Plattenkarte und Schnitte der Geologie (ab 5,5)'
+  grenzen: 'Ältere Beben sind ungenauer bestimmt. Ließ sich die Tiefe nicht bestimmen, stehen angenommene 10 oder 33 km im Katalog. Die Karte zeigt vergangene Beben und eignet sich nicht für Vorhersagen.'
 - id: ncei-vulkane
   anbieter: 'NOAA National Centers for Environmental Information (USA)'
   datensatz: Volcano Location Database
@@ -187,6 +187,47 @@
   art: zusammenstellung
   verwendet: 'Vulkane mit datiertem Ausbruch in den letzten rund 10 000 Jahren'
   grenzen: 'Untermeerische Vulkane sind lückenhaft erfasst. Der Zeitraum des letzten Ausbruchs ist grob in Klassen angegeben.'
+- id: paleomap
+  anbieter: 'Christopher R. Scotese und Nicky M. Wright (PALEOMAP Project)'
+  datensatz: 'PALEOMAP Paleodigital Elevation Models (PaleoDEMs) und PALEOMAP PaleoAtlas for GPlates, Plattenmodell'
+  url: https://doi.org/10.5281/zenodo.5460860
+  lizenz: CC BY 4.0
+  lizenzUrl: https://creativecommons.org/licenses/by/4.0/
+  nennung: 'Scotese, C. R. und Wright, N. M. (2018): PALEOMAP Paleodigital Elevation Models (PaleoDEMS) for the Phanerozoic, doi:10.5281/zenodo.5460860. Scotese, C. R. (2016): PALEOMAP PaleoAtlas for GPlates, doi:10.5281/zenodo.10596610'
+  nutzung: Nutzung und Bearbeitung frei mit Nennung und Hinweis auf Änderungen. Hier gepackt, Drehungen auf Schritte von 5 Millionen Jahren umgerechnet, Umrisse vereinfacht.
+  stand: Fassungen von 2016 und 2018
+  aktualisierung: keine
+  aufloesung: '1 Grad, alle 5 Millionen Jahre bis vor 540 Millionen Jahren'
+  art: modell
+  verwendet: Karten der Erdgeschichte und Weg eines Ortes durch die Zeit
+  grenzen: 'Rekonstruktion. Höhen und Tiefen sind geschätzt. Vor 250 Millionen Jahren liegen 98 % der Landflächen des Geländemodells auf den Kontinentblöcken des Plattenmodells, vor 400 Millionen Jahren noch rund 85 %. Die geografische Länge alter Kontinente ist kaum belegt. Andere Modelle weichen ab.'
+- id: zeittafel
+  anbieter: Internationale Kommission für Stratigraphie
+  datensatz: International Chronostratigraphic Chart
+  url: https://stratigraphy.org/chart/
+  lizenz: CC BY 4.0
+  lizenzUrl: https://creativecommons.org/licenses/by/4.0/
+  nennung: 'Cohen, K. M., Harper, D. A. T., Gibbard, P. L. und Car, N. (2025): The ICS International Chronostratigraphic Chart this decade. Episodes 48, 105 bis 115'
+  nutzung: Nutzung und Bearbeitung frei mit Nennung. Fehlende deutsche Namen sind ergänzt.
+  stand: Juni 2026
+  aktualisierung: etwa jährlich
+  aufloesung: 177 Zeitabschnitte
+  art: zusammenstellung
+  verwendet: 'Namen, Alter und Farben der Erdzeitalter'
+  grenzen: Die Alter werden mit neuen Messungen angepasst. Einige Grenzen sind nur ungefähr bekannt.
+- id: prem
+  anbieter: Adam M. Dziewonski und Don L. Anderson
+  datensatz: Preliminary Reference Earth Model (PREM)
+  url: https://doi.org/10.1016/0031-9201(81)90046-7
+  lizenz: 'Zahlenwerte aus einer Fachveröffentlichung'
+  nennung: 'Dziewonski, A. M. und Anderson, D. L. (1981): Preliminary reference Earth model. Physics of the Earth and Planetary Interiors 25, 297 bis 356'
+  nutzung: Verwendet sind nur die veröffentlichten Koeffizienten. Text und Abbildungen der Arbeit sind nicht übernommen.
+  stand: '1981'
+  aktualisierung: keine
+  aufloesung: 'nur nach Tiefe, ohne Unterschiede zwischen Orten'
+  art: modell
+  verwendet: Aufbau der Erde bis zum Mittelpunkt
+  grenzen: 'Mittelwerte für die ganze Erde. Die Kruste ist überall gleich dick angenommen und trägt überall 3 km Ozean.'
 - id: flaggen
   anbieter: 'flag-icons, Panayiotis Lipiridis und Beitragende'
   datensatz: Flaggen als SVG

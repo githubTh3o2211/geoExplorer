@@ -14,14 +14,14 @@ In PowerShell zuerst `. .\scripts\env.ps1` ausführen. Das leitet npm, TEMP und 
 | `npm test` | Unit-Tests: Geodäsie, Raster, Daten, Karte, Schnittstelle |
 | `npm run test:e2e` | Browsertests, braucht `dist`, `geodaten` und installiertes Chrome |
 | `npm run daten:holen` | Rohdaten laden und entpacken, vorhandene Dateien bleiben |
-| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`) |
+| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`, `erde`) |
 | `npm run doku` | `docs/DATA_SOURCES.md` und `public/drittlizenzen.txt` erzeugen |
 | `npm run check:quellen` | Links in `content/` prüfen |
 | `npm run check:speicherort` | Speicherorte prüfen |
 
 ## Tests
 
-- `rauch.spec.ts` öffnet 14 Adressen in drei Breiten. Konsolenfehler, fremde Zugriffe und seitliches Überlaufen lassen den Test scheitern. Bilder landen in `.cache/bilder`.
+- `rauch.spec.ts` öffnet alle Seitenarten in drei Breiten. Konsolenfehler, fremde Zugriffe und seitliches Überlaufen lassen den Test scheitern. Bilder landen in `.cache/bilder`.
 - `bedienung.spec.ts` prüft Abläufe wie Auswählen, Messen, Speichern, Exportieren und Suchen.
 - `barrierefrei.spec.ts` prüft jede Seitenart mit axe, hell und dunkel.
 

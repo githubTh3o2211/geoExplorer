@@ -1,0 +1,67 @@
+# Themen der Erdgeschichte. `zeige` stellt die Karte auf einen Zeitpunkt (Millionen Jahre) und wahlweise auf einen heutigen Ort ein.
+- id: altersbestimmung
+  titel: Woher kennt man das Alter?
+  einfach: In Gestein stecken winzige Mengen radioaktiver Stoffe. Sie zerfallen immer gleich schnell. Misst man, wie viel schon zerfallen ist, kennt man das Alter.
+  text: Die Reihenfolge ergibt sich aus den Schichten. Ungestört liegt das Jüngere über dem Älteren, und bestimmte Fossilien kommen nur in bestimmten Zeiten vor. Zahlen liefert der radioaktive Zerfall. Uran-238 zerfällt mit einer Halbwertszeit von 4,5 Milliarden Jahren zu Blei-206. Aus dem Verhältnis beider Stoffe in einem Mineral wie Zirkon folgt sein Alter. Jede Datierung hat eine Unsicherheit. In der Zeittafel steht sie hinter den Grenzen, soweit die Internationale Kommission für Stratigraphie sie angibt.
+  quellen:
+    - { titel: 'USGS: Radiometric Time Scale', url: https://pubs.usgs.gov/gip/geotime/radiometric.html }
+    - { titel: 'Internationale Kommission für Stratigraphie: Zeittafel', url: https://stratigraphy.org/chart/ }
+- id: entstehung-der-erde
+  titel: Entstehung der Erde
+  einfach: Die Erde ist etwa 4,5 Milliarden Jahre alt. Sie entstand aus Staub und Gesteinsbrocken, die um die junge Sonne kreisten. Am Anfang war sie glühend heiß.
+  text: Das Alter der Erde beträgt rund 4,54 Milliarden Jahre. Es stammt vor allem aus Meteoriten, denn das älteste Gestein der Erde ist längst wieder eingeschmolzen. Der Mond entstand vermutlich, als ein oder mehrere große Körper auf die junge Erde stürzten und Trümmer in die Umlaufbahn schleuderten. Schweres Eisen sank in den Kern, leichteres Gestein blieb außen. Das älteste bekannte Gestein, der Acasta-Gneis in Kanada, ist rund 4 Milliarden Jahre alt, einzelne Zirkonkristalle aus Australien sind bis zu 4,4 Milliarden Jahre alt.
+  quellen:
+    - { titel: 'USGS: Age of the Earth', url: https://pubs.usgs.gov/gip/geotime/age.html }
+    - { titel: 'NASA: Moon Formation', url: https://science.nasa.gov/moon/formation/ }
+- id: superkontinente
+  titel: Superkontinente
+  einfach: Vor 250 Millionen Jahren hingen fast alle Länder zusammen. Dieser riesige Kontinent heißt Pangäa. Er zerbrach, und daraus wurden die Kontinente von heute.
+  text: Kontinente wachsen immer wieder zu großen Landmassen zusammen und zerbrechen erneut. Rodinia bestand vor rund einer Milliarde Jahren und zerfiel gegen Ende des Proterozoikums. Seine größten Bruchstücke sammelten sich in Gondwana auf der Südhalbkugel. Im Karbon und Perm stießen Gondwana und die nördlichen Kontinente zusammen und bildeten Pangäa. In der Trias begann es zu zerbrechen, später öffnete sich der Atlantik. Je weiter man zurückgeht, desto unsicherer werden solche Karten. Der heutige Meeresboden ist überwiegend jünger als 200 Millionen Jahre, für ältere Zeiten fehlen seine Magnetstreifen als Beleg.
+  zeige: { text: Pangäa vor 250 Millionen Jahren, ma: 250 }
+  quellen:
+    - { titel: 'National Park Service: Permian Period', url: https://www.nps.gov/articles/000/permian-period.htm }
+    - { titel: 'National Park Service: Cambrian Period', url: https://www.nps.gov/articles/000/cambrian-period.htm }
+    - { titel: 'Scotese und Wright (2018): PALEOMAP', url: https://doi.org/10.5281/zenodo.5460860 }
+- id: gebirgsbildungsphasen
+  titel: Gebirge, die es nicht mehr gibt
+  einfach: Früher standen hohe Berge, wo heute nur Hügel sind. Der Hunsrück, der Harz und der Schwarzwald sind Reste eines uralten Gebirges.
+  text: Jeder Zusammenstoß von Kontinenten hinterließ ein Gebirge. Bei der kaledonischen Gebirgsbildung im älteren Paläozoikum entstanden Gebirge, deren Reste heute Schottland und Norwegen durchziehen. Die variszische Gebirgsbildung in Devon und Karbon schuf in Mitteleuropa ein Hochgebirge. Schon am Ende des Perms war es weitgehend abgetragen, seine Wurzeln treten in Schwarzwald, Harz und Rheinischem Schiefergebirge zutage. Die alpidische Gebirgsbildung begann im Erdmittelalter und dauert an. Zu ihr gehören Alpen, Kaukasus und Himalaya.
+  zeige: { text: Mitteleuropa vor 320 Millionen Jahren, ma: 320, ort: [10.6, 51.8, Harz] }
+  quellen:
+    - { titel: 'Planet Wissen: Deutschland in der Urzeit', url: https://www.planet-wissen.de/geschichte/urzeit/deutschland_in_der_urzeit/index.html }
+    - { titel: 'Bayerisches Landesamt für Umwelt: Oberkarbon bis Perm', url: https://www.lfu.bayern.de/geologie/geologie_bayerns/ueberblick/doc/9_oberkarbon_bis_perm.pdf }
+    - { titel: 'LGRBwissen: Tektonische Entwicklung', url: https://lgrbwissen.lgrb-bw.de/geologie/tektonik-schichtlagerung/tektonische-entwicklung }
+- id: steinkohle
+  titel: Steinkohle aus Tropenwäldern
+  einfach: Vor 310 Millionen Jahren lag das Saarland nahe am Äquator. Dort wuchsen riesige Sumpfwälder. Aus den abgestorbenen Pflanzen wurde Steinkohle.
+  text: Im jüngeren Karbon lag Mitteleuropa in Äquatornähe. In warmen, feuchten Senken wuchsen Wälder aus Schachtelhalmen, Bärlappgewächsen und Farnen. Abgestorbene Pflanzen versanken im sauerstoffarmen Sumpf, wurden zu Torf und unter kilometerdicken Ablagerungen zu Steinkohle. Die Lager an Ruhr und Saar stammen aus dieser Zeit. Die Karte zeigt die damalige Lage des Bostalsees nach dem verwendeten Plattenmodell.
+  zeige: { text: Lage des Saarlands vor 310 Millionen Jahren, ma: 310, ort: [7.09, 49.56, Bostalsee] }
+  quellen:
+    - { titel: 'National Park Service: Pennsylvanian Period', url: https://www.nps.gov/articles/000/pennsylvanian-period.htm }
+    - { titel: 'Planet Wissen: Deutschland in der Urzeit', url: https://www.planet-wissen.de/geschichte/urzeit/deutschland_in_der_urzeit/index.html }
+- id: massenaussterben
+  titel: Massenaussterben
+  einfach: Fünfmal verschwanden in kurzer Zeit sehr viele Arten. Am bekanntesten ist das Ende der Dinosaurier. Damals schlug ein großer Asteroid in Mexiko ein.
+  text: Von einem Massenaussterben spricht man, wenn in geologisch kurzer Zeit mindestens drei Viertel der Arten verschwinden. Fünf solche Ereignisse gelten als belegt, am Ende von Ordovizium, Devon, Perm, Trias und Kreide. Das schwerste beendete das Perm, Schätzungen nennen rund 95 Prozent der Arten. Als Auslöser gelten gewaltige Vulkanausbrüche in Sibirien, die Klima und Ozeane veränderten. Am Ende der Kreide traf ein Asteroid die Halbinsel Yucatán. Vögel überlebten als einzige Nachfahren der Dinosaurier. Viele Fachleute warnen, dass der Mensch ein sechstes Massenaussterben auslösen könnte.
+  zeige: { text: Die Erde am Ende der Kreidezeit, ma: 65, ort: [-89.5, 21.4, Chicxulub] }
+  quellen:
+    - { titel: 'Our World in Data: Mass extinctions', url: https://ourworldindata.org/mass-extinctions }
+    - { titel: 'National Park Service: Cretaceous Period', url: https://www.nps.gov/articles/000/cretaceous-period.htm }
+- id: eiszeiten
+  titel: Eiszeiten
+  einfach: Mehrmals war es auf der Erde viel kälter als heute. Dann bedeckten riesige Gletscher das Land. Die letzte Kaltzeit endete vor knapp 12.000 Jahren.
+  text: Mehrmals in der Erdgeschichte trugen große Teile der Kontinente Eis, etwa im späten Ordovizium und um die Wende vom Karbon zum Perm. Wir leben selbst in einem Eiszeitalter, denn beide Pole sind vergletschert. Im Quartär wechseln Kalt- und Warmzeiten. Den Takt geben kleine Schwankungen der Erdbahn und der Erdachse vor, mit Zyklen von rund 23.000, 41.000 und 100.000 Jahren. Treibhausgase und helle Eisflächen verstärken die Wirkung. Vor rund 20.000 Jahren lag der Meeresspiegel etwa 125 Meter tiefer. Die Geländemodelle auf dieser Seite haben Schritte von fünf Millionen Jahren und zeigen Kaltzeiten nicht.
+  zeige: { text: Westafrika in Südpolnähe vor 445 Millionen Jahren, ma: 445, ort: [2, 24, Zentrale Sahara] }
+  quellen:
+    - { titel: 'NASA: Milankovitch Cycles', url: https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/ }
+    - { titel: 'USGS: Sea Level and Climate', url: https://pubs.usgs.gov/fs/fs2-00/ }
+    - { titel: 'National Park Service: Ordovician Period', url: https://www.nps.gov/articles/000/ordovician-period.htm }
+- id: heutige-landschaften
+  titel: Wie die Landschaften Mitteleuropas entstanden
+  einfach: Die Alpen, das Rheintal und die Seen in Norddeutschland sind verschieden alt. Erst wuchsen die Berge, dann senkte sich das Rheintal, und zuletzt formten Gletscher das flache Land.
+  text: Der Untergrund stammt vom variszischen Gebirge. Darüber lagerten im Erdmittelalter Flüsse und flache Meere Sand, Ton und Kalk ab, die heute die Schichtstufen in Süddeutschland bilden. Seit dem Eozän senkt sich der Oberrheingraben ein, auf Spannungen durch die Auffaltung von Pyrenäen und Alpen hin. Vom Alpenrand schütteten Flüsse mächtige Ablagerungen ins Vorland. Im Quartär schoben sich Gletscher aus Skandinavien und den Alpen vor. Sie hinterließen Moränen, Seen und weite Sandflächen, vor den Eisrändern wehte der Wind fruchtbaren Löss an.
+  zeige: { text: Europa vor 20 Millionen Jahren, ma: 20, ort: [7.85, 48, Oberrheingraben] }
+  quellen:
+    - { titel: 'LGRBwissen: Tektonische Entwicklung', url: https://lgrbwissen.lgrb-bw.de/geologie/tektonik-schichtlagerung/tektonische-entwicklung }
+    - { titel: 'LGRBwissen: Quartär', url: https://lgrbwissen.lgrb-bw.de/geologie/schichtenfolge/quartaer }
+    - { titel: 'Bayerisches Landesamt für Umwelt: Geologie Bayerns im Überblick', url: https://www.lfu.bayern.de/geologie/geologie_bayerns/ueberblick/index.htm }

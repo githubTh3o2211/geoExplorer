@@ -2,8 +2,11 @@
 
 ## Unveröffentlicht
 
+- Geologie: Karte mit Plattengrenzen nach Art, Plattenbewegung, 21.954 Beben und Vulkanen, Auskunft zu jedem Ort, Schnitte durch sechs Regionen oder entlang einer eigenen Linie, Aufbau der Erde bis zum Mittelpunkt, 18 Themen
+- Erdgeschichte: Karten und Globus der letzten 540 Millionen Jahre, Weg jedes Ortes durch die Zeit, Zeittafel, Ereignisse, acht Themen
+- Neue Übersicht „Themen“ im Menü, die Suche findet Themen aller Module
 - Klima-Explorer: Monatskarten zu Temperatur, Niederschlag und Luftdruck, Wind als Bewegung, Klimadiagramme für jeden Ort mit begründeter Klimazone, Vergleich zweier Orte, zwölf Themen in zwei Stufen, Messreihen zu Erdtemperatur, CO₂ und El Niño
-- Die Suche findet auch Klimathemen, Länderseiten verweisen auf das Klimadiagramm der Hauptstadt
+- Länderseiten verweisen auf das Klimadiagramm der Hauptstadt
 
 ## 0.1.0 (28. Dezember 2026)
 

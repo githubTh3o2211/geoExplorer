@@ -4,13 +4,15 @@ import { Breitenprofil } from '../components/Breitenprofil';
 import { useTitel } from '../components/Bausteine';
 import { Pegelregler } from '../components/Pegelregler';
 import { SearchBox } from '../components/SearchBox';
-import { kontinente } from '../content';
+import { MODULE, kontinente } from '../content';
 import { ladeSchwelle } from '../geo/raster';
 import { PEGELSTAENDE, meeresAnteil } from '../globus/pegel';
 
 const Reliefglobus = lazy(() => import('../globus/Reliefglobus'));
 const FRAGEN: [string, string][] = [
-  ['Warum bebt die Erde fast nur entlang schmaler Linien?', '/globus?ebenen=platten,beben&pegel=-11000'],
+  ['Warum bebt die Erde fast nur entlang schmaler Linien?', '/geologie'],
+  ['Wo lag das Saarland, als dort Steinkohle entstand?', '/erdgeschichte?ma=310'],
+  ['Wie sieht eine Platte aus, die unter Japan versinkt?', '/geologie?schnitt=japan#schnitt'],
   ['Wo leben die meisten Menschen auf engem Raum?', '/karte?wert=dichte'],
   ['Wie verschieben sich die Klimazonen bei hohem Ausstoß?', '/globus?ebenen=klima&klima=2071-585'],
   ['Welche Länder altern, welche sind jung?', '/karte?wert=a0'],
@@ -48,6 +50,10 @@ export default function Start() {
       <section className="abschnitt">
         <h2>Fragen, die eine Karte beantwortet</h2>
         <ul className="fragenliste">{FRAGEN.map(([f, z]) => <li key={z}><Link to={z}>{f}</Link></li>)}</ul>
+      </section>
+      <section className="abschnitt">
+        <h2>Themen</h2>
+        <ul className="themenliste">{MODULE.map((m) => <li key={m.pfad}><Link to={m.pfad}><span><strong>{m.titel}</strong><small>{m.satz}</small></span></Link></li>)}</ul>
       </section>
       <section className="abschnitt">
         <h2>Kontinente</h2>

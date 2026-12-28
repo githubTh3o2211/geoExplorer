@@ -1,0 +1,165 @@
+# Themen des Geologie-Explorers. `gruppe` ordnet sie: innen = Kräfte aus dem Erdinneren, aussen = Kräfte an der Oberfläche.
+# `zeige` stellt die Plattenkarte oder den Schnitt ein, `ort` führt auf die Weltkarte zu einem Beispiel.
+- id: plattentektonik
+  gruppe: innen
+  titel: Plattentektonik
+  einfach: Die äußere Schale der Erde ist in große Platten zerbrochen. Sie bewegen sich sehr langsam, etwa so schnell, wie Fingernägel wachsen. Wo sie sich berühren, bebt die Erde und es entstehen Berge und Vulkane.
+  text: Die starre Außenhülle der Erde, die Lithosphäre, besteht aus einem Dutzend großer und vielen kleinen Platten. Sie verschieben sich gegeneinander um wenige Millimeter bis über zehn Zentimeter im Jahr. Was die Platten antreibt, ist nicht abschließend geklärt. Viel spricht dafür, dass absinkende kalte Platten die übrigen mitziehen und dass Wärme aus dem Erdinneren die Strömung im Mantel in Gang hält. Karte und Zahlen auf dieser Seite beruhen auf dem Modell PB2002 mit 52 Platten. Andere Modelle ziehen einzelne Grenzen anders, besonders dort, wo sich die Verformung über breite Zonen verteilt.
+  zeige: { text: Plattengrenzen und Bewegung, ebenen: [grenzen, bewegung] }
+  quellen:
+    - { titel: 'USGS: Understanding plate motions', url: https://pubs.usgs.gov/gip/dynamic/understanding.html }
+    - { titel: 'USGS: Some unanswered questions', url: https://pubs.usgs.gov/gip/dynamic/unanswered.html }
+    - { titel: 'Bird (2003): Daten zum Plattenmodell PB2002', url: https://github.com/fraxen/tectonicplates }
+- id: kontinentaldrift
+  gruppe: innen
+  titel: Von der Kontinentaldrift zur Plattentektonik
+  einfach: Alfred Wegener fiel auf, dass Südamerika und Afrika wie Puzzleteile zusammenpassen. Er meinte, die Kontinente seien früher verbunden gewesen. Lange glaubte ihm kaum jemand. Heute weiß man, dass er recht hatte.
+  text: Alfred Wegener stellte 1912 seine Theorie der Kontinentaldrift vor. Er stützte sich auf die passenden Küstenlinien beiderseits des Atlantiks und auf gleiche Fossilien und Gesteine auf heute getrennten Kontinenten. Es fehlte ihm eine überzeugende Erklärung, welche Kraft Kontinente bewegt, deshalb lehnten viele Fachleute die Idee ab. Erst Messungen am Meeresboden brachten in den 1950er und 1960er Jahren die Wende. Man fand einen jungen, dünn mit Sediment bedeckten Ozeanboden und beiderseits der Rücken Streifen wechselnder Magnetisierung. Daraus entstand die Theorie der Plattentektonik. In einem Punkt lag Wegener falsch. Die Kontinente pflügen nicht durch den Ozeanboden, sondern sind Teil der wandernden Platten.
+  quellen:
+    - { titel: 'USGS: Historical perspective', url: https://pubs.usgs.gov/gip/dynamic/historical.html }
+    - { titel: 'USGS: Developing the theory', url: https://pubs.usgs.gov/gip/dynamic/developing.html }
+- id: spreizung
+  gruppe: innen
+  titel: Wo neue Kruste entsteht
+  einfach: Mitten im Atlantik gibt es ein langes Gebirge unter Wasser. Dort driften zwei Platten auseinander. Von unten steigt heißes Gestein auf und wird zu neuem Meeresboden.
+  text: An den mittelozeanischen Rücken entfernen sich zwei Platten voneinander. Mantelgestein steigt auf, schmilzt teilweise und bildet neue ozeanische Kruste. Im Atlantik sind es im Mittel rund 2,5 Zentimeter im Jahr, im Ostpazifik deutlich mehr. Weil die Erde nicht wächst, muss an anderer Stelle gleich viel Kruste verschwinden. Auch Kontinente können auseinanderbrechen. In Ostafrika lässt sich ein solcher Graben an Land verfolgen, auf Island ragt der Rücken des Atlantiks über das Meer hinaus.
+  zeige: { text: Schnitt durch den Mittelatlantischen Rücken, schnitt: atlantik, ebenen: [grenzen, beben] }
+  ort: { name: Thingvellir auf Island, lon: -21.12, lat: 64.26, zoom: 7 }
+  quellen:
+    - { titel: 'USGS: Understanding plate motions', url: https://pubs.usgs.gov/gip/dynamic/understanding.html }
+    - { titel: 'National Park Service: Divergent Plate Boundaries', url: https://www.nps.gov/subjects/geology/plate-tectonics-divergent-plate-boundaries.htm }
+- id: subduktion
+  gruppe: innen
+  titel: Subduktion und Tiefseegräben
+  einfach: Manchmal schiebt sich eine Platte unter eine andere und sinkt in die Tiefe. Dort liegt oft ein sehr tiefer Graben im Meer. Daneben entstehen Vulkane, und es gibt starke Erdbeben.
+  text: Ozeanische Lithosphäre kühlt mit dem Alter ab und wird dichter. Trifft sie auf eine leichtere Platte, taucht sie darunter in den Mantel ab. An der Oberfläche markiert ein Tiefseegraben diese Stelle. In der sinkenden Platte bebt es bis in rund 700 Kilometer Tiefe. Der Schnitt zeigt, wie die Beben dabei eine schräge Fläche nachzeichnen, die Wadati-Benioff-Zone. Aus der Platte entweicht Wasser und senkt den Schmelzpunkt des Mantels darüber. So entsteht Magma für die Vulkanketten, etwa in Japan, Indonesien und den Anden. Die stärksten gemessenen Erdbeben ereigneten sich an solchen Grenzen.
+  zeige: { text: Schnitt durch Tonga mit sehr tiefen Beben, schnitt: tonga, ebenen: [grenzen, beben, vulkane] }
+  quellen:
+    - { titel: 'USGS: At what depth do earthquakes occur?', url: https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth }
+    - { titel: 'National Park Service: Subduction Zones', url: https://www.nps.gov/subjects/geology/plate-tectonics-subduction-zones.htm }
+    - { titel: 'British Geological Survey: How volcanoes form', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form-2/ }
+- id: gebirgsbildung
+  gruppe: innen
+  titel: Wie Gebirge entstehen
+  einfach: Stoßen zwei Kontinente zusammen, wird das Gestein gestaucht, gefaltet und übereinandergeschoben. So entstand der Himalaya. Er wächst bis heute.
+  text: Treffen zwei Kontinente aufeinander, kann keiner leicht absinken, weil beide ähnlich dicht sind. Die Kruste wird gestaucht, in Falten gelegt und in Decken übereinandergeschoben. Der Himalaya entstand, seit vor 40 bis 50 Millionen Jahren Indien auf Eurasien traf, und hebt sich noch immer. Auch die Alpen gehen auf die Annäherung Afrikas an Europa zurück. Eine zweite Form sind Gebirge über Subduktionszonen wie die Anden. Zugleich tragen Wasser, Eis und Hangrutschungen das Gebirge ab. Seine Höhe ergibt sich aus Hebung und Abtragung zusammen.
+  zeige: { text: Schnitt durch den Himalaya, schnitt: himalaya, ebenen: [grenzen, beben, bewegung] }
+  ort: { name: Himalaya, lon: 86.9, lat: 28, zoom: 6 }
+  quellen:
+    - { titel: 'USGS: The Himalayas, two continents collide', url: https://pubs.usgs.gov/gip/dynamic/himalaya.html }
+    - { titel: 'National Park Service: Collisional Mountain Ranges', url: https://www.nps.gov/subjects/geology/plate-tectonics-collisional-mountain-ranges.htm }
+    - { titel: 'LGRBwissen: Tektonische Entwicklung', url: https://lgrbwissen.lgrb-bw.de/geologie/tektonik-schichtlagerung/tektonische-entwicklung }
+- id: transform
+  gruppe: innen
+  titel: Platten, die aneinander vorbeigleiten
+  einfach: In Kalifornien schieben sich zwei Platten aneinander vorbei. Meist hängen sie fest. Löst sich die Spannung plötzlich, bebt die Erde.
+  text: An Transformstörungen bewegen sich Platten seitlich aneinander vorbei. Kruste entsteht dabei nicht und verschwindet auch nicht. Die meisten dieser Störungen liegen am Meeresboden und versetzen die mittelozeanischen Rücken. Bekannt sind vor allem die wenigen an Land, etwa die San-Andreas-Verwerfung in Kalifornien und die Nordanatolische Verwerfung in der Türkei. Die Beben sind flach und können deshalb große Schäden anrichten.
+  zeige: { text: San-Andreas-Verwerfung, ebenen: [grenzen, beben, bewegung], punkt: [-120.5, 36, Kalifornien] }
+  quellen:
+    - { titel: 'National Park Service: Transform Plate Boundaries', url: https://www.nps.gov/subjects/geology/plate-tectonics-transform-plate-boundaries.htm }
+- id: erdbeben
+  gruppe: innen
+  titel: Erdbeben
+  einfach: Gestein verhakt sich und die Spannung wächst. Dann bricht es mit einem Ruck. Die Erschütterung läuft als Welle durch die Erde.
+  text: Die meisten Erdbeben entstehen, wenn aufgestaute Spannung an einer Bruchfläche plötzlich frei wird. Der Ort des ersten Bruchs heißt Hypozentrum, der Punkt darüber an der Oberfläche Epizentrum. Die Magnitude beschreibt die Stärke an der Quelle. Eine Stufe mehr bedeutet rund 32-mal so viel freigesetzte Energie. Die Intensität beschreibt dagegen die Wirkung an einem Ort und hängt auch von Entfernung, Tiefe und Untergrund ab. Wo Beben zu erwarten sind, ist gut bekannt. Ort, Zeit und Stärke eines einzelnen Bebens kann bisher niemand verlässlich vorhersagen.
+  zeige: { text: Beben seit 1980 nach Tiefe, ebenen: [grenzen, beben] }
+  quellen:
+    - { titel: 'USGS: Magnitude Types', url: https://www.usgs.gov/programs/earthquake-hazards/magnitude-types }
+    - { titel: 'USGS: Can you predict earthquakes?', url: https://www.usgs.gov/faqs/can-you-predict-earthquakes }
+    - { titel: 'British Geological Survey: Where do earthquakes occur?', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/where-do-earthquakes-occur/ }
+- id: vulkanismus
+  gruppe: innen
+  titel: Vulkane
+  einfach: Tief unten ist Gestein so heiß, dass es schmilzt. Diese Schmelze heißt Magma. Tritt sie an der Oberfläche aus, nennt man sie Lava. Manche Vulkane fließen ruhig aus, andere explodieren.
+  text: Mantelgestein schmilzt auf drei Wegen. Es steigt auf und wird entlastet wie an den Rücken, es nimmt Wasser auf wie über Subduktionszonen, oder es wird besonders heiß wie über Hotspots. Dünnflüssige Lava mit wenig Kieselsäure baut flache Schildvulkane wie auf Hawaii. Zähe Schmelze hält Gase zurück und bricht eher explosiv aus, dabei entstehen steile Schichtvulkane wie der Fuji. An Land gelten rund 1.350 Vulkane als möglicherweise aktiv, etwa 500 davon sind in geschichtlicher Zeit ausgebrochen. Dazu kommt der Vulkanismus der mittelozeanischen Rücken, der weitgehend unbemerkt bleibt.
+  zeige: { text: Vulkane und Plattengrenzen, ebenen: [grenzen, vulkane] }
+  quellen:
+    - { titel: 'USGS: How many active volcanoes are there on Earth?', url: https://www.usgs.gov/faqs/how-many-active-volcanoes-are-there-earth }
+    - { titel: 'British Geological Survey: How volcanoes form', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form-2/ }
+- id: hotspots
+  gruppe: innen
+  titel: Hotspots
+  einfach: Manche Vulkane liegen mitten auf einer Platte. Unter ihnen ist der Erdmantel besonders heiß. Die Platte zieht darüber hinweg, und es entsteht eine ganze Reihe von Vulkaninseln.
+  text: Hawaii liegt Tausende Kilometer von der nächsten Plattengrenze entfernt. J. Tuzo Wilson erklärte die Inselkette 1963 mit einer ortsfesten Wärmequelle im Mantel. Die Pazifische Platte wandert darüber nach Nordwesten, deshalb werden die Inseln in dieser Richtung immer älter. Die Kette setzt sich unter Wasser fort, ihr ältester datierter Vulkan ist rund 81 Millionen Jahre alt. Wie tief Hotspots wurzeln und ob sie wirklich fest liegen, wird weiter erforscht.
+  zeige: { text: Bewegung der Platte unter Hawaii, ebenen: [bewegung, vulkane], punkt: [-155.5, 19.6, Hawaii] }
+  ort: { name: Inselkette von Hawaii, lon: -160, lat: 22, zoom: 5 }
+  quellen:
+    - { titel: 'USGS: Hotspots', url: https://pubs.usgs.gov/gip/dynamic/hotspots.html }
+    - { titel: 'USGS: Evolution of Hawaiian Volcanoes', url: https://www.usgs.gov/observatories/hvo/evolution-hawaiian-volcanoes }
+- id: gesteinskreislauf
+  gruppe: innen
+  titel: Gesteinskreislauf
+  einfach: Gestein verwandelt sich. Aus Magma wird festes Gestein. Regen und Wind zerkleinern es zu Sand. Sand wird wieder zu Stein, und tief unten kann alles erneut schmelzen.
+  text: Drei Gruppen von Gesteinen gehen ineinander über. Magmatische Gesteine wie Granit und Basalt erstarren aus Schmelze. Verwitterung und Erosion zerlegen sie, abgelagertes Material verfestigt sich zu Sedimentgesteinen wie Sandstein und Kalk. Unter hohem Druck und bei hoher Temperatur entstehen metamorphe Gesteine wie Gneis und Marmor, ohne dass das Gestein schmilzt. Schmilzt es doch, beginnt der Weg von vorn. Einen festen Umlauf gibt es nicht. Jedes Gestein kann direkt in jede andere Gruppe übergehen, und ein Durchgang dauert meist viele Millionen Jahre.
+  quellen:
+    - { titel: 'National Geographic: The Rock Cycle', url: https://education.nationalgeographic.org/resource/rock-cycle/ }
+    - { titel: 'National Park Service: Rocks and Minerals', url: https://www.nps.gov/subjects/geology/rocks-and-minerals.htm }
+- id: verwitterung
+  gruppe: aussen
+  titel: Verwitterung
+  einfach: Wasser dringt in Risse, gefriert und sprengt den Stein. Auch Wurzeln und saures Wasser zerstören ihn. So wird aus Fels mit der Zeit Schutt, Sand und Boden.
+  text: Verwitterung zerlegt Gestein an Ort und Stelle, ohne es zu transportieren. Physikalische Verwitterung zerbricht es, etwa durch gefrierendes Wasser, Salz oder Wurzeln. Chemische Verwitterung verändert die Minerale, zum Beispiel wenn leicht saures Wasser Kalk löst. Wärme und Feuchtigkeit beschleunigen die chemische Verwitterung, deshalb sind Böden in den feuchten Tropen oft viele Meter tief. In kalten und trockenen Gebieten überwiegt die physikalische.
+  quellen:
+    - { titel: 'National Park Service: Weathering', url: https://www.nps.gov/subjects/erosion/weathering.htm }
+    - { titel: 'National Geographic: Weathering', url: https://education.nationalgeographic.org/resource/weathering/ }
+- id: erosion
+  gruppe: aussen
+  titel: Erosion und Sedimentation
+  einfach: Wasser, Wind und Eis tragen Sand und Steine fort. Wo sie langsamer werden, lassen sie das Material wieder liegen. So füllen sich Täler und Meere.
+  text: Erosion löst Material und trägt es fort, Sedimentation lagert es ab. Den größten Teil bewegt fließendes Wasser, dazu kommen Eis, Wind, Wellen und die Schwerkraft an Hängen. Je schneller das Wasser, desto gröber das Material, das es mitnimmt. Lässt die Kraft nach, bleibt zuerst Kies liegen, dann Sand, zuletzt Schluff und Ton. Aus alten Ablagerungen lassen sich deshalb frühere Flüsse, Wüsten und Meere ablesen. Rodung und Ackerbau beschleunigen den Verlust von Boden stark.
+  quellen:
+    - { titel: 'National Geographic: Erosion', url: https://education.nationalgeographic.org/resource/erosion/ }
+    - { titel: 'USGS: Sediment and Suspended Sediment', url: https://www.usgs.gov/water-science-school/science/sediment-and-suspended-sediment }
+- id: flusslandschaften
+  gruppe: aussen
+  titel: Flusslandschaften
+  einfach: Im Gebirge fließt ein Bach schnell und gräbt ein enges Tal. In der Ebene wird der Fluss breit und macht große Bögen. An der Mündung lagert er Sand und Schlamm ab.
+  text: Am Oberlauf mit starkem Gefälle schneiden sich Flüsse ein und bilden enge Kerbtäler. Bei geringerem Gefälle pendeln sie in Mäandern. An der Außenseite eines Bogens fließt das Wasser schneller und trägt das Ufer ab, innen lagert es Material an. Bei Hochwasser tritt der Fluss über die Ufer und baut mit seinen Ablagerungen die Aue auf. Führt er an der Mündung mehr Material heran, als Wellen und Strömung fortschaffen, wächst ein Delta. Das genaue Verhalten hängt auch von Gestein, Klima und Eingriffen wie Dämmen ab.
+  ort: { name: Nildelta, lon: 31, lat: 30.8, zoom: 7 }
+  quellen:
+    - { titel: 'National Park Service: Fluvial Landforms', url: https://www.nps.gov/subjects/geology/fluvial-landforms.htm }
+    - { titel: 'National Geographic: Delta', url: https://education.nationalgeographic.org/resource/delta/ }
+- id: gletscher
+  gruppe: aussen
+  titel: Gletscher
+  einfach: Ein Gletscher ist Eis, das sehr langsam bergab fließt. Er hobelt den Boden ab und schiebt Schutt vor sich her. Wenn er verschwindet, bleiben breite Täler und Hügel aus Schutt zurück.
+  text: Fällt über Jahre mehr Schnee, als schmilzt, verdichtet er sich zu Eis, das unter seinem Gewicht talwärts fließt. Mitgeführte Steine schleifen den Untergrund ab. So entstehen Trogtäler mit U-förmigem Querschnitt und, wo das Meer sie flutet, Fjorde. Abgelagerter Schutt heißt Moräne. Viele Seen im Alpenvorland und in Norddeutschland gehen auf eiszeitliche Gletscher zurück. Die Eisschilde der Antarktis und Grönlands enthalten über 99 Prozent des Süßwassereises der Erde.
+  ort: { name: Fjorde in Norwegen, lon: 7, lat: 61.2, zoom: 7 }
+  quellen:
+    - { titel: 'NSIDC: Glaciers', url: https://nsidc.org/learn/parts-cryosphere/glaciers }
+    - { titel: 'LGRBwissen: Quartär', url: https://lgrbwissen.lgrb-bw.de/geologie/schichtenfolge/quartaer }
+- id: permafrost
+  gruppe: aussen
+  titel: Permafrost
+  einfach: In Sibirien und Alaska ist der Boden tief unten das ganze Jahr gefroren. Nur oben taut er im Sommer auf. Wird es wärmer, sinken Häuser und Straßen ein.
+  text: Permafrost ist Untergrund, der mindestens zwei Jahre lang durchgehend höchstens 0 °C kalt ist. Er kommt unter rund einem Viertel der Landfläche der Nordhalbkugel vor und reicht stellenweise über 1.500 Meter tief. Im Sommer taut nur die oberste Schicht auf. Viele dieser Böden enthalten Eis und große Mengen abgestorbener Pflanzen. Tauen sie dauerhaft auf, sackt der Boden ab, und Mikroben setzen aus dem Pflanzenmaterial Kohlendioxid und Methan frei. Das verstärkt die Erwärmung.
+  ort: { name: Lenadelta in Sibirien, lon: 126.5, lat: 72.8, zoom: 6 }
+  quellen:
+    - { titel: 'NSIDC: Frozen Ground and Permafrost', url: https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost }
+- id: karst
+  gruppe: aussen
+  titel: Karst
+  einfach: Regenwasser kann Kalkstein ganz langsam auflösen. Dabei entstehen Höhlen und trichterförmige Löcher. Manche Bäche verschwinden im Boden und kommen weit entfernt wieder heraus.
+  text: Karst bildet sich in löslichen Gesteinen wie Kalk, Marmor und Gips. Regenwasser nimmt im Boden Kohlendioxid auf und wird leicht sauer. Es weitet Klüfte zu Spalten und Höhlen, Decken brechen zu Dolinen ein. Das Wasser fließt überwiegend unterirdisch, oben bleibt die Landschaft oft trocken. Weil es kaum gefiltert wird, gelangen Schadstoffe schnell in Quellen. Beispiele sind die Schwäbische Alb, der Dinarische Karst und die Kegelkarstberge bei Guilin in China.
+  ort: { name: Guilin in China, lon: 110.4, lat: 25, zoom: 8 }
+  quellen:
+    - { titel: 'National Park Service: Karst Landscapes', url: https://www.nps.gov/subjects/caves/karst-landscapes.htm }
+    - { titel: 'USGS: Sinkholes', url: https://www.usgs.gov/water-science-school/science/sinkholes }
+- id: kuesten
+  gruppe: aussen
+  titel: Küstenformen
+  einfach: Wellen schlagen gegen die Küste und tragen Felsen ab. An anderen Stellen spülen sie Sand an. Deshalb sehen Küsten so verschieden aus und verändern sich ständig.
+  text: An Steilküsten höhlt die Brandung den Fuß der Klippe aus, bis der Hang darüber nachbricht. Flachküsten entstehen, wo sich Sand und Schlick ansammeln. Treffen Wellen schräg auf den Strand, verlagern sie Sand entlang der Küste und bauen Nehrungen und Sandhaken auf. Auch der Meeresspiegel formt mit. Nach der letzten Eiszeit stieg er stark an und überflutete Täler, es entstanden Fjorde und Trichtermündungen. Deiche, Buhnen und Häfen greifen in den Sandtransport ein und verschieben Abtragung oft nur an die Nachbarküste.
+  ort: { name: Kurische Nehrung, lon: 21, lat: 55.3, zoom: 7 }
+  quellen:
+    - { titel: 'National Park Service: Coastal Landforms', url: https://www.nps.gov/subjects/geology/coastal-landforms.htm }
+    - { titel: 'National Geographic: Coast', url: https://education.nationalgeographic.org/resource/coast/ }
+- id: wuesten
+  gruppe: aussen
+  titel: Wüsten und Wind
+  einfach: Eine Wüste ist vor allem trocken. Sie kann heiß oder kalt sein. Viele Wüsten bestehen aus Fels und Steinen, nicht aus Sand.
+  text: Als trocken gelten Gebiete mit weniger als 250 Millimetern Niederschlag im Jahr. Fast die Hälfte der Wüstenflächen ist steinig, Dünen bedecken nur einen kleineren Teil. Wind bläst feines Material aus und lässt ein Pflaster aus Steinen zurück. Weit entfernt lagert er den Staub als Löss ab, in China stellenweise über 300 Meter mächtig. Trotz der Trockenheit formt auch hier vor allem Wasser das Relief, denn seltene Starkregen fließen auf dem kahlen Boden schnell ab.
+  ort: { name: Tassili n’Ajjer in der Sahara, lon: 8.5, lat: 25.5, zoom: 6 }
+  quellen:
+    - { titel: 'USGS: What is a desert?', url: https://pubs.usgs.gov/gip/deserts/what/ }
+    - { titel: 'USGS: Eolian processes', url: https://pubs.usgs.gov/gip/deserts/eolian/ }

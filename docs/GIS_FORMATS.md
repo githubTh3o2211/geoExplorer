@@ -32,6 +32,12 @@ Anforderungen an jeden Import:
 | `klima/monat/{t,p}-MM.dat` | 1440 × 720 Zellen (0,25 Grad). Temperatur in Zehntelgrad, Niederschlag in Zehntelmillimetern. MM = 00 ist das Jahr, dort steht der Niederschlag in ganzen Millimetern. −32 768 heißt ohne Wert. |
 | `klima/wind.dat` | Luftdruck in Zehntelhektopascal, Wind nach Osten und nach Norden in cm/s, je zwölf Monate mit 121 Breiten und 240 Längen (1,5 Grad), erste Spalte 180° West |
 | `klima/anteile.json`, `klima/reihen.json` | Flächenanteile der Klimagruppen je Zeitraum, Messreihen als Paare aus Jahr und Wert |
+| `erde/hoehe/NNN.dat` | Geländemodell vor NNN Millionen Jahren, 360 × 181 Punkte (1 Grad), erste Zeile 90° Nord, erste Spalte 180° West, Meter |
+| `erde/drehung.dat` | Drehung je Platte und Zeitschritt als Quaternion, vier Werte von −32 767 bis 32 767 |
+| `erde/platten-frueher.json` | Kontinentblöcke und heutige Küsten: Platte, Alter der Kruste in Millionen Jahren, Punkte |
+| `erde/zeittafel.json` | Zeitabschnitte mit Rang, Alter und Farbe |
+| `erde/bewegung.json` | Heutige Plattengrenzen mit Art und Bewegung, Winkelgeschwindigkeit je Platte |
+| `erde/beben-tief.dat` | Beben ab Magnitude 5,5 als fünf Spalten: Länge und Breite in Hundertstelgrad, Tiefe in Zehntelkilometern, Magnitude mal 100, Tage seit 1970 |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

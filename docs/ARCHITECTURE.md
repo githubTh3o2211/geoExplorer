@@ -15,7 +15,8 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 |---|---|
 | `src/geo` | Rechnen und Laden ohne Oberfläche: Geodäsie, Raster, Staaten, Suche, Höhen |
 | `src/globus` | Reliefglobus auf Three.js, Meeresspiegel, Farben |
-| `src/karte` | `Kartenwerk` kapselt MapLibre, `ausfuhr` erzeugt Exportdateien |
+| `src/karte` | `Kartenwerk` kapselt MapLibre, `ausfuhr` erzeugt Exportdateien, `Weltbild` ist die gemeinsame Canvas-Karte der Fachmodule |
+| `src/erde` | Plattendrehungen, frühere Lage von Orten, Schnitte, Erdmodell PREM und ihre Darstellungen |
 | `src/klima` | Klimakarte auf Canvas, Klimadiagramm, Klassifikation nach Köppen |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
@@ -40,7 +41,11 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 
 **Auswahl aus den Geodaten.** Welches Land unter dem Zeiger liegt, berechnet die Anwendung aus den Umrissen, nicht aus dem gerade gezeichneten Bild. So stimmt die Auswahl auch, solange noch Kacheln laden.
 
-**Klimakarte ohne MapLibre.** Klimawerte sollen flächentreu erscheinen, damit Tropen und Polargebiete im richtigen Verhältnis stehen. MapLibre kennt nur Mercator und Kugel, deshalb zeichnet eine kleine Canvas-Karte in der Projektion Equal Earth.
+**Fachkarten ohne MapLibre.** Klimawerte und Kontinente sollen flächentreu erscheinen, damit Tropen und Polargebiete im richtigen Verhältnis stehen. MapLibre kennt nur Mercator und Kugel, deshalb zeichnet eine kleine Canvas-Karte in der Projektion Equal Earth, wahlweise als drehbare Kugel.
+
+**Frühere Lage aus Drehungen.** Jede Platte des Modells PALEOMAP hat je fünf Millionen Jahre eine Drehung gegenüber heute. Daraus berechnet die Anwendung die Lage beliebiger Orte im Browser, statt fertige Umrisse je Zeit zu laden. Tests vergleichen das Ergebnis mit dem GPlates-Webdienst, die Abweichung liegt unter 1 km.
+
+**Plattenbewegung ohne Bezugsplatte.** PB2002 gibt Bewegungen gegenüber der Pazifischen Platte an. Für die Pfeile sind sie so umgerechnet, dass sich die Drehung der gesamten Erdoberfläche aufhebt (No-Net-Rotation). Bewegungen an den Grenzen hängen davon nicht ab.
 
 **Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
 

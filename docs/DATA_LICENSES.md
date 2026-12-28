@@ -18,6 +18,9 @@
 | NASA GISTEMP | gemeinfrei | keine, Nennung erbeten |
 | NOAA GML, CO₂ am Mauna Loa | gemeinfrei | keine, Nennung erbeten |
 | NOAA CPC, Oceanic Niño Index | gemeinfrei | keine, Nennung erbeten |
+| Scotese und Wright, PALEOMAP | CC BY 4.0 | Nennung beider Veröffentlichungen, Hinweis auf Änderungen |
+| Internationale Kommission für Stratigraphie, Zeittafel | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
+| Dziewonski und Anderson, PREM | Zahlenwerte aus einer Fachveröffentlichung | Nennung der Veröffentlichung |
 | flag-icons | MIT | Lizenztext beilegen |
 
 Den genauen Wortlaut der Nennungen enthält [DATA_SOURCES.md](DATA_SOURCES.md). Die Anwendung zeigt sie auf der Seite „Quellen“.

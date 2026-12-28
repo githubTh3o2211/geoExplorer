@@ -3,7 +3,7 @@ import { klimathemen, klimazonen } from '../../src/content/index.ts';
 import { KB, KH, OHNE, WB, WH, feldBei, zelle } from '../../src/klima/daten.ts';
 import { FELDER, klasse, klassenText } from '../../src/klima/farben.ts';
 import { inGrad, rahmen } from '../../src/klima/Klimadiagramm.tsx';
-import { kartenhoehe, nachschlag, projektion } from '../../src/klima/Klimakarte.tsx';
+import { kartenhoehe, nachschlag, projektion } from '../../src/karte/Weltbild.tsx';
 import { koeppen } from '../../src/klima/koeppen.ts';
 import { entrolle16 } from '../../src/geo/raster.ts';
 import { json, lies, raster8 } from './hilfe.ts';

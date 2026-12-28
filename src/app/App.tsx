@@ -1,11 +1,13 @@
 import { Component, Suspense, lazy, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router';
 import { SearchBox } from '../components/SearchBox';
+import { MODULE } from '../content';
 import Start from '../pages/Start';
 import { aendere, useNutzer, useSpeicherbar } from './store';
 
 const Globus = lazy(() => import('../pages/Globus')), Karte = lazy(() => import('../pages/Karte')), Laender = lazy(() => import('../pages/Laender')), Land = lazy(() => import('../pages/Land'));
 const Kontinente = lazy(() => import('../pages/Kontinente')), Kontinent = lazy(() => import('../pages/Kontinent')), Vergleich = lazy(() => import('../pages/Vergleich')), Quellen = lazy(() => import('../pages/Quellen')), Klima = lazy(() => import('../pages/Klima'));
+const Geologie = lazy(() => import('../pages/Geologie')), Erdgeschichte = lazy(() => import('../pages/Erdgeschichte')), Themen = lazy(() => import('../pages/Themen'));
 
 class SeitenGrenze extends Component<{ children: ReactNode; pfad: string }, { fehler: boolean }> {
   state = { fehler: false };
@@ -49,7 +51,7 @@ export function App() {
         </Link>
         <nav className={menue ? 'offen' : ''} id="hauptmenue" aria-label="Hauptmenü">
           <NavLink to="/globus">Globus</NavLink><NavLink to="/karte">Weltkarte</NavLink><NavLink to="/laender" className={({ isActive }) => (isActive || pathname.startsWith('/land/') ? 'active' : '')}>Länder</NavLink>
-          <NavLink to="/kontinente" className={({ isActive }) => (isActive || pathname.startsWith('/kontinent/') ? 'active' : '')}>Kontinente</NavLink><NavLink to="/klima">Klima</NavLink><NavLink to="/vergleich">Vergleich</NavLink><NavLink to="/quellen">Quellen</NavLink>
+          <NavLink to="/kontinente" className={({ isActive }) => (isActive || pathname.startsWith('/kontinent/') ? 'active' : '')}>Kontinente</NavLink><NavLink to="/themen" className={({ isActive }) => (isActive || MODULE.some((m) => m.pfad === pathname) ? 'active' : '')}>Themen</NavLink><NavLink to="/vergleich">Vergleich</NavLink><NavLink to="/quellen">Quellen</NavLink>
         </nav>
         <button type="button" className="knopf klein" aria-label={darstellung === 'hell' ? 'Dunkel darstellen' : 'Hell darstellen'} onClick={() => aendere({ darstellung: darstellung === 'hell' ? 'dunkel' : 'hell' })}>{darstellung === 'hell' ? 'Dunkel' : 'Hell'}</button>
         <button type="button" className="knopf klein" onClick={() => setSucheOffen(true)} aria-keyshortcuts="Control+K /">Suchen</button>
@@ -66,7 +68,7 @@ export function App() {
               <Route path="/" element={<Start />} /><Route path="/globus" element={<Globus />} /><Route path="/karte" element={<Karte />} />
               <Route path="/laender" element={<Laender />} /><Route path="/land/:id" element={<Land />} />
               <Route path="/kontinente" element={<Kontinente />} /><Route path="/kontinent/:id" element={<Kontinent />} />
-              <Route path="/klima" element={<Klima />} /><Route path="/vergleich" element={<Vergleich />} /><Route path="/quellen" element={<Quellen />} />
+              <Route path="/themen" element={<Themen />} /><Route path="/klima" element={<Klima />} /><Route path="/geologie" element={<Geologie />} /><Route path="/erdgeschichte" element={<Erdgeschichte />} /><Route path="/vergleich" element={<Vergleich />} /><Route path="/quellen" element={<Quellen />} />
               <Route path="*" element={<NichtGefunden />} />
             </Routes>
           </Suspense>

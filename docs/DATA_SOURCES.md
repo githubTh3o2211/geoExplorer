@@ -205,15 +205,15 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | 2003 |
 | Aktualisierung | keine |
 | Räumliche Auflösung | 52 Platten und Mikroplatten |
-| Verwendet für | Tektonische Platten und ihre Grenzen |
-| Einschränkungen | Neuere Modelle ziehen einzelne Grenzen anders. Viele Grenzen sind breite Zonen, keine scharfen Linien. |
+| Verwendet für | Tektonische Platten, Art der Grenzen und Bewegung der Platten. Die Bewegungen sind auf das Mittel aller Platten umgerechnet. |
+| Einschränkungen | Die Bewegungen gelten im Mittel der letzten Jahrmillionen. Neuere Modelle ziehen einzelne Grenzen anders. Viele Grenzen sind breite Zonen, keine scharfen Linien. |
 
-## U.S. Geological Survey: ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5, 1950 bis 2025
+## U.S. Geological Survey: ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5 von 1950 bis 2025 und ab 5,5 von 1980 bis 2025
 
 | | |
 |---|---|
 | Anbieter | U.S. Geological Survey |
-| Datensatz | ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5, 1950 bis 2025 |
+| Datensatz | ANSS Comprehensive Earthquake Catalog, Magnitude ab 6,5 von 1950 bis 2025 und ab 5,5 von 1980 bis 2025 |
 | Adresse | <https://earthquake.usgs.gov/earthquakes/search/> |
 | Art der Daten | Messwerte |
 | Lizenz | Gemeinfrei |
@@ -222,8 +222,8 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | Abruf 27. Dezember 2026 |
 | Aktualisierung | beim Neubau der Geodaten |
 | Räumliche Auflösung | einzelne Beben |
-| Verwendet für | Erdbeben auf Globus und Karte |
-| Einschränkungen | Ältere Beben sind ungenauer bestimmt. Die Karte zeigt vergangene Beben und eignet sich nicht für Vorhersagen. |
+| Verwendet für | Erdbeben auf Globus und Karte (ab 6,5), Plattenkarte und Schnitte der Geologie (ab 5,5) |
+| Einschränkungen | Ältere Beben sind ungenauer bestimmt. Ließ sich die Tiefe nicht bestimmen, stehen angenommene 10 oder 33 km im Katalog. Die Karte zeigt vergangene Beben und eignet sich nicht für Vorhersagen. |
 
 ## NOAA National Centers for Environmental Information (USA): Volcano Location Database
 
@@ -241,6 +241,57 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Räumliche Auflösung | einzelne Vulkane |
 | Verwendet für | Vulkane mit datiertem Ausbruch in den letzten rund 10 000 Jahren |
 | Einschränkungen | Untermeerische Vulkane sind lückenhaft erfasst. Der Zeitraum des letzten Ausbruchs ist grob in Klassen angegeben. |
+
+## Christopher R. Scotese und Nicky M. Wright (PALEOMAP Project): PALEOMAP Paleodigital Elevation Models (PaleoDEMs) und PALEOMAP PaleoAtlas for GPlates, Plattenmodell
+
+| | |
+|---|---|
+| Anbieter | Christopher R. Scotese und Nicky M. Wright (PALEOMAP Project) |
+| Datensatz | PALEOMAP Paleodigital Elevation Models (PaleoDEMs) und PALEOMAP PaleoAtlas for GPlates, Plattenmodell |
+| Adresse | <https://doi.org/10.5281/zenodo.5460860> |
+| Art der Daten | Modellwerte |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung und Hinweis auf Änderungen. Hier gepackt, Drehungen auf Schritte von 5 Millionen Jahren umgerechnet, Umrisse vereinfacht. |
+| Nennung | Scotese, C. R. und Wright, N. M. (2018): PALEOMAP Paleodigital Elevation Models (PaleoDEMS) for the Phanerozoic, doi:10.5281/zenodo.5460860. Scotese, C. R. (2016): PALEOMAP PaleoAtlas for GPlates, doi:10.5281/zenodo.10596610 |
+| Datenstand | Fassungen von 2016 und 2018 |
+| Aktualisierung | keine |
+| Räumliche Auflösung | 1 Grad, alle 5 Millionen Jahre bis vor 540 Millionen Jahren |
+| Verwendet für | Karten der Erdgeschichte und Weg eines Ortes durch die Zeit |
+| Einschränkungen | Rekonstruktion. Höhen und Tiefen sind geschätzt. Vor 250 Millionen Jahren liegen 98 % der Landflächen des Geländemodells auf den Kontinentblöcken des Plattenmodells, vor 400 Millionen Jahren noch rund 85 %. Die geografische Länge alter Kontinente ist kaum belegt. Andere Modelle weichen ab. |
+
+## Internationale Kommission für Stratigraphie: International Chronostratigraphic Chart
+
+| | |
+|---|---|
+| Anbieter | Internationale Kommission für Stratigraphie |
+| Datensatz | International Chronostratigraphic Chart |
+| Adresse | <https://stratigraphy.org/chart/> |
+| Art der Daten | Zusammenstellung |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Fehlende deutsche Namen sind ergänzt. |
+| Nennung | Cohen, K. M., Harper, D. A. T., Gibbard, P. L. und Car, N. (2025): The ICS International Chronostratigraphic Chart this decade. Episodes 48, 105 bis 115 |
+| Datenstand | Juni 2026 |
+| Aktualisierung | etwa jährlich |
+| Räumliche Auflösung | 177 Zeitabschnitte |
+| Verwendet für | Namen, Alter und Farben der Erdzeitalter |
+| Einschränkungen | Die Alter werden mit neuen Messungen angepasst. Einige Grenzen sind nur ungefähr bekannt. |
+
+## Adam M. Dziewonski und Don L. Anderson: Preliminary Reference Earth Model (PREM)
+
+| | |
+|---|---|
+| Anbieter | Adam M. Dziewonski und Don L. Anderson |
+| Datensatz | Preliminary Reference Earth Model (PREM) |
+| Adresse | <https://doi.org/10.1016/0031-9201(81)90046-7> |
+| Art der Daten | Modellwerte |
+| Lizenz | Zahlenwerte aus einer Fachveröffentlichung |
+| Nutzungsbedingungen | Verwendet sind nur die veröffentlichten Koeffizienten. Text und Abbildungen der Arbeit sind nicht übernommen. |
+| Nennung | Dziewonski, A. M. und Anderson, D. L. (1981): Preliminary reference Earth model. Physics of the Earth and Planetary Interiors 25, 297 bis 356 |
+| Datenstand | 1981 |
+| Aktualisierung | keine |
+| Räumliche Auflösung | nur nach Tiefe, ohne Unterschiede zwischen Orten |
+| Verwendet für | Aufbau der Erde bis zum Mittelpunkt |
+| Einschränkungen | Mittelwerte für die ganze Erde. Die Kruste ist überall gleich dick angenommen und trägt überall 3 km Ozean. |
 
 ## flag-icons, Panayiotis Lipiridis und Beitragende: Flaggen als SVG
 

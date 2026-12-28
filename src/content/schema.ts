@@ -20,14 +20,31 @@ export const Kontinent = z.strictObject({
 export const Klimazone = z.strictObject({ nr: z.number().int().min(1).max(30), code: text, name: text, gruppe: z.enum(['A', 'B', 'C', 'D', 'E']), kurz: text, farbe: z.string().regex(/^#[0-9a-f]{6}$/) });
 
 const Ort = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90), text]);
-/** Thema eines Fachmoduls in zwei Stufen. `zeige` stellt die Karte passend ein, `reihe` blendet eine Messreihe ein. */
-export const Thema = z.strictObject({
-  id: slug, titel: text, einfach: text, text,
+const Beleg = z.strictObject({ titel: text, url: z.url({ protocol: /^https$/ }) });
+/** Was jedes Thema eines Fachmoduls hat: zwei Stufen und Quellen. `zeige` stellt die Karte des Moduls passend ein. */
+const Grundthema = z.strictObject({ id: slug, titel: text, einfach: text, text, quellen: z.array(Beleg).min(1) });
+/** `reihe` blendet eine Messreihe ein. */
+export const Klimathema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['t', 'p', 'druck']), monat: z.number().int().min(0).max(12), wind: z.boolean().optional(), orte: z.array(Ort).max(2).optional() }).optional(),
   reihe: z.enum(['temp', 'co2', 'oni']).optional(),
-  quellen: z.array(z.strictObject({ titel: text, url: z.url({ protocol: /^https$/ }) })).min(1),
 });
-export type Thema = z.infer<typeof Thema>;
+export const GeoEbene = z.enum(['grenzen', 'bewegung', 'beben', 'vulkane']);
+export const Geologiethema = Grundthema.extend({
+  gruppe: z.enum(['innen', 'aussen']),
+  zeige: z.strictObject({ text, ebenen: z.array(GeoEbene).min(1), schnitt: slug.optional(), punkt: Ort.optional() }).optional(),
+  ort: z.strictObject({ name: text, lon: z.number().min(-180).max(180), lat: z.number().min(-90).max(90), zoom: z.number().min(1).max(10) }).optional(),
+});
+export const Zeitthema = Grundthema.extend({ zeige: z.strictObject({ text, ma: z.number().int().multipleOf(5).min(0).max(540), ort: Ort.optional() }).optional() });
+/** Kurztext zu einem Abschnitt der Zeittafel */
+export const Zeitabschnitt = z.strictObject({ id: z.string().regex(/^[A-Za-z0-9]+$/), einfach: text, text, quelle: z.url({ protocol: /^https$/ }) });
+export const Ereignis = z.strictObject({ ma: z.number().min(0).max(4567), bis: z.number().min(0).optional(), art: z.enum(['erde', 'leben', 'klima', 'sterben']), titel: text, text, quelle: Beleg });
+export type Thema = z.infer<typeof Grundthema>;
+export type Klimathema = z.infer<typeof Klimathema>;
+export type GeoEbene = z.infer<typeof GeoEbene>;
+export type Geologiethema = z.infer<typeof Geologiethema>;
+export type Zeitthema = z.infer<typeof Zeitthema>;
+export type Zeitabschnitt = z.infer<typeof Zeitabschnitt>;
+export type Ereignis = z.infer<typeof Ereignis>;
 
 export type Quelle = z.infer<typeof Quelle>;
 export type Datenart = z.infer<typeof Datenart>;

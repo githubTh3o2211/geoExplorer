@@ -9,14 +9,20 @@ import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
 import { ROH, WURZEL } from './werkzeug.mjs';
 import { INDIKATOREN } from './indikatoren.mjs';
 
-const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson', WB = 'https://api.worldbank.org/v2/country/all/indicator', NOAA = 'https://www.ngdc.noaa.gov', PLATTEN = 'https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON';
+const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson', WB = 'https://api.worldbank.org/v2/country/all/indicator', NOAA = 'https://www.ngdc.noaa.gov', PLATTEN = 'https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae', PALEO = 'https://repo.gplates.org/webdav/pmm/paleomap', BEBEN = 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson';
 const sparql = (f) => `https://query.wikidata.org/sparql?query=${encodeURIComponent(readFileSync(join(WURZEL, 'config', f), 'utf8'))}`;
 const dateien = {
   ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'rivers_europe', 'rivers_lake_centerlines'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
   ...Object.fromEntries(Object.values(INDIKATOREN).map((c) => [`wb/${c}.json`, `${WB}/${c}?format=json&per_page=20000&date=1960:2026`])),
   ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [`vulkane-${i + 1}.json`, `${NOAA}/hazel/hazard-service/api/v1/volcanolocs?itemsPerPage=200&page=${i + 1}`])),
-  'beben.json': 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=6.5&starttime=1950-01-01&endtime=2026-01-01&orderby=magnitude',
-  'platten.json': `${PLATTEN}/PB2002_plates.json`, 'platten-grenzen.json': `${PLATTEN}/PB2002_boundaries.json`,
+  'beben.json': `${BEBEN}&minmagnitude=6.5&starttime=1950-01-01&endtime=2026-01-01&orderby=magnitude`,
+  'platten.json': `${PLATTEN}/GeoJSON/PB2002_plates.json`, 'platten-grenzen.json': `${PLATTEN}/GeoJSON/PB2002_boundaries.json`, 'pb2002-schritte.csv': `${PLATTEN}/original/PB2002_steps.csv`, 'pb2002-pole.txt': `${PLATTEN}/original/PB2002_poles.dat.txt`,
+  // Der Dienst gibt je Anfrage höchstens 20 000 Beben heraus
+  'beben-tief-1.json': `${BEBEN}&minmagnitude=5.5&starttime=1980-01-01&endtime=2003-01-01`, 'beben-tief-2.json': `${BEBEN}&minmagnitude=5.5&starttime=2003-01-01&endtime=2026-01-01`,
+  'paleodem.zip': 'https://zenodo.org/api/records/5460860/files/PaleoDEMS_long_lat_elev_csv_v2.zip/content',
+  // Auszug aus https://doi.org/10.5281/zenodo.10596610, bereitgestellt vom GPlates-Projekt
+  'paleomap-rotationen.zip': `${PALEO}/Rotations.zip`, 'paleomap-flaechen.zip': `${PALEO}/StaticPolygons.zip`, 'paleomap-kuesten.zip': `${PALEO}/Coastlines.zip`,
+  'zeittafel.ttl': 'https://raw.githubusercontent.com/i-c-stratigraphy/chart/6c565a046be6b2e8e9a9a7c59251e8c4991bd1af/chart.ttl',
   'wikidata.json': sparql('wikidata-staaten.rq'), 'wikidata-berg.json': sparql('wikidata-berge.rq'),
   'gistemp.csv': 'https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv', 'co2.csv': 'https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'oni.txt': 'https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt',
   'factbook.tgz': 'https://codeload.github.com/factbook/factbook.json/tar.gz/refs/heads/master',

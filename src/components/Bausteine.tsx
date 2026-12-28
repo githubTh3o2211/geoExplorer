@@ -1,8 +1,10 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
+import { aendere, useNutzer } from '../app/store';
 import { klima, quelle } from '../content';
 import { KENNZAHLEN, wertText } from '../content/kennzahlen';
 import type { Kennzahl, Land, Wert } from '../content/laender';
+import type { Thema } from '../content/schema';
 import { NBSP, zahl } from '../geo/format';
 
 export const useTitel = (t: string) => useEffect(() => { document.title = t === 'Geography Explorer' ? t : `${t} | Geography Explorer`; }, [t]);
@@ -24,14 +26,25 @@ export const Lade = ({ fehler, was }: { fehler: boolean; was: string }) => (fehl
 export function Teil({ id, titel, zu = false, children }: { id: string; titel: string; zu?: boolean; children: ReactNode }) {
   return <details className="teil" id={id} open={!zu}><summary><h2>{titel}</h2></summary>{children}</details>;
 }
-export function Koerper({ teile }: { teile: ({ id: string; titel: string; zu?: boolean; inhalt: ReactNode } | false)[] }) {
+export function Koerper({ teile, name = 'Auf dieser Seite' }: { name?: string; teile: ({ id: string; titel: string; zu?: boolean; inhalt: ReactNode } | false)[] }) {
   const da = teile.filter((t) => !!t);
   return (
     <div className="thema-koerper">
-      <nav className="inhalt" aria-label="Auf dieser Seite">{da.map((t) => <a key={t.id} href={`#${t.id}`} onClick={() => { const d = document.getElementById(t.id); if (d instanceof HTMLDetailsElement) d.open = true; }}>{t.titel}</a>)}</nav>
+      <nav className="inhalt" aria-label={name}>{da.map((t) => <a key={t.id} href={`#${t.id}`} onClick={() => { const d = document.getElementById(t.id); if (d instanceof HTMLDetailsElement) d.open = true; }}>{t.titel}</a>)}</nav>
       <div>{da.map((t) => <Teil key={t.id} id={t.id} titel={t.titel} zu={t.zu}>{t.inhalt}</Teil>)}</div>
     </div>
   );
+}
+
+/** Überschrift eines Textteils mit Umschalter für die einfache Fassung. Die Wahl gilt überall. */
+export function Stufenwahl({ titel }: { titel: string }) {
+  const { stufe } = useNutzer(), einfach = stufe === 'einfach';
+  return <div className="reihe"><h2>{titel}</h2><button type="button" className="knopf klein" aria-pressed={einfach} onClick={() => aendere({ stufe: einfach ? 'ausfuehrlich' : 'einfach' })}>Einfach erklärt</button></div>;
+}
+/** Text eines Themas in der gewählten Stufe, dann Zusätze des Moduls, dann Quellen */
+export function Themenseite({ thema, children }: { thema: Thema; children?: ReactNode }) {
+  const { stufe } = useNutzer();
+  return <div className="block"><div className="lesetext"><p>{stufe === 'einfach' ? thema.einfach : thema.text}</p></div>{children}<ul className="quellen klein">{thema.quellen.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.titel}</a></li>)}</ul></div>;
 }
 
 export const Flagge = ({ land, gross = false }: { land: Pick<Land, 'id' | 'name' | 'ohneFlagge'>; gross?: boolean }) => (land.ohneFlagge ? null : <img className={gross ? 'flagge gross' : 'flagge'} src={`/geo/flaggen/${land.id}.svg`} alt={gross ? `Flagge: ${land.name}` : ''} loading={gross ? 'eager' : 'lazy'} />);

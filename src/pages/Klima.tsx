@@ -1,26 +1,25 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router';
-import { aendere, useNutzer, wenigBewegung } from '../app/store';
-import { Koerper, Lade, QuellenLink, useDaten, useTitel } from '../components/Bausteine';
+import { wenigBewegung } from '../app/store';
+import { Koerper, Lade, QuellenLink, Stufenwahl, Themenseite, useDaten, useTitel } from '../components/Bausteine';
 import { Linien } from '../components/Linien';
 import { SearchBox } from '../components/SearchBox';
 import { KLIMAGRUPPE, KLIMASTAENDE, klima as zonen, klimathemen } from '../content';
-import type { Thema } from '../content/schema';
+import type { Klimathema } from '../content/schema';
 import { NBSP, ganz } from '../geo/format';
 import { koordinaten, type Punkt } from '../geo/geodaesie';
 import { MONATE, OHNE, feldBei, klimaBei, ladeKlimaanteile, ladeKlimareihen, ladeMonat, ladeWind, zelle, type Klima as Werte } from '../klima/daten';
 import { FELDER, klassenText, type Feld } from '../klima/farben';
 import { Klimadiagramm, eins, rahmen } from '../klima/Klimadiagramm';
-import { Klimakarte, type Marke } from '../klima/Klimakarte';
+import { Klimakarte } from '../klima/Klimakarte';
+import { alsText, liesMarke, type Marke } from '../karte/marke';
 import { koeppen } from '../klima/koeppen';
 
 const STANDARD: [string, string] = ['7.09,49.56,Bostalsee', '-60.02,-3.1,Manaus'];
-const liesMarke = (s: string | null): Marke | null => { const m = /^(-?[\d.]+),(-?[\d.]+)(?:,(.*))?$/s.exec(s ?? ''); if (!m) return null; const lon = Number(m[1]), lat = Number(m[2]); return Math.abs(lon) <= 180 && Math.abs(lat) <= 90 ? { ort: [lon, lat], name: (m[3] || koordinaten([lon, lat])).slice(0, 60) } : null; };
-const alsText = (o: Punkt, name = '') => `${o[0].toFixed(2)},${o[1].toFixed(2)}${name && `,${name}`}`;
 
 export default function Klima() {
   useTitel('Klima');
-  const [q, setQ] = useSearchParams(), { hash } = useLocation(), { stufe } = useNutzer(), einfach = stufe === 'einfach';
+  const [q, setQ] = useSearchParams(), { hash } = useLocation();
   const feld = (q.get('feld') ?? '') in FELDER ? (q.get('feld') as Feld) : 't', monatRoh = Number(q.get('monat') ?? 1), monat = Number.isInteger(monatRoh) && monatRoh >= 0 && monatRoh <= 12 ? monatRoh : 1, mitWind = q.get('wind') === '1';
   const a = q.get('a') ?? STANDARD[0], b = q.get('b') ?? (q.has('a') ? '' : STANDARD[1]), marken = useMemo(() => [liesMarke(a), liesMarke(b)].filter((m) => !!m), [a, b]);
   const [zeiger, setZeiger] = useState<Punkt | null>(null), [ziel, setZiel] = useState<'a' | 'b'>('a'), [spielt, setSpielt] = useState(false), [wert, setWert] = useState('');
@@ -37,7 +36,7 @@ export default function Klima() {
       if (an) setWert(`${koordinaten(zeiger)}: ${v === null ? 'keine Werte' : `${feld === 'p' ? ganz(v) : eins(v)}${NBSP}${info.einheit}`}`); })().catch(() => {});
     return () => { an = false; };
   }, [zeiger, feld, monat, info]);
-  const zeigeThema = (z: NonNullable<Thema['zeige']>) => { setSpielt(false); setze({ feld: z.feld, monat: String(z.monat), wind: z.wind ? '1' : null, ...(z.orte && { a: alsText([z.orte[0][0], z.orte[0][1]], z.orte[0][2]), b: z.orte[1] ? alsText([z.orte[1][0], z.orte[1][1]], z.orte[1][2]) : '' }) }); document.getElementById('klimakarte')?.scrollIntoView({ behavior: wenigBewegung() ? 'auto' : 'smooth' }); };
+  const zeigeThema = (z: NonNullable<Klimathema['zeige']>) => { setSpielt(false); setze({ feld: z.feld, monat: String(z.monat), wind: z.wind ? '1' : null, ...(z.orte && { a: alsText([z.orte[0][0], z.orte[0][1]], z.orte[0][2]), b: z.orte[1] ? alsText([z.orte[1][0], z.orte[1][1]], z.orte[1][2]) : '' }) }); document.getElementById('klimakarte')?.scrollIntoView({ behavior: wenigBewegung() ? 'auto' : 'smooth' }); };
   return (
     <div className="seite breit">
       <div className="karten-titel" id="klimakarte"><h1>Klima</h1><p className="leise">Wähle Größe und Monat. Ein Klick auf die Karte zeigt das Klimadiagramm des Ortes.</p></div>
@@ -69,15 +68,13 @@ export default function Klima() {
       </section>
 
       <section className="abschnitt">
-        <div className="reihe"><h2>Klima verstehen</h2><button type="button" className="knopf klein" aria-pressed={einfach} onClick={() => aendere({ stufe: einfach ? 'ausfuehrlich' : 'einfach' })}>Einfach erklärt</button></div>
+        <Stufenwahl titel="Klima verstehen" />
         <Koerper teile={klimathemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: (
-          <div className="block">
-            <div className="lesetext"><p>{einfach ? t.einfach : t.text}</p></div>
+          <Themenseite thema={t}>
             {t.reihe && <Messreihe art={t.reihe} />}
             {t.id === 'klimawandel' && <Verschiebung />}
             {t.zeige && <div className="reihe"><button type="button" className="knopf klein" onClick={() => zeigeThema(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button></div>}
-            <ul className="quellen klein">{t.quellen.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.titel}</a></li>)}</ul>
-          </div>) }))} />
+          </Themenseite>) }))} />
       </section>
     </div>
   );

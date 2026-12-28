@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { z } from 'zod';
-import { Klimazone, Kontinent, Quelle, Thema } from './schema.ts';
+import { Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Quelle, Zeitabschnitt, Zeitthema } from './schema.ts';
 
 function lies<T extends z.ZodType>(ordner: string, datei: string, schema: T): z.infer<T> {
   const r = schema.safeParse(parse(readFileSync(join(ordner, datei), 'utf8')));
@@ -11,7 +11,12 @@ function lies<T extends z.ZodType>(ordner: string, datei: string, schema: T): z.
 }
 /** Liest und prüft alle Inhalte. Nur beim Bauen und in Tests, nie im Browser. */
 export function ladeInhalte(ordner: string) {
-  const quellen = lies(ordner, 'quellen.yaml', z.array(Quelle)), kontinente = lies(ordner, 'kontinente.yaml', z.array(Kontinent)), klimazonen = lies(ordner, 'klimazonen.yaml', z.array(Klimazone)), klimathemen = lies(ordner, 'themen/klima.yaml', z.array(Thema));
-  for (const [name, ids] of [['quellen', quellen.map((q) => q.id)], ['themen/klima', klimathemen.map((t) => t.id)], ['kontinente', kontinente.map((k) => k.id)], ['klimazonen', klimazonen.map((k) => String(k.nr))]] as const) if (new Set(ids).size !== ids.length) throw new Error(`content/${name}.yaml: doppelte Kennung`);
-  return { quellen, kontinente, klimazonen, klimathemen };
+  const inhalte = {
+    quellen: lies(ordner, 'quellen.yaml', z.array(Quelle)), kontinente: lies(ordner, 'kontinente.yaml', z.array(Kontinent)), klimazonen: lies(ordner, 'klimazonen.yaml', z.array(Klimazone)),
+    klimathemen: lies(ordner, 'themen/klima.yaml', z.array(Klimathema)), geologiethemen: lies(ordner, 'themen/geologie.yaml', z.array(Geologiethema)), zeitthemen: lies(ordner, 'themen/erdgeschichte.yaml', z.array(Zeitthema)),
+    zeitabschnitte: lies(ordner, 'zeiten.yaml', z.array(Zeitabschnitt)), ereignisse: lies(ordner, 'ereignisse.yaml', z.array(Ereignis)),
+  };
+  const kennung = (x: object) => ('id' in x ? String(x.id) : 'nr' in x ? String(x.nr) : (x as { titel: string }).titel);
+  for (const [name, liste] of Object.entries(inhalte)) { const ids = (liste as object[]).map(kennung), doppelt = ids.find((x, i) => ids.indexOf(x) !== i); if (doppelt) throw new Error(`Inhalte „${name}“: Kennung „${doppelt}“ kommt doppelt vor`); }
+  return inhalte;
 }

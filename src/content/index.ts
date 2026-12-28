@@ -1,7 +1,13 @@
-import { klimathemen, klimazonen, kontinente, quellen } from 'virtual:inhalte';
+import { ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, quellen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
 import type { Datenart } from './schema';
 
-export { klimathemen, klimazonen, kontinente, quellen };
+export { ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, quellen, zeitabschnitte, zeitthemen };
+/** Fachmodule in der Reihenfolge des Menüs */
+export const MODULE = [
+  { pfad: '/geologie', titel: 'Geologie', satz: 'Platten, Erdbeben und Vulkane auf einer Karte, dazu Schnitte durch Subduktionszonen und der Aufbau der Erde bis zum Kern.', themen: geologiethemen },
+  { pfad: '/erdgeschichte', titel: 'Erdgeschichte', satz: 'Die Lage der Kontinente in den letzten 540 Millionen Jahren und der Weg jedes heutigen Ortes dorthin.', themen: zeitthemen },
+  { pfad: '/klima', titel: 'Klima', satz: 'Temperatur, Regen, Luftdruck und Wind im Jahreslauf, mit Klimadiagrammen für jeden Ort.', themen: klimathemen },
+];
 export const klima = new Map(klimazonen.map((k) => [k.nr, k]));
 export const quelle = new Map(quellen.map((q) => [q.id, q]));
 export const DATENART: Record<Datenart, string> = { messung: 'Messwerte', schaetzung: 'Schätzungen', modell: 'Modellergebnis', prognose: 'Projektion', historisch: 'Historische Daten', karte: 'Kartendaten', zusammenstellung: 'Zusammenstellung' };
