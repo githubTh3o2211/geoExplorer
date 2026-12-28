@@ -11,7 +11,7 @@
       titel: Kräfte, die das Relief formen
       umfang: rund 30 % der Zeit
       inhalte:
-        - { text: 'Lithosphärenplatten, ihre Bewegung und die drei Arten von Plattengrenzen', stand: da, pfade: ['/geologie#plattentektonik', '/geologie#spreizung', '/geologie#subduktion', '/geologie#transform'] }
+        - { text: 'Lithosphärenplatten, ihre Bewegung und die drei Arten von Plattengrenzen', stand: da, pfade: ['/geologie#plattentektonik', '/geologie#spreizung', '/geologie#subduktion', '/geologie#transform', '/geologie#wilson-zyklus', '/simulation/plattentektonik'] }
         - { text: 'Erdbeben und Vulkanismus: Ursachen, Verbreitung, Vulkantypen', stand: da, pfade: ['/geologie#erdbeben', '/geologie#vulkanismus', '/geologie#hotspots', '/simulation/erdbebenwellen'] }
         - { text: 'Leben am Vulkan: Raumanalyse, etwa Ätna, Island oder Java', stand: da, pfade: ['/geologie#leben-am-vulkan', '/geologie#vulkanismus', { text: 'Island', pfad: '/land/ISL' }] }
         - { text: 'Entstehung von Faltengebirgen am Beispiel der Alpen', stand: da, pfade: ['/geologie#gebirgsbildung', '/erdgeschichte#gebirgsbildungsphasen'] }

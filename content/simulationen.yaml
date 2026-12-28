@@ -1,3 +1,56 @@
+- id: plattentektonik
+  titel: 'Plattentektonik: Ein Ozean entsteht und vergeht'
+  satz: Lass einen Kontinent zerbrechen, einen Ozean wachsen und wieder verschwinden, bis zwei Kontinente zusammenstoßen.
+  einfach: >-
+    Ein Kontinent zerbricht. In den Spalt fließt Meerwasser. In der Mitte steigt heißes Gestein auf und wird zu neuem Meeresboden.
+    So wird der Ozean jedes Jahr ein paar Zentimeter breiter. Alter Meeresboden ist kalt und schwer. Irgendwann sinkt er am Rand
+    in die Tiefe. Dort bebt es, und es entstehen Vulkane. Verschwindet mehr Boden, als neu entsteht, wird der Ozean wieder schmaler.
+    Am Ende stoßen die Kontinente zusammen und ein Gebirge wächst.
+  text: >-
+    Am Rücken entsteht laufend Meeresboden, der nach beiden Seiten wandert, abkühlt und dabei absinkt. Deshalb ist der Ozean am
+    Rücken am flachsten und an den Rändern am tiefsten. Sinkt die alte, dichte Platte am Rand ab, beginnt die Subduktion: Ein Tiefseegraben
+    entsteht, die Platte taucht in den Mantel, und wo ihre Oberseite rund 100 km tief liegt, speist sie eine Vulkankette. Ob der
+    Ozean noch wächst, entscheidet der Vergleich: Verschwindet am Graben mehr Boden, als am Rücken entsteht, rückt der Graben auf den
+    Rücken zu. Schließlich taucht der Rücken selbst ab. Danach gleitet die restliche Platte hinterher, bis Kontinent auf Kontinent
+    trifft. Kontinentale Kruste ist zu leicht, um tief abzusinken. Sie wird gestaucht und verdickt. Diesen Ablauf nennt man nach dem
+    kanadischen Geophysiker J. Tuzo Wilson den Wilson-Zyklus.
+  rechnung: >-
+    Kontinent A steht fest, alle Bewegungen gelten im Vergleich zu ihm. Aus den beiden Tempos folgen Breite des Ozeans, Lage des
+    Rückens und Alter des Bodens an jeder Stelle. Aus dem Alter ergeben sich Wassertiefe und Dicke der Platte. Zur Probe: Mit 2,5 cm
+    im Jahr wird der Ozean in 200 Millionen Jahren 5.000 km breit. Der Atlantik begann vor rund 200 Millionen Jahren aufzureißen und
+    ist zwischen New York und Marokko heute rund 5.800 km breit. Die Größenordnung stimmt also.
+  gleichungen:
+    - { formel: 'Breite = Tempo am Rücken · Zeit − Tempo am Graben · Zeit seit dem Abtauchen', text: 'Ein Zentimeter im Jahr sind zehn Kilometer in einer Million Jahren.' }
+    - { formel: 'Tiefe = 2.600 m + 365 m · √Alter', text: 'Gilt bis 20 Millionen Jahre, das Alter steht in Millionen Jahren. Danach 5.651 m − 2.473 m · exp(−0,0278 · Alter), denn alter Boden sinkt kaum noch.' }
+    - { formel: 'Dicke der Platte = 11 km · √Alter', text: 'Die Kälte dringt immer langsamer nach unten vor. Bei 95 km ist Schluss.' }
+    - { formel: 'Länge der Bebenzone = Tempo · Alter / 10', text: 'Faustregel nach Molnar und anderen in km, mit mm im Jahr und Millionen Jahren. Eine alte, schnelle Platte bleibt länger kalt und spröde. Tiefer als 700 km bebt es nicht.' }
+  grenzen:
+    - Dieser Ozean ist ausgedacht. Das Modell rechnet nur mit vorgegebenen Geschwindigkeiten und erklärt nicht, welche Kräfte die Platten antreiben.
+    - Beide Tempos bleiben bis zum Zusammenstoß gleich. In Wirklichkeit ändern sie sich, und Rücken brechen ab oder springen an andere Stellen.
+    - Nur am Rand von B taucht eine Platte ab. Der Pazifik ist fast rundum von Gräben umgeben, und wann das Abtauchen beginnt, lässt sich nicht berechnen.
+    - Nach dem Zusammenstoß rechnet das Modell mit gut einem Viertel des Tempos weiter, wie bei Indien und Asien. Abtragung und einzelne Falten fehlen, dafür ist das Hochland etwas zu hoch.
+    - 'Die Faustregel für Beben streut stark. Auch die Vulkane liegen je nach Gegend 72 bis 173 km über der Platte, im Modell immer 105 km.'
+    - Tiefe des Grabens und Größe der Vulkane sind nur gezeichnet, nicht berechnet. Der obere Schnitt ist stark überhöht, der untere nicht.
+    - Alles spielt sich in einer Ebene ab. Platten, die seitlich aneinander vorbeigleiten, kommen deshalb nicht vor.
+  versuche:
+    - { titel: Ein Ozean wie der Atlantik, text: 'Kein Graben, 2,5 cm im Jahr. Spring auf 200 Millionen Jahre und lies die Breite ab.', werte: { spreizung: 2.5, abtauchen: 0, beginn: 100, neigung: 50 } }
+    - { titel: Der Ozean schließt sich wieder, text: 'Am Graben verschwindet doppelt so viel, wie am Rücken entsteht. Achte darauf, was mit dem Rücken geschieht.', werte: { spreizung: 4, abtauchen: 8, beginn: 100, neigung: 50 } }
+    - { titel: Schnell wie Indien, text: 'Ein kleiner Ozean, der sich mit 15 cm im Jahr schließt. Danach bremst der Zusammenstoß.', werte: { spreizung: 1, abtauchen: 15, beginn: 200, neigung: 50 } }
+    - { titel: Junge Platte am Graben, text: 'Das Abtauchen beginnt schon nach 20 Millionen Jahren. Vergleiche, wie tief es bebt.', werte: { spreizung: 5, abtauchen: 6, beginn: 20, neigung: 50 } }
+    - { titel: Eine flach abtauchende Platte, text: 'Bei 20 Grad liegen die Vulkane weit im Landesinneren.', werte: { spreizung: 4, abtauchen: 8, beginn: 100, neigung: 20 } }
+  mehr:
+    - { text: Der Wilson-Zyklus an heutigen Beispielen, pfad: '/geologie#wilson-zyklus' }
+    - { text: Subduktion und Tiefseegräben, pfad: '/geologie#subduktion' }
+    - { text: Lage der Kontinente in den letzten 540 Millionen Jahren, pfad: /erdgeschichte }
+    - { text: 'Simulation: Erdbebenwellen', pfad: /simulation/erdbebenwellen }
+  quellen:
+    - { titel: 'American Meteorological Society: Wilson Cycles', url: 'https://ametsoc.org/amsedu/OTIDS/2.10.html' }
+    - { titel: 'USGS: Understanding plate motions', url: 'https://pubs.usgs.gov/gip/dynamic/understanding.html' }
+    - { titel: 'Primer Computational Mathematics: Plate Models, mit den Gleichungen von Stein und Stein 1992', url: 'https://primer-computational-mathematics.github.io/book/d_geosciences/Tectonics%20of%20the%20Ocean/Plate_Models.html' }
+    - { titel: 'Molnar, Freedman und Shih 1979: Lengths of intermediate and deep seismic zones', url: 'https://doi.org/10.1111/j.1365-246X.1979.tb04766.x' }
+    - { titel: 'Syracuse und Abers 2006: Global compilation of variations in slab depth beneath arc volcanoes', url: 'https://avo.alaska.edu/explore/reference/4313' }
+    - { titel: 'Wu u. a. 2008: Reconciling strong slab pull and weak plate bending', url: 'https://kgblab.epss.ucla.edu/publication/wu-epsl-272-412-2008' }
+    - { titel: 'Copley, Avouac und Royer 2010: India-Asia collision and the Cenozoic slowdown of the Indian plate', url: 'https://authors.library.caltech.edu/17952' }
 - id: erdbebenwellen
   titel: Erdbebenwellen
   satz: Lass ein Beben los und verfolge, wie seine Wellen durch die Erde laufen, sich krümmen und am Kern hängen bleiben.

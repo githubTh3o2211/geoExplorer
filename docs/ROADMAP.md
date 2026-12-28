@@ -9,7 +9,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
 | 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
-| 6 Simulationen | begonnen, 8 von 18 fertig, siehe unten |
+| 6 Simulationen | begonnen, 9 von 18 fertig, siehe unten |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
 | 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
@@ -85,7 +85,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Lücken im Lernsystem
 
-- Es gibt 214 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
+- Es gibt 217 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
 - Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
 - Das Kartenquiz zu Flüssen und Gebirgen zeigt nur Flüsse, die in Natural Earth stehen. Lech, Havel, Lahn, Werra und Fulda fehlen dort oder sind nicht brauchbar.
@@ -93,7 +93,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Stand der Simulationen
 
-Fertig sind Erdbebenwellen, Treibhauseffekt, Gletscherschmelze, Bevölkerungswachstum, Wasserkreislauf, Meeresspiegelanstieg sowie Flussentwicklung und Erosion in einem gemeinsamen Modell. Tests prüfen sie gegen bekannte Werte und auf Erhaltung von Energie, Masse und Personenzahl.
+Fertig sind Plattentektonik, Erdbebenwellen, Treibhauseffekt, Gletscherschmelze, Bevölkerungswachstum, Wasserkreislauf, Meeresspiegelanstieg sowie Flussentwicklung und Erosion in einem gemeinsamen Modell. Tests prüfen sie gegen bekannte Werte und auf Erhaltung von Energie, Masse und Personenzahl.
 
 | Offen | Was es schon gibt |
 |---|---|
@@ -101,11 +101,12 @@ Fertig sind Erdbebenwellen, Treibhauseffekt, Gletscherschmelze, Bevölkerungswac
 | Klimazonen | Karten für acht Zukunftsfälle, Klassifikation je Ort |
 | Vegetationsveränderungen, Landnutzungsänderungen | Karten seit 850 und Klimaraum der Lebensräume |
 | Migration, Stadtentwicklung | Bestände und Städtezahlen, ohne Rechnung |
-| Gebirgsbildung, Vulkanismus | Texte. Hebung gegen Abtragung zeigt schon das Flussmodell |
-| Plattentektonik, Kontinentaldrift | Schnitte und rekonstruierte Karten |
+| Gebirgsbildung, Vulkanismus | Texte. Hebung gegen Abtragung zeigt schon das Flussmodell, die Verdickung der Kruste das Plattenmodell |
+| Kontinentaldrift | Rekonstruierte Karten der letzten 540 Millionen Jahre |
 
 Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 
+- Plattentektonik: Ein ausgedachter Ozean mit festen Geschwindigkeiten und nur einem Graben. Welche Kräfte die Platten antreiben, wird nicht berechnet. Taucht der Rücken ab, während der Ozean noch wächst, endet das Modell mit einem Hinweis. Transformstörungen fehlen, weil alles in einer Ebene liegt.
 - Erdbebenwellen: Unter 15° Entfernung fehlen S-Wellen teilweise, weil die langsame Schicht im oberen Mantel eine Lücke lässt. Der Regler beginnt deshalb bei 15°.
 - Treibhauseffekt: Nach 70 Jahren mit 1 % Zuwachs ergeben sich 1,97 °C, der beste Wert des Weltklimarats ist 1,8 °C bei einer Spanne von 1,4 bis 2,2 °C.
 - Flussentwicklung: Gerechnet wird nur die Höhe des Flussbetts. Seitenerosion, Mäander, Talformen und Deltas fehlen. Wandernde Stufen flachen durch das Rechenverfahren ab.
@@ -118,6 +119,6 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 Die Anwendung soll zuerst in der Schule nützen. Deshalb gilt seit dem 28. Dezember 2026:
 
 1. **Lehrplan Erdkunde Saarland.** Themen und Aufgaben abgleichen und Lücken füllen. Der Stand steht in [LEHRPLAN.md](LEHRPLAN.md). Einführungsphase und Leistungskurs sind abgeglichen, jeder Inhalt hat mindestens ein Thema. Die Klassen 5 bis 10 und der Grundkurs folgen, sobald ihre Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus.
-2. **Simulationen für den Unterricht.** Flussentwicklung und Erosion, Wasserkreislauf und Meeresspiegel sind fertig. Es folgen Plattentektonik, Vulkanismus, Gebirgsbildung, Klimazonen, Migration, Stadtentwicklung und Landnutzung. Jede nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
+2. **Simulationen für den Unterricht.** Flussentwicklung und Erosion, Wasserkreislauf, Meeresspiegel und Plattentektonik sind fertig. Es folgen Vulkanismus, Gebirgsbildung, Klimazonen, Migration, Stadtentwicklung und Landnutzung. Jede nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 3. **Deutschland und Saarland** mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
 4. **GIS-Labor** in einer einfachen Fassung: GeoJSON und CSV einlesen, Puffer, Verschneiden, Höhenprofil.

@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Simulation Plattentektonik: Ein Kontinent zerbricht, ein Ozean wächst, seine Platte taucht ab, und die Kontinente stoßen zusammen. Mit Alter und Tiefe des Meeresbodens, abtauchender Platte, Bebenzone und Vulkanen. Dazu ein Thema zum Wilson-Zyklus mit drei Aufgaben
 - Simulation Meeresspiegelanstieg bis 2200 mit den Beiträgen von Wärmeausdehnung, Gletschern, Grönland, Antarktis und Landwasser, dazu Hebung oder Senkung der Küste. Neues Thema zum Küstenschutz und drei Aufgaben
 - Simulation Wasserkreislauf eines Ortes: Regen, Schnee, Verdunstung, Boden, Grundwasser und Abfluss im Jahreslauf für 13 Orte von Saarbrücken bis Singapur, mit Versiegelung, Erwärmung, Niederschlag und Bodenspeicher. Dazu ein Thema zu Wasserbilanz und Versiegelung mit drei Aufgaben
 - Simulation Flussentwicklung und Erosion: Längsprofil eines Flusses über fünf Millionen Jahre mit Hebung, sinkendem Meeresspiegel, Gestein und hartem Riegel. Dazu ein Thema zu Längsprofil und rückschreitender Erosion mit drei Aufgaben

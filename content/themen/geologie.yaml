@@ -49,6 +49,25 @@
     - { titel: 'USGS: The Himalayas, two continents collide', url: https://pubs.usgs.gov/gip/dynamic/himalaya.html }
     - { titel: 'National Park Service: Collisional Mountain Ranges', url: https://www.nps.gov/subjects/geology/plate-tectonics-collisional-mountain-ranges.htm }
     - { titel: 'LGRBwissen: Tektonische Entwicklung', url: https://lgrbwissen.lgrb-bw.de/geologie/tektonik-schichtlagerung/tektonische-entwicklung }
+- id: wilson-zyklus
+  gruppe: innen
+  titel: Wie Ozeane entstehen und verschwinden
+  begriffe: [Wilson-Zyklus, Grabenbruch, Rift, passiver Kontinentalrand, aktiver Kontinentalrand, Superkontinent, Sutur]
+  einfach: Kein Ozean bleibt für immer. Erst zerbricht ein Kontinent, und ein schmales Meer entsteht. Es wird zum Ozean. Später sinkt sein Boden an den Rändern in die Tiefe, der Ozean wird schmaler, und am Ende stoßen Kontinente zusammen.
+  text: >-
+    Der Wilson-Zyklus beschreibt den Lebenslauf eines Ozeans, und für jeden Abschnitt gibt es heute ein Beispiel. In Ostafrika zerbricht
+    ein Kontinent. Im Roten Meer ist daraus schon ein schmales Meer mit neuem Meeresboden geworden. Der Atlantik wächst, seine Ränder sind
+    überwiegend ruhig, also passive Kontinentalränder. Rund um den Pazifik taucht alter Meeresboden ab. Dort liegen aktive Ränder mit Gräben,
+    Beben und Vulkanen, und der Ozean schrumpft. Das Mittelmeer schließt sich, weil sich Afrika auf Europa zubewegt. Am Himalaya ist der
+    Ozean verschwunden, dort stoßen Kontinente zusammen. Ein voller Zyklus dauert einige Hundert Millionen Jahre. Weil Meeresboden immer
+    wieder abtaucht, ist fast nirgends welcher älter als 200 Millionen Jahre. Kontinente bleiben dagegen erhalten, ihre ältesten
+    Gesteine sind rund vier Milliarden Jahre alt.
+  ort: { name: Rotes Meer, lon: 38, lat: 20.5, zoom: 5 }
+  verweis: { text: 'Simulation: ein Ozean entsteht und vergeht', pfad: /simulation/plattentektonik }
+  quellen:
+    - { titel: 'American Meteorological Society: Wilson Cycles', url: 'https://ametsoc.org/amsedu/OTIDS/2.10.html' }
+    - { titel: 'USGS: Understanding plate motions', url: https://pubs.usgs.gov/gip/dynamic/understanding.html }
+    - { titel: 'USGS: How old is the Earth?', url: https://pubs.usgs.gov/gip/geotime/age.html }
 - id: transform
   gruppe: innen
   titel: Platten, die aneinander vorbeigleiten

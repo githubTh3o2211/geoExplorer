@@ -289,3 +289,31 @@ aufgaben:
     frage: Was überwiegt in welchem Abschnitt eines Flusses?
     paare: [[Oberlauf mit starkem Gefälle, Der Fluss gräbt sich in die Tiefe], [Mittellauf, Der Fluss trägt vor allem die Ufer ab], [Unterlauf mit wenig Gefälle, 'Kies, Sand und Schlamm bleiben liegen']]
     erklaerung: 'Mit dem Gefälle nimmt die Kraft zum Eintiefen ab. Zuerst überwiegt die Tiefenerosion, dann die Seitenerosion, zuletzt die Ablagerung. In der Natur gibt es davon viele Ausnahmen, etwa steile Stufen im Unterlauf.'
+  - id: ozean-lebenslauf
+    stufe: 3
+    thema: wilson-zyklus
+    art: folge
+    frage: Jede dieser Gegenden zeigt einen Abschnitt im Leben eines Ozeans. Ordne sie von der Entstehung bis zum Ende.
+    von: Anfang
+    bis: Ende
+    reihe: [Ostafrikanischer Graben, Rotes Meer, Atlantik, Mittelmeer, Himalaya]
+    erklaerung: 'In Ostafrika zerbricht ein Kontinent. Im Roten Meer entsteht schon neuer Meeresboden, der Atlantik wächst. Das Mittelmeer schließt sich, und am Himalaya sind die Kontinente bereits zusammengestoßen.'
+  - id: ozean-schliesst-sich
+    stufe: 4
+    thema: wilson-zyklus
+    art: zahl
+    frage: Ein Ozean ist 3.000 Kilometer breit. Am Rücken entstehen 3 Zentimeter Meeresboden im Jahr, am Graben verschwinden 8 Zentimeter. Nach wie vielen Millionen Jahren hat er sich geschlossen, wenn beide Tempos gleich bleiben?
+    loesung: 60
+    toleranz: 1
+    einheit: Millionen Jahre
+    erklaerung: 'Der Ozean wird jedes Jahr um 8 minus 3, also 5 Zentimeter schmaler. Das sind 50 Kilometer in einer Million Jahren. 3.000 geteilt durch 50 ergibt 60 Millionen Jahre. In Wirklichkeit ändert sich das Tempo im Lauf der Zeit.'
+  - id: junger-meeresboden
+    stufe: 3
+    thema: wilson-zyklus
+    art: wahl
+    frage: Warum ist Meeresboden fast nirgends älter als 200 Millionen Jahre, obwohl es viel ältere Kontinente gibt?
+    antworten:
+      - { text: 'Alter Meeresboden taucht an Gräben in den Mantel ab', richtig: true }
+      - { text: 'Vor 200 Millionen Jahren gab es noch keine Ozeane', warum: 'Ozeane gibt es seit Milliarden Jahren. Nur ihr Boden wird immer wieder erneuert.' }
+      - { text: 'Die Wellen tragen alten Meeresboden ab', warum: 'Wellen reichen nicht bis in die Tiefsee. Dort lagert sich eher etwas ab.' }
+    erklaerung: 'Meeresboden kühlt ab, wird dichter und sinkt schließlich in den Mantel. Kontinentale Kruste ist dafür zu leicht und bleibt an der Oberfläche. Deshalb sind ihre ältesten Gesteine rund vier Milliarden Jahre alt.'
