@@ -65,6 +65,12 @@ export const Wirtschaftsthema = Grundthema.extend({
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['dreieck']).optional(),
 });
 export type Wirtschaftsthema = z.infer<typeof Wirtschaftsthema>;
+/** Themen der Seiten Deutschland und Saarland. `gebiet` ist der amtliche Schlüssel: zwei Stellen Land, fünf Kreis, acht Gemeinde. */
+export const Heimatthema = Grundthema.extend({
+  zeige: z.strictObject({ text, feld: z.enum(['dichte', 'alt', 'jung', 'natur', 'wanderung', 'ausland', 'abitur', 'bip', 'industrie', 'miete', 'eigentum', 'leer', 'oel', 'fernwaerme', 'temperatur', 'regen', 'hoehe', 'wald']).optional(), ebene: z.enum(['laender', 'kreise', 'gemeinden']).optional(), gebiet: z.string().regex(/^(\d{2}|\d{5}|\d{8})$/).optional(), mit: z.string().regex(/^(\d{2}|\d{5}|\d{8})$/).optional(), lagen: z.string().regex(/^(gewaesser|landschaften|orte|schutz|strassen|bahnen|nutzung|punkte)(,(gewaesser|landschaften|orte|schutz|strassen|bahnen|nutzung|punkte))*$/).optional(), ort: z.tuple([z.number(), z.number(), z.number()]).optional(), name: text.optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
+});
+export type Heimatthema = z.infer<typeof Heimatthema>;
 const Staat = z.string().regex(/^[A-Z]{3}$/), JeJahr = z.record(z.string().regex(/^(19|20)\d\d$/), z.array(Staat).min(1));
 /** Mitglieder nach Beitrittsjahr. Es gilt der Stand am Jahresende: erst Beitritte, dann Austritte. */
 export const Organisation = z.strictObject({ id: slug, kurz: text, name: text, seit: z.number().int(), sitz: text.optional(), einfach: text, text, hinweis: text.optional(), ausLaendern: z.literal(true).optional(), mitglieder: JeJahr.optional(), ausgetreten: JeJahr.optional(), url: z.url({ protocol: /^https$/ }) }).refine((o) => !!o.ausLaendern !== !!o.mitglieder, 'Entweder `mitglieder` oder `ausLaendern`');

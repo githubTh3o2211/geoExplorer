@@ -1,0 +1,182 @@
+# Themen der Seite Saarland. `zeige` stellt Kennwert, Gebiet, Ausschnitt und eingeblendete Lagen der Karte ein. Eigene Rechnungen beruhen auf den Daten der Karte.
+- id: landschaften
+  abschnitt: 'Landschaft und Natur'
+  titel: Berge im Norden, Kalk im Süden
+  begriffe: [Hunsrück, Saar-Nahe-Bergland, Bliesgau, Saargau, Buntsandstein, Muschelkalk, Rhyolith]
+  einfach: 'Im Norden des Saarlandes liegen bewaldete Berge. In der Mitte wechseln Hügel und Täler, dort lag die Kohle. Im Süden und Westen ist das Land flachwellig, der Boden kalkig und gut für Felder.'
+  text: >-
+    Das kleinste deutsche Flächenland hat Anteil an ganz verschiedenen Naturräumen. Im Norden reicht der Hunsrück herein, ein Teil des Rheinischen
+    Schiefergebirges. Dort liegen Dollberg und Schimmelkopf, beide 695 Meter hoch. Daran schließt das Saar-Nahe-Bergland an. Sein
+    Untergrund besteht aus Sandstein und Ton, dazwischen steht vulkanisches Gestein an, etwa rund um Nohfelden. Einzelne Kuppen wie
+    Weiselberg und Schaumberg überragen dort die Umgebung. Zu diesem Bergland gehört auch der Saar-Kohlen-Wald mit den früheren Gruben. Im Westen und Südosten
+    bilden Saargau und Bliesgau ein Hügelland aus Muschelkalk. Wo der Untergrund wechselt, wechseln auch Boden, Nutzung und
+    Landschaftsbild.
+  zeige: { text: Höhen und Gewässer, lagen: 'gewaesser,orte,punkte' }
+  verweis: { text: Das Saarland zur Zeit der Steinkohle, pfad: '/erdgeschichte?ma=310' }
+  quellen:
+    - { titel: 'Geoportal Saarland: Naturräumliche Einheiten (PDF)', url: https://geoportal.saarland.de/abgabe_gdz/Natur/Naturraeumliche_Einheiten.pdf }
+- id: saarschleife
+  titel: Warum die Saar eine Schleife macht
+  begriffe: [Saarschleife, Mäander, antezedentes Tal, Durchbruchstal, Cloef, Quarzit]
+  einfach: 'Bei Mettlach fließt die Saar in einem großen Bogen durch die Berge. Als sie hier schon floss, hob sich das Land langsam. Der Fluss schnitt sich ein und behielt seinen Bogen.'
+  text: >-
+    Die Saar floss einst in weiten Bögen über eine flache Landschaft. Dann hob sich das Gebiet, und der Fluss schnitt sich
+    ein, ohne seinen Lauf zu verlassen. So entstand ein tiefes Tal in Form eines alten Mäanders. Fachleute nennen solche Täler antezedent,
+    der Fluss ist also älter als die Berge, die er durchquert. Der harte Quarzit hält die Hänge steil. Vom Aussichtspunkt
+    Cloef bei Orscholz blickt man etwa 180 Meter hinab. An Terrassen über dem Fluss lässt sich ablesen, wie er sich
+    Stufe für Stufe eingetieft hat.
+  zeige: { text: Die Saarschleife, ort: [6.55, 49.5, 12.2], lagen: 'gewaesser,orte,punkte' }
+  verweis: { text: Einen Fluss selbst einschneiden lassen, pfad: '/simulation/flussentwicklung' }
+  quellen:
+    - { titel: 'Universität des Saarlandes: Die Saarschleife (PDF)', url: https://www.uni-saarland.de/fileadmin/upload/fachrichtung/europaforschung/Forschung/Saarschleife2.pdf }
+    - { titel: 'KuLaDig: Große Saarschleife bei Mettlach', url: https://www.kuladig.de/Objektansicht/Drucken/KLD-258389 }
+- id: schutzgebiete
+  titel: 'Nationalpark, Biosphäre und Naturpark'
+  begriffe: [Nationalpark Hunsrück-Hochwald, Biosphäre Bliesgau, Naturpark Saar-Hunsrück]
+  einfach: 'Im Norden gehört ein Stück des Nationalparks Hunsrück-Hochwald zum Saarland. Dort darf der Wald wild werden. Im Bliesgau schützt man eine Landschaft, die Menschen über lange Zeit gestaltet haben.'
+  text: >-
+    Drei Arten von Großschutzgebieten liegen hier nah beieinander. Der Nationalpark Hunsrück-Hochwald ist rund 10.000 Hektar groß. Der größte Teil
+    liegt in Rheinland-Pfalz, ein kleinerer im Norden des Saarlandes. In einem Nationalpark soll sich die Natur möglichst ungestört entwickeln. Die Biosphäre Bliesgau im
+    Südosten misst nach den Geodaten 361 Quadratkilometer. Dort stehen Streuobstwiesen, Auen und artenreiche Wiesen auf Kalk im Mittelpunkt, die es ohne Mahd
+    und Beweidung nicht gäbe. Der Naturpark Saar-Hunsrück bedeckt große Teile des Nordens und dient vor allem der Erholung und der Pflege der Landschaft.
+  zeige: { text: Schutzgebiete, ort: [6.95, 49.4, 8.8], lagen: 'gewaesser,schutz' }
+  verweis: { text: Was die Schutzarten unterscheidet, pfad: '/deutschland#schutzgebiete' }
+  quellen:
+    - { titel: 'Nationalpark Hunsrück-Hochwald', url: https://www.nlphh.de/ }
+    - { titel: 'Biosphärenreservat Bliesgau', url: https://www.biosphaere-bliesgau.eu/ }
+    - { titel: 'BfN: Schutzgebiete', url: https://www.bfn.de/schutzgebiete }
+- id: grenzland
+  abschnitt: 'Geschichte und Wirtschaft'
+  titel: Ein Land zwischen zwei Staaten
+  begriffe: [Saargebiet, Saarstatut, Saarabstimmung, Tag X, Kleine Wiedervereinigung]
+  einfach: 'Frankreich und Deutschland wollten beide die Kohle an der Saar. Darum gehörte das Gebiet mal zum einen, mal zum anderen, und zeitweise war es fast ein eigener Staat. Seit 1957 ist das Saarland ein deutsches Bundesland.'
+  text: >-
+    Kohle und Stahl machten die Saar für beide Nachbarn wertvoll. Nach dem Ersten Weltkrieg entstand das Saargebiet, das von 1920 bis 1935
+    der Völkerbund verwaltete. 1935 stimmte die große Mehrheit für den Anschluss an Deutschland, das damals schon unter der Herrschaft der Nationalsozialisten stand.
+    Nach 1945 wurde das Saarland von Deutschland getrennt und wirtschaftlich an Frankreich gebunden. 1955 lehnten 67,7 Prozent der Abstimmenden ein
+    europäisches Statut ab. Am 1. Januar 1957 wurde das Saarland Teil der Bundesrepublik. Bis zum 6. Juli 1959, dem „Tag X“, zahlte man
+    noch mit Franken. Weil sich die Grenze so oft verschob, blieben die Verbindungen nach Lothringen eng.
+  verweis: { text: Deutschlands Grenzen im Wandel, pfad: '/politik#deutschland' }
+  quellen:
+    - { titel: 'bpb: 1945, das Saarland wird französisch', url: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/211320/1945-das-saarland-wird-franzoesisch/ }
+    - { titel: 'DHM: Saarabstimmung 1935', url: https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/saarabstimmung-1935 }
+    - { titel: 'Statistisches Amt Saarland: 60 Jahre Saarland (PDF)', url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLMonografie_derivate_00001089/60_Jahre_Saarland_2017.pdf }
+- id: kohle-und-stahl
+  titel: 'Aufstieg und Ende des Bergbaus'
+  begriffe: [Steinkohle, Bergbau, Kohlekrise, Stahlkrise, Montanindustrie, Mettenschicht, Völklinger Hütte]
+  einfach: '1957 arbeiteten im Saarland 65.100 Menschen im Bergbau. Dann wurden Öl und Kohle aus anderen Ländern billiger. 2012 schloss die letzte Grube. Stahl wird noch immer gemacht.'
+  text: >-
+    1957 beschäftigte der Steinkohlenbergbau 65.100 Menschen, 1970 waren es keine 27.000 mehr. Importkohle und Erdöl waren billiger. Die
+    Ölkrisen brachten noch einmal eine Erholung, 1982 arbeiteten 25.900 Menschen im Bergbau. Am 23. Februar 2008 löste der Abbau die bis dahin
+    stärksten Erschütterungen aus, am 30. Juni 2012 endete er ganz. Auch die Hütten schrumpften: Mitte der 1960er-Jahre arbeiteten dort 43.000 Menschen, um das Jahr
+    2000 gut 15.000. Stahl erzeugten sie dennoch viel, 2016 waren es 5,8 Millionen Tonnen. Auf der Karte erinnern
+    Halden, Schächte und Museen an diese Zeit, darunter das Welterbe Völklinger Hütte.
+  zeige: { text: 'Gruben, Halden und Hütten', ort: [6.93, 49.3, 9.9], lagen: 'gewaesser,nutzung,bahnen,punkte' }
+  verweis: { text: Industrie und Strukturwandel im Saarland, pfad: '/wirtschaft#industrie' }
+  quellen:
+    - { titel: 'Statistisches Amt Saarland: 60 Jahre Saarland (PDF)', url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLMonografie_derivate_00001089/60_Jahre_Saarland_2017.pdf }
+    - { titel: 'UNESCO: Völklingen Ironworks', url: https://whc.unesco.org/en/list/687 }
+- id: wasserstrasse
+  titel: Schiffe für den Stahl
+  begriffe: [Saarausbau, Großschifffahrtsstraße, Schleuse, Hafen Saarlouis-Dillingen, Saar-Kohlen-Kanal]
+  einfach: 'Kohle, Erz und Stahl sind schwer. Mit dem Schiff kann man sie günstig befördern. Darum wurde die Saar tiefer und breiter gemacht und bekam große Schleusen.'
+  text: >-
+    Schon im 19. Jahrhundert baute man an der Saar Schleusen und den Saar-Kohlen-Kanal nach Frankreich. Die Schleusen waren aber nur für kleine Schiffe gemacht. Als
+    die Mosel 1964 für große Schiffe ausgebaut war, hatten die Hütten an der Saar einen Nachteil. 1973 wurde der Ausbau der Saar
+    beschlossen, von 1976 bis 1987 der Abschnitt zwischen der Mündung bei Konz und Dillingen gebaut. Einzelschiffe bis 1350 Tonnen und Schubverbände
+    bis 3300 Tonnen konnten nun fahren. Wichtigster Hafen ist Saarlouis-Dillingen. Ein solcher Ausbau nützt der Industrie, verändert aber Aue und
+    Strömung eines Flusses.
+  zeige: { text: Hafen und Hütte in Dillingen, ort: [6.73, 49.34, 12], lagen: 'gewaesser,orte,nutzung,strassen,bahnen,punkte' }
+  quellen:
+    - { titel: 'Universität des Saarlandes: Die Saar als Großschifffahrtsstraße (PDF)', url: https://www.memotransfront.uni-saarland.de/pdf/saar.pdf }
+- id: wirtschaft-heute
+  titel: Wovon das Saarland heute lebt
+  begriffe: [Strukturwandel, Dienstleistung, Fahrzeugbau, Industrieanteil, Bruttoinlandsprodukt]
+  einfach: 'Heute arbeiten die meisten Menschen in Büros, Kliniken, Schulen, Läden und Werkstätten. Fabriken gibt es weiter, vor allem rund um Saarlouis und Homburg.'
+  text: >-
+    Im Jahr 2000 arbeiteten 131.000 Menschen in Industrie, Bergbau und Energie, 2022 waren es noch 102.000. Zugleich wuchsen Verwaltung, Bildung und
+    Gesundheit von 147.000 auf 185.000 Erwerbstätige. Mit 19 Prozent liegt der Industrieanteil trotzdem über dem Bundesmittel, in den
+    Kreisen Saarlouis und Saarpfalz arbeitet rund ein Viertel der Erwerbstätigen in der Industrie. Die Wirtschaftsleistung betrug 2023 je Einwohner 41.800 Euro, im
+    Bund 50.700. Innerhalb des Landes ist der Abstand groß: Der Regionalverband Saarbrücken kommt auf 51.600 Euro, der Landkreis Neunkirchen
+    auf 29.700. Dort wohnen viele, die in einem anderen Kreis arbeiten.
+  verweis: { text: Das Saarland mit einem anderen Land vergleichen, pfad: '/deutschland?feld=industrie&ebene=laender&gebiet=10&mit=05#vergleich-titel' }
+  quellen:
+    - { titel: 'Eurostat: Erwerbstätige nach Wirtschaftsbereichen in den Kreisen', url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3empers/default/table?lang=de }
+    - { titel: 'Eurostat: Bruttoinlandsprodukt der Kreise', url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3gdp/default/table?lang=de }
+- id: siedlung
+  abschnitt: 'Menschen'
+  titel: Dicht an der Saar, locker auf dem Land
+  begriffe: [Verdichtungsraum, Randzone, ländlicher Raum, Siedlungsstruktur, Saarbrücken, Pendeln]
+  einfach: 'Die meisten Menschen wohnen dort, wo früher Gruben und Hütten standen. Auf der Karte sieht dieses Gebiet aus wie ein V. Im Norden und im Bliesgau gibt es viel mehr Platz.'
+  text: >-
+    Rund 60 Prozent der Bevölkerung leben auf einem Viertel der Fläche. Dieser Verdichtungsraum zieht sich wie ein V von Dillingen über Saarbrücken
+    bis Neunkirchen und Bexbach. Die Siedlungen entstanden entlang von Kohlengruben, Hütten und Bahnlinien und wuchsen oft
+    zusammen. Um ihn liegt eine Randzone mit kleineren Städten wie Merzig, Lebach, St. Wendel und Blieskastel, dahinter beginnt der
+    ländliche Raum. In Spiesen-Elversberg wohnen 1145 Menschen auf einem Quadratkilometer, in Nohfelden 98. Viele Menschen auf dem Land pendeln zur
+    Arbeit in den Verdichtungsraum. Kein anderes Land hat so viele Wohnungen, in denen die Eigentümer selbst leben, nämlich 59 Prozent.
+  zeige: { text: Bevölkerungsdichte der Gemeinden, feld: dichte, lagen: 'orte,bahnen' }
+  verweis: { text: Zentrale Orte und Zentralität, pfad: '/bevoelkerung#stadtbegriff' }
+  quellen:
+    - { titel: 'bpb: Land Saarland', url: https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/ }
+- id: bevoelkerung
+  titel: Auf und Ab um eine Million
+  begriffe: [Bevölkerungsentwicklung, Geburtendefizit, Zuwanderung, Alterung, Zensus]
+  einfach: '1966 wohnten im Saarland 1.132.000 Menschen, so viele wie nie wieder. Danach wurden weniger Kinder geboren und viele zogen weg. Heute sind es rund eine Million.'
+  text: >-
+    1957 hatte das Saarland 1.019.000 Einwohner. Geburtenstarke Jahre und Zuwanderung ließen die Zahl bis 1966 auf 1.132.000 steigen. Seit Anfang der
+    1970er-Jahre sterben mehr Menschen, als geboren werden. Nach 1989 zogen viele Menschen aus Osteuropa und Ostdeutschland zu, 2015 folgten Schutzsuchende aus dem
+    Mittelmeerraum. Im Jahr 2011 sank die Zahl erstmals unter eine Million. 2025 lag sie wieder leicht darüber. Der Anstieg um 2022 stammt aber zum Teil
+    aus dem Zensus, der die Zahlen neu bestimmte. Der Anteil der Menschen ab 65 Jahren stieg von 8 Prozent im Jahr 1957 auf 23 Prozent im Jahr 2015.
+  zeige: { text: Ältere Menschen in den Gemeinden, feld: alt, lagen: 'orte' }
+  verweis: { text: Der demografische Übergang, pfad: '/bevoelkerung#uebergang' }
+  quellen:
+    - { titel: 'Statistisches Amt Saarland: 60 Jahre Saarland (PDF)', url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLMonografie_derivate_00001089/60_Jahre_Saarland_2017.pdf }
+    - { titel: 'Eurostat: Bevölkerungsbilanz der Kreise', url: https://ec.europa.eu/eurostat/databrowser/view/demo_r_gind3/default/table?lang=de }
+- id: grossregion
+  titel: Wohnen hier, arbeiten drüben
+  begriffe: [Grenzgänger, Großregion, Saar-Lor-Lux, Lothringen, Luxemburg, Binnengrenze]
+  einfach: 'Viele Menschen wohnen in einem Land und arbeiten im Nachbarland. Aus Frankreich kommen jeden Tag Tausende ins Saarland zur Arbeit. Andere fahren vom Saarland nach Luxemburg.'
+  text: >-
+    Das Saarland bildet mit Lothringen, Luxemburg, Rheinland-Pfalz und der Wallonie die Großregion. 2010 pendelten dort fast 202.000 Menschen
+    regelmäßig in eine andere der fünf Regionen zur Arbeit, die Statistischen Ämter nannten sie den größten grenzüberschreitenden Arbeitsmarkt innerhalb
+    Europas. Ins Saarland kamen rund 43.000 Menschen, darunter 19.200 aus Lothringen und 23.500 aus Rheinland-Pfalz. Umgekehrt arbeiteten 7.300 Menschen aus dem
+    Saarland in Luxemburg. Pendeln über die Grenze lohnt sich, wenn Löhne, Mieten oder Steuern verschieden sind, und es geht leicht, solange Grenzen offen sind.
+    Neuere Zahlen liegen dieser Seite nicht vor.
+  zeige: { text: Straßen und Bahnen an der Grenze, ort: [6.93, 49.3, 9.2], lagen: 'orte,strassen,bahnen' }
+  verweis: { text: Europa wächst zusammen, pfad: '/politik#europa' }
+  quellen:
+    - { titel: 'Statistisches Amt Saarland, Quartalsheft I. 2012: Grenzgänger in der Großregion (PDF)', url: https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLMonografie_derivate_00000489/SL_Quartalsheft_2012-01-vj_9-22.pdf }
+- id: landkreis-st-wendel
+  abschnitt: 'Landkreis St. Wendel'
+  titel: 'Acht Gemeinden im Norden'
+  begriffe: [St. Wendel, Nohfelden, Nonnweiler, Freisen, Oberthal, Namborn, Marpingen, Tholey, Schaumberg, Dorf, Talsperre Nonnweiler]
+  einfach: 'Der Landkreis St. Wendel liegt höher als der Rest des Saarlandes. Es ist dort kühler und regnet mehr. Es gibt viel Platz und viele Dörfer. In manchen Dörfern fehlen heute Läden und Ärzte.'
+  text: >-
+    Zum Landkreis gehören die Stadt St. Wendel und sieben Gemeinden. Auf 477 Quadratkilometern leben 87.400 Menschen, 183 je
+    Quadratkilometer. Das ist nicht einmal halb so dicht wie im Landesmittel. Im Schnitt liegt das Gebiet 393 Meter hoch, es fallen 1008 Millimeter
+    Niederschlag im Jahr. Den Nohfelder Raum prägt vulkanisches Gestein. In der Gemeinde Nonnweiler staut eine Talsperre die obere Prims, unter
+    anderem für Trinkwasser. In 72 Prozent der Wohnungen leben die Eigentümer selbst, gut die Hälfte wird mit Öl geheizt. Seit 2000 ist die Zahl der Menschen von 95.600
+    auf 87.800 gesunken. In kleinen Dörfern fehlen zunehmend Gaststätten, Läden, Ärzte und Busse, beschrieb der damalige Landrat Udo Recktenwald 2019 das Problem.
+  zeige: { text: Landkreis St. Wendel, gebiet: '10046', lagen: 'gewaesser,orte,strassen,punkte' }
+  verweis: { text: Warum ländliche Räume verschieden sind, pfad: '/bevoelkerung#laendliche-raeume' }
+  quellen:
+    - { titel: 'Arbeitskammer des Saarlandes: Kreisreport St. Wendel 2019 (PDF)', url: 'https://www.arbeitskammer.de/fileadmin/user_upload/---------------AK_Download_Datenbank-------------/Publikationen/Sonderpublikationen/Kreisreports/2019/FINAL_Internet_St._Wendel_AK-Kreisreport_2019.pdf' }
+    - { titel: 'Landkreis St. Wendel: Amtszeit Dr. Waldemar Marner', url: https://www.landkreis-st-wendel.de/die-landraete-des-landkreises-sankt-wendel/1974-1992-dr-waldemar-marner }
+    - { titel: 'Zensus 2022', url: https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html }
+- id: bostalsee
+  titel: 'Der Bostalsee, ein gebauter See'
+  begriffe: [Stausee, Staudamm, Bosbach, Naherholung, Tourismus, Strukturwandel, Bosen, Gonnesweiler, Neunkirchen/Nahe, Türkismühle, Eckelhausen]
+  einfach: 'Den Bostalsee hat nicht die Natur gemacht, sondern Menschen. Ab 1973 bauten sie einen Damm, hinter dem sich der Bosbach staute. So sollten Gäste kommen und neue Arbeitsplätze entstehen.'
+  text: >-
+    Zwischen Bosen, Eckelhausen, Gonnesweiler und Neunkirchen/Nahe lag bis 1973 eine Mulde mit einem Bach. Zuerst dachte man an einen Speicher gegen
+    Hochwasser an der Nahe. Daraus wurde ein Freizeitsee, der den Fremdenverkehr fördern und den ländlichen Kreis aufwerten sollte, denn der Strukturwandel im Saarland
+    hatte begonnen. Der Landkreis kaufte 320 Hektar Land, Bund und Land trugen den größten Teil der Baukosten. Beim ersten Probestau im November 1973 war der
+    Damm undicht. Eröffnet wurde der See am 20. Mai 1979. Weil im Dezember 1993 Wasser in den Damm eindrang, musste er noch einmal abgelassen werden. 2013 öffnete der seit den 1970er-Jahren
+    geplante Ferienpark. Solche Projekte bringen Einnahmen, aber auch Verkehr. Schon beim Bau stritten die Dörfer darüber, wer den Vorteil hat.
+  zeige: { text: See und Dörfer, ort: [7.073, 49.562, 12.3], lagen: 'gewaesser,orte,nutzung,strassen,bahnen,punkte' }
+  verweis: { text: Der Weg des Wassers vom Bostalsee zum Meer, pfad: '/wasser?ort=7.09,49.56,Bostalsee&nah=1' }
+  quellen:
+    - { titel: 'Landkreis St. Wendel: Amtszeit Werner Zeyer', url: https://www.landkreis-st-wendel.de/die-landraete-des-landkreises-sankt-wendel/1961-1972-werner-zeyer }
+    - { titel: 'Landkreis St. Wendel: Amtszeit Gerhard Breit', url: https://www.landkreis-st-wendel.de/die-landraete-des-landkreises-sankt-wendel/1972-1974-gerhard-breit }
+    - { titel: 'Landkreis St. Wendel: Amtszeit Dr. Waldemar Marner', url: https://www.landkreis-st-wendel.de/die-landraete-des-landkreises-sankt-wendel/1974-1992-dr-waldemar-marner }
+    - { titel: 'Landkreis St. Wendel: Amtszeit Franz Josef Schumann', url: https://www.landkreis-st-wendel.de/die-landraete-des-landkreises-sankt-wendel/1992-2007-franz-josef-schumann }

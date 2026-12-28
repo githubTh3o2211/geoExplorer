@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const ordner = new URL('../content/', import.meta.url), adressen = new Map();
-for (const f of readdirSync(ordner, { recursive: true }).map((x) => x.replaceAll('\\', '/')).filter((x) => /\.ya?ml$/.test(x))) for (const [u] of readFileSync(fileURLToPath(new URL(f, ordner)), 'utf8').matchAll(/https?:\/\/[^\s'"},]+/g)) adressen.set(u, [...new Set([...(adressen.get(u) ?? []), f])]);
+for (const f of readdirSync(ordner, { recursive: true }).map((x) => x.replaceAll('\\', '/')).filter((x) => /\.ya?ml$/.test(x))) for (const [u] of readFileSync(fileURLToPath(new URL(f, ordner)), 'utf8').matchAll(/https?:\/\/[^\s'"}]*[^\s'"},]/g)) adressen.set(u, [...new Set([...(adressen.get(u) ?? []), f])]);
 const pruefe = async (u) => {
   try {
     const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (GeographyExplorer Linkpruefung)', Accept: 'text/html,*/*' }, signal: AbortSignal.timeout(20_000) });

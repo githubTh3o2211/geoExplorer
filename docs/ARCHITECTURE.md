@@ -49,6 +49,8 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 
 **Auswahl aus den Geodaten.** Welches Land unter dem Zeiger liegt, berechnet die Anwendung aus den Umrissen, nicht aus dem gerade gezeichneten Bild. So stimmt die Auswahl auch, solange noch Kacheln laden.
 
+**Deutschland als eigene Karte.** Kreise, Gemeinden und Ortsteile brauchen mehr Zoom und andere Daten als die Weltkarte. `src/heimat` zeichnet sie deshalb auf einer eigenen Karte mit MapLibre, die beide Seiten teilen. Umrisse, Kennwerte und Namen stammen aus amtlichen offenen Daten und tragen den amtlichen Gebietsschlüssel. Höhe, Klima und Wald rechnet der Datenschritt aus den Rastern je Gebiet aus. Was die Quellen nicht enthalten, fehlt auf der Seite und steht dort als Lücke.
+
 **Fachkarten ohne MapLibre.** Klimawerte und Kontinente sollen flächentreu erscheinen, damit Tropen und Polargebiete im richtigen Verhältnis stehen. MapLibre kennt nur Mercator und Kugel, deshalb zeichnet eine kleine Canvas-Karte in der Projektion Equal Earth, wahlweise als drehbare Kugel.
 
 **Frühere Lage aus Drehungen.** Jede Platte des Modells PALEOMAP hat je fünf Millionen Jahre eine Drehung gegenüber heute. Daraus berechnet die Anwendung die Lage beliebiger Orte im Browser, statt fertige Umrisse je Zeit zu laden. Tests vergleichen das Ergebnis mit dem GPlates-Webdienst, die Abweichung liegt unter 1 km.

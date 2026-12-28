@@ -47,7 +47,8 @@ function Seite({ land, daten }: { land: LandDaten; daten: LaenderDaten }) {
             {land.staatsform && <><dt>Staatsform</dt><dd>{land.staatsform}</dd></>}
           </dl>
           <div className="reihe">
-            <Link className="knopf haupt" to={`/karte?land=${land.id}&ort=${land.punkt[0].toFixed(2)},${land.punkt[1].toFixed(2)},${zoom.toFixed(1)}`}>Auf der Karte ansehen</Link>
+            {land.id === 'DEU' && <><Link className="knopf haupt" to="/deutschland">Länder, Kreise und Gemeinden</Link><Link className="knopf" to="/saarland">Saarland</Link></>}
+            <Link className={land.id === 'DEU' ? 'knopf' : 'knopf haupt'} to={`/karte?land=${land.id}&ort=${land.punkt[0].toFixed(2)},${land.punkt[1].toFixed(2)},${zoom.toFixed(1)}`}>Auf der Karte ansehen</Link>
             {dabei ? <Link className="knopf" to="/vergleich">Zum Vergleich</Link> : <button type="button" className="knopf" disabled={vergleich.length >= 5} title={vergleich.length >= 5 ? 'Im Vergleich sind schon fünf Länder' : undefined} onClick={() => aendere((n) => ({ vergleich: [...n.vergleich, land.id] }))}>Zum Vergleich hinzufügen</button>}
           </div>
         </div>

@@ -1,0 +1,117 @@
+id: saarland
+titel: Saarland und St. Wendeler Land
+satz: 'Landschaften, Saar, Bergbau, Bevölkerung, Landkreis St. Wendel und Bostalsee.'
+modul: /saarland
+aufgaben:
+  - id: wo-saarland
+    stufe: 1
+    thema: grenzland
+    art: karte
+    frage: Klicke auf die Stelle, an der das Saarland liegt.
+    bereich: europa
+    ziel: { ort: [6.95, 49.38], km: 130 }
+    erklaerung: 'Das Saarland liegt im Südwesten Deutschlands und grenzt an Frankreich und Luxemburg.'
+  - id: bostal-gemacht
+    stufe: 1
+    thema: bostalsee
+    art: wahl
+    frage: Wie ist der Bostalsee entstanden?
+    antworten:
+      - { text: Menschen haben einen Damm gebaut und einen Bach gestaut, richtig: true }
+      - { text: Ein Gletscher hat ein Becken ausgehobelt, warum: 'So entstanden viele Seen am Rand der Alpen. Das Saarland war in der Eiszeit nicht vom Eis bedeckt.' }
+      - { text: Ein Vulkankrater ist vollgelaufen, warum: 'So entstanden die Maare in der Eifel.' }
+    erklaerung: 'Ab 1973 staute ein Damm den Bosbach. Eröffnet wurde der See am 20. Mai 1979.'
+  - id: dorf-am-see
+    stufe: 1
+    thema: bostalsee
+    art: wahl
+    frage: Welcher Ort liegt in der Nähe des Bostalsees?
+    antworten:
+      - { text: Gonnesweiler, richtig: true }
+      - { text: Perl, warum: 'Perl liegt ganz im Westen an der Mosel, an der Grenze zu Luxemburg und Frankreich.' }
+      - { text: Gersheim, warum: 'Gersheim liegt ganz im Südosten im Bliesgau.' }
+    erklaerung: 'Rund um den See liegen Bosen, Eckelhausen, Gonnesweiler und Neunkirchen/Nahe. Der Bahnhof Türkismühle ist nicht weit. Alle gehören zur Gemeinde Nohfelden.'
+  - id: norden-regen
+    stufe: 2
+    thema: landkreis-st-wendel
+    art: wahl
+    frage: In Nohfelden fallen 1103 mm Niederschlag im Jahr, in Saarlouis 741 mm. Warum?
+    antworten:
+      - { text: Nohfelden liegt höher, richtig: true }
+      - { text: Nohfelden liegt näher am Meer, warum: 'Beide Orte sind ungefähr gleich weit vom Meer entfernt.' }
+      - { text: In Saarlouis verdunstet der Regen in der Luft, warum: 'Etwas Regen verdunstet überall im Fallen. Den großen Unterschied erklärt das nicht.' }
+    erklaerung: 'Die Gemeinde Nohfelden liegt im Mittel 439 Meter hoch, Saarlouis 206. An Bergen steigt feuchte Luft auf, kühlt ab und regnet.'
+  - id: saarschleife-alt
+    stufe: 2
+    thema: saarschleife
+    art: folge
+    frage: Wie entstand die Saarschleife? Ordne die Schritte.
+    von: zuerst
+    bis: zuletzt
+    reihe: [Die Saar fließt in weiten Bögen über flaches Land, Das Land hebt sich langsam, Der Fluss schneidet sich ein und behält seinen Bogen, Ein tiefes Tal umschließt den Bergrücken]
+    erklaerung: 'Der Fluss ist älter als die Berge, die er durchquert. Fachleute sprechen von einem antezedenten Tal.'
+  - id: bergbau-ende
+    stufe: 2
+    thema: kohle-und-stahl
+    art: zahl
+    frage: '1957 arbeiteten 65.100 Menschen im saarländischen Bergbau, 1982 noch 25.900. Um wie viel Prozent ist die Zahl gesunken?'
+    loesung: 60.2
+    toleranz: 1
+    einheit: '%'
+    erklaerung: 'Es fehlen 39.200 Stellen. 39.200 geteilt durch 65.100 ergibt rund 0,60, also 60 Prozent. 2012 endete der Bergbau ganz.'
+  - id: verdichtung
+    stufe: 2
+    thema: siedlung
+    art: wahl
+    frage: Warum leben im Saarland besonders viele Menschen zwischen Dillingen, Saarbrücken und Neunkirchen?
+    antworten:
+      - { text: 'Dort lagen Kohlengruben und Hütten mit vielen Arbeitsplätzen', richtig: true }
+      - { text: 'Dort liegen die höchsten Berge', warum: 'Die höchsten Berge liegen im Norden, und dort wohnen weniger Menschen.' }
+      - { text: 'Dort regnet es am meisten', warum: 'Am meisten regnet es im höher gelegenen Norden.' }
+    erklaerung: 'Rund 60 Prozent der Bevölkerung leben auf einem Viertel der Fläche. Die Siedlungen wuchsen entlang von Gruben, Hütten und Bahnlinien.'
+  - id: bevoelkerung-folge
+    stufe: 3
+    thema: bevoelkerung
+    art: wahl
+    frage: Die Einwohnerzahl des Saarlandes stieg in der Statistik von 982.000 im Jahr 2022 auf 1.012.000 im Jahr 2023. Was musst du bei der Deutung beachten?
+    antworten:
+      - { text: 'Ein Teil des Sprungs entsteht, weil der Zensus die Zahlen neu bestimmt hat', richtig: true }
+      - { text: 'Der Sprung zeigt, dass plötzlich viel mehr Kinder geboren wurden', warum: 'Im Saarland sterben jedes Jahr mehr Menschen, als geboren werden.' }
+      - { text: 'Solche Sprünge sind immer Rechenfehler', warum: 'Es ist kein Rechenfehler. Zwischen zwei Zählungen wird fortgeschrieben, dabei sammeln sich Abweichungen an.' }
+    erklaerung: 'Am 15. Mai 2022 wurde gezählt, danach galt die neue Zahl. Zugleich zogen viele Menschen zu. In einer Zeitreihe vermischen sich beide Wirkungen.'
+  - id: grenzpendeln
+    stufe: 3
+    thema: grossregion
+    art: wahl
+    frage: Was erleichtert es Menschen aus Lothringen, im Saarland zu arbeiten?
+    antworten:
+      - { text: Offene Grenzen innerhalb der Europäischen Union, richtig: true }
+      - { text: Ein gemeinsames Parlament von Lothringen und dem Saarland, warum: 'Ein gemeinsames Parlament mit Gesetzgebung gibt es nicht. Die Region arbeitet zusammen, bleibt aber Teil mehrerer Staaten.' }
+      - { text: Gleiche Löhne und Steuern auf beiden Seiten, warum: 'Gerade Unterschiede bei Löhnen und Kosten sind oft ein Grund zu pendeln.' }
+    erklaerung: 'In der EU darf man in jedem Mitgliedstaat arbeiten. 2010 kamen 19.200 Arbeitskräfte aus Lothringen ins Saarland.'
+  - id: see-abwaegen
+    stufe: 3
+    thema: bostalsee
+    art: zuordnung
+    frage: Ein Dorf bekommt einen Freizeitsee. Ordne die Folgen dem Bereich zu.
+    paare: [[Hotels und Campingplätze schaffen Arbeit, Wirtschaft], [Felder und Wiesen verschwinden unter Wasser, Landnutzung], [An schönen Tagen sind die Straßen voll, Verkehr], [Orte streiten über die Verteilung der Vorteile, Gesellschaft]]
+    erklaerung: 'Große Vorhaben haben Vor- und Nachteile, und sie treffen nicht alle gleich. Beim Bostalsee beklagten Dörfer, dass vor allem Bosen profitiere.'
+  - id: antezedenz
+    stufe: 4
+    thema: saarschleife
+    art: wahl
+    frage: Welcher Befund stützt am besten die Deutung der Saarschleife als antezedentes Durchbruchstal?
+    antworten:
+      - { text: 'Flussterrassen in mehreren Höhen über dem heutigen Fluss, auf dem Rücken aus hartem Quarzit', richtig: true }
+      - { text: 'Der Fluss folgt genau der Grenze zwischen hartem und weichem Gestein', warum: 'Das spräche für eine Anpassung an den Untergrund. Hier durchquert der Fluss das harte Gestein.' }
+      - { text: 'Das Tal hat einen breiten, flachen Boden wie ein Trogtal', warum: 'Trogtäler formt Gletschereis. Das Saartal ist hier eng und steil.' }
+    erklaerung: 'Terrassen sind Reste alter Talböden. Liegen sie gestaffelt übereinander, hat sich der Fluss eingeschnitten, während sich das Land hob. Dass er dabei hartes Gestein durchquert, spricht für einen älteren Lauf.'
+  - id: shift
+    stufe: 4
+    thema: wirtschaft-heute
+    art: zahl
+    frage: 'Im Saarland sank die Zahl der Erwerbstätigen in Industrie, Bergbau und Energie von 131.230 im Jahr 2000 auf 102.410 im Jahr 2022. Wie hoch war der mittlere Rückgang pro Jahr in Prozent, wenn man eine gleichbleibende Rate annimmt?'
+    loesung: 1.12
+    toleranz: 0.06
+    einheit: '% pro Jahr'
+    erklaerung: 'Das Verhältnis ist 102.410 geteilt durch 131.230, also 0,780. Die 22. Wurzel daraus ist 0,9888. Das entspricht einem Rückgang von rund 1,12 Prozent im Jahr. Teilt man einfach 22 Prozent durch 22 Jahre, erhält man 1,00 und übersieht, dass die Ausgangszahl jedes Jahr kleiner wird.'

@@ -14,7 +14,7 @@ In PowerShell zuerst `. .\scripts\env.ps1` ausführen. Das leitet npm, TEMP und 
 | `npm test` | Unit-Tests: Geodäsie, Raster, Daten, Karte, Schnittstelle |
 | `npm run test:e2e` | Browsertests, braucht `dist`, `geodaten` und installiertes Chrome |
 | `npm run daten:holen` | Rohdaten laden und entpacken, vorhandene Dateien bleiben |
-| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`, `erde`, `meer`, `wasser`, `leben`, `mensch`, `wirtschaft`, `politik`). `wasser` braucht das Ergebnis von `meer`, `leben` das von `klima`, `mensch`, `wirtschaft` und `politik` das von `laender` |
+| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`, `erde`, `meer`, `wasser`, `leben`, `mensch`, `wirtschaft`, `politik`, `deutschland`). `wasser` braucht das Ergebnis von `meer`, `leben` das von `klima`, `mensch`, `wirtschaft` und `politik` das von `laender` |
 | `npm run doku` | `docs/DATA_SOURCES.md` und `public/drittlizenzen.txt` erzeugen |
 | `npm run check:quellen` | Links in `content/` prüfen |
 | `npm run check:speicherort` | Speicherorte prüfen |
@@ -53,6 +53,8 @@ Für die Bevölkerung lädt `scripts/daten/menschquellen.mjs` sechs Raster mit j
 Welche Reihen der Weltbank die Seite Wirtschaft und Verkehr nutzt, steht unter `WIRTSCHAFT` in `scripts/daten/indikatoren.mjs`. Reicht eine Reihe nach einem neuen Abruf weiter, ist das letzte Jahr in `FELDER` in `src/wirtschaft/Wirtschaftskarte.tsx` anzupassen. Ein Datentest prüft, ob dort genug Länder Werte haben.
 
 Für die Politische Geografie lädt `scripts/daten/politikquellen.mjs` die Grenzen aus dem R-Paket `cshapes`, die Meereszonen und die Ansprüche in der Antarktis. Die Grenzen sind mit xz gepackt, was Node nicht lesen kann. Dafür ist seit Dezember 2026 das Entwicklungspaket `xz-decompress` installiert. Deutsche Namen der historischen Gebiete stehen in `config/grenzen.yaml`.
+
+Für Deutschland und das Saarland lädt `scripts/daten/deutschlandquellen.mjs` Grenzen, Landschaftsmodell, Namen und Höhen des BKG, Tabellen des Zensus 2022, Kreisreihen von Eurostat, Raster des Deutschen Wetterdienstes und Höhenkacheln von Copernicus. `node scripts/daten/bauen.mjs deutschland` rechnet daraus in rund einer Minute `geodaten/deutschland`. Ändern sich Kreise oder Gemeinden, melden die Tests in `tests/unit/heimat.test.ts` abweichende Zahlen. Dieselben Tests prüfen Werte, die in den Thementexten stehen. Nach einem neuen Datenstand sind deshalb beide anzupassen.
 
 **Von Hand zu pflegen** sind `content/organisationen.yaml` und `content/konflikte.yaml`. Bei einem Beitritt oder Austritt das Land unter dem Jahr eintragen und die erwartete Zahl in `tests/unit/politik.test.ts` anpassen. Mit einem neuen Kalenderjahr `HEUTE` in `src/politik/daten.ts` erhöhen. Der Stand der umstrittenen Gebiete steht als Datum auf der Seite und gehört bei jeder Durchsicht erneuert.
 

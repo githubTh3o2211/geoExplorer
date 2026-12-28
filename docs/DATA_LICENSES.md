@@ -33,6 +33,11 @@
 | ETH Zürich, CShapes 2.0 | CC BY-NC-SA 4.0, siehe unten | Nennung, **nicht kommerziell**, gleiche Lizenz |
 | Flanders Marine Institute, Maritime Boundaries v12 | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
 | GBIF, nur Datensätze unter CC0 | CC0 1.0 | keine, Nennung erbeten |
+| Bundesamt für Kartographie und Geodäsie: VG250-EW, DLM250, GN250, DGM200 | Datenlizenz Deutschland, Namensnennung 2.0 | Nennung mit Jahr und Verweis auf die Lizenz, Hinweis auf Änderungen |
+| Statistische Ämter, Zensus 2022 | Nutzung mit Quellenangabe | Nennung |
+| Eurostat, Kreisdaten | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
+| Deutscher Wetterdienst, Raster 1991 bis 2020 | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
+| Copernicus DEM GLO-30 | freie Lizenz für GLO-30 | Nennung im vorgegebenen Wortlaut |
 | Dziewonski und Anderson, PREM | Zahlenwerte aus einer Fachveröffentlichung | Nennung der Veröffentlichung |
 | flag-icons | MIT | Lizenztext beilegen |
 

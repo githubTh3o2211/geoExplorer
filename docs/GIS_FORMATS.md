@@ -61,6 +61,12 @@ Anforderungen an jeden Import:
 | `politik/grenzen.json` | `namen`: je Gebietscode Namen mit dem Tag, ab dem sie gelten. `karte`: TopoJSON `gebiete`, je Zeitraum mit `von` und `bis` als JJJJMMTT, Status, Code des herrschenden Staats und Fläche |
 | `politik/meer.json` | TopoJSON `zonen` mit Art, Staaten, Gebieten und Fläche, große Zonen zuerst |
 | `politik/antarktis.json` | GeoJSON mit den Sektoren der sieben Staaten |
+| `deutschland/flaechen.json`, `deutschland/gemeinden.json` | TopoJSON mit Ländern und Kreisen, dazu alle Gemeinden. `id` ist der amtliche Schlüssel mit 2, 5 oder 8 Stellen |
+| `deutschland/werte.json`, `deutschland/reihen.json` | Kennwerte je Gebiet in der Reihenfolge von `felder`, `null` ohne Angabe. Zeitreihen je Land und Kreis zu Einwohnern, Wirtschaftsleistung und Beschäftigten. Typen in `src/heimat/daten.ts` |
+| `deutschland/gewaesser.json`, `verkehr.json`, `schutz.json` | TopoJSON mit Flüssen und Seen, Straßen und Bahnen nach Rang, Schutzgebieten nach Art |
+| `deutschland/orte.json`, `landschaften.json`, `suche.json` | Listen mit Namen und Punkten, Spalten in `src/heimat/daten.ts` und `src/geo/suche.ts` |
+| `deutschland/saarland.json`, `saarland-namen.json` | Genauere Umrisse, Gewässer, Straßen und Flächennutzung für das Saarland, dazu Ortsteile und Bauwerke |
+| `deutschland/hoehe/de`, `deutschland/hoehe/sl` | Höhenkacheln wie oben, dazu im Blaukanal Viertelmeter: Deutschland in den Zoomstufen 4 bis 8 aus dem DGM200, das Saarland in den Stufen 8 bis 11 aus Copernicus GLO-30 |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

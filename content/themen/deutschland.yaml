@@ -1,0 +1,168 @@
+# Themen der Seite Deutschland. `zeige` stellt Kennwert, Ebene, Gebiet und eingeblendete Lagen der Karte ein. Eigene Rechnungen beruhen auf den Daten der Karte.
+- id: naturraeume
+  abschnitt: 'Landschaft und Natur'
+  titel: Vom Meer bis zu den Alpen
+  begriffe: [Großlandschaften, Naturraum, Norddeutsches Tiefland, Mittelgebirge, Alpenvorland, Schichtstufenland]
+  einfach: 'Im Norden ist Deutschland flach, in der Mitte bergig, und ganz im Süden liegen die Alpen. Darum sieht es in jeder Gegend anders aus.'
+  text: >-
+    Naturräume fassen Gebiete mit ähnlichem Untergrund, Relief, Klima und Boden zusammen. Das Bundesamt für Naturschutz unterscheidet
+    an Land fünf Großlandschaften. Im Norden liegt das Tiefland, dessen Oberfläche vor allem Eis und Schmelzwasser der Eiszeiten
+    geformt haben. Es folgen die zentraleuropäischen Mittelgebirge wie Harz, Rheinisches Schiefergebirge und Erzgebirge. Im
+    Südwesten schließt sich ein Berg- und Stufenland mit Schwarzwald und Schwäbischer Alb an. Südlich davon steigt das Alpenvorland
+    zu den Alpen an. Im Mittel liegt Deutschland 260 Meter hoch, der Landkreis Garmisch-Partenkirchen 1110 Meter, der Landkreis
+    Wesermarsch an der Küste ziemlich genau auf Meereshöhe.
+  zeige: { text: Höhen und Landschaften, lagen: 'gewaesser,landschaften' }
+  verweis: { text: Wie die Eiszeit das Tiefland formte, pfad: '/geologie#glaziale-serie' }
+  quellen:
+    - { titel: 'BfN: Naturräume und Großlandschaften Deutschlands (PDF)', url: https://www.bfn.de/sites/default/files/2021-06/Naturraeumliche_Haupteinheiten_in_Deutschland_Biogeografische_Regionen_Web.pdf }
+- id: fluesse
+  titel: Sechs große Ströme
+  begriffe: [Stromgebiet, Rhein, Elbe, Donau, Weser, Oder, Ems, Wasserscheide]
+  einfach: 'Regen, der auf Deutschland fällt, fließt über Bäche und Flüsse ab. Die meisten großen Flüsse fließen nach Norden ins Meer. Die Donau fließt nach Osten bis zum Schwarzen Meer.'
+  text: >-
+    Mehr als 500.000 Kilometer Bäche und Flüsse durchziehen Deutschland. Sie gehören vor allem zu sechs Stromsystemen: Rhein, Donau,
+    Elbe, Weser, Ems und Oder. Dazu kommen kleinere Flüsse, die direkt in Nord- und Ostsee münden. Der Rhein führt im Mittel das
+    meiste Wasser, an der Grenze zu den Niederlanden sind es fast 3.000 Kubikmeter in jeder Sekunde. Kanäle verbinden die
+    Stromsysteme miteinander. Nur die Donau fließt nach Osten, zum Schwarzen Meer. Wo die Grenze zwischen zwei Stromgebieten
+    verläuft, kannst du auf der Seite Wasser an Land für jeden Ort nachsehen.
+  zeige: { text: Flüsse und Seen, lagen: 'gewaesser,orte' }
+  verweis: { text: Dem Weg eines Regentropfens folgen, pfad: '/wasser' }
+  quellen:
+    - { titel: 'Umweltbundesamt: Flüsse', url: https://www.umweltbundesamt.de/themen/wasser/fluesse }
+- id: klima
+  titel: Warum es im Osten trockener ist
+  begriffe: [Übergangsklima, maritim, kontinental, Steigungsregen, Regenschatten]
+  einfach: 'Feuchte Luft kommt meist vom Atlantik im Westen. Unterwegs regnet sie ab, besonders an Bergen. Im Osten kommt weniger Regen an.'
+  text: >-
+    Deutschland liegt zwischen dem maritimen Klima Westeuropas und dem kontinentalen Klima Osteuropas. Mit der Entfernung von der
+    Nordsee nimmt der Niederschlag im Tiefland ab, mit der Höhe nimmt er zu. Im Mittel der Jahre 1991 bis 2020 fallen im Landkreis
+    Oberallgäu 1859 Millimeter im Jahr, in Magdeburg im Regenschatten des Harzes nur 505. Bei der Temperatur zählt vor allem die
+    Höhe. Am wärmsten sind Städte am Rhein, etwa Speyer mit 11,4 Grad. Im Landkreis Garmisch-Partenkirchen sind es 6,1 Grad. Das ganze
+    Land kommt auf 9,3 Grad und 790 Millimeter.
+  zeige: { text: Niederschlag in den Kreisen, feld: regen, ebene: kreise, gebiet: '15003', lagen: 'landschaften' }
+  verweis: { text: Luv und Lee, pfad: '/klima#regenarten' }
+  quellen:
+    - { titel: 'Deutscher Wetterdienst: Nationaler Klimareport (PDF)', url: https://marburg-biedenkopf.de/microsites/klimaschutz/medien/pdf/DWD_Nationaler-Klimareport.pdf }
+    - { titel: 'Deutscher Wetterdienst: Raster 1991 bis 2020', url: https://opendata.dwd.de/climate_environment/CDC/grids_germany/multi_annual/ }
+- id: schutzgebiete
+  titel: Wo die Natur Vorrang hat
+  begriffe: [Nationalpark, Biosphärenreservat, Naturpark, Naturschutzgebiet]
+  einfach: 'In Schutzgebieten gelten besondere Regeln. In einem Nationalpark soll die Natur möglichst machen, was sie will. In einem Naturpark darf man auch Felder bestellen und Häuser bauen.'
+  text: >-
+    Die Arten von Schutzgebieten unterscheiden sich stark. In den 16 Nationalparken soll sich die Natur auf dem größten Teil der
+    Fläche ungestört entwickeln, sie bedecken aber nur 0,6 Prozent des Landes. Biosphärenreservate schützen Landschaften, die durch
+    Nutzung entstanden sind, und sollen zeigen, wie Menschen schonend wirtschaften können. Es gibt 18, die meisten hat die
+    UNESCO anerkannt. Die 104 Naturparke nehmen fast 29 Prozent der Landfläche ein, dort geht es stärker um Erholung und
+    Landschaftspflege. Dazu kommen rund 9.000 Naturschutzgebiete, mehr als die Hälfte davon kleiner als 50 Hektar. Die Flächen
+    überschneiden sich, man darf sie deshalb nicht zusammenzählen. Diese Karte zeigt nur größere Gebiete.
+  zeige: { text: Schutzgebiete, lagen: 'gewaesser,schutz' }
+  quellen:
+    - { titel: 'BfN: Nationalparke in Deutschland', url: https://www.bfn.de/daten-und-fakten/nationalparke-deutschland }
+    - { titel: 'BfN: Biosphärenreservate in Deutschland', url: https://www.bfn.de/daten-und-fakten/biosphaerenreservate-deutschland }
+    - { titel: 'BfN: Naturparke in Deutschland', url: https://www.bfn.de/daten-und-fakten/naturparke-deutschland }
+    - { titel: 'BfN: Naturschutzgebiete in Deutschland', url: https://www.bfn.de/daten-und-fakten/naturschutzgebiete-deutschland }
+- id: verwaltung
+  abschnitt: 'Menschen und Gebiete'
+  titel: Länder, Kreise, Gemeinden
+  begriffe: [Bundesland, Landkreis, kreisfreie Stadt, Stadtstaat, Kommunalverband, Gebietsreform]
+  einfach: 'Deutschland ist in 16 Länder geteilt, die Länder in Kreise und die Kreise in Gemeinden. Große Städte bilden oft einen eigenen Kreis.'
+  text: >-
+    Ende 2025 bestand Deutschland aus 16 Ländern, 400 Kreisen und 10.949 Gemeinden, 196 davon ohne Einwohner, etwa große
+    Waldgebiete. Kleine Aufgaben erledigt die Gemeinde, größere übernimmt der Kreis. Große Städte sind meist kreisfrei und erledigen
+    beides. Berlin und Hamburg sind zugleich Stadt und Land, Bremen besteht aus zwei Städten. Die Einteilung ändert sich: Gemeinden schließen
+    sich zusammen, und Hanau verließ zum 1. Januar 2026 seinen Kreis und wurde kreisfrei. Die Karte zeigt den Stand vom 31. Dezember 2025.
+    Wie groß Gemeinden sind, hängt vom Land ab. Im Saarland leben im Schnitt rund 19.000 Menschen in einer Gemeinde, in Rheinland-Pfalz
+    knapp 1.800.
+  zeige: { text: Alle Gemeinden, feld: dichte, ebene: gemeinden }
+  verweis: { text: Welche Ebene was entscheidet, pfad: '/politik#gliederung' }
+  quellen:
+    - { titel: 'BKG: Verwaltungsgebiete 1 : 250.000', url: https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html }
+    - { titel: 'hessenschau: Hanau wird kreisfreie Stadt', url: 'https://www.hessenschau.de/politik/hanau-wird-kreisfreie-stadt-landtag-gibt-gruenes-licht-v2,landtag-hanau-kreisfreiheit-100.html' }
+- id: stadt-und-land
+  titel: Die Hälfte der Menschen auf einem Achtel der Fläche
+  begriffe: [Bevölkerungsverteilung, Verdichtungsraum, Großstadt, ländlicher Raum, Bevölkerungsdichte]
+  einfach: 'In München wohnen auf einem Quadratkilometer fast 5.000 Menschen. Im Altmarkkreis Salzwedel sind es 35. Die meisten Menschen leben in Städten und in ihrer Nähe.'
+  text: >-
+    Im Mittel leben in Deutschland 233 Menschen auf einem Quadratkilometer, doch kaum ein Kreis entspricht diesem Mittel. Ordnet man
+    die Kreise nach ihrer Dichte, wohnt die Hälfte aller Menschen auf 12 Prozent der Fläche. Verdichtungsräume entstanden an Rhein
+    und Ruhr, am Main, am Neckar, um Hamburg, Berlin, Hannover, München und zwischen Leipzig und Dresden. In den 79 Städten mit mindestens
+    100.000 Einwohnern leben 32 Prozent der Bevölkerung. Fast drei Viertel aller Gemeinden haben unter 5.000 Einwohner, zusammen
+    wohnen dort aber nur 14 Prozent.
+  zeige: { text: Bevölkerungsdichte der Kreise, feld: dichte, ebene: kreise, gebiet: '09162', mit: '15081' }
+  verweis: { text: Ländliche Räume, pfad: '/bevoelkerung#laendliche-raeume' }
+  quellen:
+    - { titel: 'BKG: Verwaltungsgebiete mit Einwohnerzahlen', url: https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html }
+- id: alterung
+  titel: Fast überall mehr Sterbefälle als Geburten
+  begriffe: [natürliche Bevölkerungsbewegung, Wanderungssaldo, demografischer Wandel, Alterung]
+  einfach: 'In den meisten Kreisen sterben mehr Menschen, als Kinder geboren werden. Trotzdem wohnen dort oft nicht weniger Menschen, weil andere zuziehen.'
+  text: >-
+    Von 2020 bis 2024 gab es nur in 20 von 400 Kreisen mehr Geburten als Sterbefälle, vor allem in jungen Großstädten wie München und
+    Frankfurt am Main und in den Landkreisen Cloppenburg und Vechta. Am größten ist die Lücke in Dessau-Roßlau, dort fehlen im Jahr 13
+    Menschen je 1000 Einwohner. Zuzüge gleichen das vielerorts aus oder übertreffen es: Nur 9 Kreise hatten mehr Fortzüge als Zuzüge.
+    In Suhl sind 30 Prozent der Menschen 67 Jahre oder älter, in Frankfurt am Main 14 Prozent.
+    Das wirkt sich auf Schulen, Pflege, Arbeitsmarkt und Busverkehr aus.
+  zeige: { text: Geburten minus Sterbefälle, feld: natur, ebene: kreise, gebiet: '15001', mit: '09162' }
+  verweis: { text: Der demografische Übergang, pfad: '/bevoelkerung#uebergang' }
+  quellen:
+    - { titel: 'Eurostat: Bevölkerungsbilanz der Kreise', url: https://ec.europa.eu/eurostat/databrowser/view/demo_r_gind3/default/table?lang=de }
+    - { titel: 'Zensus 2022', url: https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html }
+- id: ost-west
+  titel: Was von der Teilung geblieben ist
+  begriffe: [Wiedervereinigung, DDR, Ostdeutschland, Abwanderung, Fernwärme, Wohneigentum]
+  einfach: 'Bis 1990 gab es zwei deutsche Staaten. Auf manchen Karten sieht man die alte Grenze noch heute, zum Beispiel beim Alter der Menschen und beim Heizen.'
+  text: >-
+    Wähle auf der Karte „Heizen mit Fernwärme“ oder „Ältere Menschen“: Die frühere Grenze zeichnet sich ab. In den fünf östlichen
+    Flächenländern werden 27 Prozent der Wohnungen mit Fernwärme beheizt, in den westlichen Ländern ohne Berlin 11 Prozent. Nach
+    1989 brach im Osten viel Industrie weg, vor allem jüngere Menschen zogen in den Westen. Ihre Kinder wurden dort geboren.
+    Deshalb sind im Osten 24 Prozent der Menschen 67 Jahre oder älter, im Westen 19. Die Wirtschaftsleistung je Einwohner
+    liegt bei gut 70 Prozent des Westens. Inzwischen ziehen mehr Menschen in die ostdeutschen Länder zu als fort. Und es gibt nicht nur Ost und West:
+    Im Wohneigentum liegt Thüringen näher am Bundesmittel als Hamburg.
+  zeige: { text: Heizen mit Fernwärme, feld: fernwaerme, ebene: kreise }
+  quellen:
+    - { titel: 'bpb, Lange Wege der Deutschen Einheit: Der Zug nach Westen', url: https://www.bpb.de/themen/deutsche-einheit/lange-wege-der-deutschen-einheit/47253/demografischer-wandel/ }
+    - { titel: 'Destatis: Womit Wohnungen beheizt werden', url: https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zenus2022_45.html }
+- id: wohnen
+  titel: Mieten und leere Wohnungen
+  begriffe: [Miete, Leerstand, Wohneigentum, Wohnungsmarkt]
+  einfach: 'Wo viele Menschen wohnen wollen, sind Wohnungen teuer. Wo viele weggezogen sind, stehen Wohnungen leer und kosten weniger.'
+  text: >-
+    Eine Mietwohnung in München kostete 2022 im Schnitt 12,90 Euro je Quadratmeter ohne Nebenkosten, im Vogtlandkreis 4,50 Euro.
+    Hohe Mieten und wenig Leerstand gehören meist zusammen: In Hamburg, Berlin und Münster standen nur rund 2 Prozent der Wohnungen leer, im
+    Altenburger Land 15 Prozent. Beim Eigentum ist es umgekehrt. Auf dem Land wohnen viele im eigenen Haus, in Leipzig werden nur 13
+    Prozent der Wohnungen von ihren Eigentümern bewohnt. Unter den Ländern führt das Saarland mit 59 Prozent. Die Mieten im Zensus enthalten auch
+    alte Verträge. Wer neu mietet, zahlt oft mehr.
+  zeige: { text: Mieten in den Kreisen, feld: miete, ebene: kreise, gebiet: '09162', mit: '14523' }
+  verweis: { text: Segregation und Gentrifizierung, pfad: '/bevoelkerung#gentrifizierung' }
+  quellen:
+    - { titel: 'Zensus 2022: Gebäude und Wohnungen', url: https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html }
+- id: wirtschaftsraeume
+  abschnitt: 'Wirtschaft'
+  titel: Wo Deutschland arbeitet
+  begriffe: [Wirtschaftsraum, Industrie, Bruttoinlandsprodukt, Einpendler, Verdichtungsraum]
+  einfach: 'In manchen Gegenden gibt es viele Fabriken, in anderen viele Büros. In Wolfsburg arbeitet mehr als die Hälfte der Beschäftigten in der Industrie, in Bonn kaum jemand.'
+  text: >-
+    Industrie ist in Deutschland nicht nur eine Sache großer Städte. Nach Wolfsburg mit 55 Prozent folgen die Landkreise Tuttlingen
+    und Dingolfing-Landau, wo fast die Hälfte der Erwerbstätigen in der Industrie arbeitet. Baden-Württemberg hat unter den Ländern den höchsten
+    Anteil. In Berlin, Hamburg, Bonn und Potsdam überwiegen Dienste und Verwaltung bei Weitem. Auch die Wirtschaftsleistung ist ungleich
+    verteilt. Je Einwohner liegt sie in Wolfsburg bei 185.100 Euro, im Landkreis Südwestpfalz bei 20.800. Das heißt nicht, dass
+    Menschen dort neunmal so reich sind.
+  zeige: { text: Arbeit in der Industrie, feld: industrie, ebene: kreise, gebiet: '03103', mit: '05314' }
+  verweis: { text: Aktivräume und Passivräume, pfad: '/wirtschaft#aktivraeume' }
+  quellen:
+    - { titel: 'Eurostat: Erwerbstätige nach Wirtschaftsbereichen in den Kreisen', url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3empers/default/table?lang=de }
+    - { titel: 'Eurostat: Bruttoinlandsprodukt der Kreise', url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3gdp/default/table?lang=de }
+- id: karten-pruefen
+  titel: Wenn eine Karte in die Irre führt
+  begriffe: [Choroplethenkarte, Einpendler, Kartenkritik, Mittelwert]
+  einfach: 'Eine bunte Karte sieht überzeugend aus. Frag trotzdem: Was wurde gezählt? Wo wurde es gezählt? Und wie viele Menschen leben dort überhaupt?'
+  text: >-
+    Drei Fallen kannst du auf dieser Seite selbst nachprüfen. Erstens der Ort der Zählung: Die Wirtschaftsleistung zählt am Arbeitsort,
+    die Einwohner am Wohnort. Wer täglich nach Wolfsburg pendelt, erhöht dort die Leistung, zählt aber woanders als Einwohner. Zweitens
+    die Fläche: Große, dünn besiedelte Kreise fallen ins Auge, obwohl dort wenige Menschen leben. Der Landkreis Uckermark ist rund zehnmal so
+    groß wie München, hat aber weniger als ein Zehntel der Einwohner. Drittens die Ebene: Das Mittel eines Landes verdeckt Unterschiede. Schalte die Grenzen
+    von Ländern auf Kreise und dann auf Gemeinden um, und das Bild wird jedes Mal anders.
+  zeige: { text: Wirtschaftsleistung je Einwohner, feld: bip, ebene: kreise, gebiet: '03103', mit: '07340' }
+  quellen:
+    - { titel: 'Eurostat: Erläuterungen zu den regionalen Wirtschaftskonten', url: https://ec.europa.eu/eurostat/cache/metadata/de/reg_eco10_esms.htm }
+    - { titel: 'Bundesagentur für Arbeit: Pendleratlas', url: https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Interaktive-Statistiken/Pendleratlas/Pendleratlas-Nav.html }

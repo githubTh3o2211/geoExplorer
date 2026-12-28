@@ -1,0 +1,126 @@
+id: deutschland
+titel: Deutschland
+satz: Landschaften, Länder und Kreise, Bevölkerung, Wohnen und Wirtschaft.
+modul: /deutschland
+aufgaben:
+  - id: nord-sued
+    stufe: 1
+    thema: naturraeume
+    art: folge
+    frage: Ordne die Landschaften auf einer Reise durch Deutschland.
+    von: Norden
+    bis: Süden
+    reihe: [Nordseeküste, Harz, Schwäbische Alb, Alpen]
+    erklaerung: 'Von Norden nach Süden folgen Tiefland, Mittelgebirge, das Berg- und Stufenland im Südwesten und ganz im Süden die Alpen.'
+  - id: donau
+    stufe: 1
+    thema: fluesse
+    art: wahl
+    frage: Welcher große Fluss fließt von Deutschland nach Osten zum Schwarzen Meer?
+    antworten:
+      - { text: Die Donau, richtig: true }
+      - { text: Der Rhein, warum: 'Der Rhein fließt nach Norden und mündet in den Niederlanden in die Nordsee.' }
+      - { text: Die Elbe, warum: 'Die Elbe kommt aus Tschechien und mündet bei Cuxhaven in die Nordsee.' }
+    erklaerung: 'Rhein, Elbe, Weser und Ems münden in die Nordsee, die Oder in die Ostsee. Nur die Donau fließt nach Osten.'
+  - id: ebenen
+    stufe: 1
+    thema: verwaltung
+    art: folge
+    frage: Ordne die Ebenen der Verwaltung.
+    von: kleinstes Gebiet
+    bis: größtes Gebiet
+    reihe: [Gemeinde, Landkreis, Bundesland, Bundesrepublik]
+    erklaerung: 'Mehrere Gemeinden bilden einen Landkreis, mehrere Kreise ein Land, 16 Länder die Bundesrepublik. Große Städte sind oft kreisfrei, dann fallen Gemeinde und Kreis zusammen.'
+  - id: magdeburg
+    stufe: 2
+    thema: klima
+    art: wahl
+    frage: In Magdeburg fallen nur 505 mm Niederschlag im Jahr. Was ist ein wichtiger Grund?
+    antworten:
+      - { text: 'Die Stadt liegt im Regenschatten des Harzes', richtig: true }
+      - { text: 'Die Stadt liegt sehr hoch', warum: 'Magdeburg liegt im Tiefland. Mit der Höhe nimmt der Niederschlag zu, nicht ab.' }
+      - { text: 'Dort weht fast nie Wind', warum: 'Der Wind bringt auch dort Luft vom Atlantik. Sie hat aber schon viel Wasser verloren.' }
+    erklaerung: 'Feuchte Luft kommt meist aus Westen. Am Harz steigt sie auf und regnet sich ab. Dahinter sinkt sie ab, erwärmt sich, und die Wolken lösen sich auf.'
+  - id: dichte-rechnen
+    stufe: 2
+    thema: stadt-und-land
+    art: zahl
+    frage: 'Der Landkreis St. Wendel hat 87.372 Einwohner auf 476,5 km². Wie viele Menschen leben auf einem Quadratkilometer?'
+    loesung: 183.4
+    toleranz: 2
+    einheit: Einwohner je km²
+    erklaerung: '87.372 geteilt durch 476,5 ergibt rund 183. Im Mittel Deutschlands sind es 233, in München fast 5.000.'
+  - id: schutz-zuordnen
+    stufe: 2
+    thema: schutzgebiete
+    art: zuordnung
+    frage: Welches Ziel gehört zu welchem Schutzgebiet?
+    paare: [[Nationalpark, Natur soll sich ungestört entwickeln], [Biosphärenreservat, Schonendes Wirtschaften erproben], [Naturpark, Erholung und Pflege der Landschaft]]
+    erklaerung: 'Nationalparke bedecken nur 0,6 Prozent der Landfläche, Naturparke fast 29 Prozent. Je strenger der Schutz, desto kleiner ist meist die Fläche.'
+  - id: wachstum-ohne-geburten
+    stufe: 2
+    thema: alterung
+    art: wahl
+    frage: In einem Kreis sterben mehr Menschen, als geboren werden. Trotzdem wächst die Bevölkerung. Wie ist das möglich?
+    antworten:
+      - { text: Es ziehen mehr Menschen zu als fort, richtig: true }
+      - { text: Die Menschen werden älter, warum: 'Ein längeres Leben schiebt Sterbefälle auf. Hier gibt es aber schon mehr Sterbefälle als Geburten.' }
+      - { text: Das ist nicht möglich, warum: 'Die Bevölkerung ändert sich auch durch Umzüge, nicht nur durch Geburten und Sterbefälle.' }
+    erklaerung: 'Die Bevölkerung verändert sich um Geburten minus Sterbefälle plus Zuzüge minus Fortzüge. Von 2020 bis 2024 glichen Zuzüge die fehlenden Geburten vielerorts aus.'
+  - id: fernwaerme
+    stufe: 3
+    thema: ost-west
+    art: wahl
+    frage: Auf der Karte zur Fernwärme ist die frühere innerdeutsche Grenze zu erkennen. Welche Aussage lässt sich mit den Daten belegen?
+    antworten:
+      - { text: 'In den östlichen Ländern ist der Anteil im Mittel mehr als doppelt so hoch wie im Westen', richtig: true }
+      - { text: 'In jedem östlichen Kreis ist der Anteil höher als in jedem westlichen', warum: 'Flensburg und Wolfsburg im Westen gehören zu den höchsten Werten überhaupt.' }
+      - { text: 'Fernwärme gibt es nur in Ostdeutschland', warum: 'Auch in Hamburg, Flensburg oder München heizen viele damit.' }
+    erklaerung: 'Rund 27 Prozent im Osten stehen 11 Prozent im Westen gegenüber. Ein Mittelwert sagt aber nichts über jeden einzelnen Kreis.'
+  - id: miete-leerstand
+    stufe: 2
+    thema: wohnen
+    art: wahl
+    frage: In einer Stadt steht kaum eine Wohnung leer. Was erwartest du bei den Mieten?
+    antworten:
+      - { text: Sie sind eher hoch, richtig: true }
+      - { text: Sie sind eher niedrig, warum: 'Niedrig sind Mieten eher dort, wo viele Wohnungen leer stehen und wenige suchen.' }
+      - { text: Zwischen beidem gibt es keinen Zusammenhang, warum: 'Vergleiche die Karten zu Miete und Leerstand: Meist verlaufen sie gegengleich.' }
+    erklaerung: 'Wenn viele suchen und wenig frei ist, steigen die Preise. In München kostete ein Quadratmeter 2022 im Schnitt 12,90 Euro, im Vogtlandkreis 4,50 Euro.'
+  - id: wolfsburg
+    stufe: 3
+    thema: karten-pruefen
+    art: wahl
+    frage: Wolfsburg erreicht 185.100 Euro Wirtschaftsleistung je Einwohner. Warum heißt das nicht, dass dort alle sehr reich sind?
+    antworten:
+      - { text: 'Viele pendeln zur Arbeit in die Stadt und zählen dort nicht als Einwohner', richtig: true }
+      - { text: 'Die Zahl ist falsch gemessen', warum: 'Die Zahl ist richtig berechnet. Sie beantwortet nur eine andere Frage als die nach dem Einkommen.' }
+      - { text: 'In Wolfsburg leben vor allem Kinder', warum: 'Kinder zählen als Einwohner und würden den Wert senken, nicht erhöhen.' }
+    erklaerung: 'Die Leistung zählt am Arbeitsort, die Einwohner am Wohnort. Außerdem ist ein Teil davon Gewinn und Abschreibung und kommt nicht als Lohn bei den Menschen an.'
+  - id: industrie-land
+    stufe: 3
+    thema: wirtschaftsraeume
+    art: zuordnung
+    frage: Welcher Anteil der Erwerbstätigen arbeitet dort in der Industrie?
+    paare: [[Wolfsburg, 55 Prozent], [Landkreis Tuttlingen, 49 Prozent], [Deutschland, 18 Prozent], [Bonn, 4 Prozent]]
+    erklaerung: 'Industrie sitzt nicht nur in Großstädten. Im Landkreis Tuttlingen arbeitet fast die Hälfte dort, in der früheren Hauptstadt Bonn überwiegen Verwaltung und Dienste.'
+  - id: ebenen-fehlschluss
+    stufe: 4
+    thema: karten-pruefen
+    art: wahl
+    frage: 'In Kreisen mit vielen älteren Menschen stehen mehr Wohnungen leer (Korrelation 0,74). Jemand folgert: Ältere Menschen lassen ihre Wohnungen leer stehen. Was ist daran falsch?'
+    antworten:
+      - { text: 'Aus Werten für Gebiete lässt sich nicht auf einzelne Menschen schließen, und beides kann eine gemeinsame Ursache haben', richtig: true }
+      - { text: 'Nichts, ein Zusammenhang zwischen Gebieten gilt immer auch für einzelne Haushalte', warum: 'Genau das ist der ökologische Fehlschluss. Die Karte sagt nichts darüber, wem die leeren Wohnungen gehören.' }
+      - { text: 'Man darf Anteile grundsätzlich nicht vergleichen', warum: 'Anteile darf man vergleichen, sie machen große und kleine Kreise erst vergleichbar.' }
+    erklaerung: 'Eine gemeinsame Ursache ist Abwanderung: Ziehen vor allem Jüngere fort, steigt der Anteil der Älteren, und Wohnungen werden frei.'
+  - id: gebietseinheiten
+    stufe: 4
+    thema: karten-pruefen
+    art: wahl
+    frage: 'Miete und Leerstand hängen zusammen: Für die Länder beträgt die Korrelation −0,78, für die Kreise −0,62, für die Gemeinden −0,43. Wie heißt das Problem, das dahinter steht?'
+    antworten:
+      - { text: 'Problem der veränderbaren Gebietseinheiten (MAUP)', richtig: true }
+      - { text: 'Verzerrung durch die Kartenprojektion', warum: 'Eine Projektion verzerrt Flächen oder Winkel auf der Karte. Hier ändern sich die Kennwerte durch die Zusammenfassung zu Gebieten.' }
+      - { text: 'Messfehler der Statistikämter', warum: 'Die Daten sind dieselben. Nur ihre Zusammenfassung ist eine andere.' }
+    erklaerung: 'Mittelwerte und Zusammenhänge hängen davon ab, wie groß Gebiete sind und wo ihre Grenzen liegen. Große Gebiete mitteln Unterschiede weg, der Zusammenhang wirkt dann oft stärker. Eine Aussage sollte deshalb immer die Ebene nennen.'

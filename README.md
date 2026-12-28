@@ -2,7 +2,7 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung, Wirtschaft und Verkehr sowie Politische Geografie sind fertig, dazu das Lernsystem mit Quiz, Aufgaben und Lernpfaden und elf Simulationen. Die übrigen Simulationen, GIS-Labor und regionale Module fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung, Wirtschaft und Verkehr Politische Geografie sowie Deutschland und Saarland sind fertig, dazu das Lernsystem mit Quiz, Aufgaben und Lernpfaden und elf Simulationen. Was bis Version 1.0 fehlt, steht in der [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
@@ -17,11 +17,13 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 - **Bevölkerung** von 1950 bis zur Projektion für 2100: wo Menschen leben, wie alt sie sind, woher sie kamen, wohin sie gingen und wie 898 Städte wachsen.
 - **Wirtschaft und Verkehr** seit 1990: wovon Menschen leben, woraus Strom entsteht, wie viel Energie und Handel auf jedes Land entfallen, dazu Straßen, Bahnen, Häfen und Flughäfen.
 - **Politische Geografie**: Bündnisse und Staatsformen, Grenzen für jedes Jahr von 1886 bis 2019, Meereszonen, Antarktis und umstrittene Gebiete mit den Sichten der Beteiligten.
+- **Deutschland** mit 16 Ländern, 400 Kreisen und fast 11.000 Gemeinden: 18 Kennwerte von Miete bis Niederschlag auf der Karte, zwei Gebiete im Vergleich, Ranglisten, dazu Flüsse, Straßen, Bahnen und Schutzgebiete.
+- **Saarland** bis zum Ortsteil, mit feinem Relief, Gewässern, Wald, Gewerbe, Bergbau und Verkehr. Der Landkreis St. Wendel und der Bostalsee mit seinen Orten haben eigene Abschnitte.
 - **Simulationen** zu Plattentektonik, Vulkanausbrüchen, Erdbebenwellen, Klimazonen, Treibhauseffekt, Gletschern, Flüssen, Wasserkreislauf, Meeresspiegel und Bevölkerung: Werte einstellen, abspielen, Ergebnis verfolgen. Jedes Modell nennt seine Gleichungen und Grenzen.
 - **Lernen** in vier Stufen: Länder, Hauptstädte, Flaggen und Umrisse üben, Klimadiagramme deuten, Aufgaben zu jedem Modul lösen. Jede Antwort wird erklärt, Falsches kommt wieder.
 - **Lehrplan** Erdkunde Saarland: Einführungsphase und Leistungskurs Punkt für Punkt mit Themen, Karten und Übungsrunden verknüpft.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
-- **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln, Themen und Koordinaten.
+- **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, deutschen Kreisen und Gemeinden, Ortsteilen im Saarland, Gipfeln, Themen und Koordinaten.
 
 ## Installation
 
@@ -30,8 +32,8 @@ Benötigt wird Node.js ab Version 22, zum Holen der Daten einmal Internet.
 ```powershell
 . .\scripts\env.ps1      # leitet Zwischenspeicher in den Projektordner um
 npm ci
-npm run daten:holen      # lädt rund 5 GB, behält davon rund 1,3 GB in .cache/roh, nur beim ersten Mal
-npm run daten:bauen      # erzeugt geodaten/, rund 350 MB
+npm run daten:holen      # lädt rund 5,5 GB, behält davon rund 2,5 GB in .cache/roh, nur beim ersten Mal
+npm run daten:bauen      # erzeugt geodaten/, rund 440 MB
 npm run build
 ```
 

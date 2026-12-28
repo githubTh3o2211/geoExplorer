@@ -565,6 +565,142 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Verwendet für | Wasserkreislauf und Wasservorräte auf der Seite Wasser an Land |
 | Einschränkungen | Die Werte stammen aus vielen Einzelstudien und haben große Spannen, beim Grundwasser fast das Dreifache. Zu- und Abflüsse gleichen sich deshalb nicht genau aus. |
 
+## Bundesamt für Kartographie und Geodäsie (BKG): Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen (VG250-EW)
+
+| | |
+|---|---|
+| Anbieter | Bundesamt für Kartographie und Geodäsie (BKG) |
+| Datensatz | Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen (VG250-EW) |
+| Adresse | <https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html> |
+| Art der Daten | Kartendaten |
+| Lizenz | [Datenlizenz Deutschland, Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht. |
+| Nennung | © BKG (2026) dl-de/by-2-0 (Daten verändert), Datenquellen: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf |
+| Datenstand | Gebiete und Einwohner am 31. Dezember 2025, Abruf im Dezember 2026 |
+| Aktualisierung | jährlich |
+| Räumliche Auflösung | Maßstab 1:250 000, für die Anwendung zusätzlich vereinfacht |
+| Verwendet für | Grenzen, Einwohner und Flächen der Länder, Kreise und Gemeinden auf den Seiten Deutschland und Saarland. Aus Einwohnern und Fläche ist die Bevölkerungsdichte berechnet |
+| Einschränkungen | Grenzen sind für den Überblick gedacht und nicht für Grundstücke. Spätere Änderungen fehlen, etwa die Kreisfreiheit von Hanau ab 1. Januar 2026. |
+
+## Bundesamt für Kartographie und Geodäsie (BKG): Digitales Landschaftsmodell 1:250 000 (DLM250)
+
+| | |
+|---|---|
+| Anbieter | Bundesamt für Kartographie und Geodäsie (BKG) |
+| Datensatz | Digitales Landschaftsmodell 1:250 000 (DLM250) |
+| Adresse | <https://gdz.bkg.bund.de/index.php/default/digitales-landschaftsmodell-1-250-000-ebenen-dlm250-ebenen.html> |
+| Art der Daten | Kartendaten |
+| Lizenz | [Datenlizenz Deutschland, Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht. |
+| Nennung | © BKG (2026) dl-de/by-2-0 (Daten verändert) |
+| Datenstand | Abruf im Dezember 2026 |
+| Aktualisierung | jährlich |
+| Räumliche Auflösung | Maßstab 1:250 000, für die Anwendung zusätzlich vereinfacht |
+| Verwendet für | Flüsse, Seen, Straßen, Bahnstrecken, Schutzgebiete, Wald, Siedlung, Gewerbe und Tagebaue auf den Seiten Deutschland und Saarland. Der Waldanteil der Gebiete ist daraus berechnet |
+| Einschränkungen | Kleine Waldstücke, Weiher, Wege und Schutzgebiete fehlen, von über 9.000 Naturschutzgebieten sind rund 1.400 enthalten. Der Waldanteil kann von amtlichen Statistiken um einige Prozentpunkte abweichen. Wanderwege im Saarland enthält der Datensatz nicht. |
+
+## Bundesamt für Kartographie und Geodäsie (BKG): Geographische Namen 1:250 000 (GN250)
+
+| | |
+|---|---|
+| Anbieter | Bundesamt für Kartographie und Geodäsie (BKG) |
+| Datensatz | Geographische Namen 1:250 000 (GN250) |
+| Adresse | <https://gdz.bkg.bund.de/index.php/default/geographische-namen-1-250-000-gn250.html> |
+| Art der Daten | Kartendaten |
+| Lizenz | [Datenlizenz Deutschland, Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht. |
+| Nennung | © BKG (2026) dl-de/by-2-0 (Daten verändert) |
+| Datenstand | Abruf im Dezember 2026 |
+| Aktualisierung | jährlich |
+| Räumliche Auflösung | Namenspunkte für den Maßstab 1:250 000 |
+| Verwendet für | Namen und Lage von Orten, Ortsteilen, Landschaften, Bergen, Bahnhöfen und Bauwerken auf den Seiten Deutschland und Saarland |
+| Einschränkungen | Der Punkt liegt in der Mitte des Namens, nicht genau am Rathaus oder Gipfel. Manche Einträge sind veraltet. Einwohnerzahlen von Ortsteilen fehlen. Bahnhöfe erscheinen nur, wenn ein Gleis mit Personenverkehr daneben liegt. |
+
+## Bundesamt für Kartographie und Geodäsie (BKG): Digitales Geländemodell, Gitterweite 200 m (DGM200)
+
+| | |
+|---|---|
+| Anbieter | Bundesamt für Kartographie und Geodäsie (BKG) |
+| Datensatz | Digitales Geländemodell, Gitterweite 200 m (DGM200) |
+| Adresse | <https://gdz.bkg.bund.de/index.php/default/digitales-gelandemodell-gitterweite-200-m-dgm200.html> |
+| Art der Daten | Messwerte |
+| Lizenz | [Datenlizenz Deutschland, Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht. |
+| Nennung | © BKG (2026) dl-de/by-2-0 (Daten verändert) |
+| Datenstand | Abruf im Dezember 2026 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | ein Wert alle 200 m |
+| Verwendet für | Relief und Höhenfarben der Seite Deutschland, mittlere Höhe der Länder, Kreise und Gemeinden |
+| Einschränkungen | Enge Täler und einzelne Gipfel gehen bei dieser Gitterweite verloren. Für kleine Gemeinden ist die mittlere Höhe ungenau. |
+
+## Europäische Union, ESA, DLR und Airbus Defence and Space: Copernicus DEM GLO-30, Höhenmodell
+
+| | |
+|---|---|
+| Anbieter | Europäische Union, ESA, DLR und Airbus Defence and Space |
+| Datensatz | Copernicus DEM GLO-30, Höhenmodell |
+| Adresse | <https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM> |
+| Art der Daten | Messwerte |
+| Lizenz | [Freie Lizenz für GLO-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) |
+| Nutzungsbedingungen | Weltweit frei nutzbar mit dieser Nennung. |
+| Nennung | produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved |
+| Datenstand | Aufnahmen von 2010 bis 2015 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | ein Wert etwa alle 30 m |
+| Verwendet für | Relief der Seite Saarland |
+| Einschränkungen | Das Modell zeigt die Oberfläche mit Baumkronen und Dächern, Wald wirkt dadurch höher. Neuere Halden, Tagebaue und Bauten fehlen. |
+
+## Statistische Ämter des Bundes und der Länder: Zensus 2022, Regionaltabellen Demografie, Gebäude und Wohnungen, Bildung und Erwerbstätigkeit
+
+| | |
+|---|---|
+| Anbieter | Statistische Ämter des Bundes und der Länder |
+| Datensatz | Zensus 2022, Regionaltabellen Demografie, Gebäude und Wohnungen, Bildung und Erwerbstätigkeit |
+| Adresse | <https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html> |
+| Art der Daten | Messwerte |
+| Lizenz | [Vervielfältigung und Verbreitung mit Quellenangabe gestattet](https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html) |
+| Nutzungsbedingungen | Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe. Anteile sind eigene Berechnung. |
+| Nennung | © Statistische Ämter des Bundes und der Länder 2024 |
+| Datenstand | Stichtag 15. Mai 2022 |
+| Aktualisierung | alle zehn Jahre |
+| Räumliche Auflösung | Länder, Kreise und Gemeinden |
+| Verwendet für | Alter, Staatsangehörigkeit, Schulabschluss, Miete, Eigentum, Leerstand und Heizung auf den Seiten Deutschland und Saarland |
+| Einschränkungen | Zahlen sind zum Schutz der Befragten leicht verändert, das fällt in kleinen Gemeinden ins Gewicht. Schulabschlüsse stammen aus einer Stichprobe. Mieten enthalten auch alte Verträge. Für vier Gemeinden, die sich später zusammenschlossen, fehlen Werte. |
+
+## Eurostat: Regionalstatistik auf Ebene der Kreise (NUTS 3): demo_r_pjanaggr3, demo_r_gind3, nama_10r_3gdp, nama_10r_3empers
+
+| | |
+|---|---|
+| Anbieter | Eurostat |
+| Datensatz | Regionalstatistik auf Ebene der Kreise (NUTS 3): demo_r_pjanaggr3, demo_r_gind3, nama_10r_3gdp, nama_10r_3empers |
+| Adresse | <https://ec.europa.eu/eurostat/databrowser/view/demo_r_gind3/default/table?lang=de> |
+| Art der Daten | Messwerte |
+| Lizenz | [CC BY 4.0](https://ec.europa.eu/eurostat/web/main/help/copyright-notice) |
+| Nutzungsbedingungen | Weiterverwendung frei, auch gewerblich, wenn die Quelle genannt wird. |
+| Nennung | Quelle: Eurostat, eigene Berechnung |
+| Datenstand | Bevölkerung bis 2025, Wirtschaft der Kreise bis 2023, Abruf im Dezember 2026 |
+| Aktualisierung | jährlich |
+| Räumliche Auflösung | Länder und Kreise |
+| Verwendet für | Zeitreihen, Geburten und Sterbefälle, Wanderung, Wirtschaftsleistung und Erwerbstätige auf den Seiten Deutschland und Saarland |
+| Einschränkungen | Der Zensus 2022 führt zu einem Sprung in den Einwohnerzahlen. Die Wirtschaftsleistung ist nicht um Preissteigerung bereinigt und zählt am Arbeitsort. Nach Gebietsreformen beginnen manche Reihen später. |
+
+## Deutscher Wetterdienst (DWD): Vieljährige Mittel 1991 bis 2020 von Lufttemperatur und Niederschlag, Raster für Deutschland
+
+| | |
+|---|---|
+| Anbieter | Deutscher Wetterdienst (DWD) |
+| Datensatz | Vieljährige Mittel 1991 bis 2020 von Lufttemperatur und Niederschlag, Raster für Deutschland |
+| Adresse | <https://opendata.dwd.de/climate_environment/CDC/grids_germany/multi_annual/> |
+| Art der Daten | Messwerte |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, die Quelle ist zu nennen. |
+| Nennung | Quelle: Deutscher Wetterdienst, Rasterdaten bearbeitet |
+| Datenstand | Mittel der Jahre 1991 bis 2020 |
+| Aktualisierung | alle zehn Jahre |
+| Räumliche Auflösung | 1 km |
+| Verwendet für | Temperatur und Niederschlag der Länder, Kreise und Gemeinden auf den Seiten Deutschland und Saarland |
+| Einschränkungen | Zwischen den Messstationen ist gerechnet. Gezeigt ist das Mittel der Gebietsfläche, einzelne Orte können deutlich abweichen, vor allem im Gebirge. |
+
 ## flag-icons, Panayiotis Lipiridis und Beitragende: Flaggen als SVG
 
 | | |

@@ -77,3 +77,23 @@
     - { text: Einzugsgebiete als räumliche Einheit, pfad: /wasser#einzugsgebiete }
     - { text: Prüfe die Quellen der Anwendung, pfad: /quellen }
     - { text: 'Löse Aufgaben zu Karten, Koordinaten und GIS', pfad: /quiz/kartenkunde }
+- id: zu-hause-im-saarland
+  titel: Zu Hause im Saarland
+  stufe: 1
+  satz: 'Finde deinen Ort, die Berge und Flüsse und den See, den Menschen gebaut haben.'
+  schritte:
+    - { text: Suche deine Gemeinde auf der Karte, pfad: /saarland }
+    - { text: Wo die Berge liegen, pfad: /saarland#landschaften }
+    - { text: Warum die Saar eine Schleife macht, pfad: /saarland#saarschleife }
+    - { text: Wie der Bostalsee entstand, pfad: /saarland#bostalsee }
+    - { text: Löse Aufgaben zum Saarland, pfad: /quiz/saarland }
+- id: deutschland-lesen
+  titel: Deutschland auf Karten lesen
+  stufe: 3
+  satz: 'Kennwerte von Ländern, Kreisen und Gemeinden vergleichen und prüfen, was eine Karte wirklich zeigt.'
+  schritte:
+    - { text: Wie Deutschland gegliedert ist, pfad: /deutschland#verwaltung }
+    - { text: Wo die Menschen leben, pfad: /deutschland#stadt-und-land }
+    - { text: Was von der Teilung geblieben ist, pfad: /deutschland#ost-west }
+    - { text: Wenn eine Karte in die Irre führt, pfad: /deutschland#karten-pruefen }
+    - { text: Löse Aufgaben zu Deutschland, pfad: /quiz/deutschland }

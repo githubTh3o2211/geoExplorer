@@ -1,7 +1,7 @@
-import { arten, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
+import { arten, deutschlandthemen, saarlandthemen, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
 import type { Datenart } from './schema';
 
-export { arten, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
+export { arten, deutschlandthemen, saarlandthemen, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
 /** Fachmodule in der Reihenfolge des Menüs */
 export const MODULE = [
   { pfad: '/geologie', titel: 'Geologie', satz: 'Platten, Erdbeben und Vulkane auf einer Karte, dazu Schnitte durch Subduktionszonen und der Aufbau der Erde bis zum Kern.', themen: geologiethemen },
@@ -13,6 +13,8 @@ export const MODULE = [
   { pfad: '/bevoelkerung', titel: 'Bevölkerung', satz: 'Wo Menschen leben, wie alt sie sind, wohin sie ziehen und wie Städte wachsen, von 1950 bis zur Projektion für 2100.', themen: bevoelkerungsthemen },
   { pfad: '/wirtschaft', titel: 'Wirtschaft und Verkehr', satz: 'Wovon Menschen leben, woraus Strom entsteht, wie Länder handeln und wo Straßen, Bahnen, Häfen und Flughäfen liegen.', themen: wirtschaftsthemen },
   { pfad: '/politik', titel: 'Politische Geografie', satz: 'Bündnisse und Staatsformen, Grenzen seit 1886, Meereszonen, Antarktis und umstrittene Gebiete mit den Sichten der Beteiligten.', themen: politikthemen },
+  { pfad: '/deutschland', titel: 'Deutschland', satz: 'Alle Länder, Kreise und Gemeinden auf einer Karte: Bevölkerung, Mieten, Wirtschaft, Klima, Landschaften und Schutzgebiete, mit Vergleich und Ranglisten.', themen: deutschlandthemen },
+  { pfad: '/saarland', titel: 'Saarland', satz: '52 Gemeinden mit ihren Ortsteilen, Höhen, Flüssen und Wäldern, dazu der Landkreis St. Wendel und der Bostalsee aus der Nähe.', themen: saarlandthemen },
 ];
 export const klima = new Map(klimazonen.map((k) => [k.nr, k]));
 export const quelle = new Map(quellen.map((q) => [q.id, q]));

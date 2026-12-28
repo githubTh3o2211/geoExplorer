@@ -449,6 +449,118 @@
   art: schaetzung
   verwendet: Wasserkreislauf und Wasservorräte auf der Seite Wasser an Land
   grenzen: 'Die Werte stammen aus vielen Einzelstudien und haben große Spannen, beim Grundwasser fast das Dreifache. Zu- und Abflüsse gleichen sich deshalb nicht genau aus.'
+- id: bkg-vg250
+  anbieter: 'Bundesamt für Kartographie und Geodäsie (BKG)'
+  datensatz: 'Verwaltungsgebiete 1:250 000 mit Einwohnerzahlen (VG250-EW)'
+  url: https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-250-000-mit-einwohnerzahlen-stand-31-12-vg250-ew-31-12.html
+  lizenz: 'Datenlizenz Deutschland, Namensnennung 2.0'
+  lizenzUrl: https://www.govdata.de/dl-de/by-2-0
+  nennung: '© BKG (2026) dl-de/by-2-0 (Daten verändert), Datenquellen: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf'
+  nutzung: 'Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht.'
+  stand: 'Gebiete und Einwohner am 31. Dezember 2025, Abruf im Dezember 2026'
+  aktualisierung: 'jährlich'
+  aufloesung: 'Maßstab 1:250 000, für die Anwendung zusätzlich vereinfacht'
+  art: karte
+  verwendet: 'Grenzen, Einwohner und Flächen der Länder, Kreise und Gemeinden auf den Seiten Deutschland und Saarland. Aus Einwohnern und Fläche ist die Bevölkerungsdichte berechnet'
+  grenzen: 'Grenzen sind für den Überblick gedacht und nicht für Grundstücke. Spätere Änderungen fehlen, etwa die Kreisfreiheit von Hanau ab 1. Januar 2026.'
+- id: bkg-dlm250
+  anbieter: 'Bundesamt für Kartographie und Geodäsie (BKG)'
+  datensatz: 'Digitales Landschaftsmodell 1:250 000 (DLM250)'
+  url: https://gdz.bkg.bund.de/index.php/default/digitales-landschaftsmodell-1-250-000-ebenen-dlm250-ebenen.html
+  lizenz: 'Datenlizenz Deutschland, Namensnennung 2.0'
+  lizenzUrl: https://www.govdata.de/dl-de/by-2-0
+  nennung: '© BKG (2026) dl-de/by-2-0 (Daten verändert)'
+  nutzung: 'Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht.'
+  stand: 'Abruf im Dezember 2026'
+  aktualisierung: 'jährlich'
+  aufloesung: 'Maßstab 1:250 000, für die Anwendung zusätzlich vereinfacht'
+  art: karte
+  verwendet: 'Flüsse, Seen, Straßen, Bahnstrecken, Schutzgebiete, Wald, Siedlung, Gewerbe und Tagebaue auf den Seiten Deutschland und Saarland. Der Waldanteil der Gebiete ist daraus berechnet'
+  grenzen: 'Kleine Waldstücke, Weiher, Wege und Schutzgebiete fehlen, von über 9.000 Naturschutzgebieten sind rund 1.400 enthalten. Der Waldanteil kann von amtlichen Statistiken um einige Prozentpunkte abweichen. Wanderwege im Saarland enthält der Datensatz nicht.'
+- id: bkg-gn250
+  anbieter: 'Bundesamt für Kartographie und Geodäsie (BKG)'
+  datensatz: 'Geographische Namen 1:250 000 (GN250)'
+  url: https://gdz.bkg.bund.de/index.php/default/geographische-namen-1-250-000-gn250.html
+  lizenz: 'Datenlizenz Deutschland, Namensnennung 2.0'
+  lizenzUrl: https://www.govdata.de/dl-de/by-2-0
+  nennung: '© BKG (2026) dl-de/by-2-0 (Daten verändert)'
+  nutzung: 'Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht.'
+  stand: 'Abruf im Dezember 2026'
+  aktualisierung: 'jährlich'
+  aufloesung: 'Namenspunkte für den Maßstab 1:250 000'
+  art: karte
+  verwendet: 'Namen und Lage von Orten, Ortsteilen, Landschaften, Bergen, Bahnhöfen und Bauwerken auf den Seiten Deutschland und Saarland'
+  grenzen: 'Der Punkt liegt in der Mitte des Namens, nicht genau am Rathaus oder Gipfel. Manche Einträge sind veraltet. Einwohnerzahlen von Ortsteilen fehlen. Bahnhöfe erscheinen nur, wenn ein Gleis mit Personenverkehr daneben liegt.'
+- id: bkg-dgm200
+  anbieter: 'Bundesamt für Kartographie und Geodäsie (BKG)'
+  datensatz: 'Digitales Geländemodell, Gitterweite 200 m (DGM200)'
+  url: https://gdz.bkg.bund.de/index.php/default/digitales-gelandemodell-gitterweite-200-m-dgm200.html
+  lizenz: 'Datenlizenz Deutschland, Namensnennung 2.0'
+  lizenzUrl: https://www.govdata.de/dl-de/by-2-0
+  nennung: '© BKG (2026) dl-de/by-2-0 (Daten verändert)'
+  nutzung: 'Nutzung und Bearbeitung frei, auch gewerblich. Quelle, Jahr des Bezugs, Lizenz und ein Hinweis auf Änderungen sind Pflicht.'
+  stand: 'Abruf im Dezember 2026'
+  aktualisierung: 'unregelmäßig'
+  aufloesung: 'ein Wert alle 200 m'
+  art: messung
+  verwendet: 'Relief und Höhenfarben der Seite Deutschland, mittlere Höhe der Länder, Kreise und Gemeinden'
+  grenzen: 'Enge Täler und einzelne Gipfel gehen bei dieser Gitterweite verloren. Für kleine Gemeinden ist die mittlere Höhe ungenau.'
+- id: copernicus-dem
+  anbieter: 'Europäische Union, ESA, DLR und Airbus Defence and Space'
+  datensatz: 'Copernicus DEM GLO-30, Höhenmodell'
+  url: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+  lizenz: 'Freie Lizenz für GLO-30'
+  lizenzUrl: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+  nennung: 'produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved'
+  nutzung: 'Weltweit frei nutzbar mit dieser Nennung.'
+  stand: 'Aufnahmen von 2010 bis 2015'
+  aktualisierung: 'unregelmäßig'
+  aufloesung: 'ein Wert etwa alle 30 m'
+  art: messung
+  verwendet: 'Relief der Seite Saarland'
+  grenzen: 'Das Modell zeigt die Oberfläche mit Baumkronen und Dächern, Wald wirkt dadurch höher. Neuere Halden, Tagebaue und Bauten fehlen.'
+- id: zensus2022
+  anbieter: 'Statistische Ämter des Bundes und der Länder'
+  datensatz: 'Zensus 2022, Regionaltabellen Demografie, Gebäude und Wohnungen, Bildung und Erwerbstätigkeit'
+  url: https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html
+  lizenz: 'Vervielfältigung und Verbreitung mit Quellenangabe gestattet'
+  lizenzUrl: https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html
+  nennung: '© Statistische Ämter des Bundes und der Länder 2024'
+  nutzung: 'Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe. Anteile sind eigene Berechnung.'
+  stand: 'Stichtag 15. Mai 2022'
+  aktualisierung: 'alle zehn Jahre'
+  aufloesung: 'Länder, Kreise und Gemeinden'
+  art: messung
+  verwendet: 'Alter, Staatsangehörigkeit, Schulabschluss, Miete, Eigentum, Leerstand und Heizung auf den Seiten Deutschland und Saarland'
+  grenzen: 'Zahlen sind zum Schutz der Befragten leicht verändert, das fällt in kleinen Gemeinden ins Gewicht. Schulabschlüsse stammen aus einer Stichprobe. Mieten enthalten auch alte Verträge. Für vier Gemeinden, die sich später zusammenschlossen, fehlen Werte.'
+- id: eurostat-kreise
+  anbieter: 'Eurostat'
+  datensatz: 'Regionalstatistik auf Ebene der Kreise (NUTS 3): demo_r_pjanaggr3, demo_r_gind3, nama_10r_3gdp, nama_10r_3empers'
+  url: https://ec.europa.eu/eurostat/databrowser/view/demo_r_gind3/default/table?lang=de
+  lizenz: 'CC BY 4.0'
+  lizenzUrl: https://ec.europa.eu/eurostat/web/main/help/copyright-notice
+  nennung: 'Quelle: Eurostat, eigene Berechnung'
+  nutzung: 'Weiterverwendung frei, auch gewerblich, wenn die Quelle genannt wird.'
+  stand: 'Bevölkerung bis 2025, Wirtschaft der Kreise bis 2023, Abruf im Dezember 2026'
+  aktualisierung: 'jährlich'
+  aufloesung: 'Länder und Kreise'
+  art: messung
+  verwendet: 'Zeitreihen, Geburten und Sterbefälle, Wanderung, Wirtschaftsleistung und Erwerbstätige auf den Seiten Deutschland und Saarland'
+  grenzen: 'Der Zensus 2022 führt zu einem Sprung in den Einwohnerzahlen. Die Wirtschaftsleistung ist nicht um Preissteigerung bereinigt und zählt am Arbeitsort. Nach Gebietsreformen beginnen manche Reihen später.'
+- id: dwd-raster
+  anbieter: 'Deutscher Wetterdienst (DWD)'
+  datensatz: 'Vieljährige Mittel 1991 bis 2020 von Lufttemperatur und Niederschlag, Raster für Deutschland'
+  url: https://opendata.dwd.de/climate_environment/CDC/grids_germany/multi_annual/
+  lizenz: 'CC BY 4.0'
+  lizenzUrl: https://creativecommons.org/licenses/by/4.0/
+  nennung: 'Quelle: Deutscher Wetterdienst, Rasterdaten bearbeitet'
+  nutzung: 'Nutzung und Bearbeitung frei, die Quelle ist zu nennen.'
+  stand: 'Mittel der Jahre 1991 bis 2020'
+  aktualisierung: 'alle zehn Jahre'
+  aufloesung: '1 km'
+  art: messung
+  verwendet: 'Temperatur und Niederschlag der Länder, Kreise und Gemeinden auf den Seiten Deutschland und Saarland'
+  grenzen: 'Zwischen den Messstationen ist gerechnet. Gezeigt ist das Mittel der Gebietsfläche, einzelne Orte können deutlich abweichen, vor allem im Gebirge.'
 - id: flaggen
   anbieter: 'flag-icons, Panayiotis Lipiridis und Beitragende'
   datensatz: Flaggen als SVG

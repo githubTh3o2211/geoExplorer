@@ -1,6 +1,6 @@
 # Roadmap
 
-Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser angesehen.
+Stand: 29. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser angesehen.
 
 | Phase | Stand |
 |---|---|
@@ -11,7 +11,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
 | 6 Simulationen | 11 fertig, für Version 1.0 folgt Stadtentwicklung, sechs weitere sind zurückgestellt |
 | 7 GIS-Labor | zurückgestellt, Messen und GeoJSON-Export gibt es auf der Karte |
-| 8 Regionale Module | für Version 1.0 nur Deutschland und Saarland, offen |
+| 8 Regionale Module | Deutschland und Saarland fertig bis auf die Lücken unten, andere Regionen zurückgestellt |
 | 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
 | 10 Qualitätssicherung | für Phase 1 bis 5 und 9 erledigt, läuft mit jeder Phase weiter |
 
@@ -19,7 +19,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 
 - **Kartenebenen ohne Daten:** Schutzgebiete als Flächen, Gesteine, Leitungen und Kraftwerke. Landnutzung gibt es auf der Seite Lebensräume, nicht als Ebene. Die Karte nennt fehlende Ebenen unter „Zu dieser Karte“. Bevölkerungsdichte gibt es als Raster auf der Seite Bevölkerung, auf der Weltkarte nur je Land.
 - **Länderseiten:** Geschichte, Kultur, Tierwelt und längere Texte zur Naturgeografie fehlen.
-- **Höhenauflösung:** rund 2 km. Für Mittelgebirge ist das grob, Phase 8 braucht feinere Daten.
+- **Höhenauflösung:** auf der Weltkarte rund 2 km. Für Mittelgebirge ist das grob. Die Karte von Deutschland rechnet mit 200 m, die des Saarlands mit 30 m.
 - **Klima und Länderfarben zugleich:** Die Klimaebene verdeckt die Einfärbung.
 - **Kontinenttexte:** Eine fachliche Durchsicht Satz für Satz steht aus.
 
@@ -48,7 +48,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Lücken im Modul Wasser an Land
 
-- Die Karte kennt 16.397 Teilgebiete. Kleinere Gewässer wie die Nahe oder der Bostalbach gehen darin auf, der Weg dorthin ist nur gestrichelt angedeutet. Feinere Flussgebiete kommen mit Phase 8.
+- Die Karte kennt 16.397 Teilgebiete. Kleinere Gewässer wie die Nahe oder der Bostalbach gehen darin auf, der Weg dorthin ist nur gestrichelt angedeutet. Auf den Karten von Deutschland und dem Saarland sind sie als Linien zu sehen, ohne Flussgebiet.
 - Die Antarktis fehlt in den Quelldaten. Kanäle und Überleitungen zwischen Flussgebieten sind nicht enthalten.
 - Der Abfluss ist berechnet und lässt Entnahmen durch Menschen weg. Flüsse wie Colorado oder Amudarja führen in Wirklichkeit viel weniger Wasser, die Seite weist darauf hin.
 - Hochwasser ist ein Text ohne Karte. Ein Modell gehört zu Phase 6.
@@ -72,20 +72,31 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Die Dichtekarte hat Felder von 0,1 Grad. Dörfer und Stadtteile sind darin nicht zu erkennen.
 - Städte haben Zahlen erst ab 1975, weil die einheitliche Abgrenzung auf Satellitenbildern beruht.
 - Wanderung zeigt den Bestand 1990 und 2024, keine jährlichen Bewegungen. Flucht hat einen Text, aber keine eigene Karte.
-- Stadtstruktur und ländliche Räume sind Texte. Karten einzelner Städte gehören zu Phase 8.
+- Stadtstruktur und ländliche Räume sind Texte. Karten einzelner Städte fehlen.
 
 ## Lücken in der Politischen Geografie
 
-- Historische Grenzen reichen von 1886 bis 2019. Kleine Staaten und Veränderungen unter etwa 10.000 km² fehlen, auch das Saarland mit seinem Sonderstatus. Dieser Teil gehört zu Phase 8.
+- Historische Grenzen reichen von 1886 bis 2019. Kleine Staaten und Veränderungen unter etwa 10.000 km² fehlen, auch das Saarland mit seinem Sonderstatus. Ihn behandelt die Seite Saarland als Text.
 - Organisationen stehen auf heutigen Grenzen. Frühere Mitglieder wie die Sowjetunion oder die DDR sind nur im Text erwähnt.
-- Verwaltungsgebiete zeigt die Weltkarte je Land in einer einzigen Ebene. Kreise und Gemeinden fehlen.
+- Verwaltungsgebiete zeigt die Weltkarte je Land in einer einzigen Ebene. Kreise und Gemeinden gibt es nur für Deutschland, auf der eigenen Seite.
 - Umstrittene Gebiete sind eine Auswahl von 14 Fällen mit Stand Dezember 2026. Sie veralten und brauchen regelmäßige Durchsicht.
 - Wahlen, Parteien und Kennzahlen zu Demokratie oder Pressefreiheit fehlen.
 - Der Datensatz der historischen Grenzen erlaubt nur nichtkommerzielle Nutzung, siehe [DATA_LICENSES.md](DATA_LICENSES.md).
 
+## Lücken bei Deutschland und Saarland
+
+- **Wanderwege** fehlen. Die offenen amtlichen Daten im Maßstab 1 : 250.000 enthalten für das Saarland keine.
+- **Einwohner der Ortsteile** fehlen. In den genutzten Quellen stehen Zahlen nur je Gemeinde.
+- **Geologie** ist Text. Eine geologische Karte ist auf Lizenz und Größe zu prüfen.
+- **Wirtschaft, Geburten und Wanderung** gibt es nur für Länder und Kreise, nicht für Gemeinden.
+- **Höhen im Saarland** stammen vom Satelliten, Baumkronen und Dächer zählen mit. Genauere Höhen des Landes sind nicht eingebaut.
+- **Wald** ist aus dem Landschaftsmodell berechnet. Kleine Waldstücke fehlen darin, amtliche Statistiken nennen höhere Anteile.
+- **Schulen, Krankenhäuser und andere Einrichtungen** fehlen. Solar- und Windparks sind weggelassen, weil ihre Namenspunkte in der Quelle teils weit neben den Anlagen liegen.
+- **Gebietsstand** ist der 31. Dezember 2025. Hanau ist seit dem 1. Januar 2026 kreisfrei, auf der Karte gehört es noch zum Main-Kinzig-Kreis.
+
 ## Lücken im Lernsystem
 
-- Es gibt 223 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
+- Es gibt 248 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
 - Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
 - Das Kartenquiz zu Flüssen und Gebirgen zeigt nur Flüsse, die in Natural Earth stehen. Lech, Havel, Lahn, Werra und Fulda fehlen dort oder sind nicht brauchbar.
@@ -121,9 +132,8 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 Der ursprüngliche Auftrag umfasst mehr, als der Unterricht braucht. Am 28. Dezember 2026 ist er deshalb gekürzt worden. Zu Version 1.0 fehlen noch:
 
 1. **Simulation Stadtentwicklung.** Sie nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
-2. **Deutschland und Saarland** mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
-3. **Lehrplan Erdkunde Saarland, Klassen 5 bis 10 und Grundkurs.** Das geht, sobald die Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus. Einführungsphase und Leistungskurs sind abgeglichen, siehe [LEHRPLAN.md](LEHRPLAN.md).
-4. **Schlussprüfung** der ganzen Anwendung. Dazu soll eine Lehrkraft Themen und Aufgaben gegenlesen.
+2. **Lehrplan Erdkunde Saarland, Klassen 5 bis 10 und Grundkurs.** Das geht, sobald die Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus. Einführungsphase und Leistungskurs sind abgeglichen, siehe [LEHRPLAN.md](LEHRPLAN.md).
+3. **Schlussprüfung** der ganzen Anwendung. Dazu soll eine Lehrkraft Themen und Aufgaben gegenlesen.
 
 ## Zurückgestellt
 

@@ -2,6 +2,11 @@
 
 ## Unveröffentlicht
 
+- Deutschland: Karte der Länder, Kreise und Gemeinden mit 18 Kennwerten aus Zensus 2022, Eurostat, Wetterdienst und amtlichen Geodaten, Vergleich zweier Gebiete mit Zeitreihen, Ranglisten, elf Themen und 13 Aufgaben
+- Saarland: Karte mit 52 Gemeinden, 396 Ortsteilen, feinem Relief, Gewässern, Flächennutzung, Schutzgebieten, Straßen, Bahnen, Gruben und Bauwerken, eigene Abschnitte zum Landkreis St. Wendel und zum Bostalsee, zwölf Themen und zwölf Aufgaben
+- Zwei neue Lernpfade: Zu Hause im Saarland, Deutschland auf Karten lesen
+- Die Suche findet deutsche Kreise, Gemeinden ab 5.000 Einwohnern und alle Orte im Saarland. Wer einen Namen genau eintippt, sieht den Ort vor Themen, die ihn nur erwähnen
+- Wer die Geodaten schon gebaut hat, ruft einmal `npm run daten:holen` und `node scripts/daten/bauen.mjs deutschland` auf
 - Simulation Klimazonen: Achsneigung, Sonne, Kohlendioxid und Wärmetransport ändern, dazu Licht, Temperatur und Zonen nach der Breite im Jahreslauf. Neues Thema zu den Ursachen der Klimazonen mit drei Aufgaben
 - Roadmap auf Version 1.0 gekürzt: Es fehlen Stadtentwicklung, Deutschland und Saarland, die Klassen 5 bis 10 und die Schlussprüfung
 - Simulation Vulkanausbruch: Magma von Kilauea, Mount St. Helens, Pinatubo und Laacher See steigt auf, je nach Gas, Zähigkeit und Schlot als Lavafontäne, Lavadom oder Aschesäule. Dazu ein Thema zu den Ausbruchsarten mit drei Aufgaben

@@ -19,7 +19,7 @@
         - { text: 'Formung durch Flüsse: Talformen, Mäander, Mündungsformen', stand: da, pfade: ['/simulation/flussentwicklung', '/geologie#talformen', '/geologie#flusslandschaften'] }
         - { text: 'Formung durch Eis: glaziale Serie', stand: da, pfade: ['/geologie#glaziale-serie', '/geologie#rundhoecker-schaeren', '/geologie#gletscher', '/erdgeschichte#heutige-landschaften', '/simulation/gletscherschmelze'] }
         - { text: 'Formung durch Wind', stand: da, pfade: ['/geologie#duenen', '/geologie#wuesten'] }
-        - { text: 'Gebirge und Flüsse Deutschlands und Europas verorten', stand: da, pfade: ['/quiz/gelaende?bereich=deutschland', '/quiz/gelaende?bereich=europa'] }
+        - { text: 'Gebirge und Flüsse Deutschlands und Europas verorten', stand: da, pfade: ['/quiz/gelaende?bereich=deutschland', '/quiz/gelaende?bereich=europa', '/deutschland#naturraeume', '/deutschland#fluesse', { text: 'Höhenkarte von Deutschland', pfad: '/deutschland?feld=relief' }] }
     - id: ep-klima
       titel: Klima als Lebensgrundlage
       umfang: rund 40 % der Zeit
@@ -36,10 +36,10 @@
       titel: Wirtschaftsräume im Wandel
       umfang: rund 30 % der Zeit
       inhalte:
-        - { text: 'Deutschland in Europa: Lage, Länder, Städte', stand: da, pfade: [{ text: 'Deutschland', pfad: '/land/DEU' }, '/politik#deutschland', '/politik#gliederung', '/quiz/staedte?bereich=europa'] }
+        - { text: 'Deutschland in Europa: Lage, Länder, Städte', stand: da, pfade: ['/deutschland#verwaltung', { text: 'Karte der Länder, Kreise und Gemeinden', pfad: '/deutschland' }, { text: 'Deutschland', pfad: '/land/DEU' }, '/politik#deutschland', '/politik#gliederung', '/quiz/staedte?bereich=europa'] }
         - { text: 'Wirtschaftssektoren und Tertiärisierung', stand: da, pfade: ['/wirtschaft#sektoren'] }
         - { text: 'Strukturwandel in altindustriellen Räumen', stand: da, pfade: ['/wirtschaft#standortfaktoren', '/wirtschaft#ruhrgebiet', '/wirtschaft#industrie'] }
-        - { text: 'Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa', stand: da, pfade: ['/wirtschaft#aktivraeume', '/bevoelkerung#laendliche-raeume', '/bevoelkerung#verteilung'] }
+        - { text: 'Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa', stand: da, pfade: ['/wirtschaft#aktivraeume', '/deutschland#stadt-und-land', '/deutschland#wirtschaftsraeume', '/saarland#siedlung', '/bevoelkerung#laendliche-raeume', '/bevoelkerung#verteilung'] }
         - { text: 'Fossile und erneuerbare Energieträger, Energiewende', stand: da, pfade: ['/wirtschaft#energiewende', '/wirtschaft#energie', '/wirtschaft#strom'] }
         - { text: 'CO₂-Fußabdruck und ökologischer Fußabdruck', stand: da, pfade: ['/wirtschaft#fussabdruck'] }
 
@@ -105,7 +105,7 @@
       umfang: 10 Stunden
       inhalte:
         - { text: 'Harte und weiche Standortfaktoren', stand: da, pfade: ['/wirtschaft#standortfaktoren'] }
-        - { text: 'Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland', stand: da, pfade: ['/wirtschaft#ruhrgebiet', '/wirtschaft#industrie', '/erdgeschichte#steinkohle'] }
+        - { text: 'Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland', stand: da, pfade: ['/wirtschaft#ruhrgebiet', '/wirtschaft#industrie', '/saarland#kohle-und-stahl', '/saarland#wirtschaft-heute', '/erdgeschichte#steinkohle'] }
         - { text: 'Lange Wellen der Konjunktur nach Kondratieff', stand: da, pfade: ['/wirtschaft#lange-wellen'] }
         - { text: 'Drei Sektoren und das Dreiecksdiagramm', stand: da, pfade: ['/wirtschaft#strukturdreieck', '/wirtschaft#sektoren'] }
         - { text: 'Neue Standorte für Forschung und Technik', stand: da, pfade: ['/wirtschaft#innovationsstandorte'] }
