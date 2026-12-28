@@ -77,6 +77,107 @@
   zeige: { text: Lagos und Umgebung, feld: dichte, land: NGA, nah: true, staedte: true }
   quellen:
     - { titel: 'UN-Habitat: Bericht zu Nachhaltigkeitsziel 11 (2026)', url: https://unhabitat.org/media/news/delivering-housing-and-transforming-slums-is-key-to-achieving-sdg-11-new-un-report-says }
+- id: stadtbegriff
+  titel: Was eine Stadt ausmacht
+  begriffe: [Stadtbegriff, Großstadt, Mittelstadt, Kleinstadt, Zentralität, zentraler Ort, Oberzentrum, Mittelzentrum, Grundzentrum, Christaller]
+  einfach: 'Eine Stadt hat viele Menschen, dichte Häuser und Dinge, die auch Leute aus der Umgebung brauchen. Brötchen gibt es überall, eine Universitätsklinik nur in wenigen Städten.'
+  text: >-
+    Nach der Statistik zählt die Einwohnerzahl: ab 5.000 Kleinstadt, ab 20.000 Mittelstadt, ab 100.000 Großstadt. Geografisch gehören
+    dichte Bebauung, Arbeitsteilung und Bedeutung für das Umland dazu. Dieser Überschuss an Angeboten heißt Zentralität. Walter
+    Christaller entwarf 1933 ein Modell, in dem Orte Stufen bilden, je nachdem, wie weit Menschen für eine Ware fahren. Die
+    Raumplanung nutzt das bis heute. Grundzentren decken den täglichen Bedarf, Mittelzentren haben Fachärzte und weiterführende Schulen, Oberzentren
+    Hochschulen und Theater. Im Saarland ist nur Saarbrücken Oberzentrum. Das Modell nimmt eine gleichmäßige Ebene an. In
+    Wirklichkeit verzerren Berge, Grenzen, Autos und Onlinehandel das Bild.
+  quellen:
+    - { titel: 'bpb, Politiklexikon: Stadt', url: https://www.bpb.de/kurz-knapp/lexika/politiklexikon/18292/stadt/ }
+    - { titel: 'Erdkunde: Zentrale Orte, zur Karriere und Krise eines Konzepts', url: https://www.erdkunde.uni-bonn.de/article/view/2332 }
+    - { titel: 'Saarland: Landesentwicklungsplan, Teilabschnitt Siedlung 2006', url: https://geoportal.saarland.de/abgabe_gdz/Landesplanung/Broschuere_LEP_TA_Siedlung_2006.pdf }
+- id: stadttypen
+  titel: Städte aus verschiedenen Zeiten
+  begriffe: [Römerstadt, mittelalterliche Stadt, Bürgerstadt, Residenzstadt, Industriestadt, Mietskaserne, Großwohnsiedlung, Stadtgrundriss]
+  einfach: 'Am Plan einer Stadt sieht man, wann sie entstand. Enge krumme Gassen sind oft aus dem Mittelalter. Gerade Straßen, die auf ein Schloss zulaufen, stammen meist von Fürsten.'
+  text: >-
+    Römische Städte wie Trier oder Köln folgten einem rechtwinkligen Straßennetz. Die meisten deutschen Städte wurden zwischen 1100 und 1400 gegründet:
+    Mauer, Markt, Kirche und Rathaus in der Mitte, gewohnt und gearbeitet wurde im selben Haus. Fürsten ließen vom 16. bis 18.
+    Jahrhundert Residenzen planen, mit Schloss, Achsen und Parks. Die Industrialisierung sprengte im 19. Jahrhundert die Mauern. Es kamen Bahnhöfe, Fabriken, enge
+    Mietskasernen und Villenviertel. Im 20. Jahrhundert folgten Großwohnsiedlungen am Stadtrand. Fast jede Stadt enthält mehrere
+    dieser Schichten. Ein Grundriss allein beweist das Alter aber nicht, denn nach Bränden und Kriegen baute man neu, mal auf den alten Linien, mal
+    quer dazu.
+  quellen:
+    - { titel: 'Klett, TERRA: Historische Stadttypen bis Ende des 19. Jahrhunderts', url: https://www2.klett.de/sixcms/media.php/229/104109-3102.pdf }
+    - { titel: 'Klett, TERRA: Genetische Stadttypen in Europa im Überblick', url: https://www2.klett.de/sixcms/media.php/229/ab312104707_ol_m75ah9_eur-stadttypen_117.pdf }
+- id: city
+  titel: City, Viertel und ihre Aufgaben
+  begriffe: [City, funktionale Gliederung, Bodenpreis, Tagbevölkerung, Nachtbevölkerung, Mischgebiet, Gewerbegebiet, Citybildung]
+  einfach: 'In der Mitte der Stadt sind Geschäfte und Büros. Am Tag ist dort viel los, nachts wenig, denn kaum jemand kann sich dort eine Wohnung leisten. Gewohnt wird eher drumherum.'
+  text: >-
+    Städte teilen sich Aufgaben auf: Einkaufen und Verwaltung im Zentrum, gemischte Viertel darum, Wohngebiete, Gewerbe und Industrie
+    weiter außen. Ein Grund ist der Bodenpreis. Er ist dort am höchsten, wo die meisten Menschen vorbeikommen. Zahlen kann ihn, wer auf wenig Fläche
+    viel Umsatz macht, darum wird hoch gebaut und Wohnen verdrängt. So entsteht die City mit vielen Menschen am Tag und wenigen in der
+    Nacht. Auch in ihr bilden sich Bereiche, etwa Fußgängerzone, Banken- und Behördenviertel. Einkaufszentren am Stadtrand und der Onlinehandel setzen
+    sie unter Druck, Kaufhäuser stehen leer. Viele Städte holen deshalb Wohnungen, Kultur und Grün zurück in die Mitte. Modelle mit
+    Ringen oder Sektoren helfen beim Ordnen, passen aber auf keine Stadt genau.
+  quellen:
+    - { titel: 'Diercke: Wie entwickeln sich Städte?', url: https://diercke.de/node/3374 }
+    - { titel: 'Klett, TERRA: Die City', url: https://www2.klett.de/sixcms/media.php/229/29260X-8401.pdf }
+- id: stadt-umland
+  titel: Raus aus der Stadt und zurück
+  begriffe: [Urbanisierung, Suburbanisierung, Desurbanisierung, Reurbanisierung, Speckgürtel, Zersiedelung, Pendler]
+  einfach: 'Viele Familien zogen aus der Stadt ins Umland, weil ein Haus dort billiger ist. Später wollten wieder mehr Menschen in der Stadt leben. Städte wachsen also nicht immer nur nach innen oder außen.'
+  text: >-
+    Während der Industrialisierung wuchsen die Kernstädte, das heißt Urbanisierung. Nach dem Zweiten Weltkrieg verlagerten sich Menschen,
+    Betriebe und Läden ins Umland: Suburbanisierung. Bauland war dort günstiger, und das Auto machte lange Wege möglich. Folgen
+    sind Pendelverkehr, zersiedelte Landschaft und fehlende Steuern in der Kernstadt. Verlieren Stadt und Umland zusammen an
+    Einwohnern, spricht man von Desurbanisierung. Reurbanisierung meint die Rückkehr in die Kernstadt, getragen von Jüngeren,
+    Zugewanderten und kleinen Haushalten. Das Modell mit vier Phasen beschreibt Städte in Europa, es ist keine feste Abfolge. In
+    Ostdeutschland drängte sich die Suburbanisierung in die Jahre nach 1990, und hohe Mieten treiben heute wieder Familien ins Umland.
+  quellen:
+    - { titel: 'Diercke: Wie entwickeln sich Städte?', url: https://diercke.de/node/3374 }
+    - { titel: 'bpb, Lange Wege der Deutschen Einheit: Suburbanisierung', url: https://www.bpb.de/themen/deutsche-einheit/lange-wege-der-deutschen-einheit/501253/suburbanisierung/ }
+- id: gentrifizierung
+  titel: Segregation und Gentrifizierung
+  begriffe: [Segregation, Gentrifizierung, Verdrängung, Pioniere, Aufwertung, Milieuschutz]
+  einfach: 'Arme und Reiche wohnen oft in verschiedenen Vierteln. Wird ein billiges Viertel beliebt, steigen die Mieten. Dann müssen Menschen wegziehen, die schon lange dort wohnen.'
+  text: >-
+    Segregation heißt, dass sich Gruppen ungleich über die Stadt verteilen, nach Einkommen, Alter oder Herkunft. Ein Teil wählt das selbst,
+    ein Teil hat wegen der Mieten keine Wahl. Gentrifizierung beschreibt den Wandel eines Viertels, bei dem wohlhabendere Haushalte
+    ärmere verdrängen. Ruth Glass prägte das Wort 1964 für London. Im Modell kommen zuerst Pioniere mit wenig Geld, etwa Studierende
+    und Künstler. Kneipen und Galerien machen das Viertel bekannt, Besserverdienende folgen, Häuser werden saniert, Mieten steigen.
+    Am Ende ziehen auch die Pioniere fort. Nicht jedes Viertel durchläuft alle Phasen. Sanierte Häuser und neue Läden sind ein
+    Gewinn, die Frage ist, für wen. Städte steuern mit Sozialwohnungen und Regeln für Umbauten gegen.
+  verweis: { text: Slums und informelle Siedlungen, pfad: '/bevoelkerung#wohnen' }
+  quellen:
+    - { titel: 'bpb: Gentrifizierung, Ursachen, Formen und Folgen', url: https://www.bpb.de/themen/stadt-land/stadt-und-gesellschaft/216871/gentrifizierung-ursachen-formen-und-folgen/ }
+    - { titel: 'Diercke: Wie entwickeln sich Städte?', url: https://diercke.de/node/3374 }
+- id: leitbilder
+  titel: Wie eine gute Stadt aussehen soll
+  begriffe: [Leitbild, Gartenstadt, Howard, Charta von Athen, Funktionstrennung, autogerechte Stadt, kompakte Stadt, nachhaltige Stadt, Leipzig-Charta]
+  einfach: 'Jede Zeit hatte eigene Ideen für die beste Stadt. Einmal sollten es Gärten sein, dann breite Straßen für Autos. Heute will man kurze Wege, Grün und Platz zum Radfahren.'
+  text: >-
+    Ebenezer Howard schlug 1898 Gartenstädte vor: begrenzte, eigenständige Orte im Grünen gegen das Elend der Großstadt. Die Charta
+    von Athen von 1933 wollte Wohnen, Arbeiten, Erholung und Verkehr räumlich trennen. Nach dem Krieg folgten in der Bundesrepublik die
+    gegliederte und aufgelockerte und die autogerechte Stadt, ab den 1960er-Jahren dichte Großsiedlungen. Kritik traf öde
+    Schlafstädte, lange Wege und den Flächenverbrauch. Seit den 1970er-Jahren rückte die behutsame Erneuerung alter Viertel vor. Heute gilt die
+    kompakte, gemischte Stadt der kurzen Wege als Ziel. Die Neue Leipzig-Charta der EU-Staaten von 2020 fordert sie gerecht, grün
+    und produktiv. Ein Leitbild ist ein Wunsch, kein Gesetz, und dichtes Bauen kann mit Frischluft und Grün in Konflikt geraten.
+  quellen:
+    - { titel: 'bpb, Aus Politik und Zeitgeschichte: Leitbilder der Stadtentwicklung in der Bundesrepublik Deutschland', url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/533936/leitbilder-der-stadtentwicklung-in-der-bundesrepublik-deutschland/ }
+    - { titel: 'Astleithner: Das Leitbild „Nachhaltige Stadt“', url: https://boku.ac.at/fileadmin/data/H03000/H73000/H73700/Publikationen/Working_Papers/working-paper-59-web.pdf }
+    - { titel: 'Neue Leipzig-Charta 2020 (PDF)', url: https://amenagement-territoire.public.lu/content/dam/amenagement_territoire/fr/developpement_regional_poles_urbains/08-2021/neue-leipzig-charta-2020-de.pdf }
+- id: stadtklima
+  titel: Warum es in der Stadt wärmer ist
+  begriffe: [Stadtklima, städtische Wärmeinsel, Versiegelung, Kaltluftschneise, Tropennacht, Stadtökologie, Schwammstadt, Dachbegrünung]
+  einfach: 'Beton und Asphalt speichern am Tag Wärme und geben sie nachts ab. Bäume und Wiesen kühlen dagegen. Deshalb bleibt es in der Stadt nachts oft viel wärmer als auf dem Land.'
+  text: >-
+    Die städtische Wärmeinsel ist der Temperaturunterschied zwischen Stadt und Umland. In klaren, windstillen Nächten kann er in
+    großen Städten bis zu 10 Grad erreichen. Im Mittel liegt das tägliche Maximum in den meisten deutschen Städten bei 2 bis 4 Grad.
+    Mauern und Straßen speichern Wärme, enge Häuserschluchten halten sie fest, Heizungen und Motoren geben weitere ab. Regen fließt in die
+    Kanalisation, statt zu verdunsten und zu kühlen. Tropennächte über 20 Grad häufen sich, das belastet vor allem Alte und Kranke. Helfen
+    können Bäume, begrünte Dächer, entsiegelte Höfe, die Wasser wie ein Schwamm aufnehmen, und freie Schneisen für kühle Luft aus dem
+    Umland. Für Tiere und Pflanzen ist die Stadt dabei kein toter Raum: Parks, Brachen und Bahndämme bieten viele kleine Lebensräume.
+  verweis: { text: Wie das Klima vor Ort entsteht, pfad: '/klima' }
+  quellen:
+    - { titel: 'Deutscher Wetterdienst: Städtische Wärmeinsel', url: https://www.dwd.de/DE/klimaumwelt/klimaforschung/klimawirk/stadtpl/projekt_waermeinseln/projekt_waermeinseln_node.html }
 - id: laendliche-raeume
   titel: Ländliche Räume
   einfach: 'Auf dem Land leben weniger Menschen auf viel Fläche. Manche Dörfer schrumpfen, weil Junge wegziehen. Andere wachsen, weil Wohnen dort günstiger ist und die Stadt nah liegt.'

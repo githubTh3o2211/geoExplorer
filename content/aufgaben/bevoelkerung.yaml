@@ -107,3 +107,68 @@ aufgaben:
       - { text: 'In dem Jahr sind sehr viele Menschen umgezogen', warum: 'So große Verschiebungen brauchen Jahrzehnte.' }
       - { text: 'Eine Quelle zählt nur Megastädte', warum: 'In Megastädten lebt nur ein kleiner Teil der Menschheit, das ergäbe viel weniger als 45 Prozent.' }
     erklaerung: 'Die Vereinten Nationen nutzen seit 2025 eine einheitliche Abgrenzung nach Dichte und Größe, danach sind es 45 Prozent. Zählt man, was die Staaten selbst Stadt nennen, kommt man auf etwa 58 Prozent. Vergleiche nie Werte mit verschiedener Definition.'
+  - id: zentrale-orte
+    stufe: 2
+    thema: stadtbegriff
+    art: folge
+    frage: Ordne die Angebote danach, wie weit Menschen dafür üblicherweise fahren.
+    von: Kurzer Weg
+    bis: Weiter Weg
+    reihe: [Bäckerei, Gymnasium, Universitätsklinik]
+    erklaerung: 'Brot braucht man täglich, also gibt es viele Bäckereien. Eine große Klinik braucht sehr viele Menschen im Umkreis. Darauf beruhen Grund-, Mittel- und Oberzentren.'
+  - id: stadttyp-merkmal
+    stufe: 2
+    thema: stadttypen
+    art: zuordnung
+    frage: Aus welcher Zeit stammt der Teil einer Stadt?
+    paare: [['Mauer, Markt und enge Gassen', Mittelalter], [Straßen laufen auf ein Schloss zu, Residenzstadt], ['Bahnhof, Fabrik und Mietskasernen', Industrialisierung], [Hohe Wohnblocks mit eigenem Einkaufszentrum, 20. Jahrhundert]]
+    erklaerung: 'Viele Städte zeigen alle vier Schichten, von der Mitte nach außen. Ausnahmen gibt es, wenn nach Krieg oder Brand neu gebaut wurde.'
+  - id: city-nacht
+    stufe: 2
+    thema: city
+    art: wahl
+    frage: In der City einer Großstadt sind nachts nur wenige Menschen. Was ist der wichtigste Grund?
+    antworten:
+      - { text: 'Hohe Bodenpreise verdrängen das Wohnen', richtig: true }
+      - { text: 'Nachts darf niemand in die Innenstadt', warum: 'Ein solches Verbot gibt es nicht.' }
+      - { text: 'Im Zentrum ist der Boden zum Bauen von Wohnungen zu weich', warum: 'Dort stehen sogar die höchsten Gebäude der Stadt.' }
+      - { text: 'Die Menschen ziehen jeden Abend ins Hotel', warum: 'Die meisten fahren nach der Arbeit nach Hause in andere Viertel.' }
+    erklaerung: 'Büros und Läden können mehr für den Platz zahlen als Mieter. Deshalb ist die Bevölkerung am Tag viel größer als in der Nacht.'
+  - id: umland-begriffe
+    stufe: 3
+    thema: stadt-umland
+    art: zuordnung
+    frage: Welcher Begriff beschreibt die Entwicklung?
+    paare: [[Familien und Betriebe ziehen ins Umland, Suburbanisierung], [Die Kernstadt gewinnt wieder Einwohner, Reurbanisierung], [Stadt und Umland verlieren Einwohner, Desurbanisierung], [Landbewohner ziehen in die wachsende Industriestadt, Urbanisierung]]
+    erklaerung: 'Die vier Begriffe stammen aus einem Phasenmodell. In Wirklichkeit laufen mehrere Entwicklungen gleichzeitig.'
+  - id: gentrifizierung-folge
+    stufe: 3
+    thema: gentrifizierung
+    art: folge
+    frage: Wie läuft Gentrifizierung im Modell ab?
+    von: Zuerst
+    bis: Zuletzt
+    reihe: [Studierende und Künstler ziehen in ein billiges Viertel, Cafés und Galerien machen das Viertel bekannt, Häuser werden saniert und Mieten steigen, Alteingesessene und auch Künstler ziehen fort]
+    erklaerung: 'Das Modell beschreibt einen typischen Ablauf. Manche Viertel bleiben in einer Phase stehen, etwa weil Mieten geschützt sind.'
+  - id: leitbild-kritik
+    stufe: 4
+    thema: leitbilder
+    art: wahl
+    frage: Welche Folge hatte die Trennung von Wohnen und Arbeiten, wie sie die Charta von Athen forderte?
+    antworten:
+      - { text: 'Längere Wege und Viertel, die tagsüber leer sind', richtig: true }
+      - { text: 'Mehr Lärm und Rauch direkt neben den Wohnungen', warum: 'Gerade davor sollte die Trennung schützen. Das war ihr Ziel.' }
+      - { text: 'Ein Ende des Verkehrs, weil alles in einem Haus liegt', warum: 'So lebte man eher in der mittelalterlichen Stadt.' }
+      - { text: 'Sehr kleine Städte, die nicht mehr wachsen durften', warum: 'Eine Obergrenze gehörte zur Gartenstadt von Howard.' }
+    erklaerung: 'Die Trennung machte Wohnungen heller und gesünder. Zugleich entstanden Schlafstädte und viel Verkehr. Darum setzt man heute eher auf Mischung.'
+  - id: waermeinsel
+    stufe: 2
+    thema: stadtklima
+    art: wahl
+    frage: Wann ist der Temperaturunterschied zwischen Großstadt und Umland am größten?
+    antworten:
+      - { text: In einer klaren Nacht ohne Wind, richtig: true }
+      - { text: An einem bewölkten Mittag mit Regen, warum: 'Wolken und Regen gleichen Unterschiede aus.' }
+      - { text: Bei Sturm am späten Nachmittag, warum: 'Wind mischt die Luft von Stadt und Umland.' }
+      - { text: Mittags bei Sonnenschein, warum: 'Dann heizt sich auch das Umland stark auf. Der Unterschied ist kleiner als nachts.' }
+    erklaerung: 'Wiesen kühlen nach Sonnenuntergang schnell aus. Mauern und Asphalt geben die Wärme des Tages langsam ab. Der Unterschied kann 10 Grad erreichen.'

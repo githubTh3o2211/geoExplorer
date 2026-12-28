@@ -38,10 +38,10 @@
       inhalte:
         - { text: 'Deutschland in Europa: Lage, Länder, Städte', stand: da, pfade: [{ text: 'Deutschland', pfad: '/land/DEU' }, '/politik#deutschland', '/politik#gliederung', '/quiz/staedte?bereich=europa'] }
         - { text: 'Wirtschaftssektoren und Tertiärisierung', stand: da, pfade: ['/wirtschaft#sektoren'] }
-        - { text: 'Strukturwandel in altindustriellen Räumen', stand: teils, pfade: ['/wirtschaft#industrie'], luecke: 'Standortfaktoren und das Ruhrgebiet' }
-        - { text: 'Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa', stand: teils, pfade: ['/bevoelkerung#laendliche-raeume', '/bevoelkerung#verteilung'], luecke: 'Aktiv- und Passivräume und ihre Merkmale' }
-        - { text: 'Fossile und erneuerbare Energieträger, Energiewende', stand: teils, pfade: ['/wirtschaft#energie', '/wirtschaft#strom'], luecke: 'die Energiewende in Deutschland mit Zielen und Streitpunkten' }
-        - { text: 'CO₂-Fußabdruck und ökologischer Fußabdruck', stand: fehlt, luecke: 'beide Maße mit ihren Grenzen' }
+        - { text: 'Strukturwandel in altindustriellen Räumen', stand: da, pfade: ['/wirtschaft#standortfaktoren', '/wirtschaft#ruhrgebiet', '/wirtschaft#industrie'] }
+        - { text: 'Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa', stand: da, pfade: ['/wirtschaft#aktivraeume', '/bevoelkerung#laendliche-raeume', '/bevoelkerung#verteilung'] }
+        - { text: 'Fossile und erneuerbare Energieträger, Energiewende', stand: da, pfade: ['/wirtschaft#energiewende', '/wirtschaft#energie', '/wirtschaft#strom'] }
+        - { text: 'CO₂-Fußabdruck und ökologischer Fußabdruck', stand: da, pfade: ['/wirtschaft#fussabdruck'] }
 
 - id: leistungskurs
   titel: Leistungskurs der Hauptphase
@@ -99,31 +99,31 @@
         - { text: 'Formen der Vereisung von Rundhöcker bis Urstromtal', stand: da, pfade: ['/geologie#rundhoecker-schaeren', '/geologie#glaziale-serie', '/geologie#gletscher', '/erdgeschichte#eiszeiten', '/geologie#kuesten'] }
         - { text: 'Borealer Nadelwald, Tundra und Permafrost', stand: da, pfade: ['/leben', '/geologie#permafrost'] }
         - { text: 'Podsol als Bodentyp kühler, feuchter Gebiete', stand: da, pfade: ['/geologie#bodentypen'] }
-        - { text: 'Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels', stand: teils, pfade: [{ text: 'Finnland', pfad: '/land/FIN' }, { text: 'Finnland, Schweden und Norwegen im Vergleich', pfad: '/vergleich?laender=FIN,SWE,NOR' }, '/klima#klimawandel'], luecke: 'Forstwirtschaft und Strukturwandel in Finnland' }
+        - { text: 'Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels', stand: da, pfade: ['/wirtschaft#finnland', { text: 'Finnland', pfad: '/land/FIN' }, { text: 'Finnland, Schweden und Norwegen im Vergleich', pfad: '/vergleich?laender=FIN,SWE,NOR' }, '/klima#klimawandel'] }
     - id: lk-wirtschaft
       titel: Wirtschaftsräume im Wandel
       umfang: 10 Stunden
       inhalte:
-        - { text: 'Harte und weiche Standortfaktoren', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland', stand: teils, pfade: ['/wirtschaft#industrie', '/erdgeschichte#steinkohle'], luecke: 'das Ruhrgebiet und die Umnutzung alter Flächen' }
-        - { text: 'Lange Wellen der Konjunktur nach Kondratieff', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Drei Sektoren und das Dreiecksdiagramm', stand: teils, pfade: ['/wirtschaft#sektoren'], luecke: 'das Dreiecksdiagramm lesen' }
-        - { text: 'Neue Standorte für Forschung und Technik', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Harte und weiche Standortfaktoren', stand: da, pfade: ['/wirtschaft#standortfaktoren'] }
+        - { text: 'Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland', stand: da, pfade: ['/wirtschaft#ruhrgebiet', '/wirtschaft#industrie', '/erdgeschichte#steinkohle'] }
+        - { text: 'Lange Wellen der Konjunktur nach Kondratieff', stand: da, pfade: ['/wirtschaft#lange-wellen'] }
+        - { text: 'Drei Sektoren und das Dreiecksdiagramm', stand: da, pfade: ['/wirtschaft#strukturdreieck', '/wirtschaft#sektoren'] }
+        - { text: 'Neue Standorte für Forschung und Technik', stand: da, pfade: ['/wirtschaft#innovationsstandorte'] }
     - id: lk-stadt
       titel: Städte im Wandel
       umfang: 12 Stunden
       inhalte:
-        - { text: 'Was eine Stadt ist, Zentralität und Stadttypen aus verschiedenen Epochen', stand: teils, pfade: ['/bevoelkerung#verstaedterung'], luecke: 'Zentralität und historische Stadttypen' }
-        - { text: 'Aufbau der Stadt: City, Viertel und ihre Aufgaben', stand: teils, pfade: ['/bevoelkerung#wohnen'], luecke: 'City und funktionale Gliederung' }
-        - { text: 'Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Leitbilder von der Gartenstadt bis zur nachhaltigen Stadt', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Stadtklima und Stadtökologie', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Was eine Stadt ist, Zentralität und Stadttypen aus verschiedenen Epochen', stand: da, pfade: ['/bevoelkerung#stadtbegriff', '/bevoelkerung#stadttypen', '/bevoelkerung#verstaedterung'] }
+        - { text: 'Aufbau der Stadt: City, Viertel und ihre Aufgaben', stand: da, pfade: ['/bevoelkerung#city', '/bevoelkerung#wohnen'] }
+        - { text: 'Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung', stand: da, pfade: ['/bevoelkerung#stadt-umland', '/bevoelkerung#gentrifizierung'] }
+        - { text: 'Leitbilder von der Gartenstadt bis zur nachhaltigen Stadt', stand: da, pfade: ['/bevoelkerung#leitbilder'] }
+        - { text: 'Stadtklima und Stadtökologie', stand: da, pfade: ['/bevoelkerung#stadtklima'] }
     - id: lk-europa
       titel: Europa zwischen Zusammenwachsen und Ungleichheit
       umfang: 10 Stunden
       inhalte:
-        - { text: 'Schritte der europäischen Einigung, Binnenmarkt und Währungsunion', stand: teils, pfade: ['/politik#europa', { text: 'EU-Mitglieder in jedem Jahr', pfad: '/politik?bund=eu&jahr=2004' }], luecke: 'Montanunion und die Stufen bis zur Europäischen Union' }
-        - { text: 'Wirtschaftliche Unterschiede zwischen Regionen und ihre Förderung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Schritte der europäischen Einigung, Binnenmarkt und Währungsunion', stand: da, pfade: ['/politik#einigung', '/politik#europa', { text: 'EU-Mitglieder in jedem Jahr', pfad: '/politik?bund=eu&jahr=2004' }] }
+        - { text: 'Wirtschaftliche Unterschiede zwischen Regionen und ihre Förderung', stand: da, pfade: ['/wirtschaft#regionalfoerderung'] }
         - { text: 'Strukturschwache ländliche Räume', stand: da, pfade: ['/bevoelkerung#laendliche-raeume'] }
     - id: lk-entwicklung
       titel: Ungleiche Entwicklung in der Welt
@@ -135,7 +135,7 @@
         - { text: 'Kolonialzeit in Afrika, Unabhängigkeit und Folgen', stand: da, pfade: ['/politik#entkolonialisierung', '/politik#grenzen', { text: 'Grenzen und Kolonien 1914', pfad: '/politik?feld=grenzen&jahr=1914' }] }
         - { text: 'Terms of Trade und die Stellung im Welthandel', stand: fehlt, luecke: 'das ganze Thema' }
         - { text: 'Theorien der Entwicklung und fragmentierende Entwicklung', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Ökologischer Fußabdruck und ökologischer Rucksack', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Ökologischer Fußabdruck und ökologischer Rucksack', stand: da, pfade: ['/wirtschaft#fussabdruck'] }
     - id: lk-ernaehrung
       titel: Ernährung der Weltbevölkerung
       umfang: 16 Stunden

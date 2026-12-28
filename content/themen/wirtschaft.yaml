@@ -6,6 +6,21 @@
   zeige: { text: Arbeit in der Landwirtschaft 1991, feld: bauern, jahr: 1991 }
   quellen:
     - { titel: 'Weltbank: Beschäftigte in der Landwirtschaft (Schätzung der ILO)', url: https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS }
+- id: strukturdreieck
+  titel: Das Dreiecksdiagramm lesen
+  begriffe: [Strukturdreieck, Dreiecksdiagramm, primärer Sektor, sekundärer Sektor, tertiärer Sektor, Tertiärisierung, Fourastié]
+  einfach: 'Landwirtschaft, Industrie und Dienstleistungen ergeben zusammen immer 100 Prozent. Darum passt ein ganzes Land als ein Punkt in ein Dreieck. Wandert der Punkt, hat sich die Arbeit verändert.'
+  text: >-
+    Jede Ecke steht für 100 Prozent eines Sektors, die gegenüberliegende Seite für 0 Prozent. Um einen Anteil abzulesen, folgt man
+    vom Punkt einer Linie parallel zu dieser Seite bis zur Skala. Zwei Werte reichen, der dritte ergibt sich als Rest. Die Bahn eines
+    Landes durch die Jahre zeigt seinen Strukturwandel. Der Ökonom Jean Fourastié erwartete, dass sich die Arbeit zuerst zur
+    Industrie und dann zu den Dienstleistungen verlagert. Viele frühe Industrieländer passen dazu. Andere Länder springen von der
+    Landwirtschaft fast direkt zu Dienstleistungen, ihre Bahn läuft flach am unteren Rand. Wie viel ein Sektor erwirtschaftet, sagt
+    das Diagramm nicht, denn es zählt hier nur Beschäftigte.
+  zusatz: dreieck
+  quellen:
+    - { titel: 'Golden Software: Reading Ternary Diagrams', url: https://grapherhelp.goldensoftware.com/Graphs/Reading_Ternary_Diagrams.htm }
+    - { titel: 'Weltbank: Beschäftigte in der Industrie (Schätzung der ILO)', url: https://data.worldbank.org/indicator/SL.IND.EMPL.ZS }
 - id: wohlstand
   titel: Wie misst man Wohlstand?
   einfach: 'Oft teilt man alles, was ein Land in einem Jahr herstellt, durch die Zahl seiner Einwohner. Das zeigt, wie stark die Wirtschaft ist. Es sagt nicht, ob es allen gut geht.'
@@ -30,6 +45,19 @@
   verweis: { text: Karte der Äcker seit dem Jahr 850, pfad: '/leben?feld=acker' }
   quellen:
     - { titel: 'FAO: Bericht zur Ernährungslage 2026', url: https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en }
+- id: standortfaktoren
+  titel: Harte und weiche Standortfaktoren
+  begriffe: [Standortfaktor, harte Standortfaktoren, weiche Standortfaktoren, Standortwahl, Bestandspflege]
+  einfach: 'Eine Firma prüft genau, wo sie baut. Manches kann sie messen, etwa Miete, Steuern und den Weg zur Autobahn. Anderes ist Gefühlssache, etwa ob man dort gern lebt.'
+  text: >-
+    Standortfaktoren machen einen Ort für ein Unternehmen anziehend oder unattraktiv. Harte Faktoren lassen sich in Zahlen fassen:
+    Verkehrsanbindung, Arbeitskräfte, Grundstückspreise, Energiekosten, Steuern und Förderung. Weiche Faktoren lassen sich kaum
+    messen. Manche betreffen den Betrieb, etwa das Bild einer Stadt oder schnelle Behörden, andere die Beschäftigten, etwa Wohnungen,
+    Schulen und Kultur. Seit gute Straßen und Leitungen fast überall liegen, geben weiche Faktoren öfter den Ausschlag. Was zählt,
+    hängt von der Branche ab: Ein Stahlwerk braucht Wasserweg und Energie, ein Softwarehaus Fachleute. Die Bedeutung ändert sich
+    auch mit der Zeit. Kohle im Boden zog einst Hütten an, heute zählt sie dort kaum noch.
+  quellen:
+    - { titel: 'Klett, TERRA: Infoblatt Harte und weiche Standortfaktoren', url: 'https://www2.klett.de/sixcms/list.php?page=infothek_artikel&extra=TERRA+EWG-Online&artikel_id=95151&inhalt=klet' }
 - id: industrie
   titel: Industrie und Strukturwandel im Saarland
   einfach: 'Fabriken entstehen dort, wo es Rohstoffe, Arbeitskräfte und Verkehrswege gibt. Im Saarland waren das Kohle und Stahl. Als die Gruben schlossen, brauchten viele Menschen neue Arbeit.'
@@ -37,6 +65,99 @@
   zeige: { text: Deutschland mit Bahnen und Straßen, feld: bipp, land: DEU, nah: true, wege: 'strassen,bahnen' }
   quellen:
     - { titel: 'bpb: Land Saarland', url: https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/ }
+- id: ruhrgebiet
+  titel: 'Das Ruhrgebiet nach der Kohle'
+  begriffe: [Montanindustrie, Kohlekrise, Stahlkrise, Monostruktur, altindustrieller Raum, Umnutzung, IBA Emscher Park, Zollverein, Industriekultur]
+  einfach: 'Im Ruhrgebiet lebten viele Familien von Kohle und Stahl. Heute ist keine Zeche mehr offen. Dafür gibt es Universitäten, Kliniken und Lagerhallen, und alte Zechen sind Museen.'
+  text: >-
+    1960 arbeiteten im Ruhrgebiet noch 400.000 Menschen im Steinkohlenbergbau, Ende 2018 schloss mit Prosper-Haniel in Bottrop die
+    letzte Zeche. Billigeres Öl und Importkohle hatten seit den späten 1950er-Jahren den Absatz einbrechen lassen, später folgte die
+    Stahlkrise. Weil fast alles an einer Branche hing, traf es die Region hart. Lange hielt das hohe Lohnniveau andere Betriebe fern.
+    Neue Arbeit entstand an Hochschulen, in Gesundheit, Logistik und Handel. Eine Universität gab es 1960 nicht, 2018 zählte die Region rund
+    270.000 Studierende. Alte Anlagen bekamen neue Aufgaben: Zollverein in Essen und die Völklinger Hütte im Saarland sind
+    Welterbe, die Emscher wurde vom Abwasserkanal wieder zum Fluss. Die Arbeitslosigkeit blieb vor allem im Norden über dem Durchschnitt.
+  verweis: { text: Wie die Steinkohle entstand, pfad: '/erdgeschichte#steinkohle' }
+  quellen:
+    - { titel: 'bpb, Aus Politik und Zeitgeschichte: Von der Industrieregion zur Wissensregion', url: https://www.bpb.de/shop/zeitschriften/apuz/283270/von-der-industrieregion-zur-wissensregion/ }
+    - { titel: 'UNESCO: Zollverein Coal Mine Industrial Complex in Essen', url: https://whc.unesco.org/en/list/975 }
+    - { titel: 'UNESCO: Völklingen Ironworks', url: https://whc.unesco.org/en/list/687 }
+- id: lange-wellen
+  titel: Lange Wellen der Wirtschaft
+  begriffe: [Kondratieff, Kondratieff-Zyklus, Basisinnovation, Konjunktur, Schumpeter]
+  einfach: 'Große Erfindungen wie die Eisenbahn oder der Computer verändern die ganze Wirtschaft. Manche Forscher sehen darin ein Muster aus Wellen von etwa 50 Jahren. Ob es das Muster wirklich gibt, ist umstritten.'
+  text: >-
+    Der russische Ökonom Nikolai Kondratieff beschrieb 1926 Schwankungen der Weltwirtschaft von rund 50 bis 60 Jahren. Joseph
+    Schumpeter erklärte jeden Aufschwung mit einer Basisinnovation, also einer Technik, die viele Bereiche umwälzt. Genannt werden
+    Dampfmaschine, Eisenbahn, Elektrizität und Chemie, Auto und Kunststoffe, zuletzt Mikroelektronik. Räumlich hat das Folgen: Neue
+    Leitbranchen brauchen andere Standorte. So stiegen Kohlereviere auf und verloren später an Gewicht, während Regionen mit
+    Forschung gewannen. Kritiker wenden ein, dass Beginn und Ende der Wellen erst nachträglich festgelegt werden und Messreihen sie
+    nicht eindeutig zeigen. Das Modell ordnet also die Vergangenheit, für Vorhersagen taugt es nicht.
+  quellen:
+    - { titel: 'bpb, Duden Wirtschaft: Kondratieff-Zyklen', url: https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/19806/kondratieff-zyklen/ }
+    - { titel: 'Spree: Lange Wellen wirtschaftlicher Entwicklung in der Neuzeit', url: https://ssoar.info/ssoar/bitstream/document/28595/1/ssoar-hsrsupp-1991-no_4-spree-lange_wellen_wirtschaftlicher_entwicklung_in.pdf }
+- id: innovationsstandorte
+  titel: Neue Standorte für Forschung und Technik
+  begriffe: [Cluster, Technologiepark, Silicon Valley, Agglomerationsvorteile, Fühlungsvorteile, innovatives Milieu, Hightech]
+  einfach: 'Firmen für Computer oder Medizin sitzen gern nah bei Universitäten und bei anderen Firmen. So finden sie gute Leute und erfahren schnell von neuen Ideen.'
+  text: >-
+    Forschung braucht weder Kohle noch Hafen, trotzdem ballt sie sich an wenigen Orten. Ein solches Cluster vereint Firmen,
+    Hochschulen, Zulieferer und Geldgeber einer Branche. Die Nähe spart Kosten, das sind Agglomerationsvorteile. Persönliche Kontakte
+    bringen Wissen schneller weiter, das nennt man Fühlungsvorteile. Bekanntestes Beispiel ist das Silicon Valley um die Universität
+    Stanford. Im Saarland wuchs neben der Universität ein Standort für Informatik, dort sitzt auch das CISPA, das Helmholtz-Zentrum
+    für Informationssicherheit, mit über 750 Beschäftigten. Viele Regionen wollen das Vorbild nachbauen. Oft gelingt es nicht, denn
+    solche Netze entstehen über Jahrzehnte, und wo sie wachsen, steigen auch Mieten und Ungleichheit.
+  quellen:
+    - { titel: 'Kerr und Robert-Nicoud: Tech Clusters, Harvard Kennedy School', url: https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/tech-clusters }
+    - { titel: 'CISPA: About us', url: https://cispa.de/en/about }
+    - { titel: 'Klett, TERRA: Beherrschenswerte Begriffe', url: https://www2.klett.de/sixcms/media.php/229/AB_104114_v7m94f_Beherrschenswerte_Begriffe.pdf }
+- id: aktivraeume
+  titel: Aktivräume und Passivräume
+  begriffe: [Aktivraum, Passivraum, Verdichtungsraum, Agglomerationsraum, räumliche Disparitäten, Peripherie, Zentrum, strukturschwach]
+  einfach: 'In manchen Gegenden gibt es viel Arbeit und hohe Löhne, dorthin ziehen Menschen. Aus anderen ziehen sie weg. Dann schließen dort Läden und Schulen.'
+  text: >-
+    In einem Aktivraum liegen Wirtschaftskraft und Lebensstandard deutlich über dem Durchschnitt des ganzen Landes, in einem
+    Passivraum deutlich darunter. Verdichtungsräume wie Rhein-Main oder München sind oft Aktivräume, aber nicht immer: Auch ein dicht
+    besiedelter alter Industrieraum kann strukturschwach sein. Umgekehrt gibt es ländliche Gebiete mit starken Betrieben. Die Kräfte
+    verstärken sich selbst. Betriebe ziehen Fachleute an, diese bringen Kaufkraft, das lockt weitere Betriebe. Wo Junge fortziehen,
+    läuft es andersherum. In Deutschland reichte die Wirtschaftsleistung je Kopf 2024 von 96 Prozent über dem Durchschnitt der EU in
+    Hamburg bis 18 Prozent darunter in der Region Chemnitz. Passivräume haben auch Stärken, etwa Ruhe, Platz und saubere Luft.
+  verweis: { text: Ländliche Räume im Wandel, pfad: '/bevoelkerung#laendliche-raeume' }
+  quellen:
+    - { titel: 'Klett, TERRA: Beherrschenswerte Begriffe', url: https://www2.klett.de/sixcms/media.php/229/AB_104114_v7m94f_Beherrschenswerte_Begriffe.pdf }
+    - { titel: 'Destatis: Wirtschaftsstärkste EU-Regionen 2024', url: https://www.destatis.de/Europa/DE/Thema/Allgemeines-Regionales/regionales-bip.html }
+- id: regionalfoerderung
+  titel: Arme und reiche Regionen in der EU
+  begriffe: [Kohäsionspolitik, Regionalförderung, Strukturfonds, regionale Disparitäten, NUTS-2-Region, Kaufkraftstandard]
+  einfach: 'In der EU gibt es reiche und arme Gegenden. Die EU gibt fast ein Drittel ihres Geldes aus, damit die ärmeren aufholen, etwa für Bahnlinien, Schulen und Betriebe.'
+  text: >-
+    Rund um Dublin lag die Wirtschaftsleistung je Kopf 2024 bei 268 Prozent des EU-Durchschnitts, im Nordwesten Bulgariens und in der
+    nördlichen Ägäis bei 42 Prozent. Schon innerhalb eines Landes klaffen Hauptstadt und Rand auseinander. Die Kohäsionspolitik soll
+    das ausgleichen. Für 2021 bis 2027 stehen etwa 392 Milliarden Euro bereit, fast ein Drittel des EU-Haushalts. Das meiste geht an
+    Regionen unter 75 Prozent des Durchschnitts. 2014 war die stärkste Region noch neunmal so stark wie die schwächste, 2024 sechsmal. Wie viel
+    davon die Förderung bewirkt hat, ist schwer zu trennen von offenen Märkten und Abwanderung. Der Wert für Dublin ist überhöht,
+    weil Konzerne dort Gewinne verbuchen, die andernorts entstehen.
+  verweis: { text: Die Schritte der europäischen Einigung, pfad: '/politik#einigung' }
+  quellen:
+    - { titel: 'Destatis: Wirtschaftsstärkste EU-Regionen 2024', url: https://www.destatis.de/Europa/DE/Thema/Allgemeines-Regionales/regionales-bip.html }
+    - { titel: 'Eurostat: Regionen, politischer Kontext', url: https://ec.europa.eu/eurostat/de/web/regions/information-data/policy-context }
+    - { titel: 'Umweltbundesamt: Europäische Kohäsionspolitik', url: https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/strukturpolitik/europaeische-kohaesionspolitik }
+- id: finnland
+  titel: 'Finnland: Wald, Telefone, neue Ideen'
+  begriffe: [Forstwirtschaft, Holzindustrie, Zellstoff, Bioökonomie, Nokia, Strukturwandel im Norden]
+  einfach: 'Finnland ist zum größten Teil Wald. Holz und Papier brachten lange das meiste Geld. Dann kamen Handys dazu. Heute macht man aus Holz auch neue Stoffe.'
+  text: >-
+    Jahrhundertelang trug der Wald die finnische Wirtschaft. Rund 59 Prozent der Waldfläche gehören privaten Besitzern, oft Familien. Ende der
+    1990er-Jahre überholte die Elektronik mit Nokia die Forstindustrie. Als Nokia seine Handysparte 2014 an Microsoft abgab,
+    verloren Tausende ihre Stelle, viele fanden in neuen Technikfirmen Arbeit. Die Forstindustrie lieferte 2024 noch 17 Prozent der Warenausfuhr. Papier
+    wird weniger gefragt, Karton durch den Onlinehandel mehr, dazu kommen Stoffe und Kraftstoffe aus Holz. Der Klimawandel trifft
+    den Norden stark: Seit der Zeit vor der Industrialisierung wurde es in Finnland rund 3,4 Grad wärmer, mehr als im
+    Mittel der Erde. Im Süden sind die Winter seit 2013 meist schneearm.
+  verweis: { text: Finnland im Länderporträt, pfad: '/land/FIN' }
+  quellen:
+    - { titel: 'Luke: Signs of recovery seen in forest industry exports in 2024', url: https://www.luke.fi/en/news/signs-of-recovery-seen-in-forest-industry-exports-in-2024 }
+    - { titel: 'EFI: Forestry in Finland 2026', url: https://efi.int/sites/default/files/2026-08/forestry-in-finland-2026.pdf }
+    - { titel: 'GTAI: Wirtschaftsstruktur im Wandel, Finnland', url: https://www.gtai.de/de/trade/finnland/wirtschaftsumfeld/wirtschaftsstruktur-1073730 }
+    - { titel: 'Yle: Finland warmed by 1.4C in first quarter of century', url: https://yle.fi/a/74-20140967 }
 - id: energie
   titel: Wer verbraucht wie viel Energie?
   einfach: 'Energie steckt in Strom, Heizung, Benzin und in allem, was Fabriken herstellen. Ein Mensch in Island verbraucht im Schnitt hundertmal so viel wie einer im Jemen.'
@@ -52,6 +173,37 @@
   zeige: { text: 'Strom aus Kohle, Öl und Gas', feld: fossil, land: NOR, mit: POL }
   quellen:
     - { titel: 'Ember: Global Electricity Review 2026', url: https://ember-energy.org/latest-insights/global-electricity-review-2026/ }
+- id: energiewende
+  titel: Die Energiewende in Deutschland
+  begriffe: [Energiewende, Kohleausstieg, Atomausstieg, erneuerbare Energien, Netzausbau, Stromspeicher, Klimaneutralität, EEG]
+  einfach: 'Deutschland will Strom, Wärme und Verkehr ohne Kohle, Öl und Gas schaffen. Beim Strom kommt schon mehr als die Hälfte aus Wind, Sonne, Wasser und Biomasse. Beim Heizen und Fahren fehlt noch viel.'
+  text: >-
+    Der Anteil erneuerbarer Quellen am Stromverbrauch stieg von 6,3 Prozent im Jahr 2000 auf 55,1 Prozent im Jahr 2025. Bis 2030
+    sollen es laut Gesetz 80 Prozent sein, bis 2045 soll das Land klimaneutral werden. Die letzten Kernkraftwerke gingen am 15. April
+    2023 vom Netz, die Kohleverstromung endet spätestens 2038. Bei der Wärme lag der erneuerbare Anteil 2025 erst bei 19 Prozent, im
+    Verkehr bei 8 Prozent. Gestritten wird über Tempo und Kosten, über Windräder und Leitungen vor der Haustür und darüber, was bei
+    Windstille einspringt. Wind weht vor allem im Norden, große Verbraucher sitzen oft im Süden und Westen, deshalb müssen tausende Kilometer
+    Leitungen gebaut werden. Befürworter verweisen auf Klimaschutz und weniger Importe von Öl und Gas.
+  verweis: { text: Warum das Klima wärmer wird, pfad: '/klima#klimawandel' }
+  quellen:
+    - { titel: 'Umweltbundesamt: Erneuerbare Energien in Deutschland, Wachstum 2025 verhalten', url: https://www.umweltbundesamt.de/themen/erneuerbare-energien-in-deutschland-wachstum-2025 }
+    - { titel: 'bpb: Atom- und Kohleausstieg, was bedeutet das für die Stromversorgung?', url: https://www.bpb.de/themen/wirtschaft/energiepolitik/572007/atom-und-kohleausstieg-was-bedeutet-das-fuer-die-stromversorgung/ }
+- id: fussabdruck
+  titel: Fußabdruck und Rucksack
+  begriffe: [CO₂-Fußabdruck, ökologischer Fußabdruck, ökologischer Rucksack, globaler Hektar, Biokapazität, Erdüberlastungstag, MIPS]
+  einfach: 'Mit solchen Zahlen schätzt man, wie viel Natur ein Mensch verbraucht. Würden alle leben wie die Menschen in Deutschland, bräuchte man etwa drei Erden.'
+  text: >-
+    Der CO₂-Fußabdruck zählt alle Treibhausgase, die durch Wohnen, Essen, Fahren und Kaufen entstehen, auch in Herstellungsländern. In Deutschland
+    sind es rund 10,3 Tonnen je Kopf und Jahr, klimaverträglich wäre deutlich unter einer Tonne. Der ökologische Fußabdruck rechnet
+    den Verbrauch in Fläche um. 2019 brauchte ein Mensch in Deutschland 4,7 globale Hektar, je Erdenbewohner standen 1,55 bereit. Der
+    ökologische Rucksack misst das Material hinter einem Ding: Für einen Goldring von fünf Gramm werden 2.000 Kilogramm bewegt. Alle
+    drei Maße vereinfachen. Der Fußabdruck in Hektar enthält CO₂ als gedachte Waldfläche und sagt nichts über Gifte oder Artensterben. Und
+    die Zahl für den Einzelnen verdeckt leicht, dass auch Staat und Firmen entscheiden.
+  verweis: { text: Der Wasserfußabdruck, pfad: '/wasser#virtuelles-wasser' }
+  quellen:
+    - { titel: 'Umweltbundesamt: Treibhausgasemissionen pro Person in Deutschland', url: https://www.umweltbundesamt.de/n88592de }
+    - { titel: 'bpb: Biokapazität und ökologischer Fußabdruck', url: https://www.bpb.de/kurz-knapp/zahlen-und-fakten/globalisierung/255298/biokapazitaet-und-oekologischer-fussabdruck/ }
+    - { titel: 'Verbraucherzentrale NRW: Ökologischer Rucksack', url: https://www.verbraucherzentrale.nrw/wissen/digitale-welt/mobilfunk-und-festnetz/oekologischer-rucksack-11539 }
 - id: rohstoffe
   titel: Begehrte Rohstoffe
   einfach: 'In Handys, Akkus und Windrädern stecken seltene Metalle. Viele davon kommen aus wenigen Ländern. Der Abbau bringt Geld, kann aber Menschen und Natur schaden.'

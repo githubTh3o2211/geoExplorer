@@ -4,6 +4,8 @@
 
 - Lehrplan Saarland: Einführungsphase und Leistungskurs Erdkunde Inhalt für Inhalt abgeglichen, mit Links zu Themen, Lücken und einer Übungsrunde je Themenfeld
 - Geologie: vier Themen zu Böden (Entstehung, Bodentypen, Fruchtbarkeit, Schutz) mit sechs Aufgaben
+- Wirtschaft: zehn Themen von Standortfaktoren über Ruhrgebiet und Energiewende bis zum Fußabdruck, dazu ein Dreiecksdiagramm der Beschäftigten für alle Länder von 1991 bis 2025
+- Bevölkerung: sieben Themen zur Stadt, von zentralen Orten und Stadttypen bis zu Gentrifizierung und Stadtklima. Politik: Schritte der europäischen Einigung. Zusammen 21 Aufgaben
 - Lebensräume: acht Themen zu Nährstoffkreislauf, Wanderfeldbau, Palmöl, Agroforst, Regenwaldverlust, natürlicher Vegetation, Anbaugrenzen und Nachhaltigkeit, dazu Bewässerung, Desertifikation, virtuelles Wasser, Syndromansatz und Wüstentypen, mit 15 Aufgaben
 - Geologie: fünf Themen zu Talformen und Mündungen, glazialer Serie, Rundhöckern und Schären, Dünen und zum Leben am Vulkan, mit zehn Aufgaben
 - Kartenquiz „Flüsse und Gebirge“ für Deutschland, Europa und die Welt: auf der stummen Karte mit Höhen finden oder benennen. Städte lassen sich jetzt auch nur für Deutschland üben

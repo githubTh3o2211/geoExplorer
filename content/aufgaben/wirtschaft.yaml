@@ -106,3 +106,118 @@ aufgaben:
       - { text: 'Rohstoffe machen ein Land immer arm', warum: 'Norwegen und Botsuana sprechen dagegen.' }
       - { text: 'Rohstoffe haben keinen Einfluss auf die Wirtschaft', warum: 'Sie prägen Ausfuhr, Staatseinnahmen und Wechselkurs, nur eben nicht überall in dieselbe Richtung.' }
     erklaerung: 'Man spricht vom Rohstofffluch, wenn reiche Lagerstätten der Entwicklung schaden. Zwangsläufig ist er nicht. Einzelne Beispiele beweisen allerdings noch keine Regel, dafür braucht es Vergleiche vieler Länder.'
+  - id: dreieck-rest
+    stufe: 2
+    thema: strukturdreieck
+    art: zahl
+    frage: In einem Dreiecksdiagramm liest du für ein Land 12 Prozent Landwirtschaft und 25 Prozent Industrie ab. Wie viel Prozent arbeiten in Dienstleistungen?
+    loesung: 63
+    toleranz: 0
+    einheit: Prozent
+    erklaerung: 'Die drei Anteile ergeben zusammen immer 100 Prozent: 100 minus 12 minus 25 ist 63.'
+  - id: dreieck-bahn
+    stufe: 3
+    thema: strukturdreieck
+    art: wahl
+    frage: Im Dreiecksdiagramm steht oben 100 Prozent Industrie, rechts unten 100 Prozent Dienstleistungen. Ein Punkt wandert über die Jahre nach rechts unten. Was ist passiert?
+    antworten:
+      - { text: Der Anteil der Dienstleistungen ist gewachsen, richtig: true }
+      - { text: Der Anteil der Landwirtschaft ist stark gewachsen, warum: 'Deren Ecke liegt links unten. Der Punkt entfernt sich von ihr.' }
+      - { text: Die Zahl aller Beschäftigten ist gesunken, warum: 'Das Diagramm zeigt nur Anteile. Wie viele Menschen arbeiten, steht nicht darin.' }
+      - { text: Das Land ist auf der Karte größer geworden, warum: 'Die Lage im Dreieck hat nichts mit der Fläche des Landes zu tun.' }
+    erklaerung: 'Je näher ein Punkt an einer Ecke liegt, desto größer ist der Anteil dieses Sektors.'
+  - id: standort-sortieren
+    stufe: 2
+    thema: standortfaktoren
+    art: zuordnung
+    frage: Welcher Standortfaktor steckt dahinter?
+    paare: [[Der Autobahnanschluss liegt 2 Kilometer entfernt, 'hart: Verkehr'], [Die Gewerbesteuer ist niedrig, 'hart: Abgaben'], [Die Stadt gilt als weltoffen, 'weich: Image'], [Beschäftigte finden gute Schulen für ihre Kinder, 'weich: Lebensqualität']]
+    erklaerung: 'Harte Faktoren kann man messen und direkt in Kosten umrechnen. Bei weichen kommt es darauf an, wie Menschen sie empfinden.'
+  - id: ruhr-umbruch
+    stufe: 2
+    thema: ruhrgebiet
+    art: wahl
+    frage: Warum traf das Ende der Kohle das Ruhrgebiet so hart?
+    antworten:
+      - { text: 'Sehr viele Betriebe hingen von derselben Branche ab', richtig: true }
+      - { text: 'Die Kohle im Boden war vollständig abgebaut worden', warum: 'Es liegt noch viel Kohle dort. Ihr Abbau in großer Tiefe war zu teuer geworden.' }
+      - { text: 'Die Region hatte keine Straßen, Bahnen und Kanäle', warum: 'Das Verkehrsnetz ist sehr dicht. Das half später der Logistik.' }
+      - { text: 'Niemand wollte mehr in großen Städten wohnen', warum: 'Menschen zogen weg, weil Arbeit fehlte. Das war Folge, nicht Ursache.' }
+    erklaerung: 'Eine solche Monostruktur ist anfällig: Fällt die Hauptbranche aus, verlieren auch Zulieferer, Läden und Städte ihre Einnahmen.'
+  - id: wellen-reihe
+    stufe: 3
+    thema: lange-wellen
+    art: folge
+    frage: Ordne die Techniken so, wie sie nach Kondratieff und Schumpeter lange Wellen auslösten.
+    von: Zuerst
+    bis: Zuletzt
+    reihe: [Dampfmaschine, Eisenbahn, Elektrizität und Chemie, Auto und Kunststoffe, Mikroelektronik]
+    erklaerung: 'Die Reihenfolge der Techniken ist gut belegt. Ob daraus regelmäßige Wellen folgen, ist umstritten.'
+  - id: forschung-naehe
+    stufe: 3
+    thema: innovationsstandorte
+    art: wahl
+    frage: Was ist mit Fühlungsvorteilen gemeint?
+    antworten:
+      - { text: Wissen verbreitet sich durch Nähe und Begegnungen schneller, richtig: true }
+      - { text: Maschinen mit Sensoren arbeiten genauer als Menschen von Hand, warum: 'Mit Fühlern von Geräten hat der Begriff nichts zu tun.' }
+      - { text: Transportkosten für schwere Rohstoffe entfallen fast vollständig, warum: 'Das wäre ein Vorteil für Hütten an der Kohle, nicht für Forschung.' }
+      - { text: 'Firmen zahlen weniger Miete, wenn sie allein auf dem Land sitzen', warum: 'Fühlungsvorteile entstehen gerade dort, wo viele dicht beieinander sind.' }
+    erklaerung: 'Man trifft sich, tauscht sich aus und wechselt die Firma. Deshalb ballt sich Forschung, obwohl sie überall möglich wäre.'
+  - id: region-verhaeltnis
+    stufe: 3
+    thema: regionalfoerderung
+    art: zahl
+    frage: Die Region um Dublin erreichte 2024 268 Prozent der durchschnittlichen Wirtschaftsleistung je Kopf in der EU, der Nordwesten Bulgariens 42 Prozent. Wievielmal so hoch ist der erste Wert? Runde auf eine Stelle nach dem Komma.
+    loesung: 6.4
+    toleranz: 0.1
+    einheit: mal
+    erklaerung: '268 geteilt durch 42 ergibt rund 6,4. Verglichen wird nach Kaufkraft, also nach dem, was man vor Ort für das Geld bekommt.'
+  - id: aktiv-passiv
+    stufe: 2
+    thema: aktivraeume
+    art: wahl
+    frage: Woran erkennt man einen Passivraum?
+    antworten:
+      - { text: 'Junge Menschen ziehen fort, weil Arbeit und Angebote fehlen', richtig: true }
+      - { text: 'Dort ist es besonders ruhig, weil der Verkehr verboten ist', warum: 'Ruhe kann ein Vorteil solcher Räume sein, macht sie aber nicht aus.' }
+      - { text: 'Er liegt immer am äußersten Rand eines Landes, nah der Grenze', warum: 'Manche Grenzräume sind stark, manche Gebiete mitten im Land schwach.' }
+    erklaerung: 'Wirtschaftskraft und Lebensstandard liegen deutlich unter dem Durchschnitt. Fortzug verstärkt das Problem, denn mit den Menschen gehen Kaufkraft und Fachwissen.'
+  - id: energiewende-bereiche
+    stufe: 2
+    thema: energiewende
+    art: folge
+    frage: In welchem Bereich kam 2025 in Deutschland der größte Anteil aus erneuerbaren Quellen?
+    von: Größter Anteil
+    bis: Kleinster Anteil
+    reihe: [Strom, Wärme, Verkehr]
+    erklaerung: 'Beim Strom waren es 55 Prozent, bei der Wärme 19 und im Verkehr 8 Prozent. Die Energiewende ist also mehr als eine Stromwende.'
+  - id: drei-erden
+    stufe: 3
+    thema: fussabdruck
+    art: zahl
+    frage: 'Je Mensch gab es 2019 weltweit 1,55 globale Hektar nutzbare Fläche. In Deutschland wurden 4,7 je Kopf verbraucht. Wie viele Erden wären nötig, wenn alle so lebten? Runde auf ganze Zahlen.'
+    loesung: 3
+    toleranz: 0.1
+    einheit: Erden
+    erklaerung: '4,7 geteilt durch 1,55 ergibt rund 3. Mehr als eine Erde zu verbrauchen geht nur auf Zeit: Wälder und Fischbestände schrumpfen, CO₂ sammelt sich in der Luft.'
+  - id: fussabdruck-grenzen
+    stufe: 4
+    thema: fussabdruck
+    art: wahl
+    frage: Was kann der ökologische Fußabdruck in globalen Hektar nicht zeigen?
+    antworten:
+      - { text: Wie giftig ein Stoff für Flüsse und Tiere ist, richtig: true }
+      - { text: Wie viel Ackerland die Ernährung eines Landes braucht, warum: 'Ackerland ist ein fester Teil der Rechnung.' }
+      - { text: Ob ein Land mehr verbraucht als die eigene Fläche hergibt, warum: 'Genau das zeigt der Vergleich mit der Biokapazität.' }
+      - { text: Wie stark sich der Verbrauch zweier Länder je Kopf unterscheidet, warum: 'Dafür ist das Maß gemacht, je Kopf gerechnet.' }
+    erklaerung: 'Alles wird in Fläche umgerechnet. Gifte, Lärm oder das Aussterben von Arten lassen sich so nicht ausdrücken.'
+  - id: finnland-wandel
+    stufe: 3
+    thema: finnland
+    art: folge
+    frage: Ordne den Wandel der finnischen Wirtschaft.
+    von: Früher
+    bis: Heute
+    reihe: [Holz und Papier tragen das Land, Handys und Elektronik überholen den Wald, Die Handysparte von Nokia wird verkauft, Aus Holz entstehen neue Stoffe und Kraftstoffe]
+    erklaerung: 'Die Forstindustrie blieb dabei immer wichtig. 2024 kamen noch 17 Prozent der Warenausfuhr von ihr.'

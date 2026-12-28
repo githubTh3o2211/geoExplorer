@@ -131,3 +131,22 @@ aufgaben:
       - { text: 'Ich nehme die neueste Karte', warum: 'Auch eine neue Karte vertritt eine Sicht. Der Streit ist nicht durch das Datum gelöst.' }
       - { text: 'Ich zeichne die Mitte zwischen allen Linien', warum: 'So entsteht eine Grenze, die niemand beansprucht und niemand kontrolliert.' }
     erklaerung: 'Eine Karte kann zeigen, wer ein Gebiet kontrolliert, wer es beansprucht oder was das Völkerrecht sagt. Eine gute Karte nennt ihre Grundlage und macht den Streit sichtbar, etwa durch gestrichelte Linien.'
+  - id: einigung-reihe
+    stufe: 3
+    thema: einigung
+    art: folge
+    frage: Ordne die Schritte der europäischen Einigung.
+    von: Früher
+    bis: Später
+    reihe: [Montanunion für Kohle und Stahl, Europäische Wirtschaftsgemeinschaft, Binnenmarkt mit vier Freiheiten, Euro als Bargeld]
+    erklaerung: 'Vertrag 1951, Römische Verträge 1957, Binnenmarkt 1993, Euroscheine 2002. Aus gemeinsamer Kontrolle über zwei Rohstoffe wurde Schritt für Schritt eine Union.'
+  - id: montanunion-zweck
+    stufe: 2
+    thema: einigung
+    art: wahl
+    frage: Warum begann die Einigung Europas ausgerechnet mit Kohle und Stahl?
+    antworten:
+      - { text: 'Beides brauchte man für Waffen, so war heimliches Aufrüsten kaum möglich', richtig: true }
+      - { text: 'Beides war so selten geworden, dass man es in ganz Europa rationieren musste', warum: 'Kohle und Stahl waren wichtig für den Wiederaufbau, der Kern war aber der Frieden.' }
+      - { text: 'Nur bei diesen Waren gab es damals in Europa Zölle an den Grenzen', warum: 'Zölle gab es auf sehr viele Waren. Sie fielen später mit der Wirtschaftsgemeinschaft.' }
+    erklaerung: 'Nach zwei Weltkriegen sollten Deutschland und Frankreich so eng verbunden sein, dass Krieg zwischen ihnen unmöglich wird.'

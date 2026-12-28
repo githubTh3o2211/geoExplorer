@@ -12,6 +12,7 @@ import { ladeStaatSuche, ladeStaatSucheFein } from '../geo/staaten';
 import { legendenfarbe } from '../karte/Weltbild';
 import { klassenText } from '../klima/farben';
 import { eins } from '../klima/Klimadiagramm';
+import { Dreieck } from '../wirtschaft/Dreieck';
 import { AB, ARBEIT, STROM, ladeKarte, ladeProfile, type Wirtschaftsfeld } from '../wirtschaft/daten';
 import { Stapel } from '../wirtschaft/Stapel';
 import { BLASS, FELDER, WEGE, Wirtschaftskarte, type Weg } from '../wirtschaft/Wirtschaftskarte';
@@ -70,7 +71,7 @@ export default function Wirtschaft() {
 
       <section className="abschnitt">
         <Stufenwahl titel="Wirtschaft und Verkehr verstehen" />
-        <Koerper teile={wirtschaftsthemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} />
+        <Koerper teile={wirtschaftsthemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{t.zusatz && profile && <Dreieck laender={paar.flatMap((l) => (profile.arbeit[l.id] ? [{ name: l.name, daten: profile.arbeit[l.id] }] : []))} />}{(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} />
       </section>
     </div>
   );

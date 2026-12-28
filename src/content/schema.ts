@@ -62,7 +62,7 @@ export const Lebensthema = Grundthema.extend({
 });
 export const Wirtschaftsthema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['bipp', 'bauern', 'energie', 'fossil', 'handel', 'gaeste']), jahr: z.number().int().optional(), land: z.string().length(3).optional(), mit: z.string().length(3).optional(), wege: z.string().regex(/^(strassen|bahnen|haefen|flughaefen)(,(strassen|bahnen|haefen|flughaefen))*$/).optional(), nah: z.boolean().optional() }).optional(),
-  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['dreieck']).optional(),
 });
 export type Wirtschaftsthema = z.infer<typeof Wirtschaftsthema>;
 const Staat = z.string().regex(/^[A-Z]{3}$/), JeJahr = z.record(z.string().regex(/^(19|20)\d\d$/), z.array(Staat).min(1));

@@ -10,7 +10,7 @@ Noch nicht abgeglichen sind der Grundkurs der Hauptphase, die Klassen 5 bis 9 am
 
 Lehrplan Erdkunde von 2015, für das Schuljahr vor den beiden Jahren der Hauptphase. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Einführungsphase, Saarland 2015](https://edumedia-depot.gei.de/handle/11163/4004)
 
-Von 23 Inhalten sind 19 vorhanden, 3 teilweise, 1 fehlen.
+Von 23 Inhalten sind 23 vorhanden, 0 teilweise, 0 fehlen.
 
 ### Kräfte, die das Relief formen (rund 30 % der Zeit)
 
@@ -45,16 +45,16 @@ Von 23 Inhalten sind 19 vorhanden, 3 teilweise, 1 fehlen.
 |---|---|---|
 | Deutschland in Europa: Lage, Länder, Städte | vorhanden |  |
 | Wirtschaftssektoren und Tertiärisierung | vorhanden |  |
-| Strukturwandel in altindustriellen Räumen | teilweise | Standortfaktoren und das Ruhrgebiet |
-| Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa | teilweise | Aktiv- und Passivräume und ihre Merkmale |
-| Fossile und erneuerbare Energieträger, Energiewende | teilweise | die Energiewende in Deutschland mit Zielen und Streitpunkten |
-| CO₂-Fußabdruck und ökologischer Fußabdruck | fehlt | beide Maße mit ihren Grenzen |
+| Strukturwandel in altindustriellen Räumen | vorhanden |  |
+| Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa | vorhanden |  |
+| Fossile und erneuerbare Energieträger, Energiewende | vorhanden |  |
+| CO₂-Fußabdruck und ökologischer Fußabdruck | vorhanden |  |
 
 ## Leistungskurs der Hauptphase
 
 Lehrplan Erdkunde Leistungskurs von 2019, für die beiden letzten Schuljahre vor dem Abitur. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019](https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1)
 
-Von 75 Inhalten sind 37 vorhanden, 17 teilweise, 21 fehlen.
+Von 75 Inhalten sind 51 vorhanden, 11 teilweise, 13 fehlen.
 
 ### Klima (14 Stunden)
 
@@ -111,34 +111,34 @@ Von 75 Inhalten sind 37 vorhanden, 17 teilweise, 21 fehlen.
 | Formen der Vereisung von Rundhöcker bis Urstromtal | vorhanden |  |
 | Borealer Nadelwald, Tundra und Permafrost | vorhanden |  |
 | Podsol als Bodentyp kühler, feuchter Gebiete | vorhanden |  |
-| Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels | teilweise | Forstwirtschaft und Strukturwandel in Finnland |
+| Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels | vorhanden |  |
 
 ### Wirtschaftsräume im Wandel (10 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Harte und weiche Standortfaktoren | fehlt | das ganze Thema |
-| Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland | teilweise | das Ruhrgebiet und die Umnutzung alter Flächen |
-| Lange Wellen der Konjunktur nach Kondratieff | fehlt | das ganze Thema |
-| Drei Sektoren und das Dreiecksdiagramm | teilweise | das Dreiecksdiagramm lesen |
-| Neue Standorte für Forschung und Technik | fehlt | das ganze Thema |
+| Harte und weiche Standortfaktoren | vorhanden |  |
+| Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland | vorhanden |  |
+| Lange Wellen der Konjunktur nach Kondratieff | vorhanden |  |
+| Drei Sektoren und das Dreiecksdiagramm | vorhanden |  |
+| Neue Standorte für Forschung und Technik | vorhanden |  |
 
 ### Städte im Wandel (12 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Was eine Stadt ist, Zentralität und Stadttypen aus verschiedenen Epochen | teilweise | Zentralität und historische Stadttypen |
-| Aufbau der Stadt: City, Viertel und ihre Aufgaben | teilweise | City und funktionale Gliederung |
-| Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung | fehlt | das ganze Thema |
-| Leitbilder von der Gartenstadt bis zur nachhaltigen Stadt | fehlt | das ganze Thema |
-| Stadtklima und Stadtökologie | fehlt | das ganze Thema |
+| Was eine Stadt ist, Zentralität und Stadttypen aus verschiedenen Epochen | vorhanden |  |
+| Aufbau der Stadt: City, Viertel und ihre Aufgaben | vorhanden |  |
+| Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung | vorhanden |  |
+| Leitbilder von der Gartenstadt bis zur nachhaltigen Stadt | vorhanden |  |
+| Stadtklima und Stadtökologie | vorhanden |  |
 
 ### Europa zwischen Zusammenwachsen und Ungleichheit (10 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Schritte der europäischen Einigung, Binnenmarkt und Währungsunion | teilweise | Montanunion und die Stufen bis zur Europäischen Union |
-| Wirtschaftliche Unterschiede zwischen Regionen und ihre Förderung | fehlt | das ganze Thema |
+| Schritte der europäischen Einigung, Binnenmarkt und Währungsunion | vorhanden |  |
+| Wirtschaftliche Unterschiede zwischen Regionen und ihre Förderung | vorhanden |  |
 | Strukturschwache ländliche Räume | vorhanden |  |
 
 ### Ungleiche Entwicklung in der Welt (24 Stunden)
@@ -151,7 +151,7 @@ Von 75 Inhalten sind 37 vorhanden, 17 teilweise, 21 fehlen.
 | Kolonialzeit in Afrika, Unabhängigkeit und Folgen | vorhanden |  |
 | Terms of Trade und die Stellung im Welthandel | fehlt | das ganze Thema |
 | Theorien der Entwicklung und fragmentierende Entwicklung | fehlt | das ganze Thema |
-| Ökologischer Fußabdruck und ökologischer Rucksack | fehlt | das ganze Thema |
+| Ökologischer Fußabdruck und ökologischer Rucksack | vorhanden |  |
 
 ### Ernährung der Weltbevölkerung (16 Stunden)
 

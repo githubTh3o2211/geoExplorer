@@ -1,3 +1,4 @@
+import { ablesen, lage } from '../../src/wirtschaft/dreieckslage.ts';
 import { describe, expect, it } from 'vitest';
 import { wirtschaftsthemen } from '../../src/content/index.ts';
 import type { Netz, Netztopo, Verkehrsort } from '../../src/karte/verkehr.ts';
@@ -43,9 +44,17 @@ describe('Verkehrsnetz', () => {
     nahe(h, /^Rotterdam/, 4.3, 51.9); nahe(h, /^Singapore|^Singapur/, 103.8, 1.27); expect(nahe(f, /Frankfurt/, 8.56, 50.03)[4]).toBe('FRA');
   });
 });
+describe('Dreiecksdiagramm', () => {
+  const nah = (a: readonly [number, number], b: readonly [number, number]) => { expect(a[0]).toBeCloseTo(b[0], 6); expect(a[1]).toBeCloseTo(b[1], 6); };
+  it('setzt die Ecken und die Mitte richtig', () => { nah(lage([100, 0, 0]), [0, 0]); nah(lage([0, 0, 100]), [1, 0]); nah(lage([0, 100, 0]), [0.5, Math.sqrt(3) / 2]); nah(lage([1, 1, 1]), [0.5, Math.sqrt(3) / 6]); });
+  it('führt Hilfslinien parallel zur Gegenseite und trifft den Anteil auf der Skala', () => {
+    const t = [20, 30, 50] as const, p = lage(t), [l, i, d] = ablesen(t), steigung = (a: readonly [number, number]) => (a[1] - p[1]) / (a[0] - p[0]);
+    nah(l, [0.8, 0]); expect(steigung(l)).toBeCloseTo(-Math.sqrt(3), 6); expect(i[1]).toBeCloseTo(p[1], 6); expect(i[1] / (Math.sqrt(3) / 2)).toBeCloseTo(0.3, 6); expect(steigung(d)).toBeCloseTo(Math.sqrt(3), 6); expect(Math.hypot(d[0] - 0.5, d[1] - Math.sqrt(3) / 2)).toBeCloseTo(0.5, 6);
+  });
+});
 describe('Themen', () => {
   it('verweisen auf vorhandene Karten, Jahre, Länder und Netze', () => {
-    expect(wirtschaftsthemen.length).toBe(12);
+    expect(wirtschaftsthemen.length).toBe(22);
     for (const t of wirtschaftsthemen) if (t.zeige) { const z = t.zeige, i = FELDER[z.feld]; expect(i, t.id).toBeTruthy(); if (z.jahr) { expect(z.jahr).toBeGreaterThanOrEqual(i.ab); expect(z.jahr).toBeLessThanOrEqual(i.bis); } for (const id of [z.land, z.mit]) if (id) expect(Object.keys(karte.felder[z.feld]), t.id).toContain(id); for (const w of z.wege?.split(',') ?? []) expect(Object.keys(WEGE)).toContain(w); if (z.nah) expect(z.land, t.id).toBeTruthy(); }
   });
 });

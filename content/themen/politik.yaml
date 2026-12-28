@@ -43,6 +43,22 @@
   quellen:
     - { titel: 'EU: Mitgliedsländer', url: https://european-union.europa.eu/principles-countries-history/eu-countries_en }
     - { titel: 'EU: Länder mit Euro', url: https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_en }
+- id: einigung
+  titel: Von der Montanunion zur EU
+  begriffe: [Montanunion, EGKS, Schuman-Plan, Römische Verträge, EWG, Binnenmarkt, Vertrag von Maastricht, Währungsunion, Euro, Schengen]
+  einfach: 'Zuerst teilten sechs Länder Kohle und Stahl, damit keines mehr heimlich Waffen bauen konnte. Dann kamen gemeinsamer Handel, offene Grenzen und der Euro dazu.'
+  text: >-
+    Der französische Außenminister Robert Schuman schlug am 9. Mai 1950 vor, Kohle und Stahl gemeinsam zu verwalten. 1951
+    unterzeichneten Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande den Vertrag, die Montanunion war
+    geboren. Mit den Römischen Verträgen von 1957 kam die Europäische Wirtschaftsgemeinschaft. 1993 startete der Binnenmarkt mit
+    seinen vier Freiheiten für Waren, Personen, Dienstleistungen und Kapital, im selben Jahr begründete der Vertrag von Maastricht
+    die Europäische Union. 1995 fielen zwischen sieben Ländern die Passkontrollen. Der Euro kam 1999 als Buchgeld, 2002 in die
+    Geldbeutel. Die Gemeinschaft wuchs dabei von sechs auf zeitweise 28 Staaten. Enger wurde sie oft nach Krisen, und jeder Schritt war
+    umstritten, weil Staaten Rechte abgeben.
+  zeige: { text: Die sechs Gründer 1958, feld: bund, bund: eu, jahr: 1958, land: FRA, nah: true }
+  quellen:
+    - { titel: 'EU: Geschichte der EU 1945 bis 1959', url: https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_de }
+    - { titel: 'EU: Geschichte der EU 1990 bis 1999', url: https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de }
 - id: buendnisse
   titel: Bündnisse und Gruppen
   einfach: 'Länder schließen sich zusammen, weil sie gemeinsam mehr erreichen. Manche helfen einander beim Schutz, andere beim Handel. Ein Land kann zu vielen Gruppen gehören.'
