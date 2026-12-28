@@ -1,0 +1,17 @@
+# Arten, deren Fundorte die Seite „Lebensräume“ zeigt: wissenschaftlicher Name und Nummer bei GBIF.
+# Texte und Heimat jeder Art stehen in content/arten.yaml.
+gbif:
+  Ursus maritimus: 2433451
+  Aptenodytes forsteri: 2481661
+  Sterna paradisaea: 5229230
+  Rangifer tarandus: 5220114
+  Loxodonta africana: 2435350
+  Vultur gryphus: 2481907
+  Phascolarctos cinereus: 2440012
+  Carnegiea gigantea: 5384200
+  Rhizophora mangle: 3086528
+  Fagus sylvatica: 2882316
+  Procyon lotor: 5218786
+  Rhinella marina: 5216933
+  Oryctolagus cuniculus: 2436940
+  Pontederia crassipes: 2765942

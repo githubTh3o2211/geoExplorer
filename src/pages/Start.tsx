@@ -14,6 +14,8 @@ const FRAGEN: [string, string][] = [
   ['Wo lag das Saarland, als dort Steinkohle entstand?', '/erdgeschichte?ma=310'],
   ['Wie sieht eine Platte aus, die unter Japan versinkt?', '/geologie?schnitt=japan#schnitt'],
   ['Wohin fließt ein Regentropfen, der am Bostalsee fällt?', '/wasser?ort=7.09,49.56,Bostalsee&nah=1'],
+  ['Was würde am Bostalsee ohne Menschen wachsen?', '/leben?ort=7.09,49.56,Bostalsee&nur=1'],
+  ['Wie alt wird Deutschland, und wie jung ist Nigeria?', '/bevoelkerung?land=DEU&mit=NGA#alter-titel'],
   ['Wohin fließt der Golfstrom, und wie warm ist das Meer in der Tiefe?', '/ozeane'],
   ['Wo leben die meisten Menschen auf engem Raum?', '/karte?wert=dichte'],
   ['Wie verschieben sich die Klimazonen bei hohem Ausstoß?', '/globus?ebenen=klima&klima=2071-585'],

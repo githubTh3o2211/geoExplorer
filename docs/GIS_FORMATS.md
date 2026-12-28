@@ -46,6 +46,14 @@ Anforderungen an jeden Import:
 | `wasser/umrisse.json` | TopoJSON mit vereinfachten Umrissen, Ebene `gebiete`, Eigenschaft `nr` |
 | `wasser/laeufe.dat` | Punkte der Hauptflüsse in Hundertstelgrad, erst alle Längen, dann alle Breiten. `punkte` in `gebiete.json` sagt, wie viele zu welchem Teilgebiet gehören. |
 | `wasser/gebiete.json` | Je Teilgebiet eine Spalte: nächstes Gebiet flussabwärts, Fläche, Abfluss, Grundwassertiefe, Seen- und Gletscheranteil, Flussname, Ziel |
+| `leben/regionen.dat` | Nummer der Ökoregion plus 1 je Zelle, 0 für Meer und Seen, 3600 × 1800 (0,1 Grad) |
+| `leben/regionen.json` | Je Ökoregion Name, Lebensraum, Reich, Zustand, Fläche und Baumarten, je Lebensraum Klimaspannen, Klimaraum und Nutzung, Landnutzung der Erde je Jahr |
+| `leben/nutzung-JJJJ.dat` | Anteil von Acker und Weide in halben Prozent, zwei Felder nacheinander, je 1440 × 720 Zellen (0,25 Grad). 255 heißt ohne Wert. |
+| `leben/arten.json`, `leben/riffe.json` | Funde je Art als Länge, Breite, Anzahl. Riffe als GeoJSON-Linien |
+| `mensch/dichte-JJJJ.dat` | Einwohner je km² als Stufe, 3600 × 1800 (0,1 Grad): 255 Meer, 0 unbewohnt, sonst `0,05 · 2^((Stufe − 1) / 11)` |
+| `mensch/land/*.json` | Je Land und für die Welt (`WLD`) Kennzahlen und Altersaufbau für jedes Jahr von 1950 bis 2100, Wanderung 1990 und 2024. Typ `Landwerte` in `src/mensch/daten.ts` |
+| `mensch/karte.json` | Mittleres Alter, Kinder je Frau und Wanderungssaldo aller Länder in Schritten von fünf Jahren |
+| `mensch/staedte.json` | Städte mit Name, Land, Länge, Breite, Hauptstadt ja oder nein und Einwohnern in Tausend von 1975 bis 2050 |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

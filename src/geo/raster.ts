@@ -24,6 +24,17 @@ export function einmal<T>(schluessel: string, lade: () => Promise<T>): Promise<T
 export const eigenschaften = <P extends object>(g: { properties?: P | {} }) => g.properties as P;
 export const ladeJson = <T,>(pfad: string) => einmal(pfad, async () => { const r = await fetch(`/geo/${pfad}`); if (!r.ok) throw new Error(`${pfad}: ${r.status}`); return (await r.json()) as T; });
 
+/** Raster mit 0,1 Grad, das Flächen durchnummeriert. 0 heißt ohne Fläche, sonst Nummer + 1. Rückgabe −1 für ohne. */
+export const NB = 3600, NH = 1800;
+const zelle = (r: Int16Array, x: number, y: number) => (y < 0 || y >= NH ? -1 : (r[y * NB + ((x + NB) % NB)] & 0xffff) - 1);
+export const nummerRoh = (r: Int16Array, lon: number, lat: number) => zelle(r, Math.floor((lon + 180) * 10), Math.floor((90 - lat) * 10));
+/** Nummer am Ort. An Küsten zählt auch die Nachbarzelle, weil das Raster dort gröber ist als das Land. */
+export function nummerBei(r: Int16Array, [lon, lat]: [number, number]): number {
+  const x = Math.floor((lon + 180) * 10), y = Math.floor((90 - lat) * 10), g = zelle(r, x, y); if (g >= 0) return g;
+  for (const [dx, dy] of [[0, -1], [0, 1], [-1, 0], [1, 0], [-1, -1], [1, -1], [-1, 1], [1, 1]]) { const n = zelle(r, x + dx, y + dy); if (n >= 0) return n; }
+  return -1;
+}
+
 const B = 4096, H = 2048;
 const lade16 = (name: string) => einmal(name, async (): Promise<Raster<Int16Array>> => ({ breite: B, hoehe: H, werte: entrolle16(await entpacke(`/geo/relief/${name}.dat`), B) }));
 /** Mittlere Höhe je Zelle in Metern (Zelle am Äquator rund 10 km breit) */

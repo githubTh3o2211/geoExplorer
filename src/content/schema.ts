@@ -50,6 +50,24 @@ export const Wasserthema = Grundthema.extend({
 });
 const Menge = z.strictObject({ id: slug, name: text, km3: z.number().positive(), von: z.number().positive().nullable(), bis: z.number().positive().nullable(), satz: text });
 export const Kreislauf = z.strictObject({ speicher: z.array(Menge.extend({ gruppe: z.enum(['alles', 'land', 'rest']) })), fluesse: z.array(Menge) });
+export const LEBENSFELDER = ['biom', 'reich', 'baum', 'schutz', 'acker', 'weide'] as const;
+/** Lebensraum nach „Ecoregions 2017“, `nr` wie im Datensatz, 0 = Fels und Eis */
+export const Lebensraum = z.strictObject({ nr: z.number().int().min(0).max(14), name: text, farbe: z.string().regex(/^#[0-9a-f]{6}$/), einfach: text, text, pflanzen: text, tiere: text, gefahr: text, ort: Ort, quellen: z.array(Beleg).min(1) });
+const Kasten = z.tuple([z.number().min(-180), z.number().min(-90), z.number().max(180), z.number().max(90)]);
+export const Tierart = z.strictObject({ id: slug, name: text, latein: text, heimat: z.array(Kasten).min(1), fremd: z.array(Kasten).optional(), text, quellen: z.array(Beleg).min(1) });
+export const Lebensthema = Grundthema.extend({
+  zeige: z.strictObject({ text, feld: z.enum(LEBENSFELDER), jahr: z.number().int().optional(), ort: Ort.optional(), art: slug.optional(), riffe: z.boolean().optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['landnutzung']).optional(),
+});
+export const Bevoelkerungsthema = Grundthema.extend({
+  zeige: z.strictObject({ text, feld: z.enum(['dichte', 'median', 'kinder', 'netto']), jahr: z.number().int().optional(), land: z.string().length(3).optional(), mit: z.string().length(3).optional(), staedte: z.boolean().optional(), wege: z.enum(['her', 'hin']).optional(), nah: z.boolean().optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['welt', 'uebergang', 'verteilung']).optional(),
+});
+export type Bevoelkerungsthema = z.infer<typeof Bevoelkerungsthema>;
+export type Lebensfeld = (typeof LEBENSFELDER)[number];
+export type Lebensraum = z.infer<typeof Lebensraum>;
+export type Tierart = z.infer<typeof Tierart>;
+export type Lebensthema = z.infer<typeof Lebensthema>;
 export type Wasserthema = z.infer<typeof Wasserthema>;
 export type Kreislauf = z.infer<typeof Kreislauf>;
 export type Meeresthema = z.infer<typeof Meeresthema>;

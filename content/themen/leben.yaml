@@ -1,0 +1,98 @@
+# Themen der Seite Lebensräume. `zeige` stellt Karte, Jahr, Ort oder Art ein.
+- id: klima-und-pflanzen
+  titel: Klima bestimmt die Pflanzen
+  einfach: 'Ob irgendwo Wald, Gras oder Wüste ist, hängt vor allem von Wärme und Regen ab. Viel von beidem ergibt Regenwald. Wenig Regen ergibt Wüste. Ist es zu kalt, wachsen keine Bäume.'
+  text: 'Trägt man Jahrestemperatur und Niederschlag gegeneinander auf, nimmt jeder Lebensraum einen eigenen Bereich ein. Das Diagramm auf dieser Seite macht das mit den Daten jeder Stelle an Land. Die Bereiche überlappen, denn auch Jahresgang des Regens, Boden, Feuer, Weidetiere und Menschen entscheiden mit. Savanne und Trockenwald etwa kommen bei ähnlichem Klima vor. Pflanzen verschiedener Erdteile sehen sich unter gleichem Klima oft ähnlich, obwohl sie nicht verwandt sind: Kakteen in Amerika und Wolfsmilchgewächse in Afrika speichern beide Wasser im Stamm.'
+  zeige: { text: Lebensräume der Erde, feld: biom }
+  quellen:
+    - { titel: 'NASA: Mission Biomes', url: https://science.nasa.gov/kids/earth/mission-biomes/ }
+    - { titel: 'UC Museum of Paleontology: The world’s biomes', url: https://ucmp.berkeley.edu/exhibits/biomes/index.php }
+- id: artenvielfalt
+  titel: Warum die Tropen so artenreich sind
+  einfach: 'In den Tropen leben viel mehr Arten als im Norden. Im südwestlichen Amazonasgebiet sind über 4.500 Baumarten heimisch, in den Laubwäldern Westeuropas rund 150.'
+  text: 'Vom Äquator zu den Polen nimmt die Zahl der Arten in fast allen Gruppen ab. Für Pflanzen erklären Wärme, Zahl der Regentage und die Vielfalt der Landschaft zusammen rund 70 Prozent der Unterschiede. Dazu kommt Geschichte: Eiszeiten ließen im Norden viele Arten aussterben, die Tropen blieben bewohnbar. Die Karte zählt heimische Baumarten je Ökoregion aus gesammelten Funden. Große Regionen haben schon wegen ihrer Fläche mehr Arten, und schlecht erforschte Gebiete sind unterschätzt.'
+  zeige: { text: Heimische Baumarten, feld: baum }
+  quellen:
+    - { titel: 'PNAS 2007: Global patterns of vascular plant diversity', url: https://doi.org/10.1073/pnas.0608361104 }
+    - { titel: 'EcoregionsTreeFinder', url: https://doi.org/10.1111/geb.70064 }
+- id: tierreiche
+  titel: Grenzen in der Tierwelt
+  einfach: 'Kängurus gibt es nur in Australien und Neuguinea, Tiger nur in Asien. Meere und Gebirge trennen die Tierwelt der Erdteile. So konnten überall andere Arten entstehen.'
+  text: 'Biologen teilen das Land in große Reiche mit eigener Entwicklungsgeschichte. Alfred Russel Wallace bemerkte im 19. Jahrhundert, dass sich die Tierwelt zwischen Borneo und Sulawesi auf kurzer Strecke ändert. Im Westen leben asiatische Arten, im Osten kommen australische dazu. Der Grund liegt in der Eiszeit: Als der Meeresspiegel tief lag, war Borneo mit dem asiatischen Festland verbunden, Sulawesi blieb durch tiefes Wasser getrennt. Auf dieser Karte läuft die Grenze zwischen Indomalaya und Australasien entlang der Wallace-Linie.'
+  zeige: { text: Reiche und Wallace-Linie, feld: reich, ort: [116.8, -1.2, Ostküste von Borneo] }
+  verweis: { text: Meeresspiegel auf dem Globus senken, pfad: '/globus?pegel=-120' }
+  quellen:
+    - { titel: 'Natural History Museum: Alfred Russel Wallace', url: https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html }
+    - { titel: 'Science 2013: Wallace’s zoogeographic regions', url: https://doi.org/10.1126/science.1228282 }
+- id: hoehenstufen
+  titel: Vom Tal zum Gipfel
+  einfach: 'Auf einen hohen Berg zu steigen ist wie eine Reise zum Pol. Unten wächst Laubwald, darüber Nadelwald, dann Wiesen. Ganz oben liegen Fels und Eis.'
+  text: 'Mit der Höhe wird es kälter, im Mittel um rund 6 Grad je Kilometer. In den Alpen reicht der Laubwald bis etwa 800 Meter, darüber folgen Misch- und Nadelwälder. An der Waldgrenze bei 1.500 bis 2.000 Metern beginnen Zwergsträucher und Rasen, noch höher Fels, Schutt und Schnee. Am Chimborazo in Ecuador zeichnete Alexander von Humboldt 1802 solche Stufen auf. Zwei Jahrhunderte später wachsen Pflanzen dort deutlich höher, die Gletscher sind geschrumpft.'
+  zeige: { text: Alpen, feld: biom, ort: [11, 46.8, Alpen] }
+  quellen:
+    - { titel: 'Deutscher Alpenverein: Höhenstufen der Alpen', url: https://www.alpenverein.de/artikel/hohenstufen-der-alpen_b357eec5-01a6-4c3e-96a7-add6683313b4 }
+    - { titel: 'PNAS 2015: Vegetation am Chimborazo seit Humboldt', url: https://doi.org/10.1073/pnas.1509938112 }
+- id: inseln
+  titel: Inseln und einzigartige Arten
+  einfach: 'Auf abgelegenen Inseln leben oft Tiere und Pflanzen, die es sonst nirgends gibt. Auf Madagaskar sind das zum Beispiel die Lemuren. Solche Arten heißen endemisch.'
+  text: 'Nur wenige Arten erreichen eine entlegene Insel. Ihre Nachkommen passen sich an und werden mit der Zeit zu neuen Arten. Bezogen auf die Fläche beherbergen Inseln rund neunmal so viele Arten mit kleinem Verbreitungsgebiet wie das Festland. Viele kennen keine Räuber und haben gegen Ratten, Katzen oder neue Krankheiten kaum Schutz. Deshalb sind Inselarten besonders oft bedroht.'
+  zeige: { text: Madagaskar, feld: baum, ort: [47.5, -19, Madagaskar] }
+  quellen:
+    - { titel: 'PNAS 2009: Endemism across islands and mainland', url: https://doi.org/10.1073/pnas.0810306106 }
+- id: verbreitung
+  titel: Woher man weiß, wo eine Art lebt
+  einfach: 'Menschen melden, wo sie Tiere und Pflanzen gesehen haben. Aus vielen Meldungen entsteht eine Karte. Wo niemand hinschaut, bleibt sie leer.'
+  text: 'Museen, Forschende und Freiwillige tragen ihre Funde in gemeinsame Datenbanken ein, die größte ist GBIF. Ein Punkt belegt, dass die Art dort beobachtet wurde. Ein leerer Fleck belegt nichts: In reichen, dicht besiedelten Ländern wird viel gemeldet, in Teilen Afrikas, Asiens und auf dem offenen Meer wenig. Zoos und Verwechslungen erzeugen falsche Punkte. Verbreitungskarten in Büchern entstehen erst, wenn Fachleute die Funde prüfen und Lücken abschätzen.'
+  zeige: { text: Funde des Andenkondors, feld: biom, art: kondor }
+  quellen:
+    - { titel: 'GBIF: What is GBIF?', url: https://www.gbif.org/what-is-gbif }
+- id: invasive-arten
+  titel: Eingeschleppte Arten
+  einfach: 'Menschen haben viele Tiere und Pflanzen in fremde Länder gebracht. Manche breiten sich dort stark aus und verdrängen andere. In Australien wurden Kaninchen zur Plage.'
+  text: 'Der Weltbiodiversitätsrat zählt über 37.000 vom Menschen verschleppte Arten. Mehr als 3.500 davon richten Schaden an und heißen invasiv. An 60 Prozent der bekannten Aussterbefälle waren sie beteiligt. Die Kosten lagen 2019 weltweit bei über 423 Milliarden US-Dollar. Manche Arten kamen als Haus- oder Zierpflanze, andere sollten Schädlinge bekämpfen oder reisten im Ballastwasser mit. Vorbeugen und früh handeln wirkt am besten, auf Inseln ist auch vollständiges Entfernen gelungen.'
+  zeige: { text: Aga-Kröte und ihre neuen Gebiete, feld: reich, art: aga-kroete }
+  quellen:
+    - { titel: 'IPBES: Invasive alien species report', url: https://www.ipbes.net/IASmediarelease }
+    - { titel: 'Bundesamt für Naturschutz: Neobiota', url: https://www.bfn.de/neobiota }
+- id: landnutzung
+  titel: Aus Wildnis wird Acker und Weide
+  einfach: 'Vor tausend Jahren war fast alles Land Natur. Heute sind große Teile Felder und Weiden. Am stärksten hat sich das in den letzten 200 Jahren geändert.'
+  text: 'Ackerbau braucht fruchtbare Böden und genug Regen. Deshalb verschwanden zuerst Laubwälder in Europa und China, im 19. Jahrhundert die Prärien Nordamerikas, im 20. Jahrhundert Steppen und tropische Wälder. Etwa 12 Prozent des eisfreien Landes sind heute Acker, rund ein Viertel ist beweidet. Die Karten bis 1960 sind Rekonstruktionen aus Bevölkerungszahlen, Verbrauch und Bodeneignung. Je weiter zurück, desto unsicherer sind sie. Weideland reicht von eingesäten Wiesen bis zu fast natürlicher Savanne.'
+  zeige: { text: Ackerland im Jahr 1850, feld: acker, jahr: 1850 }
+  zusatz: landnutzung
+  quellen:
+    - { titel: 'LUH3: Land-Use Harmonization', url: https://luh.umd.edu/ }
+    - { titel: 'IPBES: Global Assessment', url: https://www.ipbes.net/news/Media-Release-Global-Assessment }
+- id: waelder
+  titel: Wälder im Wandel
+  einfach: 'Rund ein Drittel des Landes ist Wald. In den Tropen wird viel gerodet, in anderen Gegenden wächst Wald nach.'
+  text: 'Mehr als die Hälfte der Wälder liegt in nur fünf Ländern: Russland, Brasilien, Kanada, den USA und China. Seit 1990 ist die Fläche von Primärwald, in dem keine Spuren menschlicher Eingriffe zu sehen sind, nach Zahlen der FAO um 81 Millionen Hektar gesunken. Der Verlust hat sich zuletzt verlangsamt. Gepflanzter Wald nimmt zu, macht aber nur 7 Prozent aus und ersetzt die Vielfalt alter Wälder nicht.'
+  verweis: { text: Waldanteil der Länder auf der Weltkarte, pfad: '/karte?wert=wald' }
+  quellen:
+    - { titel: 'FAO: Global Forest Resources Assessment 2020', url: https://www.fao.org/interactive/forest-resources-assessment/2020/en/ }
+- id: korallenriffe
+  titel: Korallenriffe
+  einfach: 'Riffe werden von winzigen Tieren gebaut, den Korallen. Sie brauchen warmes, klares und helles Wasser. Wird das Meer zu warm, bleichen sie aus und können sterben.'
+  text: 'Die meisten Riffe wachsen zwischen 35 Grad Nord und 35 Grad Süd in flachem Wasser von 23 bis 29 Grad. In den Korallen leben Algen, die sie mit Nahrung versorgen. Bei Hitze stoßen die Korallen ihre Algen aus und werden weiß. Riffe bedecken 0,2 Prozent des Meeresbodens, beherbergen aber mindestens ein Viertel der Meeresarten. Von Januar 2023 bis September 2025 waren rund 84 Prozent der Riffflächen Hitze ausgesetzt, die zum Bleichen führt. Die Karte zeigt nur eine Auswahl größerer Riffe, in der Karibik fehlen viele.'
+  zeige: { text: Riffe in Südostasien und Australien, feld: biom, riffe: true }
+  verweis: { text: Wassertemperatur der Meere, pfad: /ozeane }
+  quellen:
+    - { titel: 'NOAA: Where are corals found?', url: https://oceanservice.noaa.gov/education/tutorial_corals/coral05_distribution.html }
+    - { titel: 'NOAA Coral Reef Watch: Global bleaching', url: https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php }
+    - { titel: 'GCRMN: Status of Coral Reefs 2020', url: https://gcrmn.net/2020-report/ }
+- id: schutzgebiete
+  titel: Schutzgebiete
+  einfach: 'In Schutzgebieten dürfen Tiere und Pflanzen möglichst ungestört leben. Fast jedes Land hat welche. Bis 2030 sollen es viel mehr werden.'
+  text: '2022 haben die Staaten in Kunming und Montreal vereinbart, bis 2030 mindestens 30 Prozent der Land- und Meeresfläche wirksam zu schützen. Ende 2026 waren rund 17,5 Prozent des Landes und 9,7 Prozent des Meeres als Schutzgebiet gemeldet. Fläche allein sagt wenig: Es zählt, ob die Gebiete artenreiche Räume abdecken, verbunden sind und wirklich betreut werden. Die Karte ordnet Ökoregionen danach, wie viel natürlicher Lebensraum geschützt oder noch vorhanden ist. Das Ziel, die Hälfte der Natur zu erhalten, ist ein Vorschlag von Fachleuten, kein Beschluss.'
+  zeige: { text: Wie viel Natur übrig ist, feld: schutz }
+  quellen:
+    - { titel: 'UN-Biodiversitätskonvention: Ziel 3', url: https://www.cbd.int/gbf/targets/3 }
+    - { titel: 'Protected Planet', url: https://www.protectedplanet.net/en }
+    - { titel: 'BioScience 2017: Protecting half the terrestrial realm', url: https://doi.org/10.1093/biosci/bix014 }
+- id: artensterben
+  titel: Wie gefährdet die Vielfalt ist
+  einfach: 'Etwa eine Million Arten könnten aussterben. Der wichtigste Grund ist, dass ihnen der Lebensraum genommen wird. Auch der Klimawandel setzt ihnen zu.'
+  text: 'Der Weltbiodiversitätsrat schätzt, dass rund eine Million Tier- und Pflanzenarten vom Aussterben bedroht sind, viele davon innerhalb von Jahrzehnten. Die Zahl ist hochgerechnet, denn die meisten Arten sind noch gar nicht beschrieben. Als Ursachen nennt der Rat in dieser Reihenfolge: veränderte Nutzung von Land und Meer, direkte Ausbeutung wie Jagd und Fischerei, Klimawandel, Verschmutzung und invasive Arten. Etwa 75 Prozent der Landoberfläche sind durch Menschen deutlich verändert.'
+  zeige: { text: Wo noch Natur übrig ist, feld: schutz }
+  quellen:
+    - { titel: 'IPBES: Global Assessment', url: https://www.ipbes.net/news/Media-Release-Global-Assessment }

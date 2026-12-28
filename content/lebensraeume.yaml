@@ -1,0 +1,179 @@
+# Lebensräume (Biome) der Karte „Ecoregions 2017“. Nummern wie im Datensatz, 0 steht für Fels und Eis.
+# Flächen, Klimaspannen und Nutzung stehen nicht hier, die Anwendung berechnet sie aus den Daten.
+- nr: 1
+  name: Tropischer Regenwald
+  farbe: '#1f7d49'
+  einfach: 'Hier ist es das ganze Jahr warm und es regnet viel. Die Bäume stehen so dicht, dass am Boden kaum Licht ankommt. Nirgends an Land leben so viele Arten.'
+  text: 'Immergrüne Bäume bilden mehrere Stockwerke mit geschlossenem Kronendach. Totes Laub zersetzt sich schnell, Nährstoffe stecken deshalb vor allem in den Pflanzen und nicht im Boden. Wird der Wald gerodet, verliert der Boden rasch seine Fruchtbarkeit. Zu diesem Lebensraum zählen auch Feuchtwälder mit kurzer Trockenzeit.'
+  pflanzen: 'Hohe Bäume mit Brettwurzeln, Lianen, Palmen, Farne, Orchideen und Bromelien, die auf anderen Pflanzen wachsen'
+  tiere: 'Affen, Fledermäuse, Papageien, Frösche und sehr viele Insekten'
+  gefahr: 'Rodung für Weiden, Äcker und Holz'
+  ort: [-60, -3.1, Manaus]
+  quellen:
+    - { titel: 'NASA: Rainforest', url: https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/ }
+    - { titel: 'UC Museum of Paleontology: The forest biome', url: https://ucmp.berkeley.edu/exhibits/biomes/forests.php }
+- nr: 2
+  name: Tropischer Trockenwald
+  farbe: '#a7a33c'
+  einfach: 'Es ist warm, aber mehrere Monate fällt kaum Regen. In dieser Zeit werfen viele Bäume ihre Blätter ab. So verdunsten sie weniger Wasser.'
+  text: 'Je länger die Trockenzeit dauert, desto mehr Bäume sind laubabwerfend. Zu Beginn der Regenzeit treiben sie in kurzer Zeit wieder aus. Wo der Monsun das Jahr in eine nasse und eine trockene Hälfte teilt, heißen diese Wälder auch Monsunwälder. Große Vorkommen liegen in Indien, auf dem südostasiatischen Festland und an der Pazifikküste Mexikos.'
+  pflanzen: 'Laubabwerfende Bäume wie Teak, Sträucher und Kakteen in Amerika'
+  tiere: 'Je nach Erdteil Hirsche, Affen, Raubkatzen, viele Vögel und Reptilien'
+  gefahr: 'Umwandlung in Ackerland und Siedlungen'
+  ort: [79, 21.5, Zentralindien]
+  quellen:
+    - { titel: 'UC Museum of Paleontology: The forest biome', url: https://ucmp.berkeley.edu/exhibits/biomes/forests.php }
+- nr: 3
+  name: Tropischer Nadelwald
+  farbe: '#6d9c86'
+  einfach: 'Auch in den Tropen gibt es Kiefernwälder. Sie wachsen oft in den Bergen, wo es kühler ist als im Tiefland.'
+  text: 'Dieser kleinste Waldtyp der Karte liegt vor allem in Mexiko, Mittelamerika, auf Kuba, im Himalaja und auf Sumatra. Kiefern kommen dort mit nährstoffarmen Böden und Trockenzeiten zurecht. Mit Eichen bilden sie Mischwälder. In Mexiko überwintern Millionen Monarchfalter in hoch gelegenen Tannenwäldern.'
+  pflanzen: 'Kiefern, Tannen und Eichen'
+  tiere: 'Spechte, Hörnchen und in Mexiko überwinternde Monarchfalter'
+  gefahr: 'Holzeinschlag und häufige Brände'
+  ort: [-100.3, 19.6, Monarchfalter-Gebiet in Mexiko]
+  quellen:
+    - { titel: 'Ecoregions 2017', url: https://ecoregions.appspot.com/ }
+    - { titel: 'U.S. Fish and Wildlife Service: Monarch', url: https://www.fws.gov/our-work/pollinators/save-monarch }
+- nr: 4
+  name: Laub- und Mischwald
+  farbe: '#7fb85c'
+  einfach: 'Hier gibt es vier Jahreszeiten. Im Herbst werden die Blätter bunt und fallen ab. Im Frühling treiben die Bäume neu aus. Auch in Deutschland wäre das ohne Menschen der häufigste Wald.'
+  text: 'Sommer mit genug Regen und kühle bis kalte Winter prägen diese Wälder in Europa, Ostasien und dem Osten Nordamerikas. Der Laubabwurf schützt vor Frost und Austrocknung. Das verrottende Laub macht die Böden fruchtbar, deshalb wurden sie früh zu Äckern. Ursprünglicher Wald ist nur in Resten erhalten.'
+  pflanzen: 'Buchen, Eichen, Ahorne und Linden, im Frühjahr Blütenpflanzen am Boden, bevor das Kronendach sich schließt'
+  tiere: 'Rehe, Wildschweine, Füchse, Hörnchen, Spechte und viele Singvögel'
+  gefahr: 'Schon früh gerodet, heute zerschnitten durch Straßen und Siedlungen, dazu Trockenheit'
+  ort: [7.09, 49.56, Bostalsee]
+  quellen:
+    - { titel: 'NASA: Temperate deciduous forest', url: https://science.nasa.gov/kids/earth/mission-biomes/biotemperate/ }
+    - { titel: 'UC Museum of Paleontology: The forest biome', url: https://ucmp.berkeley.edu/exhibits/biomes/forests.php }
+- nr: 5
+  name: Nadelwald der gemäßigten Zone
+  farbe: '#2c6e78'
+  einfach: 'Diese Wälder wachsen an regenreichen Küsten und in Gebirgen wie den Alpen. Hier stehen die höchsten Bäume der Welt.'
+  text: 'An der Pazifikküste Nordamerikas bringen milde Winter, viel Regen und Nebel riesige Bäume hervor. Küstenmammutbäume erreichen über 110 Meter Höhe und ein Alter von bis zu 2.000 Jahren. In Gebirgen wie den Alpen, dem Kaukasus und den Rocky Mountains lösen Nadelwälder mit der Höhe die Laubwälder ab, weil die Sommer kürzer werden.'
+  pflanzen: 'Fichten, Tannen, Kiefern, Lärchen, Douglasien und Mammutbäume'
+  tiere: 'Hirsche, Bären, Luchse, Auerhühner und Kreuzschnäbel'
+  gefahr: 'Holzwirtschaft, Dürren, Borkenkäfer und Waldbrände'
+  ort: [-124, 41.3, Redwood-Nationalpark]
+  quellen:
+    - { titel: 'NASA: Coniferous forest', url: https://science.nasa.gov/kids/earth/mission-biomes/bioconiferous/ }
+    - { titel: 'National Park Service: About the redwoods', url: https://www.nps.gov/redw/learn/nature/about-the-trees.htm }
+- nr: 6
+  name: Taiga
+  farbe: '#4c87b8'
+  einfach: 'Die Taiga ist ein riesiger Nadelwald im Norden. Die Winter sind lang und sehr kalt, die Sommer kurz. Sie zieht sich durch Kanada, Skandinavien und Russland.'
+  text: 'Der boreale Nadelwald umspannt die Nordhalbkugel zwischen Laubwald und Tundra. Zwei Drittel davon liegen in Sibirien. Nadeln verlieren wenig Wasser, und immergrüne Bäume können im Frühjahr sofort Licht nutzen. In Ostsibirien wirft die Lärche ihre Nadeln dagegen ab. Die Böden sind dünn, sauer und nährstoffarm, darunter liegt gebietsweise Dauerfrost. Natürliche Feuer erneuern den Wald.'
+  pflanzen: 'Fichten, Kiefern, Lärchen, Birken, Moose und Flechten'
+  tiere: 'Elche, Wölfe, Braunbären, Luchse und Schneehasen, im Sommer viele Zugvögel'
+  gefahr: 'Holzeinschlag, häufigere Großbrände und auftauender Dauerfrost'
+  ort: [90, 61, Mittelsibirien]
+  quellen:
+    - { titel: 'NASA: Coniferous forest', url: https://science.nasa.gov/kids/earth/mission-biomes/bioconiferous/ }
+    - { titel: 'UC Museum of Paleontology: The forest biome', url: https://ucmp.berkeley.edu/exhibits/biomes/forests.php }
+- nr: 7
+  name: Savanne
+  farbe: '#e0a63a'
+  einfach: 'Savannen sind warme Graslandschaften mit einzelnen Bäumen. Es gibt eine Regenzeit und eine Trockenzeit. Hier leben Elefanten, Giraffen und Löwen.'
+  text: 'Entscheidend ist nicht nur, wie viel Regen fällt, sondern wann. Er kommt in sechs bis acht Monaten, danach folgt eine lange Trockenzeit. Feuer und große Pflanzenfresser halten Bäume klein. Gräser überstehen beides, weil sie aus den Wurzeln neu austreiben. Auch weite Teile Nordaustraliens und der Cerrado in Brasilien gehören dazu. Manche Savannen sind durch Rodung und Feuer der Menschen entstanden.'
+  pflanzen: 'Hohe Gräser, Akazien, Affenbrotbäume, in Australien Eukalyptus'
+  tiere: 'Antilopen, Zebras, Giraffen, Elefanten, Löwen und Termiten, in Australien Kängurus'
+  gefahr: 'Umwandlung in Äcker, Überweidung und Wilderei'
+  ort: [34.8, -2.3, Serengeti]
+  quellen:
+    - { titel: 'UC Museum of Paleontology: The grassland biome', url: https://ucmp.berkeley.edu/exhibits/biomes/grasslands.php }
+    - { titel: 'NASA: Grassland', url: https://science.nasa.gov/kids/earth/mission-biomes/biograssland/ }
+- nr: 8
+  name: Steppe und Prärie
+  farbe: '#e6da7e'
+  einfach: 'Steppen sind weite Graslandschaften fast ohne Bäume. Im Sommer ist es heiß, im Winter oft bitterkalt. Der Boden ist sehr fruchtbar, deshalb sind hier heute viele Felder.'
+  text: 'Für Wald ist es zu trocken, für Wüste zu feucht. Je mehr Regen fällt, desto höher wächst das Gras. Seine tiefen Wurzeln hinterlassen viel Humus, so entstanden dunkle, sehr fruchtbare Böden wie die Schwarzerde. In Nordamerika heißt diese Landschaft Prärie, in Südamerika Pampa, in Eurasien Steppe. Der größte Teil der Prärie ist heute Acker oder Weide.'
+  pflanzen: 'Gräser mit tiefen Wurzeln, Kräuter und Zwiebelpflanzen, Bäume nur an Flüssen'
+  tiere: 'Bisons, Präriehunde, Wildpferde, Saigas, Wölfe, Lerchen und Greifvögel'
+  gefahr: 'Umbruch zu Ackerland, Überweidung und Winderosion'
+  ort: [68, 50, Kasachische Steppe]
+  quellen:
+    - { titel: 'UC Museum of Paleontology: The grassland biome', url: https://ucmp.berkeley.edu/exhibits/biomes/grasslands.php }
+    - { titel: 'NASA: Grassland', url: https://science.nasa.gov/kids/earth/mission-biomes/biograssland/ }
+- nr: 9
+  name: Überflutetes Grasland
+  farbe: '#7fcfd6'
+  einfach: 'Diese Graslandschaften stehen einen Teil des Jahres unter Wasser. Dann kommen viele Wasservögel und Fische. Bekannt sind die Everglades in Florida und das Okavangodelta in Botsuana.'
+  text: 'Regenzeit oder Hochwasser aus fernen Gebirgen setzt die Flächen für Wochen bis Monate unter Wasser. Der Wechsel von nass und trocken verhindert, dass dichter Wald aufkommt. Pantanal, Okavangodelta, Sudd und Everglades gehören zu den größten Feuchtgebieten der Erde. Sie speichern Hochwasser und reinigen das Wasser.'
+  pflanzen: 'Riedgräser, Papyrus, Seerosen, Bauminseln auf etwas höherem Grund'
+  tiere: 'Reiher, Störche, Krokodile oder Kaimane, Flusspferde in Afrika und Wasserschweine in Südamerika'
+  gefahr: 'Entwässerung, Staudämme und Wasserentnahme am Oberlauf'
+  ort: [22.8, -19.3, Okavangodelta]
+  quellen:
+    - { titel: 'Ecoregions 2017', url: https://ecoregions.appspot.com/ }
+- nr: 10
+  name: Gebirgsgrasland
+  farbe: '#b0946f'
+  einfach: 'Hoch in den Bergen wird es für Bäume zu kalt. Dort wachsen Gräser, Kräuter und kleine Sträucher. Beispiele sind das Hochland von Tibet und der Páramo in den Anden.'
+  text: 'Oberhalb der Baumgrenze oder auf trockenen Hochebenen prägen Wind, starke Sonne und Frost das Leben. In den Tropen kann es dort jede Nacht frieren und jeden Tag tauen. Viele Pflanzen wachsen als Polster dicht am Boden. Gebirge liegen wie Inseln weit voneinander entfernt, deshalb gibt es viele Arten, die nur an einem Ort vorkommen.'
+  pflanzen: 'Horstgräser, Polsterpflanzen, in den Anden Schopfrosetten, am Kilimandscharo Riesensenecien'
+  tiere: 'Yaks, Vikunjas, Schneeleoparden, Murmeltiere, Kondore und Geier'
+  gefahr: 'Überweidung und Erwärmung, denn über dem Gipfel ist kein Platz zum Ausweichen'
+  ort: [88, 32, Hochland von Tibet]
+  quellen:
+    - { titel: 'UC Museum of Paleontology: The tundra biome', url: https://ucmp.berkeley.edu/exhibits/biomes/tundra.php }
+    - { titel: 'PNAS 2015: Vegetation am Chimborazo seit Humboldt', url: https://doi.org/10.1073/pnas.1509938112 }
+- nr: 11
+  name: Tundra
+  farbe: '#b7c5da'
+  einfach: 'In der Tundra ist es so kalt, dass keine Bäume wachsen. Der Boden bleibt in der Tiefe immer gefroren. Im kurzen Sommer taut er oben auf, dann blühen viele kleine Pflanzen.'
+  text: 'Nur 50 bis 60 Tage bleiben in der arktischen Tundra zum Wachsen. Es fällt so wenig Niederschlag wie in manchen Wüsten. Weil Dauerfrost das Versickern verhindert und kaum Wasser verdunstet, ist der Boden im Sommer trotzdem nass. Viele Tiere fressen sich in wenigen Wochen Fett an oder ziehen im Winter nach Süden. Zur Tundra zählt der Datensatz auch eisfreie Flecken der Antarktis.'
+  pflanzen: 'Moose, Flechten, Seggen, Zwergsträucher und niedrige Blütenpflanzen'
+  tiere: 'Rentiere, Lemminge, Polarfüchse, Moschusochsen, Schneeeulen und im Sommer Millionen Zugvögel'
+  gefahr: 'Schnelle Erwärmung der Arktis, auftauender Dauerfrost, vordringende Sträucher'
+  ort: [-150, 69.5, Nordalaska]
+  quellen:
+    - { titel: 'UC Museum of Paleontology: The tundra biome', url: https://ucmp.berkeley.edu/exhibits/biomes/tundra.php }
+    - { titel: 'NASA: Tundra', url: https://science.nasa.gov/kids/earth/mission-biomes/biotundra/ }
+- nr: 12
+  name: Hartlaubwald und Macchie
+  farbe: '#c25a78'
+  einfach: 'Am Mittelmeer sind die Sommer heiß und trocken, die Winter mild und feucht. Die Pflanzen haben oft kleine, harte Blätter. Viele duften, zum Beispiel Rosmarin und Thymian.'
+  text: 'Dieses Klima gibt es nur in fünf Gebieten an den Westseiten der Kontinente zwischen etwa 30 und 40 Grad Breite: am Mittelmeer, in Kalifornien, Mittelchile, der Kapregion Südafrikas und in Südaustralien. Ledrige Blätter und ätherische Öle verringern die Verdunstung. An Sommerbrände sind viele Arten angepasst, manche Samen keimen erst nach einem Feuer. In der Kapregion wachsen mehr als doppelt so viele Pflanzenarten, wie Klima und Gelände erwarten lassen.'
+  pflanzen: 'Steineichen, Olivenbäume, Lorbeer, Rosmarin, Thymian, in Südafrika Proteen, in Australien Eukalyptus'
+  tiere: 'Eidechsen, Schildkröten, Schlangen, viele Insekten und durchziehende Zugvögel'
+  gefahr: 'Dichte Besiedlung, Tourismus, häufigere Brände und Trockenheit'
+  ort: [9, 40, Sardinien]
+  quellen:
+    - { titel: 'NASA: Shrubland', url: https://science.nasa.gov/kids/earth/mission-biomes/bioshrubland/ }
+    - { titel: 'PNAS 2007: Global patterns of vascular plant diversity', url: https://doi.org/10.1073/pnas.0608361104 }
+- nr: 13
+  name: Wüste und Halbwüste
+  farbe: '#d88c5e'
+  einfach: 'In der Wüste regnet es fast nie. Tagsüber kann es sehr heiß sein, nachts kühlt es stark ab. Viele Tiere verstecken sich am Tag und kommen erst nachts heraus.'
+  text: 'Nicht Hitze macht eine Wüste aus, sondern Trockenheit. In der Gobi sind die Winter eisig. Weil die trockene Luft Wärme nachts kaum zurückhält, schwankt die Temperatur stark. Pflanzen speichern Wasser, haben kleine Blätter oder Dornen oder überdauern als Samen, bis Regen fällt. In der Atacama fallen gebietsweise weniger als 15 Millimeter im Jahr. Die meisten Wüsten bestehen aus Fels und Kies, nicht aus Sanddünen.'
+  pflanzen: 'Kakteen in Amerika, Dornsträucher, Tamarisken, kurzlebige Blütenpflanzen nach Regen'
+  tiere: 'Echsen, Schlangen, Skorpione, Springmäuse, Wüstenfüchse und Kamele'
+  gefahr: 'Übernutzung der Ränder, Wasserentnahme und Straßenbau'
+  ort: [10, 24, Sahara]
+  quellen:
+    - { titel: 'UC Museum of Paleontology: The desert biome', url: https://ucmp.berkeley.edu/exhibits/biomes/deserts.php }
+    - { titel: 'NASA: Desert', url: https://science.nasa.gov/kids/earth/mission-biomes/biodesert/ }
+- nr: 14
+  name: Mangroven
+  farbe: '#c04fb4'
+  einfach: 'Mangroven sind Bäume, die im Salzwasser an warmen Küsten stehen. Bei Flut ragen nur Stamm und Krone heraus. Zwischen den Wurzeln wachsen junge Fische auf.'
+  text: 'Rund 80 Baumarten haben sich an Gezeiten, Salz und sauerstoffarmen Schlick angepasst. Stelzwurzeln geben Halt und bringen Luft in den Boden. Sie bremsen das Wasser, dadurch setzt sich Schlamm ab und die Küste ist besser vor Sturmfluten geschützt. Frost vertragen Mangroven nicht. Auf der Karte sind die schmalen Säume breiter gezeichnet, als sie sind.'
+  pflanzen: 'Rote, Schwarze und Weiße Mangrove und verwandte Arten'
+  tiere: 'Junge Fische, Garnelen, Winkerkrabben, Schlammspringer und Wasservögel, in den Sundarbans auch Tiger'
+  gefahr: 'Garnelenzucht, Äcker und Bebauung. Zwischen 2000 und 2016 gingen 62 Prozent der Verluste auf neue Landnutzung zurück'
+  ort: [89.2, 21.9, Sundarbans]
+  quellen:
+    - { titel: 'NOAA: What is a mangrove forest?', url: https://oceanservice.noaa.gov/facts/mangroves.html }
+    - { titel: 'Global Change Biology 2020: Mangrove loss', url: https://doi.org/10.1111/gcb.15275 }
+- nr: 0
+  name: Fels und Eis
+  farbe: '#eef4f7'
+  einfach: 'Auf den großen Eisschilden und den höchsten Gipfeln wächst fast nichts. In der Antarktis leben Pinguine und Robben am Rand, ihre Nahrung kommt aus dem Meer.'
+  text: 'Der Datensatz fasst Eisschilde, Gletscher und kahlen Fels zusammen. Fast die ganze Fläche liegt in der Antarktis und auf Grönland. Leben gibt es trotzdem: Algen färben Schnee rot oder grün, Flechten wachsen an eisfreien Felsen.'
+  pflanzen: 'Einzelne Flechten, Moose und Algen'
+  tiere: 'Am Rand Pinguine, Robben und Seevögel, die sich aus dem Meer ernähren'
+  gefahr: 'Schmelzendes Eis'
+  ort: [-40, 73, Grönland]
+  quellen:
+    - { titel: 'Australian Antarctic Program: Emperor penguins', url: https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/ }

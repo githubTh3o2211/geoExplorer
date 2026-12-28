@@ -4,12 +4,13 @@ export const NBSP = '\u00a0';
 export const ganz = (v: number) => f0.format(v).replace('-', '−');
 /** Zahl mit sinnvoller Genauigkeit: kleine Werte mit Nachkommastellen, große ohne */
 export const zahl = (v: number) => (Math.abs(v) >= 100 ? f0 : Math.abs(v) >= 10 ? f1 : f2).format(v).replace('-', '−');
+const groesse = (v: number, wort: string, e: string) => { const z = zahl(v); return `${z}${NBSP}${wort}${/^[-−]?1$/.test(z) ? '' : wort.endsWith('e') ? 'n' : 'en'}${e}`; };
 /** 83,5 Millionen, 1,42 Milliarden */
 export function gross(v: number, einheit = ''): string {
   const a = Math.abs(v), e = einheit ? `${NBSP}${einheit}` : '';
-  if (a >= 1e12) return `${zahl(v / 1e12)}${NBSP}Billionen${e}`;
-  if (a >= 1e9) return `${zahl(v / 1e9)}${NBSP}Milliarden${e}`;
-  if (a >= 1e6) return `${zahl(v / 1e6)}${NBSP}Millionen${e}`;
+  if (a >= 1e12) return groesse(v / 1e12, 'Billion', e);
+  if (a >= 1e9) return groesse(v / 1e9, 'Milliarde', e);
+  if (a >= 1e6) return groesse(v / 1e6, 'Million', e);
   return `${ganz(v)}${e}`;
 }
 /** Für grobe Schätzungen: auf zwei gültige Stellen gerundet, damit keine falsche Genauigkeit entsteht */

@@ -36,6 +36,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@mapbox/vector-tile": "^3.0.0",
     "@playwright/test": "^1.66.1",
     "@types/d3-geo": "^3.1.1",
     "@types/geojson": "^7946.0.16",
@@ -49,6 +50,7 @@
     "axe-core": "^4.14.1",
     "flag-icons": "^7.10.0",
     "geotiff": "^3.0.5",
+    "pbf": "^5.2.1",
     "topojson-server": "^3.0.1",
     "topojson-simplify": "^3.0.3",
     "typescript": "^7.1.2",

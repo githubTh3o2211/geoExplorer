@@ -1,9 +1,8 @@
 import { laenge, type Punkt } from '../geo/geodaesie';
-import { einmal, entpacke, entrolle16, ladeJson } from '../geo/raster';
+import { einmal, entpacke, entrolle16, ladeJson, NB as GB, nummerBei, nummerRoh } from '../geo/raster';
 import type { Ausschnitt } from '../karte/Weltbild';
 
-/** Raster der Teilgebiete: 0,1 Grad, Zeile 0 = Norden. 0 heißt ohne Gebiet, sonst Nummer + 1. */
-export const GB = 3600, GH = 1800;
+export { NB as GB, NH as GH } from '../geo/raster';
 type Zahl = number | null;
 export interface Tabelle {
   /** Ozeane nach Nummer, 0 = kein Abfluss zum Weltmeer. `ozean`, `gebiet` und `ziel` gelten für die Mündung jedes Flussgebiets. */
@@ -25,14 +24,9 @@ export const ladeWasser = () => einmal('wasser', async () => {
   const [t, r, l] = await Promise.all([ladeJson<Tabelle>('wasser/gebiete.json'), entpacke('/geo/wasser/gebiete.dat'), entpacke('/geo/wasser/laeufe.dat')]);
   return baueWasser(t, entrolle16(r, GB), entrolle16(l, l.length / 4));
 });
-const zelle = (r: Int16Array, x: number, y: number) => (y < 0 || y >= GH ? -1 : (r[y * GB + ((x + GB) % GB)] & 0xffff) - 1);
-export const gebietRoh = (r: Int16Array, lon: number, lat: number) => zelle(r, Math.floor((lon + 180) * 10), Math.floor((90 - lat) * 10));
-/** Teilgebiet am Ort. An Küsten zählt auch die Nachbarzelle, weil das Raster dort gröber ist als das Land. −1 im Meer und in der Antarktis. */
-export function gebietBei(w: Wasser, [lon, lat]: Punkt): number {
-  const x = Math.floor((lon + 180) * 10), y = Math.floor((90 - lat) * 10), g = zelle(w.raster, x, y); if (g >= 0) return g;
-  for (const [dx, dy] of [[0, -1], [0, 1], [-1, 0], [1, 0], [-1, -1], [1, -1], [-1, 1], [1, 1]]) { const n = zelle(w.raster, x + dx, y + dy); if (n >= 0) return n; }
-  return -1;
-}
+export const gebietRoh = nummerRoh;
+/** Teilgebiet am Ort, −1 im Meer und in der Antarktis */
+export const gebietBei = (w: Wasser, o: Punkt) => nummerBei(w.raster, o);
 /** Nächste Stelle auf einer Linie: Nummer der Strecke und Punkt */
 export function naechste(l: Punkt[], [x, y]: Punkt): [nr: number, ort: Punkt] {
   const c = Math.cos((y * Math.PI) / 180); let b: [number, Punkt] = [0, l[0]], min = Infinity;

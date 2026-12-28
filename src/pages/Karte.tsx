@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } fro
 import { Link, useSearchParams } from 'react-router';
 import { aendere, useNutzer, wenigBewegung, type Kartenansicht } from '../app/store';
 import { Flagge, jahrText, useDaten, useTitel } from '../components/Bausteine';
-import { KLIMASTAENDE, klima, klimazonen } from '../content';
+import { KLIMASTAENDE, klima, klimazonen, lebensraeume } from '../content';
 import { KARTENWERTE, KENNZAHLEN, OHNE_WERT, klasseVon, klassenfarben, wertText } from '../content/kennzahlen';
 import { ladeLaender, type Kennzahl, type Land } from '../content/laender';
 import { TIEFENSTUFEN, VULKANSTUFEN, tagText } from '../geo/ebenen';
@@ -117,6 +117,7 @@ export default function Karte() {
           <fieldset className="ebenen"><legend>Ebenen</legend>{EBENEN.map(([e, n]) => <label key={e} className="schalter"><input type="checkbox" checked={ebenen.has(e)} onChange={() => schalte(e)} />{n}</label>)}</fieldset>
           {ebenen.has('regionen') && !landId && <p>Verwaltungsgrenzen erscheinen für das gewählte Land. Klicke dafür ein Land an.</p>}
           {ebenen.has('klima') && <><div className="regler"><label htmlFor="stand">Zeitraum der Klimazonen</label><select id="stand" value={stand.id} onChange={(e) => setze({ klima: e.target.value })}>{KLIMASTAENDE.map((k) => <option key={k.id} value={k.id}>{k.name}</option>)}</select>{stand.projektion && <small>Projektion aus Klimamodellen unter der Annahme dieses Ausstoßes, keine Vorhersage.</small>}</div><details><summary>Farben der Klimazonen</summary><Legende titel="" zeilen={klimazonen.map((k) => ({ name: `${k.code}: ${k.name}`, farbe: k.farbe }))} /></details></>}
+          {ebenen.has('lebensraeume') && <details><summary>Farben der Lebensräume</summary><Legende titel="" zeilen={lebensraeume} /></details>}
           {ebenen.has('beben') && <Legende titel="Tiefe der Erdbeben" zeilen={TIEFENSTUFEN} text="Magnitude ab 6,5. Je größer der Punkt, desto stärker." />}
           {ebenen.has('vulkane') && <Legende titel="Vulkane" zeilen={VULKANSTUFEN} />}
           <section className="auswahl"><h2>Meine Punkte</h2>
@@ -131,7 +132,7 @@ export default function Karte() {
             <p className="leise">GeoJSON enthält deine Punkte, die Messung und den Umriss des gewählten Gebiets.</p><p role="status">{meldung}</p>
           </section>
         </aside>
-        <p className="modell"><strong>Zu dieser Karte</strong><span>Grenzen und Orte: <Link to="/quellen#natural-earth">Natural Earth</Link> in der Fassung „DEU“, <Link to="/quellen#umstritten">mehr zu umstrittenen Gebieten</Link>. Relief: <Link to="/quellen#etopo">ETOPO 2022</Link>, Land unter dem Meeresspiegel erscheint in der Farbe des tiefsten Lands. {ebenen.has('klima') && <><Link to="/quellen#koeppen">Klimazonen</Link>. </>}{ebenen.has('platten') && <><Link to="/quellen#platten">Plattengrenzen</Link>. </>}{ebenen.has('beben') && <><Link to="/quellen#usgs">Erdbeben</Link>. </>}{ebenen.has('vulkane') && <><Link to="/quellen#ncei-vulkane">Vulkane</Link>. </>}{!kugel && 'Die flache Karte vergrößert Gebiete nahe den Polen stark, Messungen rechnen trotzdem auf dem Ellipsoid. '}Straßen, Schutzgebiete, Landnutzung und Geologie fehlen noch.</span></p>
+        <p className="modell"><strong>Zu dieser Karte</strong><span>Grenzen und Orte: <Link to="/quellen#natural-earth">Natural Earth</Link> in der Fassung „DEU“, <Link to="/quellen#umstritten">mehr zu umstrittenen Gebieten</Link>. Relief: <Link to="/quellen#etopo">ETOPO 2022</Link>, Land unter dem Meeresspiegel erscheint in der Farbe des tiefsten Lands. {ebenen.has('klima') && <><Link to="/quellen#koeppen">Klimazonen</Link>. </>}{ebenen.has('lebensraeume') && <><Link to="/quellen#oekoregionen">Lebensräume</Link> ohne Eingriffe des Menschen. </>}{ebenen.has('platten') && <><Link to="/quellen#platten">Plattengrenzen</Link>. </>}{ebenen.has('beben') && <><Link to="/quellen#usgs">Erdbeben</Link>. </>}{ebenen.has('vulkane') && <><Link to="/quellen#ncei-vulkane">Vulkane</Link>. </>}{!kugel && 'Die flache Karte vergrößert Gebiete nahe den Polen stark, Messungen rechnen trotzdem auf dem Ellipsoid. '}Straßen, Schutzgebiete und Geologie fehlen noch, Landnutzung zeigt die Seite <Link to="/leben?feld=acker">Lebensräume</Link>.</span></p>
       </div>
     </div>
   );
@@ -156,6 +157,7 @@ function FundZeile({ f: { art, eig } }: { f: Fund }) {
   if (art === 'beben') return <p><strong>Erdbeben, Magnitude {zahl(Number(eig.mag))}</strong> am {tagText(Number(eig.tag))}, Tiefe {eig.tiefe} km. <span className="leise" lang="en">{eig.ort}</span></p>;
   if (art === 'umstritten') return <p><strong>Umstritten: {eig.name}.</strong> {eig.text}</p>;
   if (art === 'region') return <p><strong>{eig.name}</strong>{eig.typ && eig.typ !== 'null' && `, ${eig.typ}`}, rund {ganz(Number(eig.km2))} km²</p>;
+  if (art === 'lebensraum') return <p>Natürlicher Lebensraum: <strong>{lebensraeume.find((l) => l.nr === Number(eig.biom))?.name}</strong></p>;
   if (art === 'landschaft') return <p><strong>{eig.name}</strong> ({eig.art})</p>;
   return <p>{eig.name}</p>;
 }

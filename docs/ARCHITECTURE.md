@@ -20,6 +20,8 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/klima` | Klimakarte auf Canvas, Klimadiagramm, Klassifikation nach Köppen |
 | `src/meer` | Meereskarte, Tiefenprofile, Zugriff auf Temperatur, Salzgehalt und Strömung |
 | `src/wasser` | Flussgebiete, Weg des Wassers bis zum Meer, Wasserkreislauf |
+| `src/leben` | Lebensräume, Klimaraum, Landnutzung, Artenfunde |
+| `src/mensch` | Bevölkerungskarte, Altersaufbau, Städte und Wanderung |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |
@@ -56,6 +58,12 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Weg des Wassers aus Teilgebieten.** HydroATLAS nennt zu jedem Teilgebiet das nächste flussabwärts. Die Anwendung folgt dieser Kette bis zum Meer oder zum Binnenbecken. Als Oberlauf eines Flusses gilt der längste Weg, nicht der wasserreichste: Beim Nil führt das zum Viktoriasee und nicht zum Blauen Nil. Flussnamen kommen aus Natural Earth und werden den Läufen nach Lage zugeordnet. An Mündungen entscheidet, welcher Name flussauf und flussab weitergeht. Das Raster `gebiete.dat` beantwortet, in welchem Teilgebiet ein Punkt liegt, ohne die Umrisse zu durchsuchen.
 
 **Ausschnitt statt eigener Zoomkarte.** `Weltbild` nimmt einen Ausschnitt aus West, Süd, Ost und Nord entgegen und dreht die flächentreue Projektion auf dessen Mitte. So bleibt ein einzelnes Flussgebiet unverzerrt.
+
+**Klimaraum aus der Fläche gezählt.** Welches Klima zu welchem Lebensraum gehört, steht nirgends als Regel im Quelltext. Beim Bauen zählt die Datenkette für jede Landzelle Jahrestemperatur, Niederschlag und Lebensraum. Das Diagramm zeigt diese Zählung, auch die Überschneidungen.
+
+**Einzelne Blöcke aus einer großen Datei.** Die Landnutzung LUH3 ist als HDF5-Datei 6 GB groß. `scripts/daten/hdf5.mjs` liest das Verzeichnis der Datei über Teilanfragen und holt nur 240 Blöcke. Das Programm deckt genau den Aufbau dieser Datei ab und bricht bei Abweichungen ab.
+
+**Artenfunde mit Rahmen getrennt.** GBIF sagt nicht verlässlich, ob ein Fund zum natürlichen Gebiet gehört. `content/arten.yaml` enthält dafür grobe Rechtecke je Art. Funde außerhalb davon erscheinen nicht, meist sind es Zoos oder falsche Angaben.
 
 **Nutzerdaten als Datei.** Wie in den anderen Explorern liegt alles in `data/nutzer.json`. Der Browser speichert nichts, auch keinen Zwischenspeicher (`no-store`).
 

@@ -1,0 +1,86 @@
+# Themen der Seite Bevölkerung. `zeige` stellt Karte, Jahr, Land und Zusätze ein.
+- id: verteilung
+  titel: Wo Menschen leben
+  einfach: 'Die Menschen sind sehr ungleich verteilt. In Flusstälern und an Küsten Asiens ist es voll. In Wüsten, im hohen Norden und im dichten Regenwald lebt fast niemand.'
+  text: 'Dicht besiedelt sind vor allem Gebiete mit fruchtbarem Boden, genug Wasser und gemäßigtem oder feuchtwarmem Klima: die Ebenen von Ganges und Huang He, Java, das Niltal und weite Teile Europas. Trockenheit, Kälte, große Höhe und nährstoffarme Böden halten andere Räume leer. Das erklärt nicht alles. Häfen, Bodenschätze, Industrie, Kolonialgeschichte und politische Entscheidungen haben Schwerpunkte geschaffen oder verschoben. Die mittlere Dichte eines Landes sagt deshalb wenig: In Ägypten leben fast alle Menschen auf einem schmalen Streifen am Nil.'
+  zeige: { text: Das Niltal, feld: dichte, land: EGY, nah: true, staedte: true }
+  zusatz: verteilung
+  quellen:
+    - { titel: 'JRC: GHS-POP, Einwohner im Raster', url: https://human-settlement.emergency.copernicus.eu/ghs_pop2023.php }
+- id: weltbevoelkerung
+  titel: Wächst die Menschheit immer weiter?
+  einfach: 'Heute leben über acht Milliarden Menschen auf der Erde. 1950 waren es zweieinhalb Milliarden. Fachleute erwarten, dass die Zahl noch in diesem Jahrhundert aufhört zu wachsen.'
+  text: 'Die Weltbevölkerung hat sich seit 1950 mehr als verdreifacht, weil viel weniger Kinder und Erwachsene früh sterben. Das Wachstum ist aber schon langsamer geworden. Nach der mittleren Projektion der Vereinten Nationen erreicht die Zahl Mitte der 2080er-Jahre mit rund 10,3 Milliarden ihren Höchststand und sinkt dann leicht. In 63 Ländern und Gebieten, in denen mehr als ein Viertel der Menschheit lebt, lag der Höchststand schon vor 2024. Am stärksten wächst Afrika: Dort dürfte sich die Bevölkerung bis dahin mehr als verdoppeln. Selbst bei sinkender Kinderzahl wächst eine junge Bevölkerung zunächst weiter, weil viele Menschen gerade erst ins Elternalter kommen.'
+  zeige: { text: Kinder je Frau im Jahr 1950, feld: kinder, jahr: 1950 }
+  zusatz: welt
+  quellen:
+    - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/ }
+- id: uebergang
+  titel: Der demografische Übergang
+  einfach: 'Früher bekamen Familien viele Kinder, und viele Menschen starben jung. Zuerst sterben weniger Menschen, erst später werden weniger Kinder geboren. In der Zeit dazwischen wächst die Bevölkerung schnell.'
+  text: 'Das Modell beschreibt den Wechsel von hohen zu niedrigen Geburten- und Sterbeziffern. Sauberes Wasser, bessere Ernährung und Medizin senken zuerst die Sterblichkeit. Die Geburten folgen mit Verzögerung, und die Schere dazwischen ergibt das Wachstum. Am Ende liegen beide niedrig, in alten Gesellschaften wieder mehr Sterbefälle als Geburten. Das Modell ist aus Beobachtungen in Europa entstanden. Es beschreibt einen häufigen Verlauf, ist aber kein Gesetz: Tempo und Auslöser unterscheiden sich stark, und Kriege, Seuchen oder Wanderung kommen darin nicht vor.'
+  zeige: { text: Bangladesch, feld: kinder, jahr: 1975, land: BGD }
+  zusatz: uebergang
+  quellen:
+    - { titel: 'Our World in Data: Der demografische Übergang', url: https://ourworldindata.org/demographic-transition }
+    - { titel: 'bpb: Glossar zum demografischen Wandel', url: https://www.bpb.de/shop/zeitschriften/izpb/demografischer-wandel-350/508420/glossar/ }
+- id: kinderzahl
+  titel: Warum Familien kleiner werden
+  einfach: 'In den meisten Ländern bekommen Frauen heute weniger Kinder als ihre Großmütter. Mädchen gehen länger zur Schule, und fast alle Kinder überleben. Auch kostet es mehr, Kinder großzuziehen.'
+  text: 'Weltweit ist die Zahl der Kinder je Frau von fast 5 um 1950 auf etwa 2,2 gesunken. Drei Gründe gelten als besonders wichtig: Frauen haben mehr Bildung, Erwerbsarbeit und Entscheidungsmacht, viel weniger Kinder sterben, und Kinder arbeiten seltener mit, kosten aber mehr. Bei rund 2,1 Kindern je Frau ersetzt sich eine Generation ohne Zuwanderung selbst. Liegt die Zahl lange darunter, altert und schrumpft die Bevölkerung. Der Rückgang kam nicht nur durch staatliche Programme. In vielen Ländern sank die Zahl ohne Zwang schnell.'
+  zeige: { text: Kinder je Frau heute, feld: kinder }
+  quellen:
+    - { titel: 'Our World in Data: Rückgang der Geburtenrate', url: https://ourworldindata.org/global-decline-fertility-rate }
+- id: altern
+  titel: Junge und alte Gesellschaften
+  einfach: 'In Nigeria ist die Hälfte der Menschen jünger als 18 Jahre. In Japan ist die Hälfte älter als 49. Junge Länder brauchen viele Schulen, alte viele Pflegekräfte.'
+  text: 'Die Form des Altersaufbaus erzählt Geschichte. Eine breite Basis steht für viele Geburten, eine schmale für wenige. Einschnitte stammen von Kriegen, Krisen oder politischen Eingriffen, Ausbuchtungen von geburtenstarken Jahrgängen, die mit der Zeit nach oben wandern. Wenn auf wenige Kinder viele Erwachsene im Erwerbsalter kommen, kann das die Wirtschaft stärken, falls es genug Arbeit gibt. Später müssen weniger Erwerbstätige mehr Ältere versorgen. Wie schwer das fällt, hängt auch davon ab, wie lange Menschen arbeiten, wie produktiv sie sind und wie viele zuwandern.'
+  zeige: { text: Mittleres Alter weltweit, feld: median, land: JPN, mit: NGA }
+  quellen:
+    - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: https://population.un.org/wpp/ }
+- id: migration
+  titel: Warum Menschen wandern
+  einfach: 'Rund 304 Millionen Menschen leben in einem anderen Land als dem, in dem sie geboren sind. Das ist etwa jeder siebenundzwanzigste. Sie suchen Arbeit, folgen der Familie, studieren oder müssen fliehen.'
+  text: 'Der Anteil der Menschen, die außerhalb ihres Geburtslandes leben, liegt bei 3,7 Prozent und ist seit 1990 nur langsam gestiegen. Die meisten Menschen, die umziehen, bleiben im eigenen Land. Oft wirken mehrere Gründe zusammen: Lohnunterschiede, Familie, Ausbildung, Gewalt, Umweltveränderungen. Bestehende Verbindungen lenken die Wege, etwa Sprache, frühere Kolonialherrschaft, Anwerbeabkommen oder Verwandte am Ziel. Die Ärmsten wandern selten weit, denn auch der Weg kostet Geld. Für Herkunftsländer sind Rücküberweisungen wichtig, zugleich fehlen dort Fachkräfte.'
+  zeige: { text: Herkunft der Zugewanderten in Deutschland, feld: netto, land: DEU, wege: her }
+  quellen:
+    - { titel: 'Destatis: 304 Millionen Migrantinnen und Migranten weltweit', url: https://www.destatis.de/DE/Themen/Laender-Regionen/Internationales/Thema/bevoelkerung-arbeit-soziales/bevoelkerung/Migration.html }
+    - { titel: 'Vereinte Nationen: International Migrant Stock', url: https://www.un.org/development/desa/pd/content/international-migrant-stock }
+- id: flucht
+  titel: Flucht und Vertreibung
+  einfach: 'Rund 118 Millionen Menschen waren Ende 2025 auf der Flucht. Die meisten bleiben im eigenen Land oder gehen ins Nachbarland. Krieg und Verfolgung sind die häufigsten Gründe.'
+  text: 'Das Flüchtlingshilfswerk der Vereinten Nationen zählte Ende 2025 rund 117,8 Millionen gewaltsam Vertriebene, erstmals seit zehn Jahren weniger als im Vorjahr. Knapp 60 Prozent davon, 68,7 Millionen, waren innerhalb ihres Landes vertrieben, die meisten davon im Sudan. Als Flüchtlinge gelten nach der Genfer Konvention von 1951 Menschen, die ihr Land aus Furcht vor Verfolgung etwa wegen Religion, Staatsangehörigkeit oder politischer Überzeugung verlassen haben. Etwa zwei Drittel von ihnen lebten Ende 2024 in einem Nachbarland. Die Zahlen beruhen auf Meldungen von Staaten und Hilfswerken und auf Schätzungen.'
+  zeige: { text: Wohin Menschen aus Syrien gingen, feld: netto, jahr: 2015, land: SYR, wege: hin }
+  quellen:
+    - { titel: 'UNHCR: Global Trends', url: https://www.unhcr.org/global-trends }
+    - { titel: 'UNHCR: Global Trends 2025 (PDF)', url: https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf }
+- id: verstaedterung
+  titel: Die Welt wird städtisch
+  einfach: 'Immer mehr Menschen leben in Städten. Dort gibt es mehr Arbeit, Schulen und Krankenhäuser. Besonders schnell wachsen Städte in Afrika und Asien.'
+  text: 'Städte wachsen durch Zuzug vom Land, durch Geburten und weil umliegende Orte mit ihnen verschmelzen. Was als Stadt zählt, legen Staaten verschieden fest. Die Vereinten Nationen verwenden deshalb seit 2025 eine einheitliche Abgrenzung aus Bevölkerungsdichte und Größe. Danach lebten 2025 rund 45 Prozent der Menschheit in Städten und 36 Prozent in kleineren Orten und dicht bebauten Vororten. Nach den Angaben der Staaten selbst kommt man auf etwa 58 Prozent städtische Bevölkerung. Vergleiche von Zahlen aus verschiedenen Quellen führen darum leicht in die Irre.'
+  zeige: { text: Städte im Jahr 1975, feld: dichte, jahr: 1975, staedte: true }
+  verweis: { text: Städtischen Anteil der Länder vergleichen, pfad: '/karte?wert=stadt' }
+  quellen:
+    - { titel: 'Vereinte Nationen: Pressemitteilung zu den World Urbanization Prospects 2025', url: https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/ }
+    - { titel: 'Vereinte Nationen: Kernaussagen 2025 (PDF)', url: https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf }
+- id: megastaedte
+  titel: Megastädte
+  einfach: 'Eine Megastadt hat mindestens zehn Millionen Einwohner. 1975 gab es acht davon, heute sind es 33. Die größte ist Jakarta in Indonesien.'
+  text: 'Von den 33 Megastädten des Jahres 2025 liegen 19 in Asien. Jakarta mit fast 42 Millionen Menschen und Dhaka haben Tokio überholt, das kaum noch wächst. Der Wechsel an der Spitze liegt auch an der neuen einheitlichen Abgrenzung, die Umlandgemeinden mitzählt. Große Städte bündeln Arbeit, Wissen und Verkehr, haben aber oft Mühe, Wasser, Wohnraum und Bahnen so schnell zu bauen, wie sie wachsen. Viele liegen an flachen Küsten und sind durch steigende Meere und sinkenden Boden gefährdet. Die meisten Stadtmenschen leben allerdings nicht in Megastädten, sondern in kleineren Städten.'
+  zeige: { text: Java mit Jakarta, feld: dichte, land: IDN, nah: true, staedte: true }
+  quellen:
+    - { titel: 'Vereinte Nationen: Pressemitteilung zu den World Urbanization Prospects 2025', url: https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/ }
+- id: wohnen
+  titel: Ungleiche Städte
+  einfach: 'In vielen Städten wohnen reiche und arme Menschen getrennt. Über eine Milliarde Menschen lebt in Siedlungen ohne sicheres Wasser, Toiletten oder feste Häuser.'
+  text: 'Städte gliedern sich nach Alter der Bebauung, Bodenpreisen, Verkehr und Planung. Wo günstiger Wohnraum fehlt, bauen Menschen selbst, oft ohne gesichertes Recht am Boden. Die Vereinten Nationen zählen über 1,1 Milliarden Menschen in Slums und informellen Siedlungen, fast jeden vierten in Städten. Kennzeichen sind fehlendes sauberes Wasser, fehlende Sanitäranlagen, zu enge oder unsichere Behausung. Solche Viertel sind zugleich Orte mit Handwerk, Handel und engem Zusammenhalt. Oft hilft es mehr, sie mit Leitungen, Wegen und Rechten auszustatten, als sie abzureißen.'
+  zeige: { text: Lagos und Umgebung, feld: dichte, land: NGA, nah: true, staedte: true }
+  quellen:
+    - { titel: 'UN-Habitat: Bericht zu Nachhaltigkeitsziel 11 (2026)', url: https://unhabitat.org/media/news/delivering-housing-and-transforming-slums-is-key-to-achieving-sdg-11-new-un-report-says }
+- id: laendliche-raeume
+  titel: Ländliche Räume
+  einfach: 'Auf dem Land leben weniger Menschen auf viel Fläche. Manche Dörfer schrumpfen, weil Junge wegziehen. Andere wachsen, weil Wohnen dort günstiger ist und die Stadt nah liegt.'
+  text: 'Was ländlich ist, hängt von der Abgrenzung ab. Nach dem Thünen-Institut leben in Deutschland rund 57 Prozent der Menschen in ländlichen Räumen, auf 91 Prozent der Fläche. Das Bundesinstitut für Bau-, Stadt- und Raumforschung zählt enger und kommt auf 32 Millionen Menschen und 68 Prozent der Fläche. Ländliche Räume sind sehr verschieden: Orte im Umland großer Städte wachsen oft, abgelegene verlieren Schulen, Läden und Busverbindungen, wenn Junge fortziehen. Landwirtschaft prägt die Landschaft, gibt aber nur noch wenigen Arbeit. Schnelles Internet und Heimarbeit können Orte wieder attraktiver machen.'
+  zeige: { text: Deutschland, feld: dichte, land: DEU, nah: true }
+  quellen:
+    - { titel: 'bpb: Ländliche Räume in Deutschland, ein Überblick', url: https://www.bpb.de/themen/stadt-land/laendliche-raeume/334146/laendliche-raeume-in-deutschland-ein-ueberblick/ }

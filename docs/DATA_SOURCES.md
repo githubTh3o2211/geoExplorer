@@ -361,6 +361,142 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Verwendet für | Karte, Fließwege, Diagramme und Tabelle auf der Seite Wasser an Land |
 | Einschränkungen | Der Abfluss gilt ohne Entnahmen und Stauseen und ist in trockenen, vergletscherten und sumpfigen Gebieten besonders unsicher. Grundwassertiefen sind Mittelwerte eines Modells. Kanäle und Überleitungen fehlen. Kleine Küstenflüsse sind zu Teilgebieten zusammengefasst. Die Antarktis fehlt. |
 
+## RESOLVE Biodiversity and Wildlife Solutions (USA): Ecoregions 2017, Ökoregionen und Biome des Landes
+
+| | |
+|---|---|
+| Anbieter | RESOLVE Biodiversity and Wildlife Solutions (USA) |
+| Datensatz | Ecoregions 2017, Ökoregionen und Biome des Landes |
+| Adresse | <https://ecoregions.appspot.com/> |
+| Art der Daten | Kartendaten |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Hier sind die Umrisse auf 0,1 Grad gerastert, für die Weltkarte vereinfacht und die Biome deutsch benannt. |
+| Nennung | Dinerstein, E. und andere (2017): An Ecoregion-Based Approach to Protecting Half the Terrestrial Realm. BioScience 67(6), 534–545, doi:10.1093/biosci/bix014 |
+| Datenstand | 2017 |
+| Aktualisierung | keine regelmäßige |
+| Räumliche Auflösung | 847 Regionen, hier Raster von 0,1 Grad (rund 11 km am Äquator) |
+| Verwendet für | Karten, Texte und Vergleich auf der Seite Lebensräume, Ebene Lebensräume der Weltkarte |
+| Einschränkungen | Die Karte zeigt die erwartete natürliche Pflanzenwelt, nicht die heutige Nutzung. Grenzen sind von Fachleuten gezogen und in Wirklichkeit Übergänge. Kleine Vorkommen wie schmale Mangrovensäume gehen im Raster unter oder erscheinen zu breit. Die Einstufung nach verbliebener Natur beruht auf Daten bis 2016. |
+
+## World Agroforestry (CIFOR-ICRAF): EcoregionsTreeFinder, heimische Baumarten je Ökoregion
+
+| | |
+|---|---|
+| Anbieter | World Agroforestry (CIFOR-ICRAF) |
+| Datensatz | EcoregionsTreeFinder, heimische Baumarten je Ökoregion |
+| Adresse | <https://doi.org/10.5281/zenodo.13166796> |
+| Art der Daten | Schätzungen |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Verwendet ist nur die Zahl der Arten je Ökoregion. |
+| Nennung | Kindt, R. und Pedercini, F. (2025): EcoregionsTreeFinder. A Global Dataset Documenting the Abundance of Observations of > 45,000 Tree Species in 828 Terrestrial Ecoregions. Global Ecology and Biogeography, doi:10.1111/geb.70064, Daten: doi:10.5281/zenodo.13166796 |
+| Datenstand | Abruf am 28. Dezember 2026 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | eine Zahl je Ökoregion |
+| Verwendet für | Karte der Baumarten und Angaben je Ort auf der Seite Lebensräume |
+| Einschränkungen | Gezählt werden Arten mit belegten Funden. Schlecht erforschte Gebiete sind unterschätzt, große Regionen haben schon wegen ihrer Fläche mehr Arten. |
+
+## University of Maryland (USA): Land-Use Harmonization LUH3, Fassung 1.2, Landnutzung 850 bis 2024
+
+| | |
+|---|---|
+| Anbieter | University of Maryland (USA) |
+| Datensatz | Land-Use Harmonization LUH3, Fassung 1.2, Landnutzung 850 bis 2024 |
+| Adresse | <https://doi.org/10.5281/zenodo.19261724> |
+| Art der Daten | Modellwerte |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. In der Datei selbst steht zusätzlich „Share Alike“, deshalb gelten die hier abgeleiteten Karten vorsorglich als CC BY-SA 4.0. Hier sind Nutzungsarten zu Acker und Weide zusammengefasst und auf halbe Prozent gerundet. |
+| Nennung | Chini, L. und Hurtt, G. (2026): Land-Use Harmonization LUH3 v1.2, doi:10.5281/zenodo.19261724 |
+| Datenstand | Fassung 1.2 von 2026, Jahre 850 bis 2024 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | 0,25 Grad (rund 28 km am Äquator), jährlich, hier 20 ausgewählte Jahre |
+| Verwendet für | Karten und Diagramm zu Acker und Weide auf der Seite Lebensräume |
+| Einschränkungen | Ein Rechenmodell. Vor 1961 beruht es auf Bevölkerungszahlen, geschätztem Verbrauch und Bodeneignung und wird umso unsicherer, je weiter es zurückreicht. Wald und ungenutztes Land zeigt die Anwendung nicht: Das Modell grenzt Wald nach möglicher Pflanzenmasse ab und führt weite Teile Mitteleuropas ohne Wald. |
+
+## Global Biodiversity Information Facility (GBIF): Fundmeldungen von 14 Arten, nur gemeinfreie Datensätze
+
+| | |
+|---|---|
+| Anbieter | Global Biodiversity Information Facility (GBIF) |
+| Datensatz | Fundmeldungen von 14 Arten, nur gemeinfreie Datensätze |
+| Adresse | <https://www.gbif.org/> |
+| Art der Daten | Messwerte |
+| Lizenz | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Nutzungsbedingungen | Datensätze unter CC0 sind frei. Meldungen unter anderen Lizenzen sind schon bei der Abfrage ausgeschlossen. Hier sind die Funde zu Rasterfeldern zusammengefasst. |
+| Nennung | GBIF.org, Kartendienst der Fundmeldungen, abgerufen am 28. Dezember 2026 |
+| Datenstand | Abruf am 28. Dezember 2026 |
+| Aktualisierung | laufend |
+| Räumliche Auflösung | Rasterfelder von rund 0,35 Grad (39 km am Äquator) |
+| Verwendet für | Fundorte von Arten auf der Seite Lebensräume |
+| Einschränkungen | Meldungen, keine Verbreitungskarten. Wo wenig gemeldet wird, fehlen Punkte. Ein Teil der Meldungen ist falsch oder stammt von gehaltenen Tieren. Durch die Beschränkung auf CC0 fehlen viele Meldungen, vor allem aus Bürgerprojekten. |
+
+## Europäische Kommission, Gemeinsame Forschungsstelle (JRC): GHS-POP R2023A, Einwohner im Raster, 1975 bis 2025
+
+| | |
+|---|---|
+| Anbieter | Europäische Kommission, Gemeinsame Forschungsstelle (JRC) |
+| Datensatz | GHS-POP R2023A, Einwohner im Raster, 1975 bis 2025 |
+| Adresse | <https://data.jrc.ec.europa.eu/dataset/2ff68a52-5b5b-4a22-8f40-c41da8332cfe> |
+| Art der Daten | Modellwerte |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Hier sind die Einwohner auf Felder von 0,1 Grad summiert und durch deren Fläche geteilt. |
+| Nennung | Schiavina, M., Freire, S., Carioli, A. und MacManus, K. (2023): GHS-POP R2023A, GHS population grid multitemporal (1975–2030). Europäische Kommission, JRC, doi:10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE |
+| Datenstand | Fassung R2023A, Jahre 1975, 1985, 1995, 2005, 2015 und 2025 |
+| Aktualisierung | alle paar Jahre |
+| Räumliche Auflösung | Original 30 Bogensekunden (rund 1 km), hier 0,1 Grad (rund 11 km am Äquator) |
+| Verwendet für | Karte der Bevölkerungsdichte auf der Seite Bevölkerung |
+| Einschränkungen | Einwohnerzahlen von Zählbezirken sind nach bebauter Fläche verteilt, die Satelliten erkennen. Wo Zählungen alt oder grob sind, ist auch die Karte ungenau. Die Werte für 2025 sind fortgeschrieben. |
+
+## Vereinte Nationen, Abteilung Bevölkerung: World Population Prospects 2024
+
+| | |
+|---|---|
+| Anbieter | Vereinte Nationen, Abteilung Bevölkerung |
+| Datensatz | World Population Prospects 2024 |
+| Adresse | <https://population.un.org/wpp/> |
+| Art der Daten | Prognosen |
+| Lizenz | [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Hier sind Werte gerundet und Anteile berechnet. Ländernamen und Zuordnungen sind die dieser Anwendung. |
+| Nennung | United Nations, Department of Economic and Social Affairs, Population Division (2024): World Population Prospects 2024, Online Edition |
+| Datenstand | Ausgabe 2024: Schätzungen 1950 bis 2023, Projektionen 2024 bis 2100 (mittlere Variante) |
+| Aktualisierung | alle zwei Jahre |
+| Räumliche Auflösung | je Land und Jahr, Altersgruppen zu fünf Jahren |
+| Verwendet für | Altersaufbau, Kennzahlen und Karten auf der Seite Bevölkerung |
+| Einschränkungen | Auch die Werte bis 2023 sind Schätzungen, in Ländern ohne aktuelle Zählung mit großer Unsicherheit. Projektionen rechnen mit Annahmen zu Geburten, Sterblichkeit und Wanderung und sind keine Vorhersagen. |
+
+## Vereinte Nationen, Abteilung Bevölkerung: World Urbanization Prospects 2025, Städte
+
+| | |
+|---|---|
+| Anbieter | Vereinte Nationen, Abteilung Bevölkerung |
+| Datensatz | World Urbanization Prospects 2025, Städte |
+| Adresse | <https://population.un.org/wup/> |
+| Art der Daten | Prognosen |
+| Lizenz | [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Verwendet sind Städte, die zwischen 1975 und 2050 mindestens 750.000 Einwohner erreichen, mit deutschen Namen. |
+| Nennung | United Nations, Department of Economic and Social Affairs, Population Division (2025): World Urbanization Prospects 2025, Online Edition |
+| Datenstand | Ausgabe 2025: Schätzungen bis 2025, Projektionen bis 2050 |
+| Aktualisierung | alle paar Jahre |
+| Räumliche Auflösung | je Stadt in Schritten von fünf Jahren |
+| Verwendet für | Städte auf der Karte, Rangliste und Diagramm auf der Seite Bevölkerung |
+| Einschränkungen | Als Stadt gilt ein zusammenhängendes, dicht bebautes Gebiet unabhängig von Verwaltungsgrenzen. Zusammengewachsene Städte zählen als eine. Die Zahlen sind deshalb nicht mit amtlichen Einwohnerzahlen vergleichbar. |
+
+## Vereinte Nationen, Abteilung Bevölkerung: International Migrant Stock 2024, Herkunft und Ziel
+
+| | |
+|---|---|
+| Anbieter | Vereinte Nationen, Abteilung Bevölkerung |
+| Datensatz | International Migrant Stock 2024, Herkunft und Ziel |
+| Adresse | <https://www.un.org/development/desa/pd/content/international-migrant-stock> |
+| Art der Daten | Schätzungen |
+| Lizenz | [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Verwendet sind die Jahre 1990 und 2024 und je Land die zwölf wichtigsten Herkunfts- und Zielländer. |
+| Nennung | United Nations, Department of Economic and Social Affairs, Population Division (2024): International Migrant Stock 2024 |
+| Datenstand | Ausgabe 2024, Jahresmitte 1990 und 2024 |
+| Aktualisierung | alle paar Jahre |
+| Räumliche Auflösung | je Länderpaar |
+| Verwendet für | Wanderung auf der Seite Bevölkerung |
+| Einschränkungen | Bestand an einem Stichtag, keine Zahl der Umzüge. Gezählt wird meist nach Geburtsland, in manchen Ländern nach Staatsangehörigkeit. Neue Staatsgrenzen machen Menschen zu Zugewanderten, die nie umgezogen sind. Werte für 2024 sind teils fortgeschrieben. |
+
 ## U.S. Geological Survey (USA): Water Pools and Fluxes Data Tables, Speicher und Flüsse des Wasserkreislaufs
 
 | | |

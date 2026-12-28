@@ -1,0 +1,94 @@
+# Arten mit Fundorten auf der Karte. `latein` muss in config/arten.yaml stehen.
+# Kästen [West, Süd, Ost, Nord]: `fremd` = vom Menschen gebracht, `heimat` = natürliches Vorkommen. `fremd` wird zuerst geprüft.
+# Funde außerhalb aller Kästen erscheinen nicht, meist sind es Zoos oder falsche Angaben. Die Kästen sind grobe Bereiche, keine Verbreitungsgrenzen.
+- id: eisbaer
+  name: Eisbär
+  latein: Ursus maritimus
+  heimat: [[-180, 50, 180, 90]]
+  text: 'Eisbären leben nur rund um den Nordpol. Sie jagen vom Meereis aus Robben. Schmilzt das Eis früher im Jahr, bleibt ihnen weniger Zeit zum Fressen.'
+  quellen: [{ titel: 'USGS: Polar bear research', url: https://www.usgs.gov/centers/alaska-science-center/science/polar-bear-research }]
+- id: kaiserpinguin
+  name: Kaiserpinguin
+  latein: Aptenodytes forsteri
+  heimat: [[-180, -80, 180, -55]]
+  text: 'Kaiserpinguine leben nur rund um die Antarktis und brüten dort im Winter auf dem Meereis. Einem Eisbären begegnen sie nie: Zwischen beiden liegt die ganze warme Zone der Erde.'
+  quellen: [{ titel: 'Australian Antarctic Program: Emperor penguins', url: https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/ }]
+- id: kuestenseeschwalbe
+  name: Küstenseeschwalbe
+  latein: Sterna paradisaea
+  heimat: [[-180, -90, 180, 90]]
+  text: 'Der Vogel brütet im hohen Norden und verbringt den Nordwinter am Südpolarmeer. Mit Sendern verfolgte Tiere flogen zum Teil über 80.000 Kilometer im Jahr. Das ist der längste bekannte Zug eines Tieres.'
+  quellen: [{ titel: 'PNAS 2010: Tracking of Arctic terns', url: https://doi.org/10.1073/pnas.0909493107 }]
+- id: rentier
+  name: Rentier
+  latein: Rangifer tarandus
+  heimat: [[-180, 45, 180, 85]]
+  fremd: [[-40, -57, -33, -52], [-25.5, 63, -13, 67]]
+  text: 'Rentiere, in Nordamerika Karibus genannt, leben in Tundra und Taiga rund um den Nordpol. Breite Hufe tragen sie über Schnee und weichen Boden. Nach Südgeorgien brachten Walfänger ab 1911 Tiere als Fleischvorrat. Weil sie die Pflanzendecke schädigten, wurden sie dort bis 2015 vollständig entfernt. Auch auf Island sind sie eingeführt.'
+  quellen: [{ titel: 'National Park Service: Caribou', url: https://www.nps.gov/bela/learn/nature/caribou.htm }, { titel: 'Environment & Society Portal: Reindeer on South Georgia', url: https://www.environmentandsociety.org/arcadia/one-century-reindeer-south-georgia-introduction-eradication }]
+- id: elefant
+  name: Afrikanischer Savannenelefant
+  latein: Loxodonta africana
+  heimat: [[-18, -35, 52, 21]]
+  text: 'Der größte Landbewohner der Erde lebt in Savannen und Wäldern südlich der Sahara. Elefanten brechen Äste ab und stoßen Bäume um. So halten sie die Savanne offen und schaffen Platz für Gräser und andere Tiere.'
+  quellen: [{ titel: 'San Diego Zoo: Elephant', url: https://animals.sandiegozoo.org/animals/elephant }, { titel: 'UC Museum of Paleontology: The grassland biome', url: https://ucmp.berkeley.edu/exhibits/biomes/grasslands.php }]
+- id: kondor
+  name: Andenkondor
+  latein: Vultur gryphus
+  heimat: [[-82, -57, -60, 13]]
+  text: 'Die Fundorte zeichnen das Gebirge nach. Kondore nisten in Felswänden der Anden und segeln im Aufwind über Grasland und Küstenwüste. Sie fressen tote Tiere.'
+  quellen: [{ titel: 'San Diego Zoo: Andean condor', url: https://animals.sandiegozoo.org/animals/andean-condor }]
+- id: koala
+  name: Koala
+  latein: Phascolarctos cinereus
+  heimat: [[135, -40, 155, -10]]
+  text: 'Koalas gibt es nur in Australien, entlang der Ost- und Südostküste. Beuteltiere konnten sich dort so vielfältig entwickeln, weil der Kontinent sehr lange von den anderen getrennt war. In drei Teilgebieten im Osten gelten Koalas als stark gefährdet.'
+  quellen: [{ titel: 'Australische Regierung: Koalas', url: https://www.dcceew.gov.au/environment/biodiversity/threatened/species/koalas }]
+- id: saguaro
+  name: Saguaro-Kaktus
+  latein: Carnegiea gigantea
+  heimat: [[-117, 25, -108, 37]]
+  text: 'Der bis zu 15 Meter hohe Kaktus wächst nur in der Sonorawüste. Er braucht Hitze und etwas Regen im Sommer, Frost verträgt er kaum. Eine Art, die nur in einem begrenzten Gebiet vorkommt, heißt endemisch.'
+  quellen: [{ titel: 'National Park Service: Saguaro', url: https://www.nps.gov/sagu/learn/nature/saguaro.htm }]
+- id: rote-mangrove
+  name: Rote Mangrove
+  latein: Rhizophora mangle
+  heimat: [[-118, -30, -34, 33], [-20, -15, 15, 20]]
+  fremd: [[-161, 18, -154, 23]]
+  text: 'Die Rote Mangrove säumt frostfreie Küsten auf beiden Seiten des Atlantiks. Auf Hawaii gab es ursprünglich keine Mangroven. 1902 wurden sie auf Molokai gepflanzt, um Schlick festzuhalten. Heute verdrängen sie dort Lebensräume bedrohter Wasservögel.'
+  quellen: [{ titel: 'Florida Museum: Mangrove species', url: https://www.floridamuseum.ufl.edu/southflorida/habitats/mangroves/species/ }, { titel: 'USGS: Mangroven auf Molokai', url: https://pubs.usgs.gov/publication/70033115 }, { titel: 'Allen 1998: Mangroves as alien species, the case of Hawaii', url: https://research.fs.usda.gov/treesearch/45109 }]
+- id: rotbuche
+  name: Rotbuche
+  latein: Fagus sylvatica
+  heimat: [[-6, 36, 32, 60.5]]
+  fremd: [[-130, 25, -60, 52], [160, -50, 180, -34], [140, -45, 155, -30]]
+  text: 'Die Rotbuche wächst nur in Europa von Südskandinavien bis zum Mittelmeer. Sie mag es nicht zu trocken und nicht zu kalt. In Nordamerika stehen gepflanzte Buchen in Parks und Gärten.'
+  quellen: [{ titel: 'EUFORGEN: Fagus sylvatica', url: https://www.euforgen.org/species/fagus-sylvatica }]
+- id: waschbaer
+  name: Waschbär
+  latein: Procyon lotor
+  heimat: [[-140, 7, -52, 62]]
+  fremd: [[-12, 35, 60, 63], [126, 30, 146, 46]]
+  text: 'Der Waschbär stammt aus Nord- und Mittelamerika. In Deutschland wurden 1934 am Edersee in Hessen Tiere ausgesetzt, 1945 entkamen weitere aus einer Pelztierfarm nahe Berlin. Heute lebt er in weiten Teilen Mitteleuropas. Nach Japan kam er als Haustier. Er plündert Nester und frisst Amphibien, deshalb steht er in der EU auf der Liste invasiver Arten.'
+  quellen: [{ titel: 'Deutscher Jagdverband: Waschbär', url: https://www.jagdverband.de/zahlen-fakten/tiersteckbriefe/waschbaer-procyon-lotor }, { titel: 'Goethe-Universität Frankfurt: Ausbreitung des Waschbären', url: https://aktuelles.uni-frankfurt.de/en/english/raccoons-study-shows-dispersal-patterns-in-germany-and-europe/ }]
+- id: aga-kroete
+  name: Aga-Kröte
+  latein: Rhinella marina
+  heimat: [[-112, 7, -82, 28], [-83, -20, -34, 12.5]]
+  fremd: [[-84, 24, -79, 31], [-80, 12.6, -59, 21], [-161, 18, -154, 23], [110, -45, 180, 36], [-180, -25, -150, 0]]
+  text: 'Die giftige Kröte stammt aus Süd- und Mittelamerika. Auf viele Inseln und nach Australien brachte man sie, damit sie Käfer auf Zuckerrohrfeldern frisst. Dagegen half sie wenig. Räuber, die ihr Gift nicht kennen, sterben daran.'
+  quellen: [{ titel: 'USGS: Rhinella marina', url: 'https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=48' }]
+- id: wildkaninchen
+  name: Wildkaninchen
+  latein: Oryctolagus cuniculus
+  heimat: [[-10, 35.9, 3.5, 44.5], [-10, 31, -1, 35.9]]
+  fremd: [[-180, -60, 180, 72]]
+  text: 'Ursprünglich lebten Wildkaninchen auf der Iberischen Halbinsel und in angrenzenden Gebieten. Menschen verbreiteten sie als Fleischlieferanten über Europa und die Welt. In Australien setzte Thomas Austin 1859 wenige englische Tiere aus. Erbgut zeigt, dass aus dieser einen Freilassung die Plage auf dem ganzen Kontinent entstand.'
+  quellen: [{ titel: 'PNAS 2022: Wild rabbits in Australia', url: https://doi.org/10.1073/pnas.2122734119 }]
+- id: wasserhyazinthe
+  name: Wasserhyazinthe
+  latein: Pontederia crassipes
+  heimat: [[-75, -30, -34, 6]]
+  fremd: [[-180, -60, 180, 60]]
+  text: 'Die schwimmende Pflanze stammt aus Südamerika und kam als Zierpflanze in alle warmen Länder. Sie kann ihren Bestand in zwei Wochen verdoppeln. Dichte Teppiche nehmen dem Wasser Licht und Sauerstoff und behindern Schiffe.'
+  quellen: [{ titel: 'USGS: Eichhornia crassipes', url: 'https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=1130' }]

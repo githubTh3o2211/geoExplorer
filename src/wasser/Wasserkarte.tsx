@@ -9,7 +9,7 @@ import type { Ort } from '../geo/suche';
 import { klasse, type Klasse } from '../klima/farben';
 import { beschrifte } from '../karte/beschrifte';
 import type { Marke } from '../karte/marke';
-import { Weltbild, rgb, type Maler } from '../karte/Weltbild';
+import { MEERFARBE, OHNE, RAND, Weltbild, matt, rgb, type Maler } from '../karte/Weltbild';
 import { gebietRoh, ladeWasser, rahmen, type Wasser, type Wasserweg } from './daten';
 
 export type Wasserfeld = 'ozean' | 'abfluss' | 'grund' | 'see' | 'eis';
@@ -23,7 +23,7 @@ export const WASSERFELDER: Record<Wasserfeld, { name: string; einheit: string; k
   see: { name: 'Anteil der Seen', einheit: '% der Fläche', klassen: k([0.5, 2, 5, 15, 40], ['#5c6b64', '#a9c9c4', '#7db3c4', '#4d8fb8', '#2f689f', '#1f3f7c']) },
   eis: { name: 'Anteil der Gletscher', einheit: '% der Fläche', klassen: k([1, 5, 20, 50], ['#5c6b64', '#8fb0b8', '#a9d0df', '#cfe8f2', '#ffffff']) },
 };
-const MEERFARBE = 0x0d2b36, OHNE = 0x3b4745, FLUSS = 'rgb(6 28 40 / 0.78)', RAND = 'rgb(7 22 28 / 0.9)', matt = (f: number, a = 0.62) => { const [r, g, b] = [f >> 16, (f >> 8) & 255, f & 255].map((v, i) => Math.round(v * a + [30, 44, 48][i] * (1 - a))); return (r << 16) | (g << 8) | b; };
+const FLUSS = 'rgb(6 28 40 / 0.78)';
 type Umriss = Topology<{ gebiete: GeometryCollection<{ nr: number }> }>;
 /** Farbe je Teilgebiet */
 export const gebietsfarben = (w: Wasser, feld: Wasserfeld) => { const { t } = w, kl = WASSERFELDER[feld].klassen, farben = kl.map((x) => rgb(x.farbe)); return t.ab.map((_, g) => { if (feld === 'ozean') return rgb(OZEANFARBEN[t.ozean[t.haupt[g]]]); const v = t[feld][g]; return v === null ? OHNE : farben[klasse(kl, v)]; }); };

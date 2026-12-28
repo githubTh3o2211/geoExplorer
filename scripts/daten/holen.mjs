@@ -5,6 +5,8 @@ import { dirname, join } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { holeKlima } from './klimaquellen.mjs';
+import { holeLeben } from './lebenquellen.mjs';
+import { holeMensch } from './menschquellen.mjs';
 import { holeMeer } from './meerquellen.mjs';
 import { holeWasser } from './wasserquellen.mjs';
 import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
@@ -12,10 +14,11 @@ import { ROH, WURZEL } from './werkzeug.mjs';
 import { INDIKATOREN } from './indikatoren.mjs';
 
 const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson', WB = 'https://api.worldbank.org/v2/country/all/indicator', NOAA = 'https://www.ngdc.noaa.gov', PLATTEN = 'https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae', PALEO = 'https://repo.gplates.org/webdav/pmm/paleomap', BEBEN = 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson';
+const UNPOP = 'https://population.un.org';
 const WOA = 'https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DATA';
 const sparql = (f) => `https://query.wikidata.org/sparql?query=${encodeURIComponent(readFileSync(join(WURZEL, 'config', f), 'utf8'))}`;
 const dateien = {
-  ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'rivers_europe', 'rivers_lake_centerlines'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
+  ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'reefs', 'rivers_europe', 'rivers_lake_centerlines'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
   ...Object.fromEntries(Object.values(INDIKATOREN).map((c) => [`wb/${c}.json`, `${WB}/${c}?format=json&per_page=20000&date=1960:2026`])),
   ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [`vulkane-${i + 1}.json`, `${NOAA}/hazel/hazard-service/api/v1/volcanolocs?itemsPerPage=200&page=${i + 1}`])),
   'beben.json': `${BEBEN}&minmagnitude=6.5&starttime=1950-01-01&endtime=2026-01-01&orderby=magnitude`,
@@ -33,6 +36,11 @@ const dateien = {
   'woa/s-00.csv.gz': `${WOA}/salinity/csv/decav91C0/1.00/woa23_decav91C0_s00an01.csv.gz`,
   'meeresspiegel.csv': 'https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/slr/slr_sla_gbl_free_ref_90.csv',
   'factbook.tgz': 'https://codeload.github.com/factbook/factbook.json/tar.gz/refs/heads/master',
+  // Ökoregionen mit Biomen (149 MB) und Zahl der heimischen Baumarten je Ökoregion
+  'leben/oekoregionen.zip': 'https://storage.googleapis.com/teow2016/Ecoregions2017.zip', 'leben/baumarten.txt': 'https://zenodo.org/api/records/13166796/files/EcoregionsTreeFinder_ecoregions.txt/content',
+  // Vereinte Nationen: Altersaufbau und Kennzahlen (Prospects 2024), Städte (Prospects 2025), Wanderung (2024)
+  'mensch/wpp-alter.csv.gz': `${UNPOP}/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz`, 'mensch/wpp-werte.csv.gz': `${UNPOP}/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz`,
+  'mensch/staedte.csv.gz': `${UNPOP}/wup/assets/Download/Cities/WUP2025-DB-DEGURBA-Cities-Population-Surface-Data.csv.gz`, 'mensch/wanderung.xlsx': 'https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx',
   'koppen.zip': 'https://ndownloader.figshare.com/files/61012822',
 };
 const kopf = { Accept: 'application/sparql-results+json, application/json;q=0.9, */*;q=0.8', 'User-Agent': 'GeographyExplorer-build/0.1' };
@@ -64,4 +72,6 @@ for (const [ordner, eintraege, zielname] of [
 await holeKlima();
 await holeMeer();
 await holeWasser();
+await holeLeben();
+await holeMensch();
 console.log('Rohdaten vollständig. Weiter mit: npm run daten:bauen');

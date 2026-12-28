@@ -5,7 +5,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import arbeiter from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { feature, mesh } from 'topojson-client';
 import type { GeometryCollection, Topology } from 'topojson-specification';
-import { klimazonen } from '../content';
+import { klimazonen, lebensraeume } from '../content';
 import { TIEFENSTUFEN, VULKANSTUFEN, bebenGroesse, ladeBeben, ladePlatten, ladeVulkane } from '../geo/ebenen';
 import type { Punkt } from '../geo/geodaesie';
 import { eigenschaften, ladeJson, ladeKlima, normLon, type Raster } from '../geo/raster';
@@ -20,11 +20,11 @@ export const STILE = { relief: 'Relief', politisch: 'Politisch', schlicht: 'Schl
 export type Stil = keyof typeof STILE;
 export const EBENEN = [
   ['grenzen', 'Staatsgrenzen'], ['namen', 'Ländernamen'], ['orte', 'Städte'], ['regionen', 'Verwaltungsgrenzen'], ['gewaesser', 'Flüsse und Seen'], ['meere', 'Meere und Buchten'], ['eis', 'Gletscher und Eis'], ['landschaften', 'Gebirge und Landschaften'], ['gipfel', 'Gipfel'],
-  ['klima', 'Klimazonen'], ['platten', 'Tektonische Platten'], ['beben', 'Starke Erdbeben seit 1950'], ['vulkane', 'Vulkane'], ['umstritten', 'Umstrittene Gebiete'], ['netz', 'Gradnetz'],
+  ['klima', 'Klimazonen'], ['lebensraeume', 'Lebensräume'], ['platten', 'Tektonische Platten'], ['beben', 'Starke Erdbeben seit 1950'], ['vulkane', 'Vulkane'], ['umstritten', 'Umstrittene Gebiete'], ['netz', 'Gradnetz'],
 ] as const;
 export type Ebene = (typeof EBENEN)[number][0];
 export const STANDARD: Ebene[] = ['grenzen', 'namen', 'orte', 'gewaesser', 'umstritten'];
-export interface Fund { art: 'staat' | 'region' | 'ort' | 'gipfel' | 'beben' | 'vulkan' | 'umstritten' | 'platte' | 'landschaft'; eig: Record<string, string | number | null> }
+export interface Fund { art: 'staat' | 'region' | 'ort' | 'gipfel' | 'beben' | 'vulkan' | 'umstritten' | 'platte' | 'lebensraum' | 'landschaft'; eig: Record<string, string | number | null> }
 export interface Flaechenwerte { klassen: { farbe: string; ids: string[] }[]; sonst: string }
 
 const SCHRIFT = ['Karte Semibold'], LEER: FeatureCollection = { type: 'FeatureCollection', features: [] };
@@ -37,7 +37,7 @@ const text = (feld = 'name') => ({ 'text-field': ['get', feld] as ExpressionSpec
 const dunkel = { 'text-color': '#ffffff', 'text-halo-color': 'rgba(7,22,28,0.85)', 'text-halo-width': 1.4 };
 
 /** Reihenfolge von unten nach oben. Neue Ebenen fügen sich an ihrem Platz ein, egal wann sie geladen werden. */
-const ORDNUNG = ['grund', 'relief', 'staaten-farbe', 'klima', 'schatten', 'eis', 'seen', 'fluesse', 'umstritten', 'umstritten-rand', 'platten-treffer', 'netz', 'regionen', 'grenzen', 'platten', 'wahl-flaeche', 'wahl', 'beben', 'vulkane', 'messen-flaeche', 'messen', 'messen-hell', 'messen-punkte', 'fluesse-namen', 'gipfel', 'orte-punkt', 'regionen-namen', 'landschaften', 'meere', 'orte', 'namen', 'gipfel-namen', 'punkte', 'punkte-namen'];
+const ORDNUNG = ['grund', 'relief', 'staaten-farbe', 'klima', 'lebensraeume', 'schatten', 'eis', 'seen', 'fluesse', 'umstritten', 'umstritten-rand', 'platten-treffer', 'netz', 'regionen', 'grenzen', 'platten', 'wahl-flaeche', 'wahl', 'beben', 'vulkane', 'messen-flaeche', 'messen', 'messen-hell', 'messen-punkte', 'fluesse-namen', 'gipfel', 'orte-punkt', 'regionen-namen', 'landschaften', 'meere', 'orte', 'namen', 'gipfel-namen', 'punkte', 'punkte-namen'];
 
 /** Verbindet MapLibre mit den Geodaten des Projekts. Schwere Ebenen kommen erst, wenn sie jemand einschaltet. */
 export class Kartenwerk {
@@ -99,6 +99,7 @@ export class Kartenwerk {
     meere: async () => { const m = await ladeJson<[string, number, number, number, string][]>('karten/meere.json'); if (this.zu) return; this.karte.addSource('meere', { type: 'geojson', data: sammlung(m.map(([name, lon, lat, zoom]) => punkt(lon, lat, { name, zoom }))) }); this.lege({ id: 'meere', type: 'symbol', source: 'meere', filter: abZoom(0.4), layout: { ...text(), 'text-size': ['interpolate', ['linear'], ['zoom'], 1, 12.5, 7, 16], 'symbol-sort-key': ['get', 'zoom'], 'text-letter-spacing': 0.06 }, paint: { ...dunkel, 'text-color': '#bfe6ee' } }); },
     landschaften: async () => { const t = await ladeJson<Topology<{ landschaften: GeometryCollection<{ name: string; art: string; zoom: number; punkt: [number, number] }> }>>('karten/landschaften.json'); if (this.zu) return; this.karte.addSource('landschaften', { type: 'geojson', data: sammlung(t.objects.landschaften.geometries.map((g) => { const { punkt: [lon, lat], ...rest } = eigenschaften<{ name: string; art: string; zoom: number; punkt: Punkt }>(g); return punkt(lon, lat, rest); })) }); this.lege({ id: 'landschaften', type: 'symbol', source: 'landschaften', filter: abZoom(0.5), layout: { ...text(), 'text-size': ['interpolate', ['linear'], ['zoom'], 1, 12, 7, 16], 'symbol-sort-key': ['get', 'zoom'], 'text-letter-spacing': 0.08 }, paint: { ...dunkel, 'text-color': '#f3dfb4' } }); },
     gipfel: async () => { const g = await ladeJson<Gipfel[]>('karten/gipfel.json'); if (this.zu) return; this.karte.addSource('gipfel', { type: 'geojson', data: sammlung(g.map(([name, lon, lat, m, zoom]) => punkt(lon, lat, { name, m, zoom: zoom - 2, schild: `${name}\n${m} m` }))) }); this.lege({ id: 'gipfel', type: 'circle', source: 'gipfel', filter: abZoom(), paint: { 'circle-radius': 4, 'circle-color': '#ffffff', 'circle-stroke-color': '#7a4a35', 'circle-stroke-width': 2 } }); this.lege({ id: 'gipfel-namen', type: 'symbol', source: 'gipfel', filter: abZoom(), layout: { ...text('schild'), 'text-size': 12, 'text-anchor': 'top', 'text-offset': [0, 0.6], 'symbol-sort-key': ['-', 0, ['get', 'm']] }, paint: dunkel }); },
+    lebensraeume: async () => { const t = await ladeJson<Topology<{ lebensraeume: GeometryCollection<{ biom: number }> }>>('karten/lebensraeume.json'); if (this.zu) return; this.karte.addSource('lebensraeume', { type: 'geojson', data: feature(t, t.objects.lebensraeume) as FeatureCollection }); this.lege({ id: 'lebensraeume', type: 'fill', source: 'lebensraeume', paint: { 'fill-color': ['match', ['get', 'biom'], ...lebensraeume.flatMap((l) => [l.nr, l.farbe]), '#3b4745'] as unknown as ExpressionSpecification, 'fill-opacity': 0.86, 'fill-antialias': false } }); },
     platten: async () => { const t = await ladePlatten(); if (this.zu) return; this.karte.addSource('platten', { type: 'geojson', data: feature(t, t.objects.platten) as FeatureCollection }); this.karte.addSource('platten-grenzen', { type: 'geojson', data: feature(t, t.objects.grenzen) as FeatureCollection }); this.lege({ id: 'platten-treffer', type: 'fill', source: 'platten', paint: { 'fill-opacity': 0 } }); this.lege({ id: 'platten', type: 'line', source: 'platten-grenzen', layout: { 'line-join': 'round' }, paint: { 'line-color': '#ff9a6b', 'line-width': 2.2 } }); },
     beben: async () => { const b = await ladeBeben(); if (this.zu) return; this.karte.addSource('beben', { type: 'geojson', data: sammlung(b.map(([lon, lat, mag, tiefe, tag, ort]) => punkt(lon, lat, { mag, tiefe, tag, ort, r: bebenGroesse(mag) / 2 }))) }); this.lege({ id: 'beben', type: 'circle', source: 'beben', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, ['get', 'r'], 6, ['*', 1.8, ['get', 'r']]], 'circle-color': ['step', ['get', 'tiefe'], TIEFENSTUFEN[0].farbe, 70.5, TIEFENSTUFEN[1].farbe, 300.5, TIEFENSTUFEN[2].farbe], 'circle-opacity': 0.8, 'circle-stroke-color': '#07161c', 'circle-stroke-width': 0.8 } }); },
     vulkane: async () => { const v = await ladeVulkane(); if (this.zu) return; this.karte.addSource('vulkane', { type: 'geojson', data: sammlung(v.map(([name, lon, lat, m, ausbruch, k]) => punkt(lon, lat, { name, m, ausbruch, k }))) }); this.lege({ id: 'vulkane', type: 'circle', source: 'vulkane', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, 3, 6, 6], 'circle-color': ['match', ['get', 'k'], 1, VULKANSTUFEN[0].farbe, 2, VULKANSTUFEN[1].farbe, VULKANSTUFEN[2].farbe], 'circle-stroke-color': '#07161c', 'circle-stroke-width': 1 } }); },
@@ -109,7 +110,7 @@ export class Kartenwerk {
     netz: async () => { const l: Position[][] = []; for (let x = -180; x < 180; x += 15) l.push(Array.from({ length: 35 }, (_, i) => [x, -85 + i * 5])); for (let y = -75; y <= 75; y += 15) l.push(Array.from({ length: 73 }, (_, i) => [-180 + i * 5, y])); this.karte.addSource('netz', { type: 'geojson', data: { type: 'MultiLineString', coordinates: l } }); this.lege({ id: 'netz', type: 'line', source: 'netz', paint: { 'line-color': '#dfeeee', 'line-opacity': 0.35, 'line-width': 0.8 } }); },
   };
   private gewaesser = () => ladeJson<Topology<Record<string, GeometryCollection<{ name?: string; zoom: number }>>>>('karten/gewaesser.json');
-  private static TEILE: Record<Ebene, string[]> = { grenzen: ['grenzen'], namen: ['namen'], orte: ['orte-punkt', 'orte'], regionen: ['regionen', 'regionen-namen'], gewaesser: ['seen', 'fluesse', 'fluesse-namen'], meere: ['meere'], eis: ['eis'], landschaften: ['landschaften'], gipfel: ['gipfel', 'gipfel-namen'], klima: ['klima'], platten: ['platten', 'platten-treffer'], beben: ['beben'], vulkane: ['vulkane'], umstritten: ['umstritten', 'umstritten-rand'], netz: ['netz'] };
+  private static TEILE: Record<Ebene, string[]> = { grenzen: ['grenzen'], namen: ['namen'], orte: ['orte-punkt', 'orte'], regionen: ['regionen', 'regionen-namen'], gewaesser: ['seen', 'fluesse', 'fluesse-namen'], meere: ['meere'], eis: ['eis'], landschaften: ['landschaften'], gipfel: ['gipfel', 'gipfel-namen'], klima: ['klima'], lebensraeume: ['lebensraeume'], platten: ['platten', 'platten-treffer'], beben: ['beben'], vulkane: ['vulkane'], umstritten: ['umstritten', 'umstritten-rand'], netz: ['netz'] };
 
   /** Wahr, sobald alle gewählten Ebenen geladen und eingefügt sind */
   vollstaendig = false; private lauf = 0;
@@ -183,9 +184,9 @@ export class Kartenwerk {
   async finde(p: Punkt, x: number, y: number): Promise<Fund[]> {
     const [flaechen] = await Promise.all([this.gebiete(p), this.ruhe()]); if (this.zu) return [];
     const da = (l: string[]) => l.filter((i) => this.karte.getLayer(i)), aus: Fund[] = [], nimm = (art: Fund['art'], f?: MapGeoJSONFeature) => { if (f) aus.push({ art, eig: f.properties as Fund['eig'] }); };
-    const nah = this.karte.queryRenderedFeatures([[x - 6, y - 6], [x + 6, y + 6]], { layers: da(['vulkane', 'beben', 'gipfel', 'orte-punkt', 'orte', 'landschaften']) }), unter = this.karte.queryRenderedFeatures([x, y], { layers: da(['umstritten', 'platten-treffer']) });
+    const nah = this.karte.queryRenderedFeatures([[x - 6, y - 6], [x + 6, y + 6]], { layers: da(['vulkane', 'beben', 'gipfel', 'orte-punkt', 'orte', 'landschaften']) }), unter = this.karte.queryRenderedFeatures([x, y], { layers: da(['umstritten', 'platten-treffer', 'lebensraeume']) });
     for (const [art, l] of [['ort', ['orte-punkt', 'orte']], ['gipfel', ['gipfel']], ['vulkan', ['vulkane']], ['beben', ['beben']], ['landschaft', ['landschaften']]] as const) nimm(art, nah.find((f) => (l as readonly string[]).includes(f.layer.id)));
-    for (const [art, l] of [['umstritten', 'umstritten'], ['platte', 'platten-treffer']] as const) nimm(art, unter.find((f) => f.layer.id === l));
+    for (const [art, l] of [['umstritten', 'umstritten'], ['platte', 'platten-treffer'], ['lebensraum', 'lebensraeume']] as const) nimm(art, unter.find((f) => f.layer.id === l));
     return [...aus, ...flaechen];
   }
   ansicht() { const m = this.karte.getCenter(); return { lon: normLon(m.lng), lat: m.lat, zoom: this.karte.getZoom(), drehung: this.karte.getBearing(), neigung: this.karte.getPitch() }; }

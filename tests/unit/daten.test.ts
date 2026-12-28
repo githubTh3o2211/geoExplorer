@@ -2,11 +2,16 @@ import { describe, expect, it } from 'vitest';
 import { ladeInhalte } from '../../src/content/laden.ts';
 import { KARTENWERTE, KENNZAHLEN, klassenfarben, klasseVon, wertText } from '../../src/content/kennzahlen.ts';
 import { istStaat, summe, type Kennzahl, type LaenderDaten, type Reihen } from '../../src/content/laender.ts';
+import { geoArea } from 'd3-geo';
 import { flaechenVon, staatSuche, type StaatenTopo } from '../../src/geo/staaten.ts';
 import { sucheAus, type Gipfel, type Ort } from '../../src/geo/suche.ts';
 import { da, json } from './hilfe.ts';
 
 const d = json<LaenderDaten>('laender.json'), l = d.laender, nach = new Map(l.map((x) => [x.id, x])), inhalte = ladeInhalte('content'), orte = json<Ort[]>('karten/orte.json');
+describe('Ländergrenzen', () => {
+  // Ein umgeklappter Ring gilt als Kugel ohne diese Fläche und übermalt beim Zeichnen die ganze Karte
+  it.each(['staaten', 'staaten-grob'])('%s enthält keine umgeklappte Fläche', (n) => { const f = flaechenVon(json<StaatenTopo>(`karten/${n}.json`)); expect(f.length).toBeGreaterThan(230); for (const g of f) for (const c of g.geometry.type === 'Polygon' ? [g.geometry.coordinates] : g.geometry.coordinates) expect(geoArea({ type: 'Polygon', coordinates: c }), g.properties.id).toBeLessThan(Math.PI); });
+});
 const bei = staatSuche(flaechenVon(json<StaatenTopo>('karten/staaten.json'))), jahr = new Date().getFullYear();
 describe('Länder', () => {
   it('sind 193 Mitglieder, zwei Beobachter und zwei weitere Staaten', () => { const n = (a: string) => l.filter((x) => x.art === a).length; expect([n('un'), n('beobachter'), n('weitere')]).toEqual([193, 2, 2]); expect(l.filter(istStaat).length).toBe(197); expect(nach.size).toBe(l.length); });

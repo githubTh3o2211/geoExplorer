@@ -1,0 +1,17 @@
+# Deutsche Namen für Städte aus den World Urbanization Prospects 2025, wenn die Zuordnung über Natural Earth nicht passt.
+# Links steht der Name in den UN-Daten oder, wo dieser nicht eindeutig ist, die Nummer der Stadt (City_Code).
+namen:
+  'Sri Jayawardenepura Kotte - Colombo': Colombo
+  Chattogram: Chattogram (Chittagong)
+  Al Kuwayt (Kuwait City): Kuwait-Stadt
+  Salvador: Salvador
+  Kasaï-Oriental: Mbuji-Mayi
+  Essen: Essen mit Nachbarstädten
+  '10590': Suzhou (Anhui)
+  '9940': Huaihua # in den UN-Daten nach einem Stadtteil „Yingkou“ genannt, liegt aber in Hunan
+  '5822': Hyderabad (Pakistan)
+  '3043': Valencia (Venezuela)
+  '4144': Barcelona (Venezuela)
+  Coyah (Conacry): Conakry
+  Sao Goncalo: São Gonçalo
+  Macau - Zhuhai: Macau und Zhuhai

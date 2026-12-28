@@ -33,7 +33,7 @@ describe('Koordinaten', () => {
   it('schreibt Grad, Minuten und Himmelsrichtung', () => { expect(gradMinuten(49.4667, 'breite')).toBe('49° 28′ 00″ N'); expect(gradMinuten(-70.5, 'laenge')).toBe('70° 30′ 00″ W'); expect(koordinaten([-70.5, -33.25])).toBe('33,25° S, 70,50° W'); });
 });
 describe('Schreibweise von Zahlen', () => {
-  it('nutzt deutsche Trennzeichen und echte Minuszeichen', () => { expect(zahl(1234.5)).toBe('1.235'); expect(zahl(-2.345)).toBe('−2,35'); expect(gross(83522130).replace(/\u00a0/g, ' ')).toBe('83,5 Millionen'); expect(kurzZahl(1.5e9)).toBe('1,5 Mrd.'); });
+  it('nutzt deutsche Trennzeichen und echte Minuszeichen', () => { expect(zahl(1234.5)).toBe('1.235'); expect(zahl(-2.345)).toBe('−2,35'); expect(gross(1e6)).toBe('1\u00a0Million'); expect(gross(1.1e6)).toBe('1,1\u00a0Millionen'); expect(gross(1e9)).toBe('1\u00a0Milliarde'); expect(gross(2e9)).toBe('2\u00a0Milliarden'); expect(gross(83522130).replace(/\u00a0/g, ' ')).toBe('83,5 Millionen'); expect(kurzZahl(1.5e9)).toBe('1,5 Mrd.'); });
   it('wählt passende Einheiten', () => { const f = (s: string) => s.replace(/\u00a0/g, ' '); expect(f(strecke(950))).toBe('950 m'); expect(f(strecke(12340))).toBe('12,3 km'); expect(f(flaechenmass(25000))).toBe('2,5 ha'); expect(f(flaechenmass(2.57e9))).toBe('2.570 km²'); expect(f(hoehenText(-10))).toBe('10 m unter dem Meeresspiegel'); });
   it('macht Namen vergleichbar', () => { expect(suchform('Côte d’Ivoire')).toBe('cote d ivoire'); expect(suchform('Straße')).toBe('strasse'); });
 });

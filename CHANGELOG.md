@@ -2,6 +2,10 @@
 
 ## Unveröffentlicht
 
+- Bevölkerung: Dichtekarte in sechs Jahren von 1975 bis 2025, Karten zu mittlerem Alter, Kindern je Frau und Wanderungssaldo von 1950 bis zur Projektion für 2100, Altersaufbau zweier Länder im Vergleich zum Abspielen, Herkunft und Ziele der Wanderung je Land, 898 Städte von 1975 bis 2050, elf Themen in zwei Stufen
+- Behoben: Ein sehr kleines Gebiet wurde beim Vereinfachen der Ländergrenzen umgedreht und konnte Karten ganz übermalen
+- Lebensräume: Karten der 15 Lebensräume, der Reiche der Tier- und Pflanzenwelt, der heimischen Baumarten und des Zustands der Natur, Steckbrief für jeden Ort, Klimadiagramm aller Lebensräume mit Reglern, Acker und Weide von 850 bis 2024 zum Abspielen, Funde von 14 heimischen und eingeschleppten Arten, größere Korallenriffe, zwölf Themen in zwei Stufen
+- Weltkarte: neue Ebene Lebensräume
 - Wasser an Land: Karten der Einzugsgebiete, des Abflusses, der Grundwassertiefe, der Seen und Gletscher, Weg eines Regentropfens von jedem Ort bis zum Meer oder Binnenbecken, einzelne Flussgebiete groß, Wasserkreislauf und Wasservorräte in Zahlen, elf Themen
 - Neue Kennzahlen auf Länderseiten und im Ländervergleich: Wasserstress und erneuerbares Süßwasser je Kopf
 - Ozeane: Karten zu Wassertemperatur je Monat, Salzgehalt und Wassertiefe, Strömungen aus Bojendaten als Bewegung, Tiefenprofile und Jahreslauf für jede Stelle im Meer, 17 große Strömungen mit Tempo und Richtung, Meeresspiegel seit 1993, 14 Themen

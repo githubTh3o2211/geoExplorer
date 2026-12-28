@@ -8,7 +8,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 2 Architektur und Konzept | fertig |
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
-| 5 Wissenschaftliche Module | 4 von 7: Klima, Geologie mit Erdgeschichte, Ozeane und Wasser an Land. Biogeografie, Humangeografie und politische Geografie sind offen |
+| 5 Wissenschaftliche Module | 5 von 7: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land und Lebensräume. Von der Humangeografie ist die Bevölkerung fertig, Wirtschaft und Verkehr fehlen. Politische Geografie ist offen |
 | 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
@@ -17,7 +17,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 
 ## Lücken in Phase 4
 
-- **Kartenebenen ohne Daten:** Straßen und Infrastruktur, Schutzgebiete als Flächen, Landnutzung, Vegetation, Gesteine. Die Karte nennt fehlende Ebenen unter „Zu dieser Karte“. Bevölkerungsdichte gibt es nur je Land, nicht als Raster.
+- **Kartenebenen ohne Daten:** Straßen und Infrastruktur, Schutzgebiete als Flächen, Gesteine. Landnutzung gibt es auf der Seite Lebensräume, nicht als Ebene. Die Karte nennt fehlende Ebenen unter „Zu dieser Karte“. Bevölkerungsdichte gibt es als Raster auf der Seite Bevölkerung, auf der Weltkarte nur je Land.
 - **Länderseiten:** Geschichte, Kultur, Tierwelt und längere Texte zur Naturgeografie fehlen.
 - **Höhenauflösung:** rund 2 km. Für Mittelgebirge ist das grob, Phase 8 braucht feinere Daten.
 - **Klima und Länderfarben zugleich:** Die Klimaebene verdeckt die Einfärbung.
@@ -43,7 +43,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 - Gezeiten, Wellen und die Umwälzung in der Tiefe sind Texte ohne Karte. Ein Gezeitenmodell gehört zu Phase 6.
 - Die Strömungen sind Mittelwerte. Einzelne Wirbel, El-Niño-Jahre und Strömungen in der Tiefe zeigt die Karte nicht. Rund ein Zehntel der Meeresfläche hat keine Strömungswerte, vor allem unter Meereis.
-- Eine Karte der Korallenriffe fehlt. Weltweite Datensätze sind auf ihre Lizenz zu prüfen.
+- Korallenriffe zeigt die Seite Lebensräume, aber nur eine Auswahl größerer Riffe. Vollständigere Datensätze sind auf ihre Lizenz zu prüfen.
 - Veränderungen der Wassertemperatur über die Jahrzehnte sind noch nicht dargestellt.
 
 ## Lücken im Modul Wasser an Land
@@ -54,12 +54,27 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Hochwasser ist ein Text ohne Karte. Ein Modell gehört zu Phase 6.
 - Der Rückgang von Gletschern und Grundwasser über die Jahre ist nicht als Messreihe dargestellt.
 
+## Lücken im Modul Lebensräume
+
+- Schutzgebiete sind Text und eine Einstufung je Ökoregion. Die Umrisse der Weltdatenbank dürfen nicht frei weitergegeben werden.
+- Die Karte zeigt die erwartete natürliche Pflanzenwelt. Eine Karte der heutigen Bodenbedeckung in feiner Auflösung fehlt, damit auch eine Waldkarte. Das Modell LUH3 führt weite Teile Mitteleuropas ohne Wald und ist dafür ungeeignet.
+- Artenfunde stammen nur aus gemeinfreien Datensätzen. Große Bürgerprojekte fehlen dadurch, die Punkte sind lückenhaft.
+- Höhenstufen der Gebirge und die Folgen des Klimawandels für Lebensräume sind Texte. Ein Modell dazu gehört zu Phase 6.
+- Namen der Ökoregionen gibt es nur auf Englisch.
+- Lebensräume im Meer sind bis auf Riffe und Mangroven nicht dargestellt.
+
+## Lücken in der Humangeografie
+
+- Wirtschaft, Verkehr, Energie, Landwirtschaft, Industrie, Tourismus und Rohstoffe fehlen noch. Sie bilden den zweiten Teil.
+- Die Dichtekarte hat Felder von 0,1 Grad. Dörfer und Stadtteile sind darin nicht zu erkennen.
+- Städte haben Zahlen erst ab 1975, weil die einheitliche Abgrenzung auf Satellitenbildern beruht.
+- Wanderung zeigt den Bestand 1990 und 2024, keine jährlichen Bewegungen. Flucht hat einen Text, aber keine eigene Karte.
+- Stadtstruktur und ländliche Räume sind Texte. Karten einzelner Städte gehören zu Phase 8.
+
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 5, Biogeografie.** Lebensräume der Erde, Zusammenhang von Klima, Pflanzen und Tieren, Landnutzung und Schutz.
+1. **Phase 5, Wirtschaft und Verkehr.** Zweiter Teil der Humangeografie: Straßen, Bahnen, Häfen und Flughäfen, Energie, Landwirtschaft, Handel und Tourismus. Danach politische Geografie.
 2. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
 3. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 4. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
 5. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
-
-Danach folgen aus Phase 5 Humangeografie und politische Geografie.

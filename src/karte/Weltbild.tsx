@@ -29,6 +29,10 @@ export function kugelNachschlag(b: number, h: number, blick: Punkt) {
 export const vorn = (o: Punkt, blick: Punkt) => { const R = Math.PI / 180; return Math.sin(o[1] * R) * Math.sin(blick[1] * R) + Math.cos(o[1] * R) * Math.cos(blick[1] * R) * Math.cos((o[0] - blick[0]) * R) > 0.02; };
 
 export const rgb = (f: string) => parseInt(f.slice(1, 7), 16);
+/** Farben der Fachkarten für Meer, Land ohne Daten und Küstenlinien */
+export const MEERFARBE = 0x0d2b36, OHNE = 0x3b4745, RAND = 'rgb(7 22 28 / 0.9)';
+/** Gedämpfte Farbe für alles, was gerade nicht gemeint ist */
+export const matt = (f: number, a = 0.62) => { const [r, g, b] = [f >> 16, (f >> 8) & 255, f & 255].map((v, i) => Math.round(v * a + [30, 44, 48][i] * (1 - a))); return (r << 16) | (g << 8) | b; };
 export interface Bildmass { p: GeoProjection; B: number; H: number; dpr: number; kugel: boolean; bei: (x: number, y: number) => Punkt | null }
 export interface Zeichner extends Bildmass {
   x: CanvasRenderingContext2D;
@@ -43,7 +47,6 @@ export interface Zeichner extends Bildmass {
 }
 export type Maler = (z: Zeichner) => string;
 
-const NACHT = 'rgb(7 22 28 / 0.9)';
 /**
  * Weltkarte auf einer Zeichenfläche, flächentreu oder als drehbare Kugel. `lade` holt die Daten und gibt eine Funktion zum Malen zurück.
  * Sie muss eine feste Funktion sein (useCallback). Der Text, den der Maler zurückgibt, steht danach in `data-stand`.
@@ -66,7 +69,7 @@ export function Weltbild({ name, lade, marken, zeichen = 'AB', onWahl, onZeiger,
       const pfad = geoPath(mass.p, x), bei = eben ?? kugelNachschlag(b, h, [lon, lat]).bei;
       const linie: Zeichner['linie'] = (g, farbe, dicke) => { x.beginPath(); pfad(g); x.strokeStyle = farbe; x.lineWidth = dicke; x.stroke(); };
       try {
-        c.dataset.stand = maler.fn({ ...mass, x, linie, flaeche: (g, farbe) => { x.beginPath(); pfad(g); x.fillStyle = farbe; x.fill(); }, ort: (o) => (!kugel || vorn(o, [lon, lat]) ? (mass.p(o) as [number, number]) : null), netz: () => { linie(geoGraticule().step(ausschnitt ? [5, 5] : [30, 30])(), 'rgb(7 22 28 / 0.22)', 0.6); linie({ type: 'Sphere' }, NACHT, 1); },
+        c.dataset.stand = maler.fn({ ...mass, x, linie, flaeche: (g, farbe) => { x.beginPath(); pfad(g); x.fillStyle = farbe; x.fill(); }, ort: (o) => (!kugel || vorn(o, [lon, lat]) ? (mass.p(o) as [number, number]) : null), netz: () => { linie(geoGraticule().step(ausschnitt ? [5, 5] : [30, 30])(), 'rgb(7 22 28 / 0.22)', 0.6); linie({ type: 'Sphere' }, RAND, 1); },
           raster: (farbe) => { const d = x.createImageData(b, h), w = new Uint32Array(d.data.buffer); for (let y = 0, i = 0; y < h; y++) for (let k = 0; k < b; k++, i++) { const o = bei(k + 0.5, y + 0.5); if (!o) continue; const f = farbe(o[0], o[1]); w[i] = 0xff000000 | ((f & 255) << 16) | (f & 0xff00) | (f >> 16); } x.putImageData(d, 0, 0); } });
         setStand('da');
       } catch (e) { console.error(e); setStand('fehler'); }

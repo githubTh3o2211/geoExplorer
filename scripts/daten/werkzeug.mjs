@@ -6,7 +6,8 @@ import { crc32, deflateRawSync, deflateSync } from 'node:zlib';
 import { fromFile } from 'geotiff';
 import { topology } from 'topojson-server';
 import { filter, filterWeight, presimplify, quantile, simplify } from 'topojson-simplify';
-import { quantize } from 'topojson-client';
+import { feature, quantize } from 'topojson-client';
+import { geoArea } from 'd3-geo';
 import { parse } from 'yaml';
 
 export const WURZEL = fileURLToPath(new URL('../..', import.meta.url));
@@ -94,7 +95,13 @@ export function baueTopologie(ebenen, { behalten = 1, raster = 1e5, inseln = 0, 
     if (inseln) t = filter(t, filterWeight(t, inseln));
     t = simplify(t, grenze);
   }
-  return quantize(t, raster);
+  t = quantize(t, raster);
+  // Winzige Flächen können beim Vereinfachen umklappen und gelten dann als ganze Kugel ohne diese Fläche: weglassen.
+  if (behalten < 1) for (const o of Object.values(t.objects)) for (const g of o.geometries) {
+    const gut = (arcs) => geoArea(feature(t, { type: 'Polygon', arcs })) < 2 * Math.PI;
+    if (g.type === 'MultiPolygon') g.arcs = g.arcs.filter(gut); else if (g.type === 'Polygon' && !gut(g.arcs)) { g.type = 'MultiPolygon'; g.arcs = []; }
+  }
+  return t;
 }
 
 const block = (art, daten) => {

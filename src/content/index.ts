@@ -1,7 +1,7 @@
-import { ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
+import { arten, bevoelkerungsthemen, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
 import type { Datenart } from './schema';
 
-export { ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
+export { arten, bevoelkerungsthemen, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
 /** Fachmodule in der Reihenfolge des Menüs */
 export const MODULE = [
   { pfad: '/geologie', titel: 'Geologie', satz: 'Platten, Erdbeben und Vulkane auf einer Karte, dazu Schnitte durch Subduktionszonen und der Aufbau der Erde bis zum Kern.', themen: geologiethemen },
@@ -9,6 +9,8 @@ export const MODULE = [
   { pfad: '/klima', titel: 'Klima', satz: 'Temperatur, Regen, Luftdruck und Wind im Jahreslauf, mit Klimadiagrammen für jeden Ort.', themen: klimathemen },
   { pfad: '/ozeane', titel: 'Ozeane', satz: 'Strömungen, Wassertemperatur, Salzgehalt und Meeresboden, mit Tiefenprofilen für jede Stelle im Meer.', themen: meeresthemen },
   { pfad: '/wasser', titel: 'Wasser an Land', satz: 'Der Weg eines Regentropfens von jedem Ort bis zum Meer, Flussgebiete, Grundwasser, Gletscher und der Wasserkreislauf in Zahlen.', themen: wasserthemen },
+  { pfad: '/leben', titel: 'Lebensräume', satz: 'Vom Regenwald bis zur Tundra: Welches Klima, welche Pflanzen und Tiere zu jedem Ort gehören und wie Menschen das Land seit 850 verändert haben.', themen: lebensthemen },
+  { pfad: '/bevoelkerung', titel: 'Bevölkerung', satz: 'Wo Menschen leben, wie alt sie sind, wohin sie ziehen und wie Städte wachsen, von 1950 bis zur Projektion für 2100.', themen: bevoelkerungsthemen },
 ];
 export const klima = new Map(klimazonen.map((k) => [k.nr, k]));
 export const quelle = new Map(quellen.map((q) => [q.id, q]));

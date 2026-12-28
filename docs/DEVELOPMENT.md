@@ -14,7 +14,7 @@ In PowerShell zuerst `. .\scripts\env.ps1` ausführen. Das leitet npm, TEMP und 
 | `npm test` | Unit-Tests: Geodäsie, Raster, Daten, Karte, Schnittstelle |
 | `npm run test:e2e` | Browsertests, braucht `dist`, `geodaten` und installiertes Chrome |
 | `npm run daten:holen` | Rohdaten laden und entpacken, vorhandene Dateien bleiben |
-| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`, `erde`, `meer`, `wasser`). `wasser` braucht das Ergebnis von `meer` |
+| `npm run daten:bauen` | `geodaten` erzeugen. Einzelne Schritte: `npm run daten:bauen -- karten klima` (auch `laender`, `relief`, `erde`, `meer`, `wasser`, `leben`). `wasser` braucht das Ergebnis von `meer`, `leben` das von `klima` |
 | `npm run doku` | `docs/DATA_SOURCES.md` und `public/drittlizenzen.txt` erzeugen |
 | `npm run check:quellen` | Links in `content/` prüfen |
 | `npm run check:speicherort` | Speicherorte prüfen |
@@ -45,6 +45,10 @@ Mehr als sechs Browser zugleich bremsen sich auf acht Kernen aus.
 4. Datenstand in `content/quellen.yaml` anpassen, dann `npm run doku`.
 
 Die Klimakarten von CHELSA umfassen über 4 GB. `scripts/daten/klimaquellen.mjs` lädt sie einzeln, mittelt sie auf 0,25 Grad und löscht das Original sofort wieder. Die Bojendaten holt `scripts/daten/meerquellen.mjs` monatsweise und mittelt sie auf 0,5 Grad. Aus den großen Archiven von HydroATLAS lädt `scripts/daten/wasserquellen.mjs` nur die benötigten Teile. `node scripts/daten/wasser.mjs --liste` zeigt die größten Flussgebiete mit Namen und Ziel und hilft beim Pflegen von `config/flussgebiete.yaml`.
+
+Für die Lebensräume holt `scripts/daten/lebenquellen.mjs` Funde von GBIF und einzelne Blöcke der Landnutzung LUH3 von Zenodo. Zenodo antwortet langsam, der erste Abruf dauert rund 40 Minuten. Bricht er ab, setzt ein neuer Aufruf dort fort. Neue Arten brauchen einen Eintrag in `config/arten.yaml` und in `content/arten.yaml`.
+
+Für die Bevölkerung lädt `scripts/daten/menschquellen.mjs` sechs Raster mit je rund 400 MB, summiert sie auf 0,1 Grad und löscht das Original. Heißt eine Stadt im Deutschen anders oder tragen zwei Städte denselben Namen, hilft ein Eintrag in `config/staedte.yaml`.
 
 Der Bau braucht rund 8 GB freien Arbeitsspeicher.
 
