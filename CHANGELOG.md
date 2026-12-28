@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Simulation Wasserkreislauf eines Ortes: Regen, Schnee, Verdunstung, Boden, Grundwasser und Abfluss im Jahreslauf für 13 Orte von Saarbrücken bis Singapur, mit Versiegelung, Erwärmung, Niederschlag und Bodenspeicher. Dazu ein Thema zu Wasserbilanz und Versiegelung mit drei Aufgaben
 - Simulation Flussentwicklung und Erosion: Längsprofil eines Flusses über fünf Millionen Jahre mit Hebung, sinkendem Meeresspiegel, Gestein und hartem Riegel. Dazu ein Thema zu Längsprofil und rückschreitender Erosion mit drei Aufgaben
 - Lehrplan Saarland: Einführungsphase und Leistungskurs Erdkunde Inhalt für Inhalt abgeglichen, mit Links zu Themen, Lücken und einer Übungsrunde je Themenfeld
 - Lehrplan Leistungskurs: alle Lücken gefüllt. 25 neue Themen zu Entwicklung, Ernährung, Migration, Metropolen, Tourismus, Welthandel, Energie, Golfstaaten, Indien, Fischerei und den vier Raumkonzepten, mit 30 Aufgaben

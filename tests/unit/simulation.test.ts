@@ -10,9 +10,14 @@ import * as fluss from '../../src/simulation/fluss.ts';
 import { DX, GLEICHGEWICHT, NX, fliesse, gleichgewicht, rechneGletscher } from '../../src/simulation/gletscher.ts';
 import { liesWerte, raste } from '../../src/simulation/modell.ts';
 import { C_OBEN, C_TIEF, bodenstrahlung, rechneTreibhaus } from '../../src/simulation/treibhaus.ts';
-import { json } from './hilfe.ts';
+import { ORTE, OHNE_AENDERUNG, abfluss, rechneJahr, summe as jahr, tageslaenge, verdunstungsbedarf, type Monat, type Ort } from '../../src/simulation/wasserhaushalt.ts';
+import { json, klimaAus } from './hilfe.ts';
 
 const volk = (id: string) => ({ name: id, werte: json<Landwerte>(`mensch/land/${id}.json`) }), summe = (l: ArrayLike<number>) => Array.from(l).reduce((a, b) => a + b, 0);
+
+const wasserort = (id: string): Ort => { const o = ORTE.find((x) => x.id === id)!; return { name: o.name, breite: o.ort[1], klima: klimaAus(o.ort)! }; };
+/** Auswahl und Startwerte eines Modells, das mit einem Datensatz beginnt */
+const auswahl = (id: string): string[] => (id === 'wasserkreislauf' ? ORTE.map((o) => o.id) : AUSWAHL), startwert = (id: string, x: string) => (id === 'wasserkreislauf' ? wasserort(x) : volk(x));
 
 describe('Erdbebenwellen', () => {
   const b = wellenbild(0), min = (l: typeof b.p, g: number) => ankunft(l, g)?.zeit ?? NaN;
@@ -56,6 +61,16 @@ describe('Flussentwicklung', () => {
   it('ohne Hebung schrumpft das Gebirge, und das Flussbett fällt immer zum Meer hin', () => { const r = quelle(lauf({ hebung: 0 })); for (let i = 1; i < r.length; i++) expect(r[i]).toBeLessThan(r[i - 1]); for (const z of lauf({ hebung: 0.5, basis: 200, riegel: 10 })) for (let i = 1; i < fluss.NX; i++) expect(z.hoehe[i]).toBeLessThanOrEqual(z.hoehe[i - 1]); });
 });
 
+describe('Wasserkreislauf', () => {
+  const alle = ORTE.map((o) => wasserort(o.id)), lauf = (id: string, w: Record<string, number> = {}) => rechneJahr(wasserort(id), { ...OHNE_AENDERUNG, ...w }), et = (j: Monat[]) => jahr(j, (m) => m.verdunstung), q = (j: Monat[]) => jahr(j, abfluss), p = (j: Monat[]) => jahr(j, (m) => m.regen + m.schnee);
+  it('geht an jedem Ort auf: Niederschlag gleich Verdunstung plus Abfluss', () => { for (const o of alle) for (const w of [{}, { versiegelt: 60, waerme: 4 }, { boden: 40, regen: -30 }] as Record<string, number>[]) { const j = rechneJahr(o, { ...OHNE_AENDERUNG, ...w }); expect(Math.abs(p(j) - et(j) - q(j)), o.name).toBeLessThan(0.01); for (const m of j) { expect(m.verdunstung).toBeLessThanOrEqual(m.bedarf + 1e-9); expect(m.boden).toBeGreaterThanOrEqual(-1e-9); } } });
+  it('Tageslänge und Verdunstungsbedarf stimmen mit bekannten Werten überein', () => { expect(tageslaenge(2, 0)).toBeCloseTo(12, 5); expect(tageslaenge(5, 49.23)).toBeGreaterThan(15.8); expect(tageslaenge(5, 49.23)).toBeLessThan(16.6); expect(tageslaenge(11, 49.23)).toBeLessThan(8.3); expect(tageslaenge(11, 75)).toBe(0); expect(verdunstungsbedarf(3, 20, 0)).toBeCloseTo(13.97 * 30 * 0.0495 * Math.exp(1.24), 0); });
+  it('trifft die Größenordnung der Wasserbilanz von Deutschland, 62 % des Niederschlags verdunsten', () => { const orte = ['saarbruecken', 'hamburg', 'muenchen', 'berlin'].map((x) => lauf(x)), anteil = orte.reduce((a, j) => a + et(j), 0) / orte.reduce((a, j) => a + p(j), 0); expect(anteil).toBeGreaterThan(0.58); expect(anteil).toBeLessThan(0.74); });
+  it('in der versiegelten Innenstadt von Berlin wie im Umweltatlas: rund 150 mm Verdunstung, 350 bis 450 mm Abfluss', () => { const j = lauf('berlin', { versiegelt: 80 }); expect(et(j)).toBeGreaterThan(110); expect(et(j)).toBeLessThan(190); expect(q(j)).toBeGreaterThan(350); expect(q(j)).toBeLessThan(450); expect(q(lauf('saarbruecken', { versiegelt: 80 })) / q(lauf('saarbruecken'))).toBeGreaterThan(2); });
+  it('der Jahresgang passt: Saarbrücken niedrig im Spätsommer, Moskau hoch nach der Schmelze, Mumbai im Monsun', () => { const monat = (id: string, f: (...x: number[]) => number) => { const l = lauf(id).map(abfluss); return l.indexOf(f(...l)); }; expect([7, 8, 9]).toContain(monat('saarbruecken', Math.min)); expect([2, 3, 4]).toContain(monat('moskau', Math.max)); expect([6, 7]).toContain(monat('mumbai', Math.max)); });
+  it('mehr Wärme senkt den Abfluss, mehr Regen und weniger Speicher heben ihn', () => { const n = q(lauf('saarbruecken')); expect(q(lauf('saarbruecken', { waerme: 3 }))).toBeLessThan(n * 0.9); expect(q(lauf('saarbruecken', { regen: 20 }))).toBeGreaterThan(n * 1.2); expect(q(lauf('saarbruecken', { boden: 60 }))).toBeGreaterThan(n); });
+});
+
 describe('Bevölkerungswachstum', () => {
   it('trifft ohne Änderung die Projektion der Vereinten Nationen', () => { for (const id of AUSWAHL) { const d = volk(id), v = rechneVolk(annahmen(d), d), ab = (j: number) => Math.abs(v.find((z) => z.jahr === j)!.summe / d.werte.bev[j - 1950] - 1); expect(ab(2025), id).toBeLessThan(0.001); expect(ab(2050), `${id} 2050`).toBeLessThan(0.02); expect(ab(2100), `${id} 2100`).toBeLessThan(0.1); expect(Math.abs(anteilAlt(v[5].menschen) - anteilAlt(d.werte.pyramide[100])), `${id} Anteil 65+`).toBeLessThan(2); } });
   it('geht in der Bilanz auf: Geburten minus Sterbefälle plus Wanderung', () => { const d = volk('NGA'), v = rechneVolk({ ...annahmen(d), kinder: 3 }, d); for (let i = 1; i < v.length; i++) { const a = v[i - 1]; expect(Math.abs(a.summe + 5 * (a.geburten - a.sterbefaelle + a.saldo) - v[i].summe)).toBeLessThan(a.summe * 1e-9); } });
@@ -68,9 +83,9 @@ describe('Rahmen der Simulationen', () => {
   it('zu jedem Modell gibt es einen Text und umgekehrt', () => { expect(simulationen.map((s) => s.id).sort()).toEqual([...MODELLE.keys()].sort()); });
   it('Vorgaben und Versuche liegen im Bereich der Regler', async () => {
     const laender = json<LaenderDaten>('laender.json').laender.map((l) => l.id); expect(AUSWAHL.filter((x) => !laender.includes(x))).toEqual([]);
-    for (const s of simulationen) { const m = MODELLE.get(s.id)!; for (const v of s.versuche) for (const [k, x] of Object.entries(v.werte)) { const r = m.regler.find((y) => y.id === k)!; expect(r, `${s.id}: ${k}`).toBeTruthy(); expect(raste(r, x), `${s.id}: ${v.titel}`).toBeCloseTo(x, 6); if (v.wahl) expect(AUSWAHL).toContain(v.wahl); }
-      for (const d of m.wahl ? AUSWAHL.map(volk) : [null]) { const w = m.standard(d); for (const r of m.regler) { expect(w[r.id], `${s.id} ${r.id} ${d?.name}`).toBeGreaterThanOrEqual(r.min); expect(w[r.id], `${s.id} ${r.id} ${d?.name}`).toBeLessThanOrEqual(r.max); } } }
+    for (const s of simulationen) { const m = MODELLE.get(s.id)!; for (const v of s.versuche) for (const [k, x] of Object.entries(v.werte)) { const r = m.regler.find((y) => y.id === k)!; expect(r, `${s.id}: ${k}`).toBeTruthy(); expect(raste(r, x), `${s.id}: ${v.titel}`).toBeCloseTo(x, 6); if (v.wahl) expect(auswahl(s.id)).toContain(v.wahl); }
+      for (const d of m.wahl ? auswahl(m.id).map((x) => startwert(m.id, x)) : [null]) { const w = m.standard(d); for (const r of m.regler) { expect(w[r.id], `${s.id} ${r.id} ${d?.name}`).toBeGreaterThanOrEqual(r.min); expect(w[r.id], `${s.id} ${r.id} ${d?.name}`).toBeLessThanOrEqual(r.max); } } }
   });
-  it('rechnet an allen Rändern der Regler ohne ungültige Zahlen', () => { for (const m of MODELLE.values()) { const d = m.wahl ? volk('NGA') : null, n = m.regler.length; for (let k = 0; k < 2 ** n; k++) { const w = Object.fromEntries(m.regler.map((r, i) => [r.id, k & (1 << i) ? r.max : r.min])), v = m.rechne(w, d), text = JSON.stringify([m.messwerte(v, v.length - 1, w, d), m.messwerte(v, 0, w, d), m.beschreibung(v, 3, w, d), m.kurven(v, w, d)]); expect(text, `${m.id} ${JSON.stringify(w)}`).not.toMatch(/NaN|Infinity|undefined|null/); } } });
+  it('rechnet an allen Rändern der Regler ohne ungültige Zahlen', () => { for (const m of MODELLE.values()) { for (const d of m.wahl ? (m.id === 'wasserkreislauf' ? auswahl(m.id) : ['NGA']).map((x) => startwert(m.id, x)) : [null]) { const n = m.regler.length; for (let k = 0; k < 2 ** n; k++) { const w = Object.fromEntries(m.regler.map((r, i) => [r.id, k & (1 << i) ? r.max : r.min])), v = m.rechne(w, d), text = JSON.stringify([m.messwerte(v, v.length - 1, w, d), m.messwerte(v, 0, w, d), m.beschreibung(v, 3, w, d), m.kurven(v, w, d)]); expect(text, `${m.id} ${JSON.stringify(w)}`).not.toMatch(/NaN|Infinity|undefined|null/); } } } });
   it('liest Werte aus der Adresse und verwirft Unsinn', () => { const r = MODELLE.get('gletscherschmelze')!.regler, s = { waerme: 2, neigung: 15, hub: 150 }; expect(liesWerte(r, new URLSearchParams('waerme=99&neigung=abc&hub=163'), s)).toEqual({ waerme: 5, neigung: 15, hub: 160 }); expect(liesWerte(r, new URLSearchParams('waerme='), s)).toEqual(s); });
 });

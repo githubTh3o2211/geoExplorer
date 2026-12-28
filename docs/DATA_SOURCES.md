@@ -171,7 +171,7 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | Version 2.1, Bezugszeitraum 1981 bis 2010 |
 | Aktualisierung | unregelmäßig |
 | Räumliche Auflösung | Original 30 Bogensekunden (rund 1 km), für die Anwendung auf 0,25 Grad gemittelt |
-| Verwendet für | Karten und Klimadiagramme zu Temperatur und Niederschlag |
+| Verwendet für | Karten und Klimadiagramme zu Temperatur und Niederschlag, Simulation Wasserkreislauf |
 | Einschränkungen | Verfeinerung der Reanalyse ERA5 mit Gelände und Stationsdaten. Eine Zelle fasst bis zu 28 mal 28 km zusammen, einzelne Stationen weichen ab, vor allem im Gebirge. Nördlich von 84° fehlen Werte. |
 
 ## Copernicus Climate Change Service, ECMWF: ERA5, Klimatologie 1990 bis 2019, aufbereitet für WeatherBench 2

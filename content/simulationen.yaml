@@ -161,6 +161,51 @@
     - { titel: 'Yuan u. a. 2019: Stream Power Law Model Taking Into Account Sediment Deposition', url: 'https://hal.science/hal-02136641' }
     - { titel: 'Hack 1957: Studies of Longitudinal Stream Profiles in Virginia and Maryland, USGS', url: 'https://pubs.usgs.gov/publication/pp294B' }
     - { titel: 'Demoulin und Hallot 2009: Quaternary uplift of the western Rhenish shield', url: 'https://orbi.uliege.be/handle/2268/33989' }
+- id: wasserkreislauf
+  titel: Wasserkreislauf eines Ortes
+  satz: Verfolge den Regen von Saarbrücken bis Singapur durch das Jahr und sieh, was Asphalt, Erwärmung und Boden daran ändern.
+  einfach: >-
+    Regen hat drei Wege. Ein Teil verdunstet wieder, vor allem über Pflanzen. Ein Teil läuft gleich in den Fluss. Der Rest
+    versickert. Er füllt erst den Boden und dann das Grundwasser. Aus dem Grundwasser bekommt der Fluss auch dann Wasser, wenn es
+    lange nicht regnet. In der Stadt sperrt der Asphalt den Weg nach unten. Darum läuft dort viel mehr Wasser sofort ab.
+  text: >-
+    Über ein Jahr gilt: Was als Niederschlag fällt, verdunstet oder fließt ab. Im Sommer ist der Verdunstungsbedarf in
+    Mitteleuropa größer als der Regen, die Pflanzen zehren vom Bodenwasser. Im Herbst füllt sich der Boden auf, und erst danach
+    sickert Wasser ins Grundwasser. Deshalb führen viele Flüsse im Winter mehr Wasser als im Sommer, obwohl es im Sommer kaum
+    weniger regnet. In Moskau hält der Schnee das Wasser bis zum Frühjahr zurück, in Mumbai bestimmt der Monsun den Abfluss. Versiegelung
+    kürzt den Kreislauf ab: Es verdunstet weniger, versickert weniger und läuft mehr sofort ab. Wird es wärmer, steigt der
+    Verdunstungsbedarf, und bei gleichem Regen bleibt weniger für Flüsse und Grundwasser.
+  rechnung: >-
+    Das Modell ist die monatliche Wasserbilanz des Geologischen Dienstes der USA, ergänzt um versiegelte Flächen. Temperatur und
+    Niederschlag jedes Monats sind Mittelwerte von 1981 bis 2010 aus dem Klimaraster CHELSA. Es rechnet so viele gleiche Jahre
+    hintereinander, bis sich Boden, Schnee und Grundwasser eingespielt haben, und zeigt das letzte. Ein Millimeter ist ein Liter
+    auf einen Quadratmeter.
+  gleichungen:
+    - { formel: 'Niederschlag = Verdunstung + Abfluss + Änderung der Vorräte', text: 'Wasserbilanz. Über ein ganzes eingespieltes Jahr ändern sich die Vorräte nicht.' }
+    - { formel: 'Bedarf = 0,1397 · Tage · D² · 4,95 · exp(0,062 · T)', text: 'Verdunstung nach Hamon in mm im Monat bei reichlich Wasser. T ist die Temperatur, D die Tageslänge geteilt durch 12 Stunden.' }
+    - { formel: 'Entnahme = (Bedarf − Zufuhr) · Bodenwasser / Speicher', text: 'Je trockener der Boden, desto weniger Wasser geben die Pflanzen ab.' }
+    - { formel: 'Grundabfluss = 0,5 · Vorrat im Untergrund', text: 'Jeden Monat fließt die Hälfte des versickerten Vorrats in den Fluss. 5 % des Regens laufen auch ohne Asphalt sofort ab, von Asphalt 85 %.' }
+  grenzen:
+    - Das Modell rechnet mit einem mittleren Jahr. Einzelne Dürren, Starkregen und Hochwasser kann es nicht zeigen.
+    - Weil Regen und Trockenheit im Monatsmittel verschwimmen, verdunstet im Modell eher zu viel und fließt zu wenig ab. In trockenen Gegenden fällt das am meisten auf.
+    - Die Werte gelten für eine Rasterzelle von bis zu 28 mal 28 km, nicht für eine Wetterstation.
+    - Flüsse bringen Wasser von weither mit. Saar, Nil und Amazonas führen also ganz andere Mengen, als am Ort entstehen.
+    - Alles Land ist bewachsen und eben. Wald, Acker, Hangneigung und Gestein unterscheiden sich in Wirklichkeit stark.
+    - Der Anteil von 85 % für Asphalt gilt für Flächen mit Anschluss an den Kanal. Pflaster mit Fugen, Gründächer und Mulden halten mehr zurück.
+  versuche:
+    - { titel: Mitten in der Stadt, text: 'Vier Fünftel der Fläche sind versiegelt. Vergleiche Abfluss und Verdunstung mit dem Umland.', wahl: saarbruecken, werte: { versiegelt: 80 } }
+    - { titel: Drei Grad wärmer, text: 'Bei gleichem Regen bleibt in Saarbrücken weniger Wasser für Flüsse und Grundwasser.', wahl: saarbruecken, werte: { waerme: 3 } }
+    - { titel: Sandboden und wenig Regen, text: 'Der Boden in Berlin hält nur 60 mm, und es regnet ein Fünftel weniger.', wahl: berlin, werte: { boden: 60, regen: -20 } }
+    - { titel: Schneeschmelze in Moskau, text: 'Starte im Januar und achte darauf, wann der Abfluss steigt.', wahl: moskau, werte: {} }
+    - { titel: Monsun in Mumbai, text: 'Fast der ganze Regen fällt in vier Monaten. Der Boden ist trotzdem jedes Frühjahr trocken.', wahl: mumbai, werte: {} }
+  mehr:
+    - { text: Wasserbilanz und Versiegelung, pfad: '/wasser#wasserbilanz' }
+    - { text: Der Wasserkreislauf der Erde in Zahlen, pfad: '/wasser#wasserkreislauf-verstehen' }
+    - { text: Klimadiagramme für jeden Ort, pfad: /klima }
+  quellen:
+    - { titel: 'McCabe und Markstrom 2007: A Monthly Water-Balance Model, USGS', url: 'https://pubs.usgs.gov/of/2007/1088/pdf/of07-1088_508.pdf' }
+    - { titel: 'Umweltatlas Berlin: Wasserhaushalt 2022', url: 'https://www.berlin.de/umweltatlas/wasser/wasserhaushalt/2022/kartenbeschreibung/' }
+    - { titel: 'CHELSA: Climatologies at high resolution', url: 'https://www.chelsa-climate.org/' }
 - id: bevoelkerungswachstum
   titel: Bevölkerungswachstum
   satz: Ändere Kinderzahl, Lebenserwartung und Wanderung eines Landes und sieh, wie sich sein Altersaufbau bis 2100 verschiebt.

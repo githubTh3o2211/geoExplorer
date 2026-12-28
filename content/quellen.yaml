@@ -134,7 +134,7 @@
   aktualisierung: unregelmäßig
   aufloesung: 'Original 30 Bogensekunden (rund 1 km), für die Anwendung auf 0,25 Grad gemittelt'
   art: modell
-  verwendet: 'Karten und Klimadiagramme zu Temperatur und Niederschlag'
+  verwendet: 'Karten und Klimadiagramme zu Temperatur und Niederschlag, Simulation Wasserkreislauf'
   grenzen: 'Verfeinerung der Reanalyse ERA5 mit Gelände und Stationsdaten. Eine Zelle fasst bis zu 28 mal 28 km zusammen, einzelne Stationen weichen ab, vor allem im Gebirge. Nördlich von 84° fehlen Werte.'
 - id: era5
   anbieter: 'Copernicus Climate Change Service, ECMWF'

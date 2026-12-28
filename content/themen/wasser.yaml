@@ -6,6 +6,22 @@
   quellen:
     - { titel: 'USGS: The water cycle', url: https://www.usgs.gov/water-science-school/science/water-cycle }
     - { titel: 'USGS: Water pools and fluxes data tables', url: https://www.usgs.gov/water-science-school/science/water-pools-and-fluxes-data-tables }
+- id: wasserbilanz
+  titel: Wasserbilanz und Versiegelung
+  begriffe: [Wasserhaushaltsgleichung, Evapotranspiration, Grundwasserneubildung, Wasserdargebot, Schwammstadt]
+  einfach: Was als Regen fällt, verdunstet oder fließt ab. In Deutschland verdunstet mehr als die Hälfte. Wo Asphalt liegt, verdunstet wenig und fast alles läuft in den Kanal.
+  text: >-
+    Über viele Jahre gilt: Niederschlag ist gleich Verdunstung plus Abfluss. In Deutschland fielen im Mittel der Jahre 1991 bis 2020
+    rund 790 Millimeter im Jahr, das sind 283 Milliarden Kubikmeter. Etwa 490 Millimeter verdunsteten, 300 flossen ab, oberirdisch
+    oder über das Grundwasser. Gegenüber 1961 bis 1990 ist die Verdunstung gestiegen, der Niederschlag kaum. In Städten verschiebt sich
+    die Bilanz. In der Berliner Innenstadt verdunsten nur etwa 150 Millimeter, der Abfluss ist zwei- bis dreimal so groß wie im
+    natürlichen Zustand. Die Schwammstadt soll das ändern: Gründächer, Mulden und offene Böden halten Regen zurück, kühlen durch
+    Verdunstung und entlasten die Kanäle bei Starkregen.
+  verweis: { text: 'Simulation: der Wasserkreislauf eines Ortes', pfad: /simulation/wasserkreislauf }
+  quellen:
+    - { titel: 'Umweltbundesamt: Wasserbilanz für Deutschland', url: https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/4_Tab_Wasserbilanz-D_2026-06-30.pdf }
+    - { titel: 'Umweltatlas Berlin: Wasserhaushalt 2022', url: https://www.berlin.de/umweltatlas/wasser/wasserhaushalt/2022/kartenbeschreibung/ }
+    - { titel: 'Umweltbundesamt: Bodenversiegelung', url: https://www.umweltbundesamt.de/daten/flaeche-boden-land-oekosysteme/boden/bodenversiegelung }
 - id: einzugsgebiete
   titel: Einzugsgebiete und Wasserscheiden
   einfach: Jeder Ort an Land gehört zu einem Einzugsgebiet. Von dort fließt das Regenwasser in denselben Fluss. Zwischen zwei Gebieten liegt eine Wasserscheide, oft ein Bergkamm.

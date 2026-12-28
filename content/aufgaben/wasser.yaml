@@ -167,3 +167,33 @@ aufgaben:
     frage: Zu welchem Syndrom passt das Beispiel?
     paare: [[Ein Fluss wird für riesige Baumwollfelder umgeleitet, Aralsee-Syndrom], [Zu viele Herden auf karger Weide, Sahel-Syndrom], [Regenwald wird für Holz und Weiden gerodet, Raubbau-Syndrom], [Hütten wachsen ohne Plan am Stadtrand, Favela-Syndrom]]
     erklaerung: 'Ein Syndrom beschreibt ein Muster aus Ursachen und Folgen, das an vielen Orten ähnlich auftritt, nicht einen einzelnen Ort.'
+  - id: wasserbilanz-rechnen
+    stufe: 2
+    thema: wasserbilanz
+    art: zahl
+    frage: In Deutschland fallen im Mittel 790 Millimeter Niederschlag im Jahr, 490 Millimeter verdunsten. Wie viel Prozent des Niederschlags fließen ab?
+    loesung: 38
+    toleranz: 1
+    einheit: Prozent
+    erklaerung: '790 minus 490 sind 300 Millimeter Abfluss. 300 geteilt durch 790 ergibt rund 38 Prozent. Dazu zählt auch Wasser, das erst ins Grundwasser sickert und später in Flüsse gelangt.'
+  - id: versiegelung-folgen
+    stufe: 2
+    thema: wasserbilanz
+    art: wahl
+    frage: Eine Wiese wird zum Parkplatz mit Anschluss an den Kanal. Was ändert sich an der Wasserbilanz?
+    antworten:
+      - { text: Es verdunstet weniger und fließt mehr oberirdisch ab, richtig: true }
+      - { text: 'Es verdunstet mehr, weil der Asphalt heiß wird', warum: 'Heiß wird er, aber nach dem Regen ist nur ein dünner Film da. Pflanzen, die Wasser aus dem Boden holen, fehlen.' }
+      - { text: Es versickert mehr ins Grundwasser, warum: 'Der Weg in den Boden ist versperrt. Das Wasser läuft in den Kanal.' }
+      - { text: 'Es ändert sich nichts, solange gleich viel Regen fällt', warum: 'Der Regen bleibt gleich, aber er verteilt sich anders auf Verdunstung, Versickerung und Abfluss.' }
+    erklaerung: 'Ohne Pflanzen und offenen Boden fällt der größte Teil der Verdunstung weg. Deshalb sind Städte auch wärmer, und bei Starkregen laufen Kanäle leichter über.'
+  - id: niedrigwasser-sommer
+    stufe: 3
+    thema: wasserbilanz
+    art: wahl
+    frage: In Saarbrücken regnet es im Sommer kaum weniger als im Frühjahr. Warum führen viele Bäche trotzdem im Spätsommer am wenigsten Wasser?
+    antworten:
+      - { text: Weil Pflanzen und Wärme mehr Wasser verdunsten lassen, richtig: true }
+      - { text: Weil Regen im Sommer schneller fällt und deshalb nicht zählt, warum: 'Auch Regen aus einem Gewitter zählt zur Bilanz. Entscheidend ist, wie viel davon wieder verdunstet.' }
+      - { text: Weil das Grundwasser im Sommer gefriert, warum: 'Grundwasser gefriert bei uns nicht, schon gar nicht im Sommer.' }
+    erklaerung: 'Im Sommer ist der Verdunstungsbedarf größer als der Regen. Der Boden trocknet aus, es sickert nichts nach, und die Bäche leben vom schwindenden Grundwasser. Im Herbst füllt sich erst der Boden, dann steigen die Bäche wieder.'

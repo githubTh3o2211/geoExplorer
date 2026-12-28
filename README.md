@@ -17,7 +17,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 - **Bevölkerung** von 1950 bis zur Projektion für 2100: wo Menschen leben, wie alt sie sind, woher sie kamen, wohin sie gingen und wie 898 Städte wachsen.
 - **Wirtschaft und Verkehr** seit 1990: wovon Menschen leben, woraus Strom entsteht, wie viel Energie und Handel auf jedes Land entfallen, dazu Straßen, Bahnen, Häfen und Flughäfen.
 - **Politische Geografie**: Bündnisse und Staatsformen, Grenzen für jedes Jahr von 1886 bis 2019, Meereszonen, Antarktis und umstrittene Gebiete mit den Sichten der Beteiligten.
-- **Simulationen** zu Erdbebenwellen, Treibhauseffekt, Gletschern, Flüssen und Bevölkerung: Werte einstellen, abspielen, Ergebnis verfolgen. Jedes Modell nennt seine Gleichungen und Grenzen.
+- **Simulationen** zu Erdbebenwellen, Treibhauseffekt, Gletschern, Flüssen, Wasserkreislauf und Bevölkerung: Werte einstellen, abspielen, Ergebnis verfolgen. Jedes Modell nennt seine Gleichungen und Grenzen.
 - **Lernen** in vier Stufen: Länder, Hauptstädte, Flaggen und Umrisse üben, Klimadiagramme deuten, Aufgaben zu jedem Modul lösen. Jede Antwort wird erklärt, Falsches kommt wieder.
 - **Lehrplan** Erdkunde Saarland: Einführungsphase und Leistungskurs Punkt für Punkt mit Themen, Karten und Übungsrunden verknüpft.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
