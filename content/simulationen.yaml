@@ -51,6 +51,69 @@
     - { titel: 'Syracuse und Abers 2006: Global compilation of variations in slab depth beneath arc volcanoes', url: 'https://avo.alaska.edu/explore/reference/4313' }
     - { titel: 'Wu u. a. 2008: Reconciling strong slab pull and weak plate bending', url: 'https://kgblab.epss.ucla.edu/publication/wu-epsl-272-412-2008' }
     - { titel: 'Copley, Avouac und Royer 2010: India-Asia collision and the Cenozoic slowdown of the Indian plate', url: 'https://authors.library.caltech.edu/17952' }
+- id: vulkanausbruch
+  titel: Vulkanausbruch
+  satz: Ändere Gas, Schlot und Magma von vier echten Vulkanen und sieh, wann Lava fließt und wann der Berg explodiert.
+  einfach: >-
+    In der Tiefe steckt Wasser im Magma, so wie Kohlensäure in einer geschlossenen Flasche. Steigt das Magma auf, bilden sich Blasen.
+    Aus dünner Schmelze entweichen sie leicht. Dann spritzt und fließt Lava. In zäher Schmelze sind die Blasen gefangen. Sie werden
+    immer größer, bis sie das Magma in Stücke reißen. Dann schießt Asche viele Kilometer hoch.
+  text: >-
+    Mit dem Aufstieg sinkt der Druck. Immer weniger Wasser bleibt gelöst, der Rest wird zu Dampf und dehnt sich aus. Dadurch wird das
+    Gemisch leichter und schneller. Wie es weitergeht, hängt vor allem von der Zähigkeit ab. Viel Kieselsäure und niedrige Temperatur
+    machen die Schmelze zäh, gelöstes Wasser macht sie dünner. Verliert sie das Wasser, wird sie beim Aufstieg also immer zäher. Wird
+    zähe Schmelze zu schnell gedehnt, bricht sie wie Glas. Über dieser Stelle rasen Asche und Gas mit Hunderten Metern in der Sekunde nach
+    oben. Entweicht das Gas vorher durch die Schlotwand, quillt dieselbe Schmelze als Lavadom hervor. Deshalb kann ein Vulkan einmal
+    explodieren und danach jahrelang ruhig Lava fördern, wie der Mount St. Helens.
+  rechnung: >-
+    Das Modell berechnet Druck, Gasanteil und Tempo vom Magma in der Kammer bis zum Krater und sucht die Förderung, bei der beides
+    zusammenpasst. Zusammensetzung, Temperatur, Wasser und Tiefe stammen aus Untersuchungen der vier Ausbrüche. Der Durchmesser des Schlots
+    ist so gewählt, dass die Förderung stimmt. Daraus folgen dann Tempo, Höhe und Dauer. Beim Mount St. Helens ergeben sich 230 m/s und gut
+    neun Stunden, Fachleute schätzten 200 bis 330 m/s und neun Stunden. Beim Kilauea wird die Fontäne rund 80 m hoch, so hoch war auch die echte.
+    Dort fördert das Modell aber zu wenig und braucht 132 Tage statt gut drei Monate.
+  gleichungen:
+    - { formel: 'log η = −4,55 + B / (T − C)', text: 'Zähigkeit der Schmelze nach Giordano, Russell und Dingwell. B und C folgen aus der Zusammensetzung und dem gelösten Wasser, T ist die Temperatur in Kelvin.' }
+    - { formel: 'gelöstes Wasser = 4,11 · 10⁻⁶ · √Druck', text: 'Als Anteil an der Masse, Druck in Pascal. In 7 km Tiefe können rund 5 bis 6 % Wasser gelöst sein, am Krater nur gut 0,1 %.' }
+    - { formel: '−dp/dz = ρ · g + 8 · η · v / r² + ρ · v · dv/dz', text: 'Der Druck trägt das Gewicht, überwindet die Reibung im Schlot mit dem Radius r und beschleunigt das Gemisch.' }
+    - { formel: 'η · dv/dz > 10⁸ Pa', text: 'Dann zerreißt die Schmelze, Bedingung nach Papale. Darüber bremst nur noch die Reibung des Gases.' }
+    - { formel: 'Förderung = 140 · Höhe⁴·¹⁴', text: 'Höhe der Aschesäule in km aus der Förderung in kg je Sekunde nach Mastin, aus 25 beobachteten Ausbrüchen.' }
+  grenzen:
+    - Das Modell sagt keinen Ausbruch voraus. Es zeigt, was bei vorgegebenem Magma geschieht, und nicht, wann ein Vulkan ausbricht.
+    - Pyroklastische Ströme fehlen. Bricht eine Aschesäule zusammen, rasen Glutwolken die Hänge hinab. Sie sind oft die größte Gefahr.
+    - Der Ausbruch verläuft hier fast gleichmäßig. Echte Ausbrüche schwanken, der Schlot weitet sich, und die Kammer kann einstürzen wie am Laacher See.
+    - Die Höhe der Säule ist unsicher. Bei gleicher Höhe kann die Förderung viermal so groß oder viermal so klein sein. Wind fehlt.
+    - 'Kommt Magma mit Grundwasser in Kontakt, explodiert auch dünne Schmelze. So entstanden die Maare der Eifel. Das Modell kennt diesen Fall nicht.'
+    - Beim Kilauea sind der Wassergehalt von 0,3 % und der Überdruck angenommen. Das Magma hatte einen Teil seines Gases vorher verloren.
+    - 'Für den Laacher See rechnet das Modell mit einer Kammer in 5 km Tiefe. Neue Messungen zeigen Spuren des Magmas bis in 10 km Tiefe.'
+    - Berg, Schlotbreite und Kammer sind nicht maßstäblich. Die Höhenskala links wechselt zwischen Metern und Kilometern.
+  versuche:
+    - { titel: Mount St. Helens 1980, text: 'Zähe Schmelze mit viel Gas. Such im Schlot die Stelle, an der sie zerreißt.', wahl: helens, werte: {} }
+    - { titel: Derselbe Vulkan ohne Gas, text: 'Das Gas entweicht, der Schlot ist eng. Ein Lavadom wächst. Der echte wuchs nach 1980 sechs Jahre lang.', wahl: helens, werte: { verlust: 100, schlot: 10, menge: -1.1 } }
+    - { titel: Hawaii mit mehr Gas, text: 'Statt 0,3 sind es 1 % Wasser. Vergleiche die Höhe der Fontäne.', wahl: kilauea, werte: { wasser: 1 } }
+    - { titel: Der Ausbruch in der Eifel, text: 'Vor 13.000 Jahren brach der Laacher See aus, so stark wie 1991 der Pinatubo.', wahl: laach, werte: {} }
+    - { titel: Ein enger Schlot, text: 'Pinatubo mit 40 statt 194 m Durchmesser. Achte auf Höhe und Dauer.', wahl: pinatubo, werte: { schlot: 40 } }
+  mehr:
+    - { text: Warum manche Vulkane explodieren, pfad: '/geologie#ausbruchsarten' }
+    - { text: Leben am Vulkan, pfad: '/geologie#leben-am-vulkan' }
+    - { text: Alle Vulkane auf der Karte, pfad: '/geologie#vulkanismus' }
+    - { text: 'Simulation: Ein Ozean entsteht und vergeht', pfad: /simulation/plattentektonik }
+  quellen:
+    - { titel: 'Giordano, Russell und Dingwell 2008: Viscosity of magmatic liquids, A model', url: 'https://www.eoas.ubc.ca/~krussell/VISCOSITY/grdViscosity_files/grdViscosityPaper.pdf' }
+    - { titel: 'USGS: A Numerical Program for Steady-State Flow of Magma-Gas Mixtures', url: 'https://pubs.usgs.gov/of/2000/0209/' }
+    - { titel: 'Gonnermann und Manga 2012: Dynamics of magma ascent in the volcanic conduit', url: 'https://seismo.berkeley.edu/~manga/gonnermannmanga2012.pdf' }
+    - { titel: 'Papale 1999: Strain-induced magma fragmentation in explosive eruptions', url: 'https://ideas.repec.org/a/nat/nature/v397y1999i6718d10.1038_17109.html' }
+    - { titel: 'Mastin 2014: Testing the accuracy of a 1-D volcanic plume model', url: 'https://www.usgs.gov/publications/testing-accuracy-a-1-d-volcanic-plume-model-estimating-mass-eruption-rate' }
+    - { titel: 'Carey und Sigurdsson 1985: The May 18, 1980 eruption of Mount St. Helens', url: 'https://digitalcommons.uri.edu/gsofacpubs/1115' }
+    - { titel: 'USGS: 1980 Cataclysmic Eruption', url: 'https://www.usgs.gov/volcanoes/mount-st.-helens/science/1980-cataclysmic-eruption' }
+    - { titel: 'Blundy u. a. 2008: Glasanalysen vom Mount St. Helens, USGS', url: 'https://pubs.usgs.gov/pp/1750/chapters/pp2008-1750_chapter33.pdf' }
+    - { titel: 'Rutherford und Devine 1996: Preeruption conditions of Mount Pinatubo magma', url: 'https://pubs.usgs.gov/pinatubo/ruth' }
+    - { titel: 'Fournelle u. a. 1996: Glasanalysen vom Pinatubo', url: 'https://pubs.usgs.gov/pinatubo/four/index.html' }
+    - { titel: 'USGS: Volcano Watch zum Pinatubo', url: 'https://www.usgs.gov/news/volcano-watch-a-mountain-a-hole-ground-3-hours' }
+    - { titel: 'Dynamics of the plinian eruptive phase of Laacher See Volcano', url: 'https://www.osti.gov/biblio/6597000' }
+    - { titel: 'Krüger und van den Bogaard 2021: Laacher See Tephra in Schleswig-Holstein', url: 'https://onlinelibrary.wiley.com/doi/full/10.1002/jqs.3264' }
+    - { titel: 'GFZ Helmholtz-Zentrum für Geoforschung: Struktur der Eifelvulkane', url: 'https://idw-online.de/en/news863732' }
+    - { titel: 'USGS: Lava effusion rate during the 2018 Kīlauea eruption', url: 'https://pubs.usgs.gov/publication/70219197' }
+    - { titel: 'USGS: Glasanalysen des Kilauea-Ausbruchs 2018', url: 'https://www.usgs.gov/data/whole-rock-and-glass-chemistry-lava-samples-collected-during-2018-lower-east-rift-zone' }
 - id: erdbebenwellen
   titel: Erdbebenwellen
   satz: Lass ein Beben los und verfolge, wie seine Wellen durch die Erde laufen, sich krümmen und am Kern hängen bleiben.

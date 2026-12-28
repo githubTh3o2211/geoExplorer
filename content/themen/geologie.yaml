@@ -95,6 +95,28 @@
   quellen:
     - { titel: 'USGS: How many active volcanoes are there on Earth?', url: https://www.usgs.gov/faqs/how-many-active-volcanoes-are-there-earth }
     - { titel: 'British Geological Survey: How volcanoes form', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form-2/ }
+- id: ausbruchsarten
+  gruppe: innen
+  titel: Warum manche Vulkane explodieren
+  begriffe: [effusiv, explosiv, Schildvulkan, Schichtvulkan, Stratovulkan, Lavadom, Bims, Caldera, Maar, Eruptionssäule, VEI, Eifel, Laacher See]
+  einfach: Im Magma steckt Gas wie in einer Flasche Sprudel. Ist das Magma dünn, entweicht das Gas leicht, und Lava fließt aus. Ist es zäh, bleibt das Gas gefangen. Dann zerreißt es das Magma, und Asche schießt hoch in die Luft.
+  text: >-
+    Ob Lava fließt oder Asche fliegt, entscheiden vor allem Gas und Zähigkeit. Basalt ist heiß, enthält wenig Kieselsäure und ist dünn. Seine
+    Gase entweichen leicht, der Ausbruch ist effusiv, und aus vielen Lavaströmen wächst ein flacher Schildvulkan. Dazit und Rhyolith sind
+    kühler, reich an Kieselsäure und viel zäher. Steigen sie schnell auf, dehnt sich das Gas aus und zerreißt die Schmelze zu Asche und
+    Bims. Solche explosiven Ausbrüche wechseln sich an Schichtvulkanen mit Lava ab. Steigt zähe Schmelze langsam auf, entweicht das Gas
+    unterwegs, und ein Lavadom wächst. Trifft Magma auf Grundwasser, explodiert auch dünne Schmelze. So entstanden die Maare der Eifel. Der
+    Laacher See ist dagegen vor allem ein Einsturzkrater, eine Caldera. Dort brach vor rund 13.000 Jahren ein Vulkan so heftig aus, dass
+    seine Asche noch in Schleswig-Holstein zu finden ist. Wie viel ein Ausbruch auswirft, beschreibt der Vulkanexplosivitätsindex VEI von 0 bis 8.
+    Jede Stufe steht ab Stufe 2 für etwa zehnmal so viel Material.
+  ort: { name: Laacher See in der Eifel, lon: 7.27, lat: 50.41, zoom: 10 }
+  verweis: { text: 'Simulation: ein Vulkan bricht aus', pfad: /simulation/vulkanausbruch }
+  quellen:
+    - { titel: 'British Geological Survey: Eruption styles', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/eruption-styles/ }
+    - { titel: 'National Park Service: Maars and Tuff Rings', url: https://www.nps.gov/articles/000/maars-and-tuff-rings.htm }
+    - { titel: 'National Park Service: Volcanic Explosivity Index', url: https://www.nps.gov/subjects/volcanoes/volcanic-explosivity-index.htm }
+    - { titel: 'GFZ Helmholtz-Zentrum für Geoforschung: Struktur der Eifelvulkane', url: https://idw-online.de/en/news863732 }
+    - { titel: 'Planet Wissen: Vulkane in Deutschland', url: https://www.planet-wissen.de/natur/naturgewalten/vulkane/pwiegibtesauchindeutschlandaktivevulkane100.html }
 - id: leben-am-vulkan
   gruppe: innen
   titel: Leben am Vulkan

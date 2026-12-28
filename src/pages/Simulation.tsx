@@ -44,7 +44,7 @@ function Labor({ text, modell, daten, auswahl }: { text: Text; modell: Modell; d
         <div className="klima-bild">
           <div role="img" aria-label={modell.beschreibung(verlauf, i, spaeter.werte, spaeter.daten)}><Bild verlauf={verlauf} i={i} werte={spaeter.werte} daten={spaeter.daten} /></div>
           <div className="ablauf">
-            <div className="regler"><label htmlFor="zeit">Zeitpunkt <output>{modell.zeit(i)}</output></label><input id="zeit" type="range" min={0} max={ende} value={i} aria-valuetext={modell.zeit(i)} onChange={(e) => gehe(Number(e.target.value))} /></div>
+            <div className="regler"><label htmlFor="zeit">Zeitpunkt <output>{modell.zeit(i, verlauf)}</output></label><input id="zeit" type="range" min={0} max={ende} value={i} aria-valuetext={modell.zeit(i, verlauf)} onChange={(e) => gehe(Number(e.target.value))} /></div>
             <div className="reihe">
               <button type="button" className="knopf haupt start" onClick={() => { if (!spielt && i >= ende) setStelle(0); setSpielt(!spielt); }}>{spielt ? 'Anhalten' : i >= ende ? 'Noch einmal' : 'Starten'}</button>
               <button type="button" className="knopf klein" disabled={i === 0} aria-label={`Einen Schritt zurück, ${modell.schritt}`} onClick={() => gehe(i - 1)}>Schritt zurück</button>

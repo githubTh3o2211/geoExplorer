@@ -15,7 +15,7 @@ export interface Modell<Z = unknown, D = unknown> {
   id: string; regler: Regler[]; standard: (d: D) => Werte;
   /** Datensatz, mit dem das Modell beginnt, zum Beispiel ein Land */
   wahl?: { name: string; standard: string; liste: () => Promise<{ id: string; name: string }[]>; lade: (id: string) => Promise<D> };
-  rechne: (w: Werte, d: D) => Z[]; zeit: (i: number) => string; /** Beschreibung des Bilds für Vorleseprogramme */ beschreibung: (v: Z[], i: number, w: Werte, d: D) => string; /** ein Schritt, für die Knöpfe */ schritt: string; /** Millisekunden je Schritt bei einfachem Tempo */ takt: number;
+  rechne: (w: Werte, d: D) => Z[]; zeit: (i: number, v: Z[]) => string; /** Beschreibung des Bilds für Vorleseprogramme */ beschreibung: (v: Z[], i: number, w: Werte, d: D) => string; /** ein Schritt, für die Knöpfe */ schritt: string; /** Millisekunden je Schritt bei einfachem Tempo */ takt: number;
   messwerte: (v: Z[], i: number, w: Werte, d: D) => Messwert[]; kurven: (v: Z[], w: Werte, d: D) => Kurve[]; /** Stelle auf der waagerechten Achse der Kurven, die zum gezeigten Zeitpunkt gehört */ marke: (z: Z, w: Werte) => number; Bild: ComponentType<Bildteile<Z, D>>;
 }
 /** Liest Reglerwerte aus der Adresse. Was fehlt oder unsinnig ist, kommt unverändert aus der Vorgabe. */

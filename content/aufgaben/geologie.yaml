@@ -317,3 +317,29 @@ aufgaben:
       - { text: 'Vor 200 Millionen Jahren gab es noch keine Ozeane', warum: 'Ozeane gibt es seit Milliarden Jahren. Nur ihr Boden wird immer wieder erneuert.' }
       - { text: 'Die Wellen tragen alten Meeresboden ab', warum: 'Wellen reichen nicht bis in die Tiefsee. Dort lagert sich eher etwas ab.' }
     erklaerung: 'Meeresboden kühlt ab, wird dichter und sinkt schließlich in den Mantel. Kontinentale Kruste ist dafür zu leicht und bleibt an der Oberfläche. Deshalb sind ihre ältesten Gesteine rund vier Milliarden Jahre alt.'
+  - id: ausbruch-zuordnen
+    stufe: 2
+    thema: ausbruchsarten
+    art: zuordnung
+    frage: Was geschieht, wenn dieses Magma aufsteigt?
+    paare: [['dünn, mit wenig Gas', Lava fließt als Strom aus], ['zäh, mit viel Gas', Asche schießt in die Höhe], ['zäh, das Gas ist schon entwichen', Ein Lavadom wächst], ['dünn, trifft auf Grundwasser', Ein Maar wird ausgesprengt]]
+    erklaerung: 'Aus dünner Schmelze entweicht das Gas leicht. In zäher bleibt es gefangen und zerreißt sie, außer es konnte vorher durch Risse entkommen. Trifft Magma auf Grundwasser, verdampft das Wasser schlagartig.'
+  - id: zaehes-magma
+    stufe: 3
+    thema: ausbruchsarten
+    art: wahl
+    frage: Der Mount St. Helens schleuderte 1980 Asche bis 24 Kilometer hoch. Danach quoll sechs Jahre lang meist ruhig zähe Lava heraus. Was erklärt den Unterschied am besten?
+    antworten:
+      - { text: 'Später entwich das Gas schon beim langsamen Aufstieg', richtig: true }
+      - { text: 'Später war das Magma viel heißer und deshalb dünn wie auf Hawaii', warum: 'Die Schmelze blieb zäh. Deshalb türmte sie sich zu einem Lavadom auf und floss nicht weit.' }
+      - { text: 'Unter dem Berg war kein Magma mehr', warum: 'Doch, der Lavadom besteht aus neuem Magma.' }
+    erklaerung: 'Zäh war das Magma beide Male. Steigt es schnell auf, reißt das eingeschlossene Gas es in Stücke. Steigt es langsam auf, entweicht das Gas durch Risse, und die Lava schiebt sich nur noch heraus.'
+  - id: pinatubo-menge
+    stufe: 3
+    thema: ausbruchsarten
+    art: zahl
+    frage: Der Pinatubo förderte 1991 rund 5 Kubikkilometer Magma. Wie hoch läge es, gleichmäßig auf das Saarland mit 2.570 Quadratkilometern verteilt?
+    loesung: 1.95
+    toleranz: 0.1
+    einheit: Meter
+    erklaerung: '5 Kubikkilometer geteilt durch 2.570 Quadratkilometer sind 0,00195 Kilometer, also 1,95 Meter. Als lockere Asche und Bims wäre die Schicht mehrmals so hoch, weil zwischen den Teilchen viel Luft ist.'
