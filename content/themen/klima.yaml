@@ -15,6 +15,40 @@
   quellen:
     - { titel: 'Beck et al. (2023), Scientific Data', url: https://doi.org/10.1038/s41597-023-02549-6 }
     - { titel: 'Peel et al. (2007), Hydrology and Earth System Sciences', url: https://hess.copernicus.org/articles/11/1633/2007/ }
+- id: klimaklassifikation
+  titel: Klima nach Siegmund und Frankenberg einteilen
+  begriffe: [Klimaklassifikation, Landschaftsverdunstung, Siegmund, Frankenberg, arid, humid, effektive Klassifikation, genetische Klassifikation]
+  einfach: Man kann das Klima auf verschiedene Weise einteilen. Ein Verfahren aus vielen Schulatlanten schaut zuerst, wie warm es ist, und dann, wie trocken. Trocken heißt, dass mehr Wasser verdunsten könnte, als Regen fällt.
+  text: >-
+    Effektive Klassifikationen ordnen das Klima nach Messwerten und Wirkungen, etwa auf Pflanzen. Genetische fragen nach der
+    Ursache, zum Beispiel nach Winden und Luftmassen. Köppen und Geiger sowie Siegmund und Frankenberg arbeiten effektiv. Das
+    Verfahren von Siegmund und Frankenberg ist wie ein Baukasten aufgebaut. Zuerst teilt es die Erde nach der
+    Jahresmitteltemperatur in fünf thermische Zonen. Darüber legt es die Trockenklimate mit weniger als 250 Millimetern
+    Niederschlag im Jahr. Weitere Stufen beschreiben den Wasser- und den Wärmehaushalt. Dafür vergleicht man den Niederschlag
+    mit der Landschaftsverdunstung, also dem Wasser, das bei gut versorgten Pflanzen und Böden verdunsten würde. Ein Monat ist
+    humid, wenn mehr fällt, als verdunsten könnte, sonst arid. Die Klimadiagramme auf dieser Seite nutzen das Verfahren von
+    Köppen und Geiger.
+  quellen:
+    - { titel: 'Pädagogische Hochschule Heidelberg, rgeo: Climate types of the earth', url: https://rgeo.de/en/p/pklima/ }
+    - { titel: 'Lauer und Frankenberg: Eine Karte der hygrothermischen Klimatypen von Europa, Erdkunde', url: https://www.erdkunde.uni-bonn.de/article/download/2092/2081/2095 }
+- id: jahreszeiten
+  titel: Sonnenstand und Jahreszeiten
+  begriffe: [Zenit, Zenitstand, Wendekreis, Polarkreis, Polartag, Polarnacht, Beleuchtungszonen, solare Klimazonen, Sonnenwende, Tagundnachtgleiche]
+  einfach: Die Erde steht schräg. Darum ist einmal der Norden und ein halbes Jahr später der Süden der Sonne zugeneigt. Dort steht die Sonne dann hoch und scheint lange, es ist Sommer. Auf der anderen Hälfte ist Winter.
+  text: >-
+    Die Erdachse ist um rund 23,5 Grad gegen die Senkrechte auf der Umlaufbahn geneigt und zeigt das ganze Jahr in dieselbe
+    Richtung. Deshalb wandert die Breite, über der die Sonne mittags im Zenit steht, also genau senkrecht. Um den 21. Juni ist
+    es der nördliche Wendekreis bei 23,5 Grad, um den 21. Dezember der südliche. Dazwischen, um den 20. März und den
+    23. September, steht sie über dem Äquator, Tag und Nacht sind dann überall fast gleich lang. Jenseits der Polarkreise bei
+    66,5 Grad geht die Sonne zeitweise gar nicht unter oder gar nicht auf. So entstehen drei Beleuchtungszonen, die Tropen
+    zwischen den Wendekreisen, die Mittelbreiten und die Polargebiete. Steil einfallendes Licht erwärmt eine Fläche stärker,
+    weil sich dieselbe Energie auf weniger Boden verteilt. Der Abstand zur Sonne ist nicht der Grund, Anfang Januar ist die
+    Erde ihr am nächsten.
+  zeige: { text: Temperatur im Januar, feld: t, monat: 1 }
+  quellen:
+    - { titel: 'NASA Space Place: What Causes the Seasons?', url: https://spaceplace.nasa.gov/seasons/en/ }
+    - { titel: 'National Geographic: Solstice', url: https://education.nationalgeographic.org/resource/solstice/ }
+    - { titel: 'Spektrum Lexikon der Geographie: Polarkreise', url: https://www.spektrum.de/lexikon/geographie/polarkreise/6116 }
 - id: temperatur
   titel: Temperatur
   einfach: Je steiler die Sonne steht, desto wärmer wird es. Am Meer sind Sommer und Winter milder als weit im Landesinneren. Auf Bergen ist es kälter als im Tal.
@@ -30,6 +64,23 @@
   zeige: { text: Jahresniederschlag mit Quito und Antofagasta, feld: p, monat: 0, orte: [[-78.47, -0.18, Quito], [-70.4, -23.65, Antofagasta]] }
   quellen:
     - { titel: 'NOAA JetStream: Global Circulations', url: https://www.noaa.gov/jetstream/global/global-atmospheric-circulations }
+- id: regenarten
+  titel: Steigungsregen, Frontregen, Zenitalregen
+  begriffe: [Steigungsregen, Stauregen, Frontregen, Zenitalregen, Konvektionsregen, Luv, Lee, Föhn, Warmfront, Kaltfront, Regenschatten]
+  einfach: Regen entsteht, wenn feuchte Luft aufsteigt. Das passiert vor einem Gebirge, wo warme auf kalte Luft trifft oder wenn die Sonne den Boden stark aufheizt.
+  text: >-
+    Drei Wege führen dazu, dass Luft aufsteigt, abkühlt und Wolken bildet. Beim Steigungsregen zwingt ein Gebirge die Luft nach
+    oben. Auf der Luvseite, die dem Wind zugewandt ist, regnet sie sich ab. Auf der Leeseite sinkt sie, erwärmt sich und bleibt
+    trocken, dort liegt der Regenschatten. Beim Frontregen treffen warme und kalte Luftmassen aufeinander. An der Warmfront
+    gleitet die warme Luft langsam auf, es regnet lange und gleichmäßig. An der Kaltfront schiebt sich kalte Luft unter die
+    warme, das bringt eher kräftige Schauer. Beim Konvektionsregen heizt die Sonne den Boden auf, die Luft steigt in Säulen
+    hoch, am Nachmittag folgen Schauer und Gewitter. In den Tropen fällt er vor allem, wenn die Sonne im Zenit steht oder kurz
+    danach. Dann heißt er Zenitalregen.
+  zeige: { text: Niederschlag im Juli, feld: p, monat: 7 }
+  quellen:
+    - { titel: 'Spektrum Lexikon der Geographie: Konvektionsniederschlag', url: https://www.spektrum.de/lexikon/geographie/konvektionsniederschlag/4334 }
+    - { titel: 'Spektrum Lexikon der Geographie: Frontalniederschläge', url: https://www.spektrum.de/lexikon/geographie/frontalniederschlaege/2705 }
+    - { titel: 'WetterOnline: Tiefdruckgebiet', url: https://www.wetteronline.de/wetterlexikon/tiefdruckgebiet }
 - id: luftdruck-und-wind
   titel: Luftdruck, Wind und Passat
   einfach: Luft strömt von hohem zu niedrigem Druck. Das spüren wir als Wind. Weil sich die Erde dreht, weht der Wind nicht gerade, sondern im Bogen.
@@ -39,6 +90,52 @@
     - { titel: 'NOAA JetStream: Global Circulations', url: https://www.noaa.gov/jetstream/global/global-atmospheric-circulations }
     - { titel: 'NOAA National Ocean Service: What are the trade winds?', url: https://oceanservice.noaa.gov/facts/tradewinds.html }
     - { titel: 'NOAA National Ocean Service: The Coriolis Effect', url: https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html }
+- id: druckgebiete
+  titel: Wie Hochs und Tiefs entstehen
+  begriffe: [Hitzetief, Kältehoch, thermisches Tief, dynamisches Hoch, Zyklone, Antizyklone]
+  einfach: Warme Luft steigt auf, am Boden bleibt weniger Luft übrig, das ist ein Tief. Kalte Luft ist schwer und sinkt, das ist ein Hoch. Viele Hochs und Tiefs bei uns entstehen aber durch schnelle Winde weit oben.
+  text: >-
+    Thermische Druckgebiete entstehen durch Wärme und Kälte am Boden. Über stark erwärmtem Land dehnt sich die Luft aus, steigt
+    auf und fließt in der Höhe ab. Am Boden sinkt der Druck, ein Hitzetief entsteht. Über sehr kaltem Land ist es umgekehrt, die
+    dichte Luft sinkt ab und bildet ein Kältehoch wie im Winter über Sibirien. Dynamische Druckgebiete entstehen aus der
+    Bewegung der Luft. Staut sich Luft in der Höhe, sinkt sie ab und der Druck am Boden steigt, so etwa im subtropischen
+    Hochdruckgürtel. Strömt in den Bögen des Jetstreams oben mehr Luft weg, als unten nachfließt, fällt der Druck. Solche Tiefs
+    ziehen mit Fronten über Mitteleuropa. Im Hoch sinkt die Luft und Wolken lösen sich auf, im Tief steigt sie und es bilden
+    sich Wolken.
+  zeige: { text: Kältehoch über Asien im Januar, feld: druck, monat: 1, wind: true }
+  quellen:
+    - { titel: 'WetterOnline: Tiefdruckgebiet', url: https://www.wetteronline.de/wetterlexikon/tiefdruckgebiet }
+    - { titel: 'Spektrum Lexikon der Geowissenschaften: Hitzetief', url: https://www.spektrum.de/lexikon/geowissenschaften/hitzetief/6930 }
+- id: passatkreislauf
+  titel: Passatkreislauf und Windgürtel der Erde
+  begriffe: [ITC, innertropische Konvergenzzone, Hadley-Zelle, Passatzirkulation, planetarische Zirkulation, Ferrel-Zelle, polare Ostwinde, Westwindzone, Hochdruckgürtel, Rossbreiten]
+  einfach: Am Äquator steigt warme Luft auf und regnet sich ab. Weit oben fließt sie nach Norden und Süden, sinkt bei den großen Wüsten ab und weht als Passat zurück zum Äquator.
+  text: >-
+    Nahe am Äquator strömen die Passate beider Halbkugeln zusammen. Diese Zone heißt innertropische Konvergenzzone, kurz ITC. Die
+    warme, feuchte Luft steigt auf, kühlt ab und regnet sich aus. In der Höhe fließt sie polwärts, sinkt um 30 Grad Breite ab und
+    erwärmt sich dabei. So entsteht der trockene subtropische Hochdruckgürtel. Am Boden weht ein Teil als Passat zurück, auf
+    der Nordhalbkugel aus Nordosten, auf der Südhalbkugel aus Südosten. Dieser Kreislauf heißt Hadley-Zelle. Polwärts schließen
+    die Westwinde der mittleren Breiten an, noch weiter die polaren Ostwinde. Die ITC folgt mit einigen Wochen Verzögerung dem
+    Zenitstand der Sonne, über Land weiter als über dem Meer. Darum haben die äußeren Tropen Regen- und Trockenzeit. Das Bild
+    der drei Zellen ist ein Modell, die Westwindzone besteht in Wirklichkeit aus wandernden Hochs und Tiefs.
+  zeige: { text: Passate und Regenzone im Juli, feld: p, monat: 7, wind: true }
+  quellen:
+    - { titel: 'Deutscher Bildungsserver, Klimawandel-Wiki: Atmosphärische Zirkulation', url: 'https://wiki.bildungsserver.de/klimawandel/index.php/Atmosph%C3%A4rische_Zirkulation' }
+    - { titel: 'WetterOnline: Atmosphärische Zirkulation', url: https://www.wetteronline.de/wetterlexikon/atmosphaerische-zirkulation }
+- id: land-see-wind
+  titel: Seewind und Landwind
+  begriffe: [Seewind, Landwind, Land-See-Wind, auflandiger Wind, ablandiger Wind]
+  einfach: Am Strand weht tagsüber oft Wind vom Meer. Das Land wird in der Sonne schnell warm, die Luft steigt auf und kühle Luft vom Wasser rückt nach. Nachts ist es umgekehrt.
+  text: >-
+    Land erwärmt sich schneller als Wasser und kühlt schneller aus. An sonnigen Tagen steigt über dem Land warme Luft auf, dort
+    sinkt der Luftdruck. Kühlere Luft strömt vom Meer nach, das ist der Seewind. In der Höhe fließt Luft zum Meer zurück, der
+    Kreislauf schließt sich. Nachts ist das Wasser wärmer als das Land. Dann weht der schwächere Landwind aufs Meer hinaus. Der
+    Seewind kann einige Dutzend Kilometer weit ins Land reichen und mildert dort die Hitze. Ist der Wind durch große Hochs und
+    Tiefs stark, geht dieser örtliche Wind darin unter. Der Monsun beruht auf einem ähnlichen Gegensatz von Land und Meer, aber
+    im Wechsel der Jahreszeiten und zusammen mit der Wanderung der ITC.
+  quellen:
+    - { titel: 'Spektrum Lexikon der Geowissenschaften: Land- und Seewind', url: https://www.spektrum.de/lexikon/geowissenschaften/land-und-seewind/9258 }
+    - { titel: 'Wetterdienst.de: Die Land-Seewind-Zirkulation', url: https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4159/die-land-seewind-zirkulation }
 - id: jetstream
   titel: Jetstream
   einfach: Hoch oben wehen sehr schnelle Winde von Westen nach Osten. Flugzeuge kommen mit ihnen schneller voran.
@@ -52,6 +149,38 @@
   zeige: { text: Juli mit Mumbai und Darwin, feld: p, monat: 7, wind: true, orte: [[72.88, 19.08, Mumbai], [130.84, -12.46, Darwin]] }
   quellen:
     - { titel: 'Met Office: Monsoons', url: https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/wind/monsoons }
+- id: tropenklima
+  titel: Klima ohne Jahreszeiten
+  begriffe: [Tageszeitenklima, Jahreszeitenklima, wechselfeuchte Tropen, immerfeuchte Tropen, Regenzeit, Trockenzeit]
+  einfach: Nahe am Äquator ist es das ganze Jahr fast gleich warm. Zwischen Tag und Nacht ist der Unterschied größer als zwischen Januar und Juli. Statt Sommer und Winter gibt es oft Regenzeit und Trockenzeit.
+  text: >-
+    In den Tropen steht die Sonne mittags immer hoch, deshalb ändern sich die Monatsmittel kaum. In Quito liegen wärmster und
+    kältester Monat nach den Daten dieser Seite weniger als ein Grad auseinander, zwischen Tag und Nacht sind es etwa zehn. Das
+    nennt man Tageszeitenklima. In den mittleren und hohen Breiten überwiegt der Unterschied zwischen Sommer und Winter, dort
+    herrscht Jahreszeitenklima. In Irkutsk trennt beide Monate eine Spanne von fast 40 Grad. Die Tropen gliedert man nach dem
+    Regen. Nahe am Äquator ist es das ganze Jahr feucht, in Manaus fallen selbst im trockensten Monat über 80 Millimeter. Weiter
+    außen folgt auf die Regenzeit eine Trockenzeit, die zu den Wendekreisen hin länger wird. In Kano im Norden Nigerias fällt
+    von November bis Februar praktisch kein Regen.
+  zeige: { text: Manaus und Kano im Vergleich, feld: p, monat: 0, orte: [[-60, -3.1, Manaus], [8.5, 12, Kano]] }
+  quellen:
+    - { titel: 'Deutscher Bildungsserver, Klimawandel-Wiki: Atmosphärische Zirkulation', url: 'https://wiki.bildungsserver.de/klimawandel/index.php/Atmosph%C3%A4rische_Zirkulation' }
+    - { titel: 'Weather Spark: Durchschnittswetter in Quito', url: 'https://de.weatherspark.com/y/20030/Durchschnittswetter-in-Quito-Ecuador-das-ganze-Jahr-%C3%BCber' }
+- id: mittelmeerklima
+  titel: Mittelmeerklima
+  begriffe: [Winterregenklima, Subtropen, Sommertrockenheit, Winterregen, mediterranes Klima]
+  einfach: Am Mittelmeer sind die Sommer heiß und trocken, die Winter mild und nass. Oliven und Wein vertragen das gut. Gemüse muss man im Sommer bewässern, und gerade dann kommen auch die meisten Urlauber.
+  text: >-
+    Im Sommer liegt das Mittelmeer unter dem subtropischen Hochdruckgürtel. Die Luft sinkt ab, Wolken lösen sich auf. Im Winter
+    rückt der Gürtel nach Süden und Tiefs aus dem Westen bringen Regen. In Palermo fallen im Juli rund 6 Millimeter, im
+    November über 100. Ausgerechnet in der warmen Zeit, in der Pflanzen wachsen könnten, fehlt also das Wasser. Olivenbaum und
+    Weinrebe kommen damit zurecht, Gemüse und Zitrusfrüchte brauchen Bewässerung. Etwa ein Viertel der Agrarfläche im
+    Mittelmeerraum wird bewässert, der Bedarf ist am höchsten, wenn auch die meisten Gäste da sind. Der Raum hat sich seit
+    vorindustrieller Zeit bereits um 1,5 Grad erwärmt, mehr als die Erde im Mittel. Fachleute erwarten je Grad globaler
+    Erwärmung rund 4 Prozent weniger Niederschlag, mit Unterschieden zwischen den Modellen.
+  zeige: { text: Palermo und Saarbrücken im Vergleich, feld: p, monat: 7, orte: [[13.35, 38.05, Palermo], [7, 49.23, Saarbrücken]] }
+  quellen:
+    - { titel: 'MedECC 2020: Klima- und Umweltveränderungen im Mittelmeerbecken, Zusammenfassung', url: https://www.medecc.org/wp-content/uploads/2020/11/MedECC_MAR1_SPM_GER.pdf }
+    - { titel: 'wetter.de: Mittelmeerklima', url: https://www.wetter.de/cms/wetterlexikon-mittelmeerklima-2399354.html }
 - id: el-nino
   titel: El Niño und La Niña
   einfach: Alle paar Jahre wird das Wasser im Pazifik am Äquator ungewöhnlich warm. Dann regnet es an manchen Orten viel mehr als sonst und an anderen viel weniger.

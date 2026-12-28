@@ -10,7 +10,7 @@ Noch nicht abgeglichen sind der Grundkurs der Hauptphase, die Klassen 5 bis 9 am
 
 Lehrplan Erdkunde von 2015, für das Schuljahr vor den beiden Jahren der Hauptphase. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Einführungsphase, Saarland 2015](https://edumedia-depot.gei.de/handle/11163/4004)
 
-Von 23 Inhalten sind 8 vorhanden, 12 teilweise, 3 fehlen.
+Von 23 Inhalten sind 14 vorhanden, 7 teilweise, 2 fehlen.
 
 ### Kräfte, die das Relief formen (rund 30 % der Zeit)
 
@@ -30,13 +30,13 @@ Von 23 Inhalten sind 8 vorhanden, 12 teilweise, 3 fehlen.
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde | fehlt | Zenitstand, Wendekreise, Polartag und die Ursache der Jahreszeiten |
+| Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde | vorhanden |  |
 | Klimaelemente und Klimafaktoren, Klimadiagramme auswerten | vorhanden |  |
-| Wie Niederschlag entsteht: Zenital-, Steigungs- und Frontregen, Luv und Lee | teilweise | die Fachbegriffe und der Regen an Fronten |
-| Thermische und dynamische Druckgebiete | teilweise | Hitzetief, Kältehoch und der Unterschied zu dynamisch entstandenen Druckgebieten |
-| Druck- und Windgürtel der Erde, Passatkreislauf und innertropische Konvergenzzone | teilweise | der Passatkreislauf als Ganzes und die polaren Ostwinde |
-| Land-See-Wind und Monsun | teilweise | Land-See-Wind |
-| Klima der Tropen und der Mittelmeerländer | teilweise | Winterregen am Mittelmeer und seine Folgen für Landwirtschaft und Tourismus |
+| Wie Niederschlag entsteht: Zenital-, Steigungs- und Frontregen, Luv und Lee | vorhanden |  |
+| Thermische und dynamische Druckgebiete | vorhanden |  |
+| Druck- und Windgürtel der Erde, Passatkreislauf und innertropische Konvergenzzone | vorhanden |  |
+| Land-See-Wind und Monsun | vorhanden |  |
+| Klima der Tropen und der Mittelmeerländer | vorhanden |  |
 | Treibhauseffekt, Klimawandel und seine Folgen | vorhanden |  |
 
 ### Wirtschaftsräume im Wandel (rund 30 % der Zeit)
@@ -54,15 +54,15 @@ Von 23 Inhalten sind 8 vorhanden, 12 teilweise, 3 fehlen.
 
 Lehrplan Erdkunde Leistungskurs von 2019, für die beiden letzten Schuljahre vor dem Abitur. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019](https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1)
 
-Von 75 Inhalten sind 19 vorhanden, 29 teilweise, 27 fehlen.
+Von 75 Inhalten sind 22 vorhanden, 26 teilweise, 27 fehlen.
 
 ### Klima (14 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg | teilweise | das Verfahren von Siegmund und Frankenberg mit der Landschaftsverdunstung |
-| Atmosphärische Zirkulation mit Jetstream, Passat und Monsun | teilweise | der Passatkreislauf als Ganzes |
-| Meeres- und Landklima, Tages- und Jahreszeitenklima | teilweise | Tageszeitenklima der Tropen |
+| Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg | vorhanden |  |
+| Atmosphärische Zirkulation mit Jetstream, Passat und Monsun | vorhanden |  |
+| Meeres- und Landklima, Tages- und Jahreszeitenklima | vorhanden |  |
 
 ### Vegetation (6 Stunden)
 

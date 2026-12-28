@@ -17,6 +17,7 @@ aufgaben:
     erklaerung: 'Klima fasst das Wetter über lange Zeit zusammen, meist über 30 Jahre. Das Wort „meist“ ist ein guter Hinweis darauf.'
   - id: jahreszeiten
     stufe: 1
+    thema: jahreszeiten
     art: wahl
     frage: Warum gibt es bei uns Sommer und Winter?
     antworten:
@@ -113,3 +114,78 @@ aufgaben:
       - { text: 'Von 1 auf 2,8 Prozent', warum: 'Einmal in zehn Jahren entspricht 10 Prozent im Jahr, nicht 1 Prozent.' }
       - { text: Sie bleibt gleich und nur die Hitze wird stärker, warum: 'Beides ändert sich. Dieselbe Hitze kommt häufiger vor, und die seltenen Ereignisse werden heißer.' }
     erklaerung: 'Einmal in zehn Jahren sind im Mittel 10 Prozent je Jahr, 2,8-mal in zehn Jahren sind 28 Prozent. Ob ein bestimmtes Ereignis auf die Erwärmung zurückgeht, prüft man mit Klimamodellen.'
+  - id: seewind
+    stufe: 1
+    thema: land-see-wind
+    art: wahl
+    frage: Es ist ein heißer Sommertag am Strand. Woher weht der Wind am Nachmittag meist?
+    antworten:
+      - { text: Vom Meer zum Land, richtig: true }
+      - { text: Vom Land zum Meer, warum: 'Das ist nachts der Fall, wenn das Land kälter ist als das Wasser.' }
+      - { text: 'Von oben nach unten', warum: 'Über dem heißen Land steigt die Luft auf. Zum Ausgleich strömt kühle Luft vom Meer nach.' }
+    erklaerung: 'Die Sonne heizt den Strand schneller auf als das Wasser. Die warme Luft steigt auf, kühle Luft vom Meer rückt nach.'
+  - id: zenit-kalender
+    stufe: 2
+    thema: jahreszeiten
+    art: zuordnung
+    frage: Wo steht die Sonne mittags genau senkrecht?
+    paare: [[21. Juni, nördlicher Wendekreis], [21. Dezember, südlicher Wendekreis], [20. März, Äquator]]
+    erklaerung: 'Die Sonne wandert im Lauf des Jahres zwischen den Wendekreisen hin und her. In Deutschland steht sie nie senkrecht.'
+  - id: regenarten-zuordnen
+    stufe: 2
+    thema: regenarten
+    art: zuordnung
+    frage: Welcher Regen passt zu welcher Lage?
+    paare: [['Feuchter Wind trifft auf die Alpen', Steigungsregen], ['Warme Luft gleitet auf kalte Luft', Frontregen], ['Heißer Nachmittag am Äquator', Zenitalregen]]
+    erklaerung: 'In allen drei Fällen steigt feuchte Luft auf und kühlt ab. Verschieden ist nur der Grund für das Aufsteigen.'
+  - id: sonnenhoehe
+    stufe: 3
+    thema: jahreszeiten
+    art: zahl
+    frage: Saarbrücken liegt auf rund 49° Nord. Wie hoch steht die Sonne dort am 21. Juni mittags über dem Horizont, wenn sie bei 23,5° Nord im Zenit steht?
+    loesung: 64.5
+    toleranz: 0.5
+    einheit: Grad
+    erklaerung: 'Der Abstand zum Zenitort beträgt 49 minus 23,5, also 25,5 Grad. Um so viel steht die Sonne tiefer als 90 Grad, das ergibt 64,5 Grad. Am 21. Dezember sind es nur 17,5 Grad.'
+  - id: passat-folge
+    stufe: 3
+    thema: passatkreislauf
+    art: folge
+    frage: Bringe den Passatkreislauf in die richtige Reihenfolge.
+    von: beginnt mit
+    bis: endet mit
+    reihe: [Warme Luft steigt an der ITC auf, Die Luft fließt in der Höhe polwärts, Die Luft sinkt um 30 Grad Breite ab, Der Passat weht zurück zum Äquator]
+    erklaerung: 'Beim Aufsteigen regnet sich die Luft aus, beim Absinken erwärmt sie sich und wird trocken. Darum liegen Regenwald und Wüste im selben Kreislauf.'
+  - id: hoch-sibirien
+    stufe: 3
+    thema: druckgebiete
+    art: wahl
+    frage: Im Winter liegt über Sibirien hoher Luftdruck. Wie entsteht dieses Hoch?
+    antworten:
+      - { text: 'Kalte, dichte Luft sinkt über dem ausgekühlten Land ab', richtig: true }
+      - { text: 'Warme Luft steigt über dem Land auf und drückt auf den Boden', warum: 'Aufsteigende warme Luft senkt den Druck am Boden. So entsteht ein Hitzetief.' }
+      - { text: 'Der Passat staut sich dort am Rand des Himalaya', warum: 'Passate wehen in den Tropen, Sibirien liegt weit nördlich davon.' }
+      - { text: 'Es ist ein Teil des subtropischen Hochdruckgürtels', warum: 'Der Gürtel liegt um 30 Grad Breite und entsteht dynamisch, durch absinkende Luft aus den Tropen.' }
+    erklaerung: 'Ein Kältehoch ist ein thermisches Druckgebiet. Im Sommer liegt über dem erwärmten Asien dagegen ein Tief, das hilft dem Monsun.'
+  - id: palermo-trocken
+    stufe: 3
+    thema: mittelmeerklima
+    art: wahl
+    frage: Warum regnet es am Mittelmeer im Sommer kaum?
+    antworten:
+      - { text: 'Der subtropische Hochdruckgürtel liegt dann darüber', richtig: true }
+      - { text: 'Das Mittelmeer verdunstet im Sommer kein Wasser', warum: 'Gerade im Sommer verdunstet viel. Die absinkende Luft verhindert aber, dass sich Wolken bilden.' }
+      - { text: 'Die Westwinde wehen im Sommer besonders stark und trocknen alles aus', warum: 'Die Tiefs der Westwindzone ziehen im Sommer weiter nördlich. Im Winter bringen sie dem Mittelmeer Regen.' }
+      - { text: 'Die Alpen halten im Sommer jeden Regen ab', warum: 'Die Alpen beeinflussen das Wetter, erklären aber keinen trockenen Sommer in Griechenland oder Marokko.' }
+    erklaerung: 'Mit dem Zenitstand der Sonne wandern die Windgürtel im Nordsommer nach Norden und im Winter nach Süden.'
+  - id: thermische-zonen
+    stufe: 4
+    thema: klimaklassifikation
+    art: wahl
+    frage: Worin unterscheidet sich eine genetische von einer effektiven Klimaklassifikation?
+    antworten:
+      - { text: 'Sie ordnet nach den Ursachen des Klimas, etwa nach Windgürteln', richtig: true }
+      - { text: 'Sie ordnet nach dem Erbgut der Pflanzen, die in einer Zone wachsen', warum: 'Genetisch heißt hier nach der Entstehung. Mit Genen hat das nichts zu tun.' }
+      - { text: 'Sie verwendet nur die Jahresmitteltemperatur und lässt Regen weg', warum: 'Das beschreibt die erste Stufe bei Siegmund und Frankenberg, und deren Verfahren ist effektiv.' }
+      - { text: 'Sie gilt nur für vergangene Klimate der Erdgeschichte', warum: 'Beide Arten lassen sich auf heutiges und früheres Klima anwenden.' }
+    erklaerung: 'Effektive Verfahren wie das von Köppen und Geiger nutzen Messwerte und deren Wirkung. Genetische erklären, warum es an einem Ort so ist.'

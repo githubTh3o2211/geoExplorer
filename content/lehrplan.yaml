@@ -24,13 +24,13 @@
       titel: Klima als Lebensgrundlage
       umfang: rund 40 % der Zeit
       inhalte:
-        - { text: 'Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde', stand: fehlt, luecke: 'Zenitstand, Wendekreise, Polartag und die Ursache der Jahreszeiten' }
+        - { text: 'Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde', stand: da, pfade: ['/klima#jahreszeiten'] }
         - { text: 'Klimaelemente und Klimafaktoren, Klimadiagramme auswerten', stand: da, pfade: ['/klima#wetter-und-klima', '/klima#temperatur', '/klima', '/quiz/klimadiagramme'] }
-        - { text: 'Wie Niederschlag entsteht: Zenital-, Steigungs- und Frontregen, Luv und Lee', stand: teils, pfade: ['/klima#niederschlag', '/klima#luftfeuchtigkeit'], luecke: 'die Fachbegriffe und der Regen an Fronten' }
-        - { text: 'Thermische und dynamische Druckgebiete', stand: teils, pfade: ['/klima#luftdruck-und-wind'], luecke: 'Hitzetief, Kältehoch und der Unterschied zu dynamisch entstandenen Druckgebieten' }
-        - { text: 'Druck- und Windgürtel der Erde, Passatkreislauf und innertropische Konvergenzzone', stand: teils, pfade: ['/klima#luftdruck-und-wind', '/klima#niederschlag', '/klima#jetstream'], luecke: 'der Passatkreislauf als Ganzes und die polaren Ostwinde' }
-        - { text: 'Land-See-Wind und Monsun', stand: teils, pfade: ['/klima#monsun'], luecke: 'Land-See-Wind' }
-        - { text: 'Klima der Tropen und der Mittelmeerländer', stand: teils, pfade: ['/klima#klimazonen', '/leben'], luecke: 'Winterregen am Mittelmeer und seine Folgen für Landwirtschaft und Tourismus' }
+        - { text: 'Wie Niederschlag entsteht: Zenital-, Steigungs- und Frontregen, Luv und Lee', stand: da, pfade: ['/klima#regenarten', '/klima#niederschlag', '/klima#luftfeuchtigkeit'] }
+        - { text: 'Thermische und dynamische Druckgebiete', stand: da, pfade: ['/klima#druckgebiete', '/klima#luftdruck-und-wind'] }
+        - { text: 'Druck- und Windgürtel der Erde, Passatkreislauf und innertropische Konvergenzzone', stand: da, pfade: ['/klima#passatkreislauf', '/klima#luftdruck-und-wind', '/klima#niederschlag', '/klima#jetstream'] }
+        - { text: 'Land-See-Wind und Monsun', stand: da, pfade: ['/klima#land-see-wind', '/klima#monsun'] }
+        - { text: 'Klima der Tropen und der Mittelmeerländer', stand: da, pfade: ['/klima#tropenklima', '/klima#mittelmeerklima', '/klima#klimazonen', '/leben'] }
         - { text: 'Treibhauseffekt, Klimawandel und seine Folgen', stand: da, pfade: ['/klima#treibhauseffekt', '/klima#klimawandel', '/klima#extremwetter', '/simulation/treibhauseffekt'] }
     - id: ep-wirtschaft
       titel: Wirtschaftsräume im Wandel
@@ -53,9 +53,9 @@
       titel: Klima
       umfang: 14 Stunden
       inhalte:
-        - { text: 'Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg', stand: teils, pfade: ['/klima#klimazonen', '/klima', '/quiz/klimadiagramme'], luecke: 'das Verfahren von Siegmund und Frankenberg mit der Landschaftsverdunstung' }
-        - { text: 'Atmosphärische Zirkulation mit Jetstream, Passat und Monsun', stand: teils, pfade: ['/klima#luftdruck-und-wind', '/klima#jetstream', '/klima#monsun', '/klima#el-nino'], luecke: 'der Passatkreislauf als Ganzes' }
-        - { text: 'Meeres- und Landklima, Tages- und Jahreszeitenklima', stand: teils, pfade: ['/klima#temperatur'], luecke: 'Tageszeitenklima der Tropen' }
+        - { text: 'Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg', stand: da, pfade: ['/klima#klimaklassifikation', '/klima#klimazonen', '/klima', '/quiz/klimadiagramme'] }
+        - { text: 'Atmosphärische Zirkulation mit Jetstream, Passat und Monsun', stand: da, pfade: ['/klima#passatkreislauf', '/klima#luftdruck-und-wind', '/klima#jetstream', '/klima#monsun', '/klima#el-nino'] }
+        - { text: 'Meeres- und Landklima, Tages- und Jahreszeitenklima', stand: da, pfade: ['/klima#tropenklima', '/klima#temperatur'] }
     - id: lk-vegetation
       titel: Vegetation
       umfang: 6 Stunden
