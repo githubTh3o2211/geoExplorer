@@ -19,6 +19,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/erde` | Plattendrehungen, frühere Lage von Orten, Schnitte, Erdmodell PREM und ihre Darstellungen |
 | `src/klima` | Klimakarte auf Canvas, Klimadiagramm, Klassifikation nach Köppen |
 | `src/meer` | Meereskarte, Tiefenprofile, Zugriff auf Temperatur, Salzgehalt und Strömung |
+| `src/wasser` | Flussgebiete, Weg des Wassers bis zum Meer, Wasserkreislauf |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |
@@ -51,6 +52,10 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
 
 **Strömungen gestaucht gezeichnet.** Der Golfstrom ist rund zwanzigmal so schnell wie das offene Meer. Die Teilchen auf der Karte bewegen sich deshalb mit der Wurzel des Tempos, die Richtung bleibt unverändert. Zahlen in Texten und Tabellen sind immer die wahren Werte, die Seite weist darauf hin. `Stroemung` in `src/karte` zeichnet Wind und Meer mit demselben Verfahren.
+
+**Weg des Wassers aus Teilgebieten.** HydroATLAS nennt zu jedem Teilgebiet das nächste flussabwärts. Die Anwendung folgt dieser Kette bis zum Meer oder zum Binnenbecken. Als Oberlauf eines Flusses gilt der längste Weg, nicht der wasserreichste: Beim Nil führt das zum Viktoriasee und nicht zum Blauen Nil. Flussnamen kommen aus Natural Earth und werden den Läufen nach Lage zugeordnet. An Mündungen entscheidet, welcher Name flussauf und flussab weitergeht. Das Raster `gebiete.dat` beantwortet, in welchem Teilgebiet ein Punkt liegt, ohne die Umrisse zu durchsuchen.
+
+**Ausschnitt statt eigener Zoomkarte.** `Weltbild` nimmt einen Ausschnitt aus West, Süd, Ost und Nord entgegen und dreht die flächentreue Projektion auf dessen Mitte. So bleibt ein einzelnes Flussgebiet unverzerrt.
 
 **Nutzerdaten als Datei.** Wie in den anderen Explorern liegt alles in `data/nutzer.json`. Der Browser speichert nichts, auch keinen Zwischenspeicher (`no-store`).
 

@@ -7,7 +7,7 @@ import { aendere, useNutzer, useSpeicherbar } from './store';
 
 const Globus = lazy(() => import('../pages/Globus')), Karte = lazy(() => import('../pages/Karte')), Laender = lazy(() => import('../pages/Laender')), Land = lazy(() => import('../pages/Land'));
 const Kontinente = lazy(() => import('../pages/Kontinente')), Kontinent = lazy(() => import('../pages/Kontinent')), Vergleich = lazy(() => import('../pages/Vergleich')), Quellen = lazy(() => import('../pages/Quellen')), Klima = lazy(() => import('../pages/Klima'));
-const Geologie = lazy(() => import('../pages/Geologie')), Erdgeschichte = lazy(() => import('../pages/Erdgeschichte')), Themen = lazy(() => import('../pages/Themen')), Ozeane = lazy(() => import('../pages/Ozeane'));
+const Geologie = lazy(() => import('../pages/Geologie')), Erdgeschichte = lazy(() => import('../pages/Erdgeschichte')), Themen = lazy(() => import('../pages/Themen')), Ozeane = lazy(() => import('../pages/Ozeane')), Wasser = lazy(() => import('../pages/Wasser'));
 
 class SeitenGrenze extends Component<{ children: ReactNode; pfad: string }, { fehler: boolean }> {
   state = { fehler: false };
@@ -68,7 +68,7 @@ export function App() {
               <Route path="/" element={<Start />} /><Route path="/globus" element={<Globus />} /><Route path="/karte" element={<Karte />} />
               <Route path="/laender" element={<Laender />} /><Route path="/land/:id" element={<Land />} />
               <Route path="/kontinente" element={<Kontinente />} /><Route path="/kontinent/:id" element={<Kontinent />} />
-              <Route path="/themen" element={<Themen />} /><Route path="/klima" element={<Klima />} /><Route path="/geologie" element={<Geologie />} /><Route path="/ozeane" element={<Ozeane />} /><Route path="/erdgeschichte" element={<Erdgeschichte />} /><Route path="/vergleich" element={<Vergleich />} /><Route path="/quellen" element={<Quellen />} />
+              <Route path="/themen" element={<Themen />} /><Route path="/klima" element={<Klima />} /><Route path="/geologie" element={<Geologie />} /><Route path="/wasser" element={<Wasser />} /><Route path="/ozeane" element={<Ozeane />} /><Route path="/erdgeschichte" element={<Erdgeschichte />} /><Route path="/vergleich" element={<Vergleich />} /><Route path="/quellen" element={<Quellen />} />
               <Route path="*" element={<NichtGefunden />} />
             </Routes>
           </Suspense>

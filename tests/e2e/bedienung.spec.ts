@@ -163,3 +163,18 @@ test('Ozeane: Zeigerwerte, Tastatur und Abspielen', async ({ page }) => {
   await karte.focus(); await page.keyboard.press('Shift+ArrowDown'); await page.keyboard.press('Enter'); await expect(page.locator('.klima-ort').first()).toContainText(/° S/);
   await page.getByRole('button', { name: 'Jahr abspielen' }).click(); await expect(grund).toHaveAttribute('data-stand', 'temperatur-12-strom'); await expect(grund).toHaveAttribute('data-stand', 'temperatur-1-strom'); await page.getByRole('button', { name: 'Anhalten' }).click();
 });
+test('Wasser an Land: Regentropfen, Fluss, Zoom, Kreislauf und Themen', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/wasser'); await bildFertig(page); const karte = page.locator('.klimakarte'), grund = karte.locator('canvas').first(), weg = page.locator('.wasserweg');
+  await expect(weg).toContainText('Nordsee'); await expect(grund).toHaveAttribute('data-stand', /^ozean-\d+$/); await page.getByRole('button', { name: 'Flussgebiet heranholen' }).click(); await expect(grund).toHaveAttribute('data-stand', /-nah$/); await expect(page).toHaveURL(/nah=1/);
+  // In der Nahansicht trifft ein Klick in die Mitte das Rheingebiet, zurück in der Weltansicht trifft derselbe Klick Afrika
+  let r = (await karte.boundingBox())!; await karte.click({ position: { x: r.width * 0.5, y: r.height * 0.5 } }); await expect(weg).toContainText('Rhein,'); await expect(page.locator('#weg-titel')).toContainText('° N');
+  await page.getByRole('button', { name: 'Ganze Welt zeigen' }).click(); await expect(grund).toHaveAttribute('data-stand', /^ozean-\d+$/); r = (await karte.boundingBox())!; await karte.click({ position: { x: r.width * 0.555, y: r.height * 0.55 } }); await expect(weg).toContainText('Kongo');
+  await karte.click({ position: { x: r.width * 0.42, y: r.height * 0.5 } }); await expect(page.getByText('Dort ist Meer.')).toBeVisible(); await expect(weg).toContainText('Kongo');
+  await page.getByLabel('Fluss ab seinem Oberlauf').selectOption({ label: 'Donau' }); await expect(weg.locator('.ziel')).toContainText('Schwarzes Meer'); await expect(weg.locator('.linien')).toContainText('So wächst oder schrumpft der Fluss'); await expect(page.getByText('Dort ist Meer.')).toBeHidden();
+  await page.getByLabel('Startort suchen').fill('denver'); await page.getByRole('listbox', { name: 'Suchergebnisse' }).getByRole('option').first().click(); await expect(weg.locator('.ziel')).toContainText('Golf von Mexiko');
+  await page.getByLabel('Karte zeigt').selectOption('eis'); await expect(grund).toHaveAttribute('data-stand', /^eis-/); await expect(page.locator('.pult')).toContainText('Anteil der Gletscher');
+  await page.getByRole('button', { name: /Neubildung von Grundwasser/ }).click(); await expect(page.locator('.kreislauf-text')).toContainText('13.000'); await page.locator('.pfeil').first().click(); await expect(page.locator('.kreislauf-text')).toContainText('420.500');
+  await page.getByRole('button', { name: /Auf der Karte zeigen: Den Okavango/ }).click(); await expect(weg.locator('.ziel')).toContainText('Okavangodelta'); await expect(weg.locator('.ziel')).toContainText('nichts zum Weltmeer');
+  await page.getByRole('link', { name: 'Wasserstress je Land auf der Weltkarte' }).click(); await expect(page).toHaveURL(/\/karte\?wert=stress/); await expect(page.getByText('% der verfügbaren Süßwasservorräte').first()).toBeVisible();
+  expect(fehler).toEqual([]);
+});

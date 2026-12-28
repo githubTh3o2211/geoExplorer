@@ -1,0 +1,83 @@
+# Themen der Seite Wasser an Land. `zeige` stellt Karte und Ort ein, `verweis` führt zu einer anderen Seite der Anwendung.
+- id: wasserkreislauf-verstehen
+  titel: Ein Kreislauf ohne Anfang
+  einfach: Wasser verdunstet, bildet Wolken und fällt als Regen zurück. Es geht nicht verloren, es wechselt nur den Ort und die Form.
+  text: 'Sonnenenergie und Schwerkraft halten das Wasser in Bewegung. Es verdunstet, kondensiert zu Wolken, fällt als Niederschlag und fließt über Flüsse und Grundwasser zurück. Dabei wechselt es zwischen flüssig, fest und gasförmig. Die Menge auf der Erde bleibt nahezu gleich, ihre Verteilung nicht. Menschen greifen durch Entnahme, Stauseen, veränderte Landnutzung und den Klimawandel in den Kreislauf ein.'
+  quellen:
+    - { titel: 'USGS: The water cycle', url: https://www.usgs.gov/water-science-school/science/water-cycle }
+    - { titel: 'USGS: Water pools and fluxes data tables', url: https://www.usgs.gov/water-science-school/science/water-pools-and-fluxes-data-tables }
+- id: einzugsgebiete
+  titel: Einzugsgebiete und Wasserscheiden
+  einfach: Jeder Ort an Land gehört zu einem Einzugsgebiet. Von dort fließt das Regenwasser in denselben Fluss. Zwischen zwei Gebieten liegt eine Wasserscheide, oft ein Bergkamm.
+  text: 'Ein Einzugsgebiet ist die Fläche, von der alles Wasser zu einem gemeinsamen Punkt abfließt, etwa zu einer Flussmündung. Große Gebiete bestehen aus vielen kleinen. Kämme und Höhenrücken bilden die Wasserscheiden dazwischen. Was im Gebiet geschieht, wirkt flussabwärts: Versiegelung, Düngung und Abwasser verändern Menge und Güte des Wassers. Deshalb planen Fachleute Gewässerschutz nach Einzugsgebieten und nicht nach Staatsgrenzen. Die Grenzen im Untergrund können von denen an der Oberfläche abweichen, vor allem im Karst.'
+  zeige: { text: Rheingebiet von der Quelle bis zur Nordsee, feld: ozean, fluss: Rhein, nah: true }
+  quellen:
+    - { titel: 'USGS: Watersheds and drainage basins', url: https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins }
+- id: fluesse
+  titel: Flüsse und Abfluss
+  einfach: Flüsse entstehen, wenn Wasser bergab fließt und sich sammelt. Viele kleine Bäche werden zu einem großen Strom. Auch ohne Regen fließt meist Wasser nach, denn es kommt aus dem Grundwasser.
+  text: 'Der Abfluss ist die Wassermenge, die in einer Sekunde durch den Flussquerschnitt strömt. Er stammt aus Oberflächenabfluss, Schmelzwasser und Grundwasser. Ein Teil verdunstet unterwegs oder wird von Pflanzen verbraucht. Im Lauf des Jahres schwankt der Abfluss, je nachdem, wann Regen fällt und Schnee schmilzt. Der Amazonas führt mit Abstand am meisten Wasser. Der Nil hat ein halb so großes Einzugsgebiet, führt aber nur rund ein Hundertstel davon, weil er lange durch Wüste fließt.'
+  zeige: { text: Den Nil und seine Zuflüsse, feld: abfluss, fluss: Nil, nah: true }
+  quellen:
+    - { titel: 'USGS: Rivers, streams, and creeks', url: https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks }
+    - { titel: 'USGS: Streamflow and the water cycle', url: https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle }
+- id: binnenbecken
+  titel: Flüsse, die kein Meer erreichen
+  einfach: Manche Flüsse enden in einem See oder versickern in der Wüste. Dort verdunstet das Wasser, und Salz bleibt zurück.
+  text: 'Ist ein Becken ringsum von höherem Land umgeben, sammelt sich das Wasser am tiefsten Punkt. Es entweicht nur durch Verdunstung oder Versickerung. Gelöste Salze reichern sich an, so entstehen Salzseen wie der Große Salzsee in Utah oder das Tote Meer. Das größte dieser Gebiete gehört zum Kaspischen Meer, das vor allem die Wolga speist. Der Okavango endet in einem Binnendelta im trockenen Botsuana.'
+  zeige: { text: Den Okavango bis zu seinem Delta, feld: ozean, fluss: Okavango, nah: true }
+  quellen:
+    - { titel: 'USGS: Lakes and reservoirs', url: https://www.usgs.gov/water-science-school/science/lakes-and-reservoirs }
+    - { titel: 'USGS: Rivers, streams, and creeks', url: https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks }
+- id: seen
+  titel: Seen
+  einfach: In einem See sammelt sich Wasser in einer Senke. Viele Seen haben Gletscher ausgeschürft. Der tiefste ist der Baikalsee in Sibirien.
+  text: 'Ein See besteht, solange mindestens so viel Wasser zufließt, wie durch Abfluss, Versickerung und Verdunstung verschwindet. Viele Seen im Norden Europas und Amerikas füllen Becken, die Eis der letzten Kaltzeiten ausgeschürft hat. Der Baikalsee gilt als ältester und tiefster Süßwassersee und enthält etwa so viel Wasser wie die Großen Seen Nordamerikas zusammen. Stauseen sind künstliche Seen hinter Dämmen.'
+  zeige: { text: Weg des Wassers vom Baikalsee, feld: see, ort: [104.9, 51.9, Baikalsee], nah: true }
+  quellen:
+    - { titel: 'USGS: Lakes and reservoirs', url: https://www.usgs.gov/water-science-school/science/lakes-and-reservoirs }
+- id: aralsee
+  titel: 'Der Aralsee: ein See verschwindet'
+  einfach: Der Aralsee war einmal der viertgrößte See der Erde. Dann leitete man das Wasser seiner Zuflüsse auf Felder. Heute ist der größte Teil trocken.
+  text: 'In den 1960er Jahren begann die Sowjetunion, Amudarja und Syrdarja in großem Umfang für die Bewässerung von Baumwolle und anderen Feldfrüchten abzuleiten. Der Aralsee schrumpfte und zerfiel in Teile. 2014 trocknete das östliche Becken des Südteils erstmals vollständig aus. Die Fischerei brach zusammen, Wind verweht Salz und Rückstände von Dünger und Pestiziden vom Seeboden. Seit 2005 hält ein Damm das Wasser im kleineren Nordteil, dort hat sich die Fischerei erholt. Die Karte zeigt den Abfluss ohne solche Entnahmen, der wahre ist heute viel kleiner.'
+  zeige: { text: Den Amudarja, feld: abfluss, fluss: Amudarja, nah: true }
+  quellen:
+    - { titel: 'NASA Earth Observatory: World of Change, Shrinking Aral Sea', url: https://earthobservatory.nasa.gov/world-of-change/AralSea }
+- id: grundwasser
+  titel: Grundwasser
+  einfach: Unter der Erde liegt viel Wasser. Es bildet keinen See, sondern steckt in Poren und Ritzen wie Wasser in einem Schwamm.
+  text: 'Niederschlag sickert durch den Boden, bis er auf eine Zone trifft, in der alle Hohlräume gefüllt sind. Schichten aus Sand, Kies oder klüftigem Gestein, die genug Wasser leiten, heißen Grundwasserleiter. Flaches Grundwasser ist oft nur Tage bis Jahre alt, tiefes Jahrzehnte bis Jahrhunderte und mehr. Es speist Quellen und Flüsse auch in Trockenzeiten. Wird dauerhaft mehr gepumpt, als nachkommt, sinkt der Spiegel: Brunnen fallen trocken, Feuchtgebiete leiden, der Boden kann absacken, und an Küsten dringt Salzwasser ein.'
+  zeige: { text: Tiefe des Grundwassers, feld: grund }
+  quellen:
+    - { titel: 'USGS: What is groundwater?', url: https://www.usgs.gov/faqs/what-groundwater }
+    - { titel: 'USGS: Groundwater decline and depletion', url: https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion }
+- id: gletscher
+  titel: Gletscher als Wasserspeicher
+  einfach: Gletscher bestehen aus Schnee, der zu Eis gepresst wurde. Sie fließen langsam bergab. Im Sommer gibt ihr Schmelzwasser vielen Flüssen Nachschub.
+  text: 'Bleibt Schnee über Jahre liegen, verdichtet ihn die Last neuer Schichten zu Firn und dann zu Eis. Das dauert meist mehr als hundert Jahre. Eisschilde mit mehr als 50.000 Quadratkilometern gibt es nur auf Grönland und in der Antarktis. Gebirgsgletscher speichern Wasser im Winter und geben es im Sommer ab. Im Amudarja stammen übers Jahr rund 8 Prozent des Abflusses aus Gletschereis, im Spätsommer 27 Prozent. Schrumpfen die Gletscher, fehlt dieser Nachschub. Zugleich wachsen Gletscherseen, deren Dämme brechen können.'
+  zeige: { text: Anteil der Gletscher im Quellgebiet des Amudarja, feld: eis, fluss: Amudarja, nah: true }
+  quellen:
+    - { titel: 'NSIDC: Glacier quick facts', url: https://nsidc.org/learn/parts-cryosphere/glaciers/glacier-quick-facts }
+    - { titel: 'NSIDC: Why glaciers matter', url: https://nsidc.org/learn/parts-cryosphere/glaciers/why-glaciers-matter }
+- id: hochwasser
+  titel: Hochwasser
+  einfach: Bei langem Regen oder Schneeschmelze treten Flüsse über die Ufer. Bei Starkregen kann selbst ein kleiner Bach in Minuten zur Flut werden.
+  text: 'Flusshochwasser steigt nach langem Regen oder bei Schneeschmelze eher langsam und betrifft große Flächen. Sturzfluten entstehen meist weniger als sechs Stunden nach heftigem Regen, oft in steilem oder trockenem Gelände, wo wenig Wasser versickert. An Küsten drücken Stürme das Meer ins Land. Ein hundertjährliches Hochwasser kommt nicht alle hundert Jahre, sondern hat in jedem Jahr eine Wahrscheinlichkeit von einem Prozent. Es kann also auch zweimal kurz hintereinander auftreten. Wie sicher die Schätzung ist, hängt von der Länge der Messreihe ab.'
+  quellen:
+    - { titel: 'USGS: What are the two types of floods?', url: https://www.usgs.gov/faqs/what-are-two-types-floods }
+    - { titel: 'NOAA NSSL: Types of floods', url: https://www.nssl.noaa.gov/education/svrwx101/floods/types/ }
+    - { titel: 'USGS: The 100-year flood', url: https://www.usgs.gov/water-science-school/science/100-year-flood }
+- id: feuchtgebiete
+  titel: Feuchtgebiete
+  einfach: Moore, Sümpfe und Auen sind nasses Land. Dort leben sehr viele Pflanzen und Tiere. Bei Hochwasser nehmen sie Wasser auf wie ein Schwamm.
+  text: 'Feuchtgebiete zählen zu den produktivsten Ökosystemen der Erde, vergleichbar mit Regenwäldern und Korallenriffen. Sie speichern Hochwasser, geben in trockenen Zeiten Wasser ab und verbessern dessen Güte. Viele Vögel und Säugetiere brauchen sie zur Nahrungssuche, zur Rast oder zur Brut. In ihren Pflanzen und Böden ist Kohlenstoff gebunden, der sonst als Kohlendioxid in die Luft gelangen würde.'
+  quellen:
+    - { titel: 'US-Umweltbehörde EPA: Why are wetlands important?', url: https://www.epa.gov/wetlands/why-are-wetlands-important }
+- id: wasserknappheit
+  titel: Wasserknappheit
+  einfach: Süßwasser ist ungleich verteilt. Manche Länder verbrauchen mehr, als Regen und Flüsse nachliefern. Am meisten Wasser braucht die Landwirtschaft.
+  text: 'Wasserstress beschreibt, welchen Anteil der erneuerbaren Süßwasservorräte ein Land entnimmt. Der Bedarf der Ökosysteme ist dabei schon abgezogen. Werte über 100 Prozent sind möglich, wenn altes Grundwasser gepumpt, Meerwasser entsalzt oder Wasser mehrfach genutzt wird. Weltweit nutzt die Landwirtschaft nach der Tabelle der USGS rund 10.840 Kubikkilometer im Jahr, die Industrie 1.130, Haushalte und Gemeinden 590. Landeswerte verdecken Unterschiede innerhalb eines Landes und zwischen den Jahreszeiten. Neben dem Mangel an Wasser gibt es Orte, an denen Leitungen und Geld fehlen, obwohl genug Wasser da wäre.'
+  verweis: { text: Wasserstress je Land auf der Weltkarte, pfad: '/karte?wert=stress' }
+  quellen:
+    - { titel: 'FAO AQUASTAT: Begriffe und Definitionen', url: https://www.fao.org/aquastat/en/databases/glossary/ }
+    - { titel: 'USGS: Water pools and fluxes data tables', url: https://www.usgs.gov/water-science-school/science/water-pools-and-fluxes-data-tables }

@@ -2,7 +2,7 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte und Ozeane sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane und Wasser an Land sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
@@ -12,6 +12,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte un
 - **Geologie** mit Plattengrenzen, Plattenbewegung, Erdbeben und Vulkanen, Schnitten durch Subduktionszonen und dem Aufbau der Erde bis zum Mittelpunkt.
 - **Erdgeschichte** mit Karten der letzten 540 Millionen Jahre. Zu jedem heutigen Ort zeigt sie, wo er damals lag.
 - **Ozeane** mit Wassertemperatur, Salzgehalt, Meeresboden und Strömungen aus Bojendaten. Jede Stelle im Meer zeigt, wie warm und salzig es dort bis in die Tiefe ist.
+- **Wasser an Land** mit Einzugsgebieten, Abfluss, Grundwasser, Seen und Gletschern. Von jedem Ort aus zeigt die Karte den Weg eines Regentropfens bis zum Meer.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln, Themen und Koordinaten.
 
@@ -22,8 +23,8 @@ Benötigt wird Node.js ab Version 22, zum Holen der Daten einmal Internet.
 ```powershell
 . .\scripts\env.ps1      # leitet Zwischenspeicher in den Projektordner um
 npm ci
-npm run daten:holen      # lädt rund 5 GB, behält davon rund 1 GB in .cache/roh, nur beim ersten Mal
-npm run daten:bauen      # erzeugt geodaten/, rund 340 MB
+npm run daten:holen      # lädt rund 5 GB, behält davon rund 1,3 GB in .cache/roh, nur beim ersten Mal
+npm run daten:bauen      # erzeugt geodaten/, rund 350 MB
 npm run build
 ```
 

@@ -23,14 +23,18 @@
 | NOAA NCEI, World Ocean Atlas 2023 | gemeinfrei | keine, Nennung erbeten |
 | NOAA AOML und University of Miami, Global Drifter Program | CC BY 4.0 | Nennung der Veröffentlichung, Hinweis auf Änderungen |
 | NOAA Laboratory for Satellite Altimetry, Meeresspiegel | gemeinfrei | Nennung im vorgegebenen Wortlaut erbeten |
+| HydroATLAS, BasinATLAS und RiverATLAS 1.0 | CC BY 4.0 | Nennung der Veröffentlichung, Hinweis auf Änderungen |
+| U.S. Geological Survey, Tabelle zum Wasserkreislauf | gemeinfrei | keine, Nennung erbeten |
 | Dziewonski und Anderson, PREM | Zahlenwerte aus einer Fachveröffentlichung | Nennung der Veröffentlichung |
 | flag-icons | MIT | Lizenztext beilegen |
 
 Den genauen Wortlaut der Nennungen enthält [DATA_SOURCES.md](DATA_SOURCES.md). Die Anwendung zeigt sie auf der Seite „Quellen“.
 
-**Änderungen an den Daten:** Umrisse sind vereinfacht, Höhen gemittelt, Klima- und Meeresraster umgepackt oder auf gröbere Zellen gemittelt, Kennzahlen gerundet dargestellt. Einzelne Angaben sind nach `config/staaten.yaml` berichtigt.
+**Änderungen an den Daten:** Umrisse sind vereinfacht, Höhen gemittelt, Klima- und Meeresraster umgepackt oder auf gröbere Zellen gemittelt, Kennzahlen gerundet dargestellt. Flussgebiete sind vereinfacht, ihre Namen und Zielmeere stehen nicht in HydroATLAS, sondern stammen aus Natural Earth und `config/flussgebiete.yaml`. Einzelne Angaben sind nach `config/staaten.yaml` berichtigt.
 
 Wer `geodaten/` weitergibt, muss die Nennungen mitgeben. Karten im PNG-Export enthalten Daten derselben Quellen, bei Veröffentlichung gehören die Nennungen dazu.
+
+**HydroATLAS** enthält einzelne Spalten unter der strengeren ODbL, etwa zu Böden und Straßen. Die Datenkette liest diese Spalten nicht aus. Wer weitere Spalten nutzt, muss vorher deren Lizenz im HydroATLAS-Katalog prüfen.
 
 ## Programme und Schriften
 

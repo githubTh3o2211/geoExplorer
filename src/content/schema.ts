@@ -44,6 +44,14 @@ export const Meeresthema = Grundthema.extend({
 });
 export const RICHTUNGEN = ['Norden', 'Nordosten', 'Osten', 'Südosten', 'Süden', 'Südwesten', 'Westen', 'Nordwesten'] as const;
 export const Meeresstroemung = z.strictObject({ id: slug, name: text, art: z.enum(['warm', 'kalt', 'aequator']), ort: z.tuple([z.number(), z.number()]), nach: z.enum(RICHTUNGEN), satz: text });
+export const Wasserthema = Grundthema.extend({
+  zeige: z.strictObject({ text, feld: z.enum(['ozean', 'abfluss', 'grund', 'see', 'eis']), ort: Ort.optional(), fluss: text.optional(), nah: z.boolean().optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
+});
+const Menge = z.strictObject({ id: slug, name: text, km3: z.number().positive(), von: z.number().positive().nullable(), bis: z.number().positive().nullable(), satz: text });
+export const Kreislauf = z.strictObject({ speicher: z.array(Menge.extend({ gruppe: z.enum(['alles', 'land', 'rest']) })), fluesse: z.array(Menge) });
+export type Wasserthema = z.infer<typeof Wasserthema>;
+export type Kreislauf = z.infer<typeof Kreislauf>;
 export type Meeresthema = z.infer<typeof Meeresthema>;
 export type Meeresstroemung = z.infer<typeof Meeresstroemung>;
 export type Thema = z.infer<typeof Grundthema>;

@@ -42,6 +42,10 @@ Anforderungen an jeden Import:
 | `meer/profil.dat` | Jahresmittel in 33 Tiefen, erst Temperatur, dann Salzgehalt, je 360 × 180 Zellen. Die Tiefen stehen in `infos.json`. |
 | `meer/strom-MM.dat` | Strömung nach Osten, danach nach Norden in cm/s, 720 × 316 Zellen (0,5 Grad) von 85° Nord bis 73° Süd |
 | `meer/namen.dat`, `meer/infos.json` | Nummer des Meeres je Zelle (0,25 Grad). Namen, Tiefen, Meeresspiegel je Jahr, Anteile des Meeresbodens nach Tiefe |
+| `wasser/gebiete.dat` | Nummer des Teilgebiets plus 1 je Zelle, 0 für Meer und Antarktis, 3600 × 1800 (0,1 Grad) |
+| `wasser/umrisse.json` | TopoJSON mit vereinfachten Umrissen, Ebene `gebiete`, Eigenschaft `nr` |
+| `wasser/laeufe.dat` | Punkte der Hauptflüsse in Hundertstelgrad, erst alle Längen, dann alle Breiten. `punkte` in `gebiete.json` sagt, wie viele zu welchem Teilgebiet gehören. |
+| `wasser/gebiete.json` | Je Teilgebiet eine Spalte: nächstes Gebiet flussabwärts, Fläche, Abfluss, Grundwassertiefe, Seen- und Gletscheranteil, Flussname, Ziel |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { z } from 'zod';
-import { Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Meeresstroemung, Meeresthema, Quelle, Zeitabschnitt, Zeitthema } from './schema.ts';
+import { Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Kreislauf, Meeresstroemung, Meeresthema, Quelle, Wasserthema, Zeitabschnitt, Zeitthema } from './schema.ts';
 
 function lies<T extends z.ZodType>(ordner: string, datei: string, schema: T): z.infer<T> {
   const r = schema.safeParse(parse(readFileSync(join(ordner, datei), 'utf8')));
@@ -15,9 +15,11 @@ export function ladeInhalte(ordner: string) {
     quellen: lies(ordner, 'quellen.yaml', z.array(Quelle)), kontinente: lies(ordner, 'kontinente.yaml', z.array(Kontinent)), klimazonen: lies(ordner, 'klimazonen.yaml', z.array(Klimazone)),
     klimathemen: lies(ordner, 'themen/klima.yaml', z.array(Klimathema)), geologiethemen: lies(ordner, 'themen/geologie.yaml', z.array(Geologiethema)), zeitthemen: lies(ordner, 'themen/erdgeschichte.yaml', z.array(Zeitthema)),
     meeresthemen: lies(ordner, 'themen/ozeane.yaml', z.array(Meeresthema)), stroemungen: lies(ordner, 'stroemungen.yaml', z.array(Meeresstroemung)),
+    wasserthemen: lies(ordner, 'themen/wasser.yaml', z.array(Wasserthema)),
     zeitabschnitte: lies(ordner, 'zeiten.yaml', z.array(Zeitabschnitt)), ereignisse: lies(ordner, 'ereignisse.yaml', z.array(Ereignis)),
   };
   const kennung = (x: object) => ('id' in x ? String(x.id) : 'nr' in x ? String(x.nr) : (x as { titel: string }).titel);
   for (const [name, liste] of Object.entries(inhalte)) { const ids = (liste as object[]).map(kennung), doppelt = ids.find((x, i) => ids.indexOf(x) !== i); if (doppelt) throw new Error(`Inhalte „${name}“: Kennung „${doppelt}“ kommt doppelt vor`); }
-  return inhalte;
+  const kreislauf = lies(ordner, 'wasserkreislauf.yaml', Kreislauf);
+  return { ...inhalte, kreislauf };
 }

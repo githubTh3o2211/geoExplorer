@@ -6,7 +6,7 @@ import { Linien } from '../components/Linien';
 import { KENNZAHLEN, wertText } from '../content/kennzahlen';
 import { ladeLaender, ladeReihen, type Kennzahl, type Reihen } from '../content/laender';
 
-const GRUPPEN: [string, Kennzahl[]][] = [['Fläche und Natur', ['flaeche', 'wald', 'agrar', 'schutz']], ['Bevölkerung', ['bev', 'wachstum', 'dichte', 'stadt', 'leben', 'kinder', 'a0', 'a65', 'wander']], ['Wirtschaft', ['bip', 'bipk', 'bipp', 's1', 's2', 's3', 'renten']], ['Versorgung und Umwelt', ['strom', 'internet', 'wasser', 'erneuerbar', 'co2', 'pm25']]];
+const GRUPPEN: [string, Kennzahl[]][] = [['Fläche und Natur', ['flaeche', 'wald', 'agrar', 'schutz', 'vorrat', 'stress']], ['Bevölkerung', ['bev', 'wachstum', 'dichte', 'stadt', 'leben', 'kinder', 'a0', 'a65', 'wander']], ['Wirtschaft', ['bip', 'bipk', 'bipp', 's1', 's2', 's3', 'renten']], ['Versorgung und Umwelt', ['strom', 'internet', 'wasser', 'erneuerbar', 'co2', 'pm25']]];
 const ALLE = GRUPPEN.flatMap((g) => g[1]), MAX = 5;
 
 export default function Vergleich() {

@@ -4,7 +4,7 @@ import { bildFertig, mitStand } from './hilfe.ts';
 
 const axe = readFileSync('node_modules/axe-core/axe.min.js', 'utf8');
 /** Automatische Prüfung nach WCAG 2.1 A und AA mit axe-core, in beiden Darstellungen. Sie findet nur einen Teil möglicher Hürden. */
-const seiten = ['/', '/globus?ebenen=klima,beben,vulkane', '/karte?wert=dichte&land=DEU&ebenen=klima,beben,vulkane', '/laender', '/land/DEU', '/land/ATA', '/kontinente', '/kontinent/europa', '/klima?wind=1', '/themen', '/geologie?punkt=138.7,35.4,Fuji', '/erdgeschichte?ma=310', '/ozeane', '/vergleich', '/quellen', '/gibt/es/nicht'];
+const seiten = ['/', '/globus?ebenen=klima,beben,vulkane', '/karte?wert=dichte&land=DEU&ebenen=klima,beben,vulkane', '/laender', '/land/DEU', '/land/ATA', '/kontinente', '/kontinent/europa', '/klima?wind=1', '/themen', '/geologie?punkt=138.7,35.4,Fuji', '/erdgeschichte?ma=310', '/ozeane', '/wasser?nah=1', '/vergleich', '/quellen', '/gibt/es/nicht'];
 for (const darstellung of ['dunkel', 'hell'] as const) for (const s of seiten) test(`${darstellung} ${s}`, async ({ page }) => {
   await mitStand(page, { darstellung, ruhig: true, vergleich: ['DEU', 'BRA', 'NGA'], punkte: [{ id: 'a', name: 'Bostalsee', lon: 7.07, lat: 49.56 }], ansichten: [{ name: 'Alpen', lon: 10, lat: 46, zoom: 5 }] }); await page.goto(s);
   await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1); await expect(page.getByText(/geladen …/)).toHaveCount(0, { timeout: 60_000 }); await bildFertig(page);

@@ -6,9 +6,10 @@ import { ladeHoehe, wertBei } from '../geo/raster';
 import { ladeStaatenGrob } from '../geo/staaten';
 import { MEER, farbeBei } from '../globus/farben';
 import { klasse, type Klasse } from '../klima/farben';
+import { beschrifte } from '../karte/beschrifte';
 import type { Marke } from '../karte/marke';
 import { Stroemung, type Fluss } from '../karte/Stroemung';
-import { Weltbild, rgb, type Maler, type Zeichner } from '../karte/Weltbild';
+import { Weltbild, rgb, type Maler } from '../karte/Weltbild';
 import { atlasBei, ladeSalz, ladeStrom, ladeTemperatur, stromBei } from './daten';
 
 export type Meeresfeld = 'temperatur' | 'salz' | 'tiefe';
@@ -22,18 +23,6 @@ export const STROMART = { warm: { name: 'warme Strömung', farbe: '#ff9d85' }, k
 const LANDFARBE = 0x56645f, KEIN_WERT = 0x2a3438, RAND = 'rgb(7 22 28 / 0.9)';
 const tafel = Uint32Array.from({ length: 12000 }, (_, m) => { const [r, g, b] = farbeBei(MEER, m); return (r << 16) | (g << 8) | b; });
 
-/** Namen der Strömungen: Jeder Name weicht aus, bis er weder andere Namen noch Punkte verdeckt. */
-function beschrifte(z: Zeichner) {
-  const { x } = z, punkte = stroemungen.flatMap((s) => { const p = z.ort(s.ort); return p ? [{ s, p }] : []; }), belegt = punkte.map(({ p }) => [p[0] - 5, p[1] - 5, p[0] + 5, p[1] + 5]);
-  x.font = '600 13px "Archivo Variable", sans-serif'; x.lineJoin = 'round'; x.textAlign = 'left';
-  for (const { s, p } of punkte) { x.beginPath(); x.arc(p[0], p[1], 3.6, 0, 7); x.fillStyle = STROMART[s.art].farbe; x.fill(); x.strokeStyle = RAND; x.lineWidth = 1.5; x.stroke(); }
-  for (const { s, p } of punkte) {
-    const b = x.measureText(s.name).width, orte = [[8, 4], [-b - 8, 4], [-b / 2, -10], [-b / 2, 19], [8, -9], [8, 17], [-b - 8, -9], [-b - 8, 17]].map(([dx, dy]) => [p[0] + dx, p[1] + dy]);
-    const frei = orte.find(([l, u]) => l > 4 && l + b < z.B - 4 && !belegt.some(([l2, o2, r2, u2]) => l < r2 + 2 && l + b > l2 - 2 && u - 11 < u2 && u + 3 > o2)); if (!frei) continue;
-    belegt.push([frei[0], frei[1] - 11, frei[0] + b, frei[1] + 3]); x.strokeStyle = RAND; x.lineWidth = 4; x.strokeText(s.name, frei[0], frei[1]); x.fillStyle = '#ffffff'; x.fillText(s.name, frei[0], frei[1]);
-  }
-}
-
 export function Meereskarte({ feld, monat, strom, marken, onWahl, onZeiger }: { feld: Meeresfeld; monat: number; strom: boolean; marken: Marke[]; onWahl: (p: Punkt) => void; onZeiger: (p: Punkt | null) => void }) {
   const [w, setW] = useState<{ monat: number; w: Int16Array } | null>(null);
   const lade = useCallback(async (): Promise<Maler> => {
@@ -46,7 +35,7 @@ export function Meereskarte({ feld, monat, strom, marken, onWahl, onZeiger }: { 
         const f = tafel[Math.min(11999, -h)], hell = 1 + Math.max(-0.3, Math.min(0.3, (h - wertBei(hoehe, lon + 0.35, lat - 0.35)) / 3000)), t = (v: number) => Math.min(255, v * hell) | 0; return (t(f >> 16) << 16) | (t((f >> 8) & 255) << 8) | t(f & 255);
       });
       z.linie(kueste, RAND, 0.8); z.netz();
-      if (strom && z.B >= 620) beschrifte(z);
+      if (strom && z.B >= 620) beschrifte(z, stroemungen.map((s) => ({ ort: s.ort, name: s.name, farbe: STROMART[s.art].farbe })));
       return `${feld}-${feld === 'temperatur' ? monat : 0}${strom ? '-strom' : ''}`;
     };
   }, [feld, monat, strom]);

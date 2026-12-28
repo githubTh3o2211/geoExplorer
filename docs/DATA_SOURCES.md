@@ -344,6 +344,40 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Verwendet für | Diagramm zum Meeresspiegel |
 | Einschränkungen | Ohne Korrektur für die Landhebung nach der Eiszeit, sie würde den Anstieg um 0,2 bis 0,5 mm im Jahr erhöhen. Örtliche Pegel können stark abweichen. |
 
+## HydroSHEDS, McGill University (Kanada): HydroATLAS 1.0, Teileinzugsgebiete der Stufe 6 und Flussabschnitte
+
+| | |
+|---|---|
+| Anbieter | HydroSHEDS, McGill University (Kanada) |
+| Datensatz | HydroATLAS 1.0, Teileinzugsgebiete der Stufe 6 und Flussabschnitte |
+| Adresse | <https://www.hydrosheds.org/hydroatlas> |
+| Art der Daten | Modellwerte |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Hier sind Umrisse und Flussläufe vereinfacht und Werte gerundet. Verwendet sind nur Spalten, die unter CC BY 4.0 stehen. |
+| Nennung | Linke, S. und andere (2019): Global hydro-environmental sub-basin and river reach characteristics at high spatial resolution. Scientific Data 6, 283, doi:10.1038/s41597-019-0300-6. Darin: Abfluss nach WaterGAP 2.2 (Döll und andere 2003), Grundwasser nach Fan und andere (2013), Seen nach Messager und andere (2016), Gletscher nach GLIMS und NSIDC (2012), Flussnetz nach Lehner und Grill (2013) |
+| Datenstand | Fassung 1.0 von 2019, Abfluss im Mittel der Jahre 1971 bis 2000 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | 16.397 Teilgebiete, im Mittel rund 8.000 km² groß |
+| Verwendet für | Karte, Fließwege, Diagramme und Tabelle auf der Seite Wasser an Land |
+| Einschränkungen | Der Abfluss gilt ohne Entnahmen und Stauseen und ist in trockenen, vergletscherten und sumpfigen Gebieten besonders unsicher. Grundwassertiefen sind Mittelwerte eines Modells. Kanäle und Überleitungen fehlen. Kleine Küstenflüsse sind zu Teilgebieten zusammengefasst. Die Antarktis fehlt. |
+
+## U.S. Geological Survey (USA): Water Pools and Fluxes Data Tables, Speicher und Flüsse des Wasserkreislaufs
+
+| | |
+|---|---|
+| Anbieter | U.S. Geological Survey (USA) |
+| Datensatz | Water Pools and Fluxes Data Tables, Speicher und Flüsse des Wasserkreislaufs |
+| Adresse | <https://www.usgs.gov/water-science-school/science/water-pools-and-fluxes-data-tables> |
+| Art der Daten | Schätzungen |
+| Lizenz | Gemeinfrei |
+| Nutzungsbedingungen | Freie Nutzung. Die USGS bittet um Nennung. |
+| Nennung | Abbott, B. W. und andere (2019): Human domination of the global water cycle absent from depictions and perceptions. Nature Geoscience 12, 533 bis 540, doi:10.1038/s41561-019-0374-y. Tabelle: U.S. Geological Survey |
+| Datenstand | Veröffentlichung von 2019, Abruf 28. Dezember 2026 |
+| Aktualisierung | keine feste |
+| Räumliche Auflösung | weltweite Summen |
+| Verwendet für | Wasserkreislauf und Wasservorräte auf der Seite Wasser an Land |
+| Einschränkungen | Die Werte stammen aus vielen Einzelstudien und haben große Spannen, beim Grundwasser fast das Dreifache. Zu- und Abflüsse gleichen sich deshalb nicht genau aus. |
+
 ## flag-icons, Panayiotis Lipiridis und Beitragende: Flaggen als SVG
 
 | | |

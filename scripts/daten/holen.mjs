@@ -6,6 +6,7 @@ import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { holeKlima } from './klimaquellen.mjs';
 import { holeMeer } from './meerquellen.mjs';
+import { holeWasser } from './wasserquellen.mjs';
 import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
 import { ROH, WURZEL } from './werkzeug.mjs';
 import { INDIKATOREN } from './indikatoren.mjs';
@@ -62,4 +63,5 @@ for (const [ordner, eintraege, zielname] of [
 ]) if (!existsSync(join(ROH, ordner))) console.log(`${ordner}: ${entpacke(eintraege(), join(ROH, ordner), zielname)} Dateien entpackt`);
 await holeKlima();
 await holeMeer();
+await holeWasser();
 console.log('Rohdaten vollständig. Weiter mit: npm run daten:bauen');

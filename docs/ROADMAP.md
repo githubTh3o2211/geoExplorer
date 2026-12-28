@@ -8,7 +8,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 2 Architektur und Konzept | fertig |
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
-| 5 Wissenschaftliche Module | 3 von 7: Klima, Geologie mit Erdgeschichte und Ozeane. Hydrologie, Biogeografie, Humangeografie und politische Geografie sind offen |
+| 5 Wissenschaftliche Module | 4 von 7: Klima, Geologie mit Erdgeschichte, Ozeane und Wasser an Land. Biogeografie, Humangeografie und politische Geografie sind offen |
 | 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
@@ -46,12 +46,20 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Eine Karte der Korallenriffe fehlt. Weltweite Datensätze sind auf ihre Lizenz zu prüfen.
 - Veränderungen der Wassertemperatur über die Jahrzehnte sind noch nicht dargestellt.
 
+## Lücken im Modul Wasser an Land
+
+- Die Karte kennt 16.397 Teilgebiete. Kleinere Gewässer wie die Nahe oder der Bostalbach gehen darin auf, der Weg dorthin ist nur gestrichelt angedeutet. Feinere Flussgebiete kommen mit Phase 8.
+- Die Antarktis fehlt in den Quelldaten. Kanäle und Überleitungen zwischen Flussgebieten sind nicht enthalten.
+- Der Abfluss ist berechnet und lässt Entnahmen durch Menschen weg. Flüsse wie Colorado oder Amudarja führen in Wirklichkeit viel weniger Wasser, die Seite weist darauf hin.
+- Hochwasser ist ein Text ohne Karte. Ein Modell gehört zu Phase 6.
+- Der Rückgang von Gletschern und Grundwasser über die Jahre ist nicht als Messreihe dargestellt.
+
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 5, Wasser an Land.** Wasserkreislauf mit Speichern und Flüssen, Einzugsgebiete, Seen, Grundwasser, Hochwasser, Wasserknappheit und Gletscher.
+1. **Phase 5, Biogeografie.** Lebensräume der Erde, Zusammenhang von Klima, Pflanzen und Tieren, Landnutzung und Schutz.
 2. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
 3. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 4. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
 5. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
 
-Danach folgen aus Phase 5 Biogeografie, Humangeografie und politische Geografie.
+Danach folgen aus Phase 5 Humangeografie und politische Geografie.

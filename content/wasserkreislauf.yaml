@@ -1,0 +1,24 @@
+# Speicher in Kubikkilometern, Flüsse in Kubikkilometern im Jahr. Schätzungen aus Abbott et al. (2019), Tabelle der USGS. `von` und `bis` sind die Spannen aus derselben Tabelle.
+speicher:
+  - { id: meer, name: Meer, gruppe: alles, km3: 1340000000, von: 1190000000, bis: 1470000000, satz: 'Tiefes Meer und durchmischte Oberschicht zusammen. Salzwasser.' }
+  - { id: eis, name: Eisschilde und Gletscher, gruppe: land, km3: 25800000, von: 24064000, bis: 29200000, satz: 'Der größte Vorrat an Süßwasser. Mehr als 70 Prozent des Süßwassereises liegen in der Antarktis und auf Grönland.' }
+  - { id: grundwasser, name: Grundwasser, gruppe: land, km3: 22600000, von: 8060000, bis: 23400000, satz: 'Süßes und salziges Grundwasser. Die Schätzungen gehen weit auseinander.' }
+  - { id: permafrost, name: Dauerfrostboden, gruppe: rest, km3: 207000, von: 22000, bis: 300000, satz: 'Eis in Böden, die über Jahre gefroren bleiben.' }
+  - { id: suessseen, name: Süßwasserseen, gruppe: rest, km3: 108000, von: 91000, bis: 125000, satz: 'Allein der Baikalsee enthält mehr als 23.000 Kubikkilometer.' }
+  - { id: salzseen, name: Salzseen, gruppe: rest, km3: 94700, von: 85400, bis: 104000, satz: 'Seen ohne Abfluss, deren Wasser verdunstet und Salz zurücklässt.' }
+  - { id: boden, name: Bodenfeuchte, gruppe: rest, km3: 54100, von: 16500, bis: 122000, satz: 'Daraus trinken Pflanzen.' }
+  - { id: feucht, name: Feuchtgebiete, gruppe: rest, km3: 14100, von: 11000, bis: 17000, satz: 'Moore, Sümpfe und Auen.' }
+  - { id: luft, name: Luft, gruppe: rest, km3: 13000, von: 10700, bis: 15320, satz: 'Wasserdampf und Wolken über Meer und Land.' }
+  - { id: stausee, name: Stauseen, gruppe: rest, km3: 10800, von: 7000, bis: 15000, satz: 'Von Menschen gestautes Wasser. Es ist mehr, als in allen Flüssen zusammen steckt.' }
+  - { id: schnee, name: Schneedecke, gruppe: rest, km3: 2900, von: 2600, bis: 3500, satz: 'Schnee, der nicht zu Gletschereis wird.' }
+  - { id: fluesse, name: Flüsse, gruppe: rest, km3: 1900, von: 1250, bis: 2120, satz: 'Wasser, das in einem Augenblick in allen Flussbetten der Erde steht.' }
+  - { id: leben, name: Lebewesen, gruppe: rest, km3: 940, von: 600, bis: 1120, satz: 'Wasser in Pflanzen, Tieren und Menschen.' }
+fluesse:
+  - { id: verdunstung-meer, name: Verdunstung über dem Meer, km3: 420500, von: 350000, bis: 510000, satz: 'Die Sonne liefert die Energie. Salz bleibt im Meer zurück, deshalb ist Regen süß.' }
+  - { id: regen-meer, name: Niederschlag über dem Meer, km3: 380500, von: 320000, bis: 460000, satz: 'Das meiste Wasser fällt dorthin zurück, wo es verdunstet ist.' }
+  - { id: transport, name: Wasserdampf vom Meer zum Land, km3: 46000, von: null, bis: null, satz: 'Der Wind trägt den Überschuss über die Kontinente. Ohne ihn gäbe es auf Dauer keine Flüsse.' }
+  - { id: regen-land, name: Niederschlag über dem Land, km3: 110600, von: 99000, bis: 120000, satz: 'Regen, Schnee und Hagel. Ein großer Teil davon ist zuvor schon an Land verdunstet.' }
+  - { id: verdunstung-land, name: Verdunstung an Land, km3: 68900, von: 62000, bis: 75000, satz: 'Verdunstung aus Böden und Gewässern und das Wasser, das Pflanzen über ihre Blätter abgeben.' }
+  - { id: abfluss, name: Abfluss der Flüsse ins Meer, km3: 46000, von: 36000, bis: 56000, satz: 'Weitere rund 800 Kubikkilometer im Jahr fließen in Becken ohne Verbindung zum Meer.' }
+  - { id: neubildung, name: Neubildung von Grundwasser, km3: 13000, von: 12000, bis: 25000, satz: 'Regen und Schmelzwasser sickern durch Boden und Gestein bis in die Tiefe.' }
+  - { id: grund-meer, name: Grundwasser ins Meer, km3: 4500, von: 100, bis: 6500, satz: 'Fließt unsichtbar an Küsten und am Meeresboden aus. Kaum gemessen, deshalb die große Spanne.' }

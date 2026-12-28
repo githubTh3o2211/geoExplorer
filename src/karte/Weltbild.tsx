@@ -5,12 +5,15 @@ import type { Marke } from './marke';
 
 /** Flächentreue Projektion: Gleich große Gebiete erscheinen gleich groß. */
 export const projektion = (b: number, h: number) => geoEqualEarth().fitExtent([[4, 4], [b - 4, h - 4]], { type: 'Sphere' });
+/** Ausschnitt [West, Süd, Ost, Nord] in derselben Projektion, um seine Mitte gedreht. Ost darf über 180 liegen. */
+export type Ausschnitt = readonly [number, number, number, number];
+const ausschnittProjektion = (b: number, h: number, [w, s, o, n]: Ausschnitt) => { const rand: Punkt[] = []; for (let i = 0; i <= 8; i++) for (const y of [s, n]) rand.push([w + ((o - w) * i) / 8, y]); return geoEqualEarth().rotate([-(w + o) / 2, 0]).fitExtent([[24, 24], [b - 24, h - 24]], { type: 'MultiPoint', coordinates: rand }); };
 export const kartenhoehe = (b: number) => Math.round((b - 8) * 0.4867) + 8;
 /** Zu jedem Bildpunkt Länge und Breite. In dieser Projektion hängt die Breite nur von der Zeile ab und die Länge wächst je Zeile gleichmäßig. */
 export function nachschlag(p: GeoProjection, _b: number, h: number) {
-  const mitte = p([0, 0])!, zeilen: ({ lat: number; je: number } | null)[] = [];
-  for (let y = 0; y < h; y++) { const u = p.invert!([mitte[0], y + 0.5]), rand = u && Math.abs(u[1]) <= 90 && Math.abs(p([0, u[1]])![1] - y - 0.5) < 0.6 ? p([179.9999, u[1]])![0] - mitte[0] : 0; zeilen.push(rand > 0 ? { lat: u![1], je: 180 / rand } : null); }
-  return { zeilen, bei: (x: number, y: number): Punkt | null => { const z = zeilen[Math.floor(y)]; if (!z) return null; const lon = (x - mitte[0]) * z.je; return Math.abs(lon) <= 180 ? [lon, z.lat] : null; } };
+  const l0 = -p.rotate()[0], mitte = p([l0, 0])!, zeilen: ({ lat: number; je: number } | null)[] = [];
+  for (let y = 0; y < h; y++) { const u = p.invert!([mitte[0], y + 0.5]), rand = u && Math.abs(u[1]) <= 90 && Math.abs(p([l0, u[1]])![1] - y - 0.5) < 0.6 ? p([l0 + 179.9999, u[1]])![0] - mitte[0] : 0; zeilen.push(rand > 0 ? { lat: u![1], je: 180 / rand } : null); }
+  return { zeilen, bei: (x: number, y: number): Punkt | null => { const z = zeilen[Math.floor(y)]; if (!z) return null; const lon = (x - mitte[0]) * z.je; return Math.abs(lon) <= 180 ? [l0 ? ((lon + l0 + 540) % 360) - 180 : lon, z.lat] : null; } };
 }
 const kugelProjektion = (b: number, h: number, blick: Punkt) => geoOrthographic().rotate([-blick[0], -blick[1]]).translate([b / 2, h / 2]).scale(Math.min(b, h) / 2 - 4).clipAngle(90);
 /** Dasselbe für die Kugel, von `blick` aus gesehen */
@@ -45,14 +48,15 @@ const NACHT = 'rgb(7 22 28 / 0.9)';
  * Weltkarte auf einer Zeichenfläche, flächentreu oder als drehbare Kugel. `lade` holt die Daten und gibt eine Funktion zum Malen zurück.
  * Sie muss eine feste Funktion sein (useCallback). Der Text, den der Maler zurückgibt, steht danach in `data-stand`.
  */
-export function Weltbild({ name, lade, marken, zeichen = 'AB', onWahl, onZeiger, blick, setzeBlick, was = 'Die Kartendaten', children }: { name: string; lade: () => Promise<Maler>; marken: Marke[]; zeichen?: string; onWahl: (p: Punkt) => void; onZeiger: (p: Punkt | null) => void; /** gesetzt: Kugel, von hier aus gesehen */ blick?: Punkt; setzeBlick?: (p: Punkt) => void; was?: string; children?: (m: Bildmass) => ReactNode }) {
+export function Weltbild({ name, lade, marken, zeichen = 'AB', onWahl, onZeiger, blick, setzeBlick, ausschnitt, was = 'Die Kartendaten', children }: { name: string; lade: () => Promise<Maler>; marken: Marke[]; zeichen?: string; onWahl: (p: Punkt) => void; onZeiger: (p: Punkt | null) => void; /** gesetzt: Kugel, von hier aus gesehen */ blick?: Punkt; setzeBlick?: (p: Punkt) => void; /** gesetzt: nur dieser Teil der flächentreuen Karte. Muss je Zustand ein festes Feld sein. */ ausschnitt?: Ausschnitt; was?: string; children?: (m: Bildmass) => ReactNode }) {
   const kasten = useRef<HTMLDivElement>(null), grund = useRef<HTMLCanvasElement>(null), zug = useRef<{ x: number; y: number; blick: Punkt; weit: boolean } | null>(null);
   const [B, setB] = useState(0), [stand, setStand] = useState<'laedt' | 'da' | 'fehler'>('laedt'), [kreuz, setKreuz] = useState<Punkt | null>(null), [maler, setMaler] = useState<{ fn: Maler } | null>(null);
   const kugel = !!blick, lon = blick?.[0] ?? 0, lat = blick?.[1] ?? 0, hell = typeof devicePixelRatio === 'number' ? Math.min(1.5, Math.max(1, devicePixelRatio)) : 1;
   const H = !B ? 0 : kugel ? Math.round(Math.min(B, Math.max(kartenhoehe(B), B < 620 ? 320 : 560), 760)) : kartenhoehe(B);
-  const mass = useMemo((): Bildmass | null => (B ? (kugel ? { p: kugelProjektion(B, H, [lon, lat]), B, H, dpr: hell, kugel, bei: kugelNachschlag(B, H, [lon, lat]).bei } : { p: projektion(B, H), B, H, dpr: hell, kugel, bei: nachschlag(projektion(B, H), B, H).bei }) : null), [B, H, hell, kugel, lon, lat]);
+  const eigen = useMemo(() => (b: number, h: number) => (ausschnitt ? ausschnittProjektion(b, h, ausschnitt) : projektion(b, h)), [ausschnitt]);
+  const mass = useMemo((): Bildmass | null => (B ? (kugel ? { p: kugelProjektion(B, H, [lon, lat]), B, H, dpr: hell, kugel, bei: kugelNachschlag(B, H, [lon, lat]).bei } : { p: eigen(B, H), B, H, dpr: hell, kugel, bei: nachschlag(eigen(B, H), B, H).bei }) : null), [B, H, hell, kugel, lon, lat, eigen]);
   // Die ebene Karte bleibt gleich, solange die Größe gleich bleibt. Ihr Nachschlag in voller Auflösung entsteht nur einmal.
-  const eben = useMemo(() => (B && !kugel ? nachschlag(projektion(B * hell, H * hell), Math.round(B * hell), Math.round(H * hell)).bei : null), [B, H, hell, kugel]);
+  const eben = useMemo(() => (B && !kugel ? nachschlag(eigen(B, H).scale(eigen(B, H).scale() * hell).translate(eigen(B, H).translate().map((v) => v * hell) as [number, number]), Math.round(B * hell), Math.round(H * hell)).bei : null), [B, H, hell, kugel, eigen]);
   useEffect(() => { const o = new ResizeObserver(([e]) => setB(Math.floor(e.contentRect.width))); o.observe(kasten.current!); return () => o.disconnect(); }, []);
   useEffect(() => { let an = true; lade().then((fn) => { if (an) setMaler({ fn }); }, (e: unknown) => { console.error(e); if (an) setStand('fehler'); }); return () => { an = false; }; }, [lade]);
   useEffect(() => {
@@ -62,18 +66,18 @@ export function Weltbild({ name, lade, marken, zeichen = 'AB', onWahl, onZeiger,
       const pfad = geoPath(mass.p, x), bei = eben ?? kugelNachschlag(b, h, [lon, lat]).bei;
       const linie: Zeichner['linie'] = (g, farbe, dicke) => { x.beginPath(); pfad(g); x.strokeStyle = farbe; x.lineWidth = dicke; x.stroke(); };
       try {
-        c.dataset.stand = maler.fn({ ...mass, x, linie, flaeche: (g, farbe) => { x.beginPath(); pfad(g); x.fillStyle = farbe; x.fill(); }, ort: (o) => (!kugel || vorn(o, [lon, lat]) ? (mass.p(o) as [number, number]) : null), netz: () => { linie(geoGraticule().step([30, 30])(), 'rgb(7 22 28 / 0.22)', 0.6); linie({ type: 'Sphere' }, NACHT, 1); },
+        c.dataset.stand = maler.fn({ ...mass, x, linie, flaeche: (g, farbe) => { x.beginPath(); pfad(g); x.fillStyle = farbe; x.fill(); }, ort: (o) => (!kugel || vorn(o, [lon, lat]) ? (mass.p(o) as [number, number]) : null), netz: () => { linie(geoGraticule().step(ausschnitt ? [5, 5] : [30, 30])(), 'rgb(7 22 28 / 0.22)', 0.6); linie({ type: 'Sphere' }, NACHT, 1); },
           raster: (farbe) => { const d = x.createImageData(b, h), w = new Uint32Array(d.data.buffer); for (let y = 0, i = 0; y < h; y++) for (let k = 0; k < b; k++, i++) { const o = bei(k + 0.5, y + 0.5); if (!o) continue; const f = farbe(o[0], o[1]); w[i] = 0xff000000 | ((f & 255) << 16) | (f & 0xff00) | (f >> 16); } x.putImageData(d, 0, 0); } });
         setStand('da');
       } catch (e) { console.error(e); setStand('fehler'); }
     });
     return () => cancelAnimationFrame(bild);
-  }, [mass, maler, eben, B, H, hell, kugel, lon, lat]);
+  }, [mass, maler, eben, B, H, hell, kugel, lon, lat, ausschnitt]);
 
   const ort = (e: { clientX: number; clientY: number }) => { const r = kasten.current!.getBoundingClientRect(); return mass?.bei(e.clientX - r.left, e.clientY - r.top) ?? null; };
   const taste = (e: KeyboardEvent) => {
     const r = ({ ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] } as Record<string, [number, number]>)[e.key], jetzt = kreuz ?? (kugel ? [lon, lat] : marken[0]?.ort) ?? [10, 50];
-    if (r) { e.preventDefault(); const g = e.shiftKey ? 10 : 2, z: Punkt = [((jetzt[0] + r[0] * g + 540) % 360) - 180, Math.min(89, Math.max(-89, jetzt[1] + r[1] * g))]; setKreuz(z); onZeiger(z); setzeBlick?.(z); }
+    if (r) { e.preventDefault(); const g = (e.shiftKey ? 10 : 2) * (ausschnitt ? Math.max(0.05, (ausschnitt[2] - ausschnitt[0]) / 180) : 1), z: Punkt = [((jetzt[0] + r[0] * g + 540) % 360) - 180, Math.min(89, Math.max(-89, jetzt[1] + r[1] * g))]; setKreuz(z); onZeiger(z); setzeBlick?.(z); }
     else if ((e.key === 'Enter' || e.key === ' ') && kreuz) { e.preventDefault(); onWahl(kreuz); }
   };
   const bewege = (e: PointerEvent) => {

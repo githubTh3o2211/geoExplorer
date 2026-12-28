@@ -1,0 +1,70 @@
+# Redaktionelle Ergänzungen zu den Flussgebieten.
+# Schlüssel ist HYBAS_ID der Stufe 6 an der Mündung. Ohne Eintrag gilt der Name mit der längsten Strecke am Hauptlauf.
+namen:
+  7060047060: Mississippi
+  3060004740: Jenissei
+  3060001840: Ob
+  4060025450: Ganges und Brahmaputra
+  4060050210: Tarim
+  1060015850: Oranje
+  5060073410: Murray und Darling
+  6060007950: Tocantins
+  1060008100: Jubba und Shebelle
+  2060073570: Euphrat und Tigris
+  5060087590: Eyrebecken
+  1060040200: Okavango
+  4060050220: Amudarja
+  1060023300: Volta
+  4060012990: Perlfluss
+  2060041840: Nördliche Dwina
+  3060007880: Chatanga
+  6060018850: Colorado (Argentinien)
+  2060028310: Newa
+  4060027940: Krishna
+  2060070050: Kura
+  1060009450: Rufiji
+  6060004870: Essequibo
+  4060018280: Chao Phraya
+  5060069590: Fitzroy (Queensland)
+  4060015000: Roter Fluss
+  7060028670: Koksoak
+  3060006250: Taimyra
+  7060006390: Río Grande de Santiago
+  2060026060: Oder
+  7060024580: Moose
+  7060022270: Hayes
+  6060019090: Río Negro (Argentinien)
+  7060034330: Saguenay
+  7060049990: Pánuco
+  2060026920: Memel
+  6060040470: Altiplano
+# Wohin das Wasser fließt, wenn es kein Meer erreicht
+ziele:
+  4060050220: [see, Aralsee]
+  1060040200: [senke, Okavangodelta]
+  4060050210: [senke, Tarimbecken]
+  2060085530: [senke, Hamun-Senke]
+# Namen von Mündungen und Buchten, die durch das Meer dahinter oder die deutsche Form ersetzt werden
+muendungen:
+  Amazonas: Atlantischer Ozean
+  Baía de Marajó: Atlantischer Ozean
+  Boca Grande: Atlantischer Ozean
+  Canal do Norte: Atlantischer Ozean
+  Canal do Sul: Atlantischer Ozean
+  Bahía de São Marcos: Atlantischer Ozean
+  Jangtsekiang: Ostchinesisches Meer
+  Sankt-Lorenz-Strom: Sankt-Lorenz-Golf
+  Yana Bay: Laptewsee
+  Olenekskiy Zaliv: Laptewsee
+  Mackenzie Bay: Beaufortsee
+  Golfe du Lion: Mittelmeer
+  Lake Eyre North: Eyresee
+  Turkana: Turkanasee
+  Abbe: Abbesee
+# Zu welchem Ozean gehört das Meer an der Mündung? Hudson Bay und die Gewässer der kanadischen Arktis zählen hier zum Nordpolarmeer.
+ozeane:
+  Kein Abfluss zum Weltmeer: [Kaspisches Meer]
+  Nordpolarmeer: [Jenisseigolf, Obbusen, Laptewsee, Beaufortsee, Hudson Bay, Ostsibirische See, Weißes Meer, Barentssee, Chatangagolf, Grönlandsee, Karasee, Ungava Bay, James Bay, Nordwestpassage, Tschuktschensee, Arktischer Ozean, Foxe Basin, Kane Basin, Hudsonstraße, Baffin Bay, Melville-Bucht, Uummannaq Fjord, Diskobucht, Eclipse Sound, Robeson-Kanal, Bathurst Inlet, Amundsen-Golf, Hall-Becken, Lincolnsee, Jonessund, Tschaunbucht, Prince of Wales Strait, Golf von Boothia, Europäisches Nordmeer, Sherman Basin, Goldsmith Channel, Minto Inlet, Darnley Bay, Fury-und-Hecla-Straße, Hadley Bay, Prince Albert Sound, Smithsund, McClure Strait, Murchison Sound, Richard Collinson Inlet, Wager Bay, Viscount-Melville-Sund, Franklin Bay, Wynniatt Bay, Kangertittivaq, Storfjorden, Vestfjord, Trondheimfjord, Dänemarkstraße, Kotzebue-Sund]
+  Atlantik mit Nebenmeeren: [Atlantischer Ozean, Golf von Mexiko, Mittelmeer, Río de la Plata, Golf von Guinea, Sankt-Lorenz-Golf, Schwarzes Meer, Asowsches Meer, Finnischer Meerbusen, Karibisches Meer, Ostsee, Nordsee, Bucht von Bonny, Bahía de Campeche, Biskaya, Hamilton Inlet, Kurisches Haff, Rigaischer Meerbusen, Balearen-Meer, Adriatisches Meer, Ärmelkanal, Lagoa dos Patos (Entensee), Chesapeake Bay, Ionisches Meer, Bucht von Benin, Bay of Fundy, Alborán-Meer, Bottnischer Meerbusen, Ägäisches Meer, Kattegat, Skagerrak, Davisstraße, Golf von Urabá, Golf von Honduras, Golf San Jorge, Long Island Sound, Bahía Grande, Maracaibo-See, Labradorsee, Tyrrhenisches Meer, Golf von Maine, Albemarle Sound, Marmarameer, Golf von Gabès, Irische See, Bristolkanal, Pamlico Sound, Floridastraße, Mecklenburger Bucht, Große Syrte, Cumberland Sound, Frobisher-Bucht, Wattenmeer, Hebridensee, Golfo San Matías, Ligurisches Meer, Stettiner Haff, Bahía Blanca, Magellanstraße, Bahía Inútil]
+  Indischer Ozean: [Straße von Mosambik, Golf von Bengalen, Arabisches Meer, Persischer Golf, Große Australische Bucht, Indischer Ozean, Andamanensee, Golf von Martaban, Rotes Meer, Geographe Bay, Joseph Bonaparte Gulf, Golf von Khambhat, Shark Bay, Bass-Straße, Timorsee, Golf von Aden, Golf von Kachchh, Gulf Saint Vincent, Golf von Akaba, Golf von Sues, Palkstraße, Golf von Masira, Golf von Oman, Lakkadivensee, Baie d’Antongil, Golf von Mannar, Straße von Malakka]
+  Pazifik mit Nebenmeeren: [Tatarensund, Beringmeer, Südchinesisches Meer, Golf von Bohai, Pazifischer Ozean, Golf von Kalifornien, Salish Sea, Anadyrgolf, Golf von Thailand, Korallenmeer, Golf von Tonkin, Bucht von San Francisco, Golf von Carpentaria, Bandasee, Bismarcksee, Japanisches Meer, Seto-Inlandsee, Arafurasee, Straße von Makassar, Golf von Alaska, Golf von Papua, Gelbes Meer, Udabucht, Ostchinesisches Meer, Javasee, Schelichow-Bucht, Golf von Kamchatka, Hecate-Straße, Seramsee, Cook Inlet, Hangzhou-Bucht, Formosastraße, Bristol Bay, Hainanstraße, Philippinensee, Golf von Guayaquil, Ostkoreabucht, Celebessee, Norton-Sund, Karaginski-Bucht, Tasmansee, Gulf of Kau, Samar-See, Prinz-William-Sund, Ochotskisches Meer, Golfo de Tehuantepec, Koreastraße, Königin-Charlotte-Straße, Floressee, Golf von Kronotsky, Golf von Davao, Cordova Bay, Sulusee, Salomonensee, Golf von Corcovado, Bucht von Tayabas, Sibuyan-See, Mindanaosee, Monterey Bay, Sawusee, Golf von Panamá, Golf von Penas, Cookstraße, Balisee, Molukkensee, Visayas-See, Bay of Plenty, Queen Charlotte Sound, Golf von Tomini]
