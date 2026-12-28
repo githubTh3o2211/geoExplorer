@@ -256,3 +256,10 @@ aufgaben:
       - { text: Aus Osten, warum: 'Dann wäre die Ostseite die flache.' }
       - { text: Aus Norden, warum: 'Dann läge die flache Seite im Norden.' }
     erklaerung: 'Der Wind treibt den Sand die flache Seite hinauf. Hinter dem Kamm rutscht er steil hinunter.'
+  - id: wuestentypen-zuordnen
+    stufe: 3
+    thema: wuestentypen
+    art: zuordnung
+    frage: Warum ist es in diesen Wüsten so trocken?
+    paare: [[Sahara, absinkende Luft am Wendekreis], [Namib, kalte Meeresströmung vor der Küste], [Gobi, weit vom Meer und hinter Gebirgen]]
+    erklaerung: 'Absinkende Luft erwärmt sich, Wolken lösen sich auf. Über kaltem Wasser bildet sich Nebel, aber kein Regen. Im Inneren Asiens kommt kaum feuchte Luft an.'

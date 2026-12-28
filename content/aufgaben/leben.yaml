@@ -113,3 +113,83 @@ aufgaben:
       - { text: 'Schutzgebiete sind grundsätzlich nutzlos', warum: 'Gut gewählte und betreute Gebiete bewahren Arten. Es kommt auf Lage und Betreuung an.' }
       - { text: 'Hochgebirge brauchen keinen Schutz', warum: 'Auch dort leben besondere Arten. Es fehlen hier aber andere Lebensräume.' }
     erklaerung: 'Oft wird geschützt, was ohnehin kaum genutzt wird. Wichtig ist, ob alle Lebensräume vertreten sind, ob die Gebiete verbunden sind und ob sie wirklich betreut werden.'
+  - id: laub-im-regenwald
+    stufe: 2
+    thema: naehrstoffkreislauf
+    art: wahl
+    frage: Wo stecken im tropischen Regenwald die meisten Nährstoffe?
+    antworten:
+      - { text: In den Pflanzen, richtig: true }
+      - { text: Tief im Boden, warum: 'Die Böden sind meist stark verwittert und halten kaum Nährstoffe fest.' }
+      - { text: Im Regenwasser, warum: 'Regen bringt nur wenig mit. Er wäscht Nährstoffe eher aus.' }
+    erklaerung: 'Laub wird schnell zersetzt, Pilze und flache Wurzeln holen die Nährstoffe sofort zurück. Wird der Wald gerodet, geht dieser Vorrat verloren.'
+  - id: brache
+    stufe: 3
+    thema: wanderfeldbau
+    art: wahl
+    frage: Beim Wanderfeldbau werden die Brachen kürzer, weil mehr Menschen Land brauchen. Was geschieht mit den Ernten?
+    antworten:
+      - { text: 'Sie sinken von Mal zu Mal, weil sich der Boden nicht mehr erholt', richtig: true }
+      - { text: 'Sie steigen, weil das Feld öfter mit frischer Asche gedüngt wird', warum: 'In der kurzen Brache wächst wenig nach, also entsteht beim Brennen auch wenig Asche.' }
+      - { text: 'Sie bleiben gleich, weil der Boden in den Tropen immer fruchtbar ist', warum: 'Die meisten tropischen Böden sind arm. Fruchtbar macht sie erst der nachwachsende Wald.' }
+      - { text: 'Sie hängen dann nur noch davon ab, wie viel Regen im Jahr fällt', warum: 'Regen gibt es in den feuchten Tropen genug. Knapp sind Nährstoffe.' }
+    erklaerung: 'Ein Feld braucht oft sechs bis 15 Jahre Ruhe. Ist die Pause kürzer, fehlen beim nächsten Anbau Nährstoffe.'
+  - id: palmoel-flaeche
+    stufe: 3
+    thema: palmoel
+    art: zahl
+    frage: Eine Ölpalmenplantage liefert 3,4 Tonnen Öl je Hektar, ein Rapsfeld 0,68 Tonnen. Wie viele Hektar Raps ersetzen einen Hektar Ölpalmen?
+    loesung: 5
+    toleranz: 0.1
+    einheit: Hektar
+    erklaerung: '3,4 geteilt durch 0,68 ergibt 5. Palmöl einfach durch andere Öle zu ersetzen, verlagert das Problem also oft nur. Weniger Verbrauch und strenge Regeln für den Anbau helfen mehr.'
+  - id: entwaldung-treiber
+    stufe: 2
+    thema: regenwaldverlust
+    art: wahl
+    frage: Wofür wird in den Tropen am meisten Wald gerodet?
+    antworten:
+      - { text: Für Rinderweiden, richtig: true }
+      - { text: Für Papierfabriken, warum: 'Papier spielt eine Rolle, aber eine viel kleinere.' }
+      - { text: Für neue Städte, warum: 'Städte brauchen im Vergleich wenig Fläche.' }
+      - { text: Für Bananenplantagen, warum: 'Bananen wachsen auf viel kleinerer Fläche als Weidegras und Soja.' }
+    erklaerung: 'In den Jahren 2005 bis 2013 gingen rund 41 Prozent der tropischen Entwaldung auf Weiden zurück, vor allem in Brasilien.'
+  - id: agroforst-vorteile
+    stufe: 3
+    thema: agroforst
+    art: zuordnung
+    frage: Was bewirken diese Maßnahmen?
+    paare: [[Baumwurzeln, holen Nährstoffe aus der Tiefe], [Mulch, schützt den Boden vor Regen und Sonne], [Terrassen, bremsen abfließendes Wasser], [Mischkultur, senkt das Risiko eines Ernteausfalls]]
+    erklaerung: 'Zusammen ahmen die Maßnahmen nach, was im Wald von selbst geschieht: Der Boden bleibt bedeckt, und Nährstoffe gehen kaum verloren.'
+  - id: naturwald-deutschland
+    stufe: 2
+    thema: naturvegetation
+    art: wahl
+    frage: Welche Landschaft würde ohne Menschen den größten Teil Deutschlands bedecken?
+    antworten:
+      - { text: Wald mit vielen Buchen, richtig: true }
+      - { text: Wiesen und Heide, warum: 'Wiesen und Heiden entstanden meist durch Mähen und Beweiden. Ohne Nutzung wächst dort Wald.' }
+      - { text: Reine Fichtenwälder, warum: 'Fichten wüchsen von Natur aus vor allem in hohen Lagen. Anderswo wurden sie gepflanzt.' }
+    erklaerung: 'Klima und Boden passen fast überall für Wald. Die Buche setzt sich dabei auf vielen Standorten durch.'
+  - id: trockengrenze-lage
+    stufe: 4
+    thema: anbaugrenzen
+    art: wahl
+    frage: Bauern verschieben den Regenfeldbau nach einigen feuchten Jahren über die agronomische Trockengrenze hinaus. Warum ist das gefährlich?
+    antworten:
+      - { text: 'Am Trockenrand schwankt der Regen stark, in trockenen Jahren liegt der umgebrochene Boden offen und wird verweht', richtig: true }
+      - { text: 'Der Regen spült dort jedes Jahr mehr Boden fort als in den feuchten Tropen, weil er gleichmäßiger fällt', warum: 'Am Trockenrand fällt weniger und sehr ungleichmäßiger Regen. Das Problem sind die Jahre ohne ihn.' }
+      - { text: 'Hinter der Grenze ist es für Getreide zu kalt, sodass die Körner nicht mehr ausreifen können', warum: 'Das beschreibt die Kältegrenze. An der Trockengrenze fehlt Wasser, nicht Wärme.' }
+      - { text: 'Die Pflanzen verbrauchen dort das Grundwasser, und es steigt bis an die Oberfläche', warum: 'Verbrauch lässt Grundwasser sinken, nicht steigen.' }
+    erklaerung: 'So entstanden in den 1930er Jahren die Staubstürme in den Great Plains der USA. Auch im Sahel folgten auf feuchte Jahre schwere Dürren.'
+  - id: saeulen-kritik
+    stufe: 4
+    thema: nachhaltigkeit
+    art: wahl
+    frage: Was ist ein häufiger Einwand gegen das Drei-Säulen-Modell der Nachhaltigkeit?
+    antworten:
+      - { text: 'Es lässt zu, dass Schäden an der Umwelt mit wirtschaftlichem Gewinn verrechnet werden', richtig: true }
+      - { text: 'Es berücksichtigt nur die Umwelt und vergisst Wirtschaft und Gesellschaft', warum: 'Das Modell nennt gerade alle drei Bereiche.' }
+      - { text: 'Es gilt ausschließlich für die Forstwirtschaft, aus der es stammt', warum: 'Aus der Forstwirtschaft stammt der Begriff Nachhaltigkeit. Das Modell gilt für alle Bereiche.' }
+      - { text: 'Es stellt die Umwelt über alles und verbietet damit jede Nutzung', warum: 'Den Vorrang der Umwelt betonen andere Modelle. Hier stehen die Säulen gleichrangig nebeneinander.' }
+    erklaerung: 'Stehen die Säulen unabhängig nebeneinander, kann eine schwach sein, solange die anderen tragen. Vorrangmodelle sehen die Umwelt deshalb als Grundlage der beiden anderen.'

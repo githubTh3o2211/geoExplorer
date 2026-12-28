@@ -229,6 +229,22 @@
   quellen:
     - { titel: 'USGS: What is a desert?', url: https://pubs.usgs.gov/gip/deserts/what/ }
     - { titel: 'USGS: Eolian processes', url: https://pubs.usgs.gov/gip/deserts/eolian/ }
+- id: wuestentypen
+  gruppe: aussen
+  titel: Warum es dort Wüsten gibt
+  begriffe: [Wendekreiswüste, Passatwüste, Küstenwüste, Nebelwüste, Binnenwüste, Regenschattenwüste]
+  einfach: Wüsten entstehen aus verschiedenen Gründen. Manche liegen dort, wo trockene Luft absinkt. Andere liegen weit weg vom Meer, hinter hohen Bergen oder an einer Küste mit sehr kaltem Wasser.
+  text: >-
+    Nach der Entstehung unterscheidet man drei Arten. Wendekreiswüsten wie die Sahara liegen unter dem Hochdruckgürtel der Subtropen.
+    Dort sinkt Luft ab, erwärmt sich, und Wolken lösen sich auf. Binnenwüsten wie Gobi und Taklamakan liegen weit vom Meer entfernt
+    oder im Regenschatten hoher Gebirge. Ihre Sommer sind heiß, ihre Winter kalt. Küstenwüsten wie Namib und Atacama säumen
+    die Westseiten der Kontinente, wo kalte Meeresströmungen fließen. Die Luft kühlt von unten ab und kann nicht aufsteigen, es bildet
+    sich Nebel, aber kaum Regen. Diese Wüsten sind schmal, ihre Temperaturen schwanken wenig. Oft wirken mehrere Gründe zusammen:
+    Die Atacama liegt zugleich im Bereich des Hochdruckgürtels und im Regenschatten der Anden.
+  ort: { name: Atacama in Chile, lon: -69.5, lat: -23.5, zoom: 6 }
+  quellen:
+    - { titel: 'Klett, TERRA: Leben in Trockenräumen', url: https://www2.klett.de/sixcms/media.php/229/27332x-0301.pdf }
+    - { titel: 'USGS: Types of deserts', url: https://pubs.usgs.gov/gip/deserts/types/ }
 - id: duenen
   gruppe: aussen
   titel: Dünen und Windschliff

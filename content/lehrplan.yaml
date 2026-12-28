@@ -61,8 +61,8 @@
       umfang: 6 Stunden
       inhalte:
         - { text: 'Vegetationszonen und ihr Zusammenhang mit dem Klima', stand: da, pfade: ['/leben#klima-und-pflanzen', '/leben', '/leben#hoehenstufen'] }
-        - { text: 'Potenzielle natürliche und heutige Vegetation', stand: teils, pfade: ['/leben#landnutzung', '/leben#waelder'], luecke: 'der Begriff der potenziellen natürlichen Vegetation' }
-        - { text: 'Kälte- und Trockengrenzen', stand: teils, pfade: ['/leben#hoehenstufen'], luecke: 'Trockengrenze und Grenzen des Anbaus' }
+        - { text: 'Potenzielle natürliche und heutige Vegetation', stand: da, pfade: ['/leben#naturvegetation', '/leben#landnutzung', '/leben#waelder'] }
+        - { text: 'Kälte- und Trockengrenzen', stand: da, pfade: ['/leben#anbaugrenzen', '/leben#hoehenstufen'] }
     - id: lk-boden
       titel: Boden und Bodenbildung
       umfang: 8 Stunden
@@ -75,23 +75,23 @@
       titel: Die Tropen und Eingriffe des Menschen
       umfang: 14 Stunden
       inhalte:
-        - { text: 'Tropischer Regenwald: Stockwerke, Artenvielfalt, kurzgeschlossener Nährstoffkreislauf', stand: teils, pfade: ['/leben', '/leben#artenvielfalt'], luecke: 'der Nährstoffkreislauf mit der Rolle der Wurzelpilze' }
-        - { text: 'Wanderfeldbau, Brandrodung und Subsistenzwirtschaft', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Plantagen, Weltmarkt und fairer Handel am Beispiel Palmöl', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Agroforstwirtschaft und andere angepasste Nutzungen', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Zerstörung des Regenwalds, ihre Ursachen und Folgen', stand: teils, pfade: ['/leben#waelder', '/leben#landnutzung'], luecke: 'Ursachen in einzelnen Regionen und die Folgen für das Klima' }
-        - { text: 'Nachhaltigkeit und ihre Modelle', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Tropischer Regenwald: Stockwerke, Artenvielfalt, kurzgeschlossener Nährstoffkreislauf', stand: da, pfade: ['/leben#naehrstoffkreislauf', '/leben', '/leben#artenvielfalt'] }
+        - { text: 'Wanderfeldbau, Brandrodung und Subsistenzwirtschaft', stand: da, pfade: ['/leben#wanderfeldbau'] }
+        - { text: 'Plantagen, Weltmarkt und fairer Handel am Beispiel Palmöl', stand: da, pfade: ['/leben#palmoel'] }
+        - { text: 'Agroforstwirtschaft und andere angepasste Nutzungen', stand: da, pfade: ['/leben#agroforst'] }
+        - { text: 'Zerstörung des Regenwalds, ihre Ursachen und Folgen', stand: da, pfade: ['/leben#regenwaldverlust', '/leben#waelder', '/leben#landnutzung'] }
+        - { text: 'Nachhaltigkeit und ihre Modelle', stand: da, pfade: ['/leben#nachhaltigkeit'] }
     - id: lk-trocken
       titel: Trockene Räume und der Umgang mit Wasser
       umfang: 12 Stunden
       inhalte:
-        - { text: 'Arten von Wüsten nach ihrer Entstehung', stand: teils, pfade: ['/geologie#wuesten', '/leben'], luecke: 'Wendekreis-, Küsten- und Binnenwüsten im Vergleich' }
+        - { text: 'Arten von Wüsten nach ihrer Entstehung', stand: da, pfade: ['/geologie#wuestentypen', '/geologie#wuesten', '/leben'] }
         - { text: 'Anpassung von Pflanzen an Trockenheit', stand: da, pfade: ['/leben#klima-und-pflanzen', '/leben'] }
-        - { text: 'Formung durch Wind und Wasser, Fremdlingsflüsse', stand: teils, pfade: ['/geologie#wuesten', '/wasser#fluesse'], luecke: 'Windschliff und der Begriff Fremdlingsfluss' }
-        - { text: 'Bewässerung und Bodenversalzung', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Desertifikation', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Aralsee und der Syndromansatz', stand: teils, pfade: ['/wasser#aralsee'], luecke: 'der Syndromansatz' }
-        - { text: 'Wasserknappheit und virtuelles Wasser', stand: teils, pfade: ['/wasser#wasserknappheit', { text: 'Wasserstress auf der Weltkarte', pfad: '/karte?wert=stress' }], luecke: 'virtuelles Wasser' }
+        - { text: 'Formung durch Wind und Wasser, Fremdlingsflüsse', stand: da, pfade: ['/geologie#duenen', '/geologie#wuesten', '/wasser#fluesse'] }
+        - { text: 'Bewässerung und Bodenversalzung', stand: da, pfade: ['/wasser#bewaesserung'] }
+        - { text: 'Desertifikation', stand: da, pfade: ['/wasser#desertifikation'] }
+        - { text: 'Aralsee und der Syndromansatz', stand: da, pfade: ['/wasser#syndromansatz', '/wasser#aralsee'] }
+        - { text: 'Wasserknappheit und virtuelles Wasser', stand: da, pfade: ['/wasser#virtuelles-wasser', '/wasser#wasserknappheit', { text: 'Wasserstress auf der Weltkarte', pfad: '/karte?wert=stress' }] }
     - id: lk-skandinavien
       titel: Skandinavien, ein vom Eis geformter Raum
       umfang: 12 Stunden

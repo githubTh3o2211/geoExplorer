@@ -54,7 +54,7 @@ Von 23 Inhalten sind 19 vorhanden, 3 teilweise, 1 fehlen.
 
 Lehrplan Erdkunde Leistungskurs von 2019, für die beiden letzten Schuljahre vor dem Abitur. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019](https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1)
 
-Von 75 Inhalten sind 23 vorhanden, 25 teilweise, 27 fehlen.
+Von 75 Inhalten sind 37 vorhanden, 17 teilweise, 21 fehlen.
 
 ### Klima (14 Stunden)
 
@@ -69,8 +69,8 @@ Von 75 Inhalten sind 23 vorhanden, 25 teilweise, 27 fehlen.
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
 | Vegetationszonen und ihr Zusammenhang mit dem Klima | vorhanden |  |
-| Potenzielle natürliche und heutige Vegetation | teilweise | der Begriff der potenziellen natürlichen Vegetation |
-| Kälte- und Trockengrenzen | teilweise | Trockengrenze und Grenzen des Anbaus |
+| Potenzielle natürliche und heutige Vegetation | vorhanden |  |
+| Kälte- und Trockengrenzen | vorhanden |  |
 
 ### Boden und Bodenbildung (8 Stunden)
 
@@ -85,24 +85,24 @@ Von 75 Inhalten sind 23 vorhanden, 25 teilweise, 27 fehlen.
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Tropischer Regenwald: Stockwerke, Artenvielfalt, kurzgeschlossener Nährstoffkreislauf | teilweise | der Nährstoffkreislauf mit der Rolle der Wurzelpilze |
-| Wanderfeldbau, Brandrodung und Subsistenzwirtschaft | fehlt | das ganze Thema |
-| Plantagen, Weltmarkt und fairer Handel am Beispiel Palmöl | fehlt | das ganze Thema |
-| Agroforstwirtschaft und andere angepasste Nutzungen | fehlt | das ganze Thema |
-| Zerstörung des Regenwalds, ihre Ursachen und Folgen | teilweise | Ursachen in einzelnen Regionen und die Folgen für das Klima |
-| Nachhaltigkeit und ihre Modelle | fehlt | das ganze Thema |
+| Tropischer Regenwald: Stockwerke, Artenvielfalt, kurzgeschlossener Nährstoffkreislauf | vorhanden |  |
+| Wanderfeldbau, Brandrodung und Subsistenzwirtschaft | vorhanden |  |
+| Plantagen, Weltmarkt und fairer Handel am Beispiel Palmöl | vorhanden |  |
+| Agroforstwirtschaft und andere angepasste Nutzungen | vorhanden |  |
+| Zerstörung des Regenwalds, ihre Ursachen und Folgen | vorhanden |  |
+| Nachhaltigkeit und ihre Modelle | vorhanden |  |
 
 ### Trockene Räume und der Umgang mit Wasser (12 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Arten von Wüsten nach ihrer Entstehung | teilweise | Wendekreis-, Küsten- und Binnenwüsten im Vergleich |
+| Arten von Wüsten nach ihrer Entstehung | vorhanden |  |
 | Anpassung von Pflanzen an Trockenheit | vorhanden |  |
-| Formung durch Wind und Wasser, Fremdlingsflüsse | teilweise | Windschliff und der Begriff Fremdlingsfluss |
-| Bewässerung und Bodenversalzung | fehlt | das ganze Thema |
-| Desertifikation | fehlt | das ganze Thema |
-| Aralsee und der Syndromansatz | teilweise | der Syndromansatz |
-| Wasserknappheit und virtuelles Wasser | teilweise | virtuelles Wasser |
+| Formung durch Wind und Wasser, Fremdlingsflüsse | vorhanden |  |
+| Bewässerung und Bodenversalzung | vorhanden |  |
+| Desertifikation | vorhanden |  |
+| Aralsee und der Syndromansatz | vorhanden |  |
+| Wasserknappheit und virtuelles Wasser | vorhanden |  |
 
 ### Skandinavien, ein vom Eis geformter Raum (12 Stunden)
 

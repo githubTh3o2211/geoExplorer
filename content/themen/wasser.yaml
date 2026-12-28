@@ -15,8 +15,9 @@
     - { titel: 'USGS: Watersheds and drainage basins', url: https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins }
 - id: fluesse
   titel: Flüsse und Abfluss
+  begriffe: [Fremdlingsfluss, Abflussregime]
   einfach: Flüsse entstehen, wenn Wasser bergab fließt und sich sammelt. Viele kleine Bäche werden zu einem großen Strom. Auch ohne Regen fließt meist Wasser nach, denn es kommt aus dem Grundwasser.
-  text: 'Der Abfluss ist die Wassermenge, die in einer Sekunde durch den Flussquerschnitt strömt. Er stammt aus Oberflächenabfluss, Schmelzwasser und Grundwasser. Ein Teil verdunstet unterwegs oder wird von Pflanzen verbraucht. Im Lauf des Jahres schwankt der Abfluss, je nachdem, wann Regen fällt und Schnee schmilzt. Der Amazonas führt mit Abstand am meisten Wasser. Der Nil hat ein halb so großes Einzugsgebiet, führt aber nur rund ein Hundertstel davon, weil er lange durch Wüste fließt.'
+  text: 'Der Abfluss ist die Wassermenge, die in einer Sekunde durch den Flussquerschnitt strömt. Er stammt aus Oberflächenabfluss, Schmelzwasser und Grundwasser. Ein Teil verdunstet unterwegs oder wird von Pflanzen verbraucht. Im Lauf des Jahres schwankt der Abfluss, je nachdem, wann Regen fällt und Schnee schmilzt. Der Amazonas führt mit Abstand am meisten Wasser. Der Nil hat ein halb so großes Einzugsgebiet, führt aber nur rund ein Hundertstel davon, weil er lange durch Wüste fließt. Solche Flüsse, die ihr Wasser aus feuchten Gebieten mitbringen und in einer Trockenzone kaum Zuflüsse haben, heißen Fremdlingsflüsse. Auch Indus, Euphrat und Colorado gehören dazu.'
   zeige: { text: Den Nil und seine Zuflüsse, feld: abfluss, fluss: Nil, nah: true }
   quellen:
     - { titel: 'USGS: Rivers, streams, and creeks', url: https://www.usgs.gov/water-science-school/science/rivers-streams-and-creeks }
@@ -81,3 +82,66 @@
   quellen:
     - { titel: 'FAO AQUASTAT: Begriffe und Definitionen', url: https://www.fao.org/aquastat/en/databases/glossary/ }
     - { titel: 'USGS: Water pools and fluxes data tables', url: https://www.usgs.gov/water-science-school/science/water-pools-and-fluxes-data-tables }
+- id: virtuelles-wasser
+  titel: Verstecktes Wasser
+  begriffe: [virtuelles Wasser, Wasserfußabdruck, grünes Wasser, blaues Wasser, graues Wasser]
+  einfach: Für ein T-Shirt oder eine Tomate braucht man viel Wasser, das man am Ende nicht mehr sieht. Man nennt es virtuelles Wasser. Ein großer Teil davon stammt aus anderen Ländern.
+  text: >-
+    In Deutschland nutzt jeder Mensch im Haushalt am Tag rund 126 Liter Trinkwasser. Rechnet man das Wasser für Lebensmittel, Kleidung
+    und andere Waren hinzu, sind es nach Angaben des Umweltbundesamts rund 7.200 Liter, und 86 Prozent davon fallen im Ausland an.
+    Dieser Wasserfußabdruck unterscheidet grünes Wasser aus Regen und Boden, blaues aus Flüssen, Seen und Grundwasser und graues, das
+    nötig wäre, um Verschmutzung zu verdünnen. Die Menge allein sagt wenig. Tausend Liter Regen auf einer irischen Weide richten kaum
+    Schaden an, dieselbe Menge aus einem Fluss in Usbekistan fehlt dort. Nüsse, Baumwolle und Reis machen nur drei Prozent der
+    Masse deutscher Agrarimporte aus, aber über die Hälfte ihres Fußabdrucks, wenn man Wasserknappheit einrechnet. Trockene Länder
+    können umgekehrt Wasser sparen, indem sie Getreide einführen.
+  verweis: { text: Wo Wasser besonders knapp ist, pfad: '/karte?wert=stress' }
+  quellen:
+    - { titel: 'Umweltbundesamt: Wassernutzung privater Haushalte', url: https://www.umweltbundesamt.de/daten/private-haushalte-konsum/wohnen/wassernutzung-privater-haushalte }
+    - { titel: 'Umweltbundesamt: Wasserfußabdruck', url: https://www.umweltbundesamt.de/themen/wasser/wasser-bewirtschaften/wasserfussabdruck }
+- id: bewaesserung
+  titel: Bewässerung und Versalzung
+  begriffe: [Bodenversalzung, Bewässerungsfeldbau, Drainage, Tröpfchenbewässerung, Kapillarwasser]
+  einfach: In trockenen Ländern wächst vieles nur, wenn man Felder bewässert. Verdunstet das Wasser, bleibt Salz im Boden. Wird es zu viel, wächst dort nichts mehr.
+  text: >-
+    Auch Süßwasser enthält etwas Salz. In trockenem Klima verdunstet ein großer Teil des Wassers, das Salz bleibt an der Oberfläche
+    zurück. Regen, der es auswaschen könnte, fehlt. Steigt durch zu viel Bewässerung auch noch das Grundwasser, saugt der Boden es in
+    feinen Poren nach oben, und das Salz reichert sich noch schneller an. Pflanzen können dann kaum Wasser aufnehmen. Nach einem
+    Bericht der FAO von 2024 sind fast 1,4 Milliarden Hektar Land salzhaltig, gut ein Zehntel der Landfläche. Das umfasst auch
+    natürliche Salzböden. Auf rund zehn Prozent der bewässerten Felder mindert Salz die Ernte. Dagegen helfen Gräben oder Rohre, die
+    salziges Wasser ableiten, sparsame Verfahren wie Tropfbewässerung und Pflanzen, die Salz vertragen. Ganz ohne Abfluss sammelt
+    sich das Salz aber auch bei sparsamer Bewässerung.
+  quellen:
+    - { titel: 'FAO: Global assessment of salt-affected soils', url: https://www.fao.org/newsroom/detail/fao-launches-first-major-global-assessment-of-salt-affected-soils-in-50-years/en }
+    - { titel: 'Lernhelfer: Versalzung des Bodens', url: https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/versalzung-des-bodens }
+- id: desertifikation
+  titel: Wenn Land zur Wüste wird
+  begriffe: [Desertifikation, Sahel, Überweidung, Degradation, UNCCD]
+  einfach: Am Rand von Wüsten kann gutes Land kaputtgehen. Zu viele Tiere fressen es kahl, Bäume werden gefällt, der Wind trägt den Boden fort. Das heißt Desertifikation.
+  text: >-
+    Desertifikation meint nicht, dass eine Wüste wandert. Die Vereinten Nationen verstehen darunter, dass Land in Trockengebieten an
+    Fruchtbarkeit verliert. Schwankungen des Klimas und der Mensch wirken zusammen: Zu viel Vieh auf zu wenig Weide, Ackerbau jenseits
+    der Trockengrenze, Abholzung für Brennholz und falsche Bewässerung. Im Sahel verstärkten sich Dürre und Übernutzung in den Jahren
+    1968 bis 1973 gegenseitig, viele Menschen hungerten. Armut treibt die Übernutzung an und ist zugleich ihre Folge. Wie weit die
+    Schäden reichen, ist umstritten, denn die Schätzungen hängen von der Definition ab, und seit den 1980er Jahren sind Teile des
+    Sahel wieder grüner geworden. Gegenmittel sind Steinreihen, die Regen und Boden halten, geschützte junge Bäume, wechselnde
+    Weiden und andere Einkommen als die Herde.
+  quellen:
+    - { titel: 'bpb: Welttag für die Bekämpfung von Wüstenbildung und Dürre', url: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292601/welttag-fuer-die-bekaempfung-von-wuestenbildung-und-duerre/ }
+    - { titel: 'UNCCD: What Is Desertification, and Where Is It Happening?', url: https://www.unccd.int/resources/unccd-library/what-desertification-and-where-it-happening }
+    - { titel: 'Warnsignal Klima: Extreme Trockenheit und Desertifikation', url: https://www.klima-warnsignale.uni-hamburg.de/wp-content/uploads/pdf/de/extremereignisse/warnsignal_klima-extremereignisse-kapitel-3_6.pdf }
+- id: syndromansatz
+  titel: Krankheitsbilder der Erde
+  begriffe: [Syndromansatz, Syndromkonzept, WBGU, Aralsee-Syndrom, Sahel-Syndrom, Raubbau-Syndrom, globaler Wandel]
+  einfach: Ein Arzt erkennt eine Krankheit an mehreren Zeichen, die zusammen auftreten. Genauso beschreiben Fachleute Umweltprobleme, die an vielen Orten nach demselben Muster ablaufen.
+  text: >-
+    Der Wissenschaftliche Beirat der Bundesregierung Globale Umweltveränderungen übertrug Mitte der 1990er Jahre einen Begriff aus der
+    Medizin auf die Erde. Ein Syndrom ist ein typisches Muster aus Ursachen und Folgen in Natur, Wirtschaft und Gesellschaft, das an
+    vielen Orten ähnlich auftritt. Der Beirat unterschied 16 in drei Gruppen. Zur Gruppe Nutzung gehören das Sahel-Syndrom, die
+    Übernutzung karger Standorte, und das Raubbau-Syndrom, etwa bei der Rodung von Wäldern. Zur Gruppe Entwicklung zählen das
+    Aralsee-Syndrom, also Schäden durch Großprojekte, und das Favela-Syndrom ungeregelter Städte. Zur Gruppe Entsorgung gehört das
+    Müllkippen-Syndrom. Der Ansatz hilft, Fälle zu vergleichen und Wechselwirkungen in einem Beziehungsgeflecht zu ordnen. Er
+    ersetzt aber nicht den Blick auf die Besonderheiten des einzelnen Ortes.
+  verweis: { text: 'Das Beispiel Aralsee', pfad: '/wasser#aralsee' }
+  quellen:
+    - { titel: 'Kremb: Syndrome globalen Wandels als Vermittlungsraster', url: https://global2001.uni-goettingen.de/de/document/download/78eda67bc6bf735b598bda31697e8ed0.pdf/Kremb_K_geooekoagenda_syndrome_globalen_wandels_als_oekogeograohisches_vermittlungsraster_2004.pdf }
+    - { titel: 'WBGU: Herausforderung für die deutsche Wissenschaft', url: https://www.wbgu.de/en/publications/publication/welt-im-wandel-herausforderung-fuer-die-deutsche-wissenschaft }

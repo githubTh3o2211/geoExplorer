@@ -112,3 +112,58 @@ aufgaben:
     toleranz: 1
     einheit: Prozent
     erklaerung: 'Die Wahrscheinlichkeit, dass es 30-mal ausbleibt, ist 0,99 hoch 30, also 74 Prozent. Es bleiben 26 Prozent. Wer in einem solchen Gebiet ein Haus baut, sollte damit rechnen.'
+  - id: versalzung-folge
+    stufe: 3
+    thema: bewaesserung
+    art: folge
+    frage: Wie versalzt ein bewässertes Feld in trockenem Klima?
+    von: Zuerst
+    bis: Zuletzt
+    reihe: [Zu viel Wasser wird auf das Feld geleitet, Das Grundwasser steigt an, Wasser steigt in feinen Poren zur Oberfläche, 'Das Wasser verdunstet, Salz bleibt zurück', Pflanzen können kaum noch Wasser aufnehmen]
+    erklaerung: 'Regen, der das Salz auswaschen könnte, fehlt. Deshalb braucht ein bewässertes Feld auch einen Abfluss.'
+  - id: salz-im-feld
+    stufe: 2
+    thema: bewaesserung
+    art: zahl
+    frage: Ein Liter Flusswasser enthält 0,5 Gramm Salz. Auf jeden Quadratmeter kommen im Jahr 1.000 Liter, alles verdunstet. Wie viel Gramm Salz bleiben je Quadratmeter zurück?
+    loesung: 500
+    toleranz: 5
+    einheit: Gramm
+    erklaerung: '1.000 mal 0,5 ergibt 500 Gramm, und das jedes Jahr. In Wirklichkeit nehmen Pflanzen etwas auf, und ein Teil versickert mit dem Wasser.'
+  - id: fremdlingsfluss
+    stufe: 2
+    thema: fluesse
+    art: wahl
+    frage: Der Nil fließt durch die Wüste, obwohl es dort kaum regnet. Woher kommt sein Wasser?
+    antworten:
+      - { text: Aus regenreichen Gebieten im Süden, richtig: true }
+      - { text: Aus Grundwasser unter der Sahara, warum: 'Der Nil verliert in der Wüste Wasser, er gewinnt dort keines.' }
+      - { text: Aus dem Mittelmeer, warum: 'Flüsse fließen ins Meer, nicht umgekehrt. Der Nil mündet dort.' }
+    erklaerung: 'Es stammt aus dem Hochland von Äthiopien und dem Gebiet um den Victoriasee. Ein Fluss, der sein Wasser in ein trockenes Gebiet mitbringt, heißt Fremdlingsfluss.'
+  - id: virtuell-anteil
+    stufe: 3
+    thema: virtuelles-wasser
+    art: zahl
+    frage: Der Wasserfußabdruck eines Menschen in Deutschland beträgt rund 7.200 Liter am Tag, 86 Prozent davon fallen im Ausland an. Wie viele Liter sind das?
+    loesung: 6192
+    toleranz: 60
+    einheit: Liter
+    erklaerung: '7.200 mal 0,86 ergibt 6.192 Liter. Im Haushalt selbst sind es nur rund 126 Liter am Tag.'
+  - id: desertifikation-begriff
+    stufe: 3
+    thema: desertifikation
+    art: wahl
+    frage: Was ist mit Desertifikation gemeint?
+    antworten:
+      - { text: Land in Trockengebieten verliert seine Fruchtbarkeit, richtig: true }
+      - { text: Die Dünen einer Wüste wandern jedes Jahr ein Stück weiter, warum: 'Dünen können Felder verschütten. Gemeint ist aber vor allem, dass Boden vor Ort verarmt, auch weit weg von Dünen.' }
+      - { text: Ein See oder Meer trocknet aus und lässt Salz zurück, warum: 'Das kann eine Folge falscher Bewässerung sein, ist aber nicht der Begriff.' }
+      - { text: In einer Wüste fällt über viele Jahre immer weniger Regen, warum: 'Weniger Regen kann beitragen. Meist kommt Übernutzung durch Menschen hinzu.' }
+    erklaerung: 'Klima und Übernutzung wirken zusammen: zu viel Vieh, zu wenige Bäume, zu kurze Brachen, falsche Bewässerung.'
+  - id: syndrome-zuordnen
+    stufe: 4
+    thema: syndromansatz
+    art: zuordnung
+    frage: Zu welchem Syndrom passt das Beispiel?
+    paare: [[Ein Fluss wird für riesige Baumwollfelder umgeleitet, Aralsee-Syndrom], [Zu viele Herden auf karger Weide, Sahel-Syndrom], [Regenwald wird für Holz und Weiden gerodet, Raubbau-Syndrom], [Hütten wachsen ohne Plan am Stadtrand, Favela-Syndrom]]
+    erklaerung: 'Ein Syndrom beschreibt ein Muster aus Ursachen und Folgen, das an vielen Orten ähnlich auftritt, nicht einen einzelnen Ort.'

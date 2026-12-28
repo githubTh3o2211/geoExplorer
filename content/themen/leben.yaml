@@ -15,6 +15,21 @@
   quellen:
     - { titel: 'PNAS 2007: Global patterns of vascular plant diversity', url: https://doi.org/10.1073/pnas.0608361104 }
     - { titel: 'EcoregionsTreeFinder', url: https://doi.org/10.1111/geb.70064 }
+- id: naehrstoffkreislauf
+  titel: Üppiger Wald auf armem Boden
+  begriffe: [kurzgeschlossener Nährstoffkreislauf, Mykorrhiza, Stockwerkbau, immerfeuchte Tropen]
+  einfach: 'Im tropischen Regenwald steckt fast alle Nahrung für die Pflanzen in den Pflanzen selbst, nicht im Boden. Fällt ein Blatt herunter, holen sich Pilze und Wurzeln die Nährstoffe sofort zurück.'
+  text: >-
+    Der Regenwald wächst in Stockwerken, von Kräutern im Halbdunkel bis zu einzelnen Baumriesen über dem Kronendach. Die meisten
+    Böden darunter sind tief verwittert und halten kaum Nährstoffe fest. Trotzdem wächst der Wald üppig, denn sein Kreislauf ist
+    fast geschlossen. In der dauerhaften Wärme und Feuchte wird Laub rasch zersetzt. Flache Wurzeln und Bodenpilze, die mit ihnen
+    zusammenleben, nehmen die Nährstoffe auf, bevor der Regen sie auswäscht. Diese Lebensgemeinschaft heißt Mykorrhiza: Der Pilz
+    liefert Wasser und Nährstoffe, der Baum gibt Zucker ab. Wird der Wald gerodet, bricht der Kreislauf ab, und der Boden verliert
+    nach wenigen Ernten seine Kraft. Ausnahmen sind Böden auf jungen Vulkanaschen und in Flussauen, sie sind oft fruchtbar.
+  verweis: { text: 'Bodenfruchtbarkeit und Austauschkapazität', pfad: '/geologie#bodenfruchtbarkeit' }
+  quellen:
+    - { titel: 'bpb, Aus Politik und Zeitgeschichte: Agrarökologische Probleme der Tropen', url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/535832/agraroekologische-probleme-der-tropen/ }
+    - { titel: 'Faszination Regenwald: Mykorrhiza-Gemeinschaften', url: 'https://www.faszination-regenwald.de/?p=8138' }
 - id: tierreiche
   titel: Grenzen in der Tierwelt
   einfach: 'Kängurus gibt es nur in Australien und Neuguinea, Tiger nur in Asien. Meere und Gebirge trennen die Tierwelt der Erdteile. So konnten überall andere Arten entstehen.'
@@ -32,6 +47,20 @@
   quellen:
     - { titel: 'Deutscher Alpenverein: Höhenstufen der Alpen', url: https://www.alpenverein.de/artikel/hohenstufen-der-alpen_b357eec5-01a6-4c3e-96a7-add6683313b4 }
     - { titel: 'PNAS 2015: Vegetation am Chimborazo seit Humboldt', url: https://doi.org/10.1073/pnas.1509938112 }
+- id: anbaugrenzen
+  titel: Grenzen des Anbaus
+  begriffe: [Trockengrenze, agronomische Trockengrenze, Kältegrenze, Regenfeldbau, Trockenfeldbau, dry farming, arid, humid]
+  einfach: 'Felder brauchen Wärme und Wasser. Wo es zu trocken oder der Sommer zu kurz ist, wächst kein Getreide mehr. Diese Linien nennt man Trockengrenze und Kältegrenze.'
+  text: >-
+    Albrecht Penck legte die klimatische Trockengrenze dorthin, wo Niederschlag und Verdunstung gleich groß sind. Auf der feuchten,
+    humiden Seite fällt mehr Regen, als verdunsten kann, auf der trockenen, ariden weniger. Für Bauern zählt die agronomische
+    Trockengrenze: Bis hierher reicht der Regen allein für eine Ernte, das heißt Regenfeldbau. Dahinter braucht es Bewässerung,
+    oder das Land dient als Weide. Mit sparsamen Verfahren lässt sich die Grenze verschieben, etwa wenn ein Feld ein Jahr ruht und
+    Wasser sammelt. Das Risiko steigt aber, denn am Trockenrand schwankt der Regen stark von Jahr zu Jahr. An der Kältegrenze endet
+    der Anbau, weil die Zeit zum Wachsen zu kurz wird, nach Norden hin und im Gebirge nach oben. Mit dem Klima wandern beide Grenzen.
+  quellen:
+    - { titel: 'Erdkunde: Die agro-ökologische Trockengrenze (Späth)', url: https://www.erdkunde.uni-bonn.de/article/download/1918/1907/1921 }
+    - { titel: 'Spektrum Lexikon der Geographie: Regenfeldbau', url: https://www.spektrum.de/lexikon/geographie/regenfeldbau/6507 }
 - id: inseln
   titel: Inseln und einzigartige Arten
   einfach: 'Auf abgelegenen Inseln leben oft Tiere und Pflanzen, die es sonst nirgends gibt. Auf Madagaskar sind das zum Beispiel die Lemuren. Solche Arten heißen endemisch.'
@@ -54,6 +83,21 @@
   quellen:
     - { titel: 'IPBES: Invasive alien species report', url: https://www.ipbes.net/IASmediarelease }
     - { titel: 'Bundesamt für Naturschutz: Neobiota', url: https://www.bfn.de/neobiota }
+- id: naturvegetation
+  titel: Was hier ohne Menschen wüchse
+  begriffe: [potenzielle natürliche Vegetation, PNV, reale Vegetation, Naturnähe]
+  einfach: 'Ohne Menschen wäre Deutschland fast ganz von Wald bedeckt, meist von Buchen. Heute sehen wir Felder, Wiesen, Städte und gepflanzte Forste.'
+  text: >-
+    Die potenzielle natürliche Vegetation ist ein Gedankenmodell. Sie beschreibt die Pflanzendecke, die sich an einem Ort unter
+    heutigem Klima und Boden einstellen würde, wenn der Mensch nicht mehr eingriffe. Reinhold Tüxen führte den Begriff 1956 ein. In
+    Deutschland wären das vor allem Buchenwälder, auf nassen Böden Eichen-Hainbuchenwälder und Auen, auf mageren Sanden Eichen und
+    Kiefern. Der Vergleich mit der realen Vegetation zeigt, wie stark der Mensch ein Gebiet verändert hat, und hilft Förstern bei
+    der Wahl der Bäume. Karten dazu beruhen auf dem Urteil von Fachleuten, nicht auf Messung. Außerdem denkt das Modell das Klima
+    als unverändert. Wo es wärmer und trockener wird, passt auch die Buche nicht mehr überall.
+  zeige: { text: 'Natürliche Lebensräume in Mitteleuropa', feld: biom, ort: [10, 51, Deutschland] }
+  quellen:
+    - { titel: 'waldwissen.net: Potenzielle natürliche Vegetation', url: https://www.waldwissen.net/de/waldwirtschaft/waldbau/standortskunde/potenzielle-natuerliche-vegetation }
+    - { titel: 'Nationalatlas: Die potenzielle natürliche Vegetation', url: https://archiv.nationalatlas.de/wp-content/art_pdf/Band3_84-87_archiv.pdf }
 - id: landnutzung
   titel: Aus Wildnis wird Acker und Weide
   einfach: 'Vor tausend Jahren war fast alles Land Natur. Heute sind große Teile Felder und Weiden. Am stärksten hat sich das in den letzten 200 Jahren geändert.'
@@ -70,6 +114,67 @@
   verweis: { text: Waldanteil der Länder auf der Weltkarte, pfad: '/karte?wert=wald' }
   quellen:
     - { titel: 'FAO: Global Forest Resources Assessment 2020', url: https://www.fao.org/interactive/forest-resources-assessment/2020/en/ }
+- id: regenwaldverlust
+  titel: Warum der Regenwald verschwindet
+  begriffe: [Entwaldung, Rodung, Amazonien, Sojaanbau, Rinderzucht]
+  einfach: 'In den Tropen verschwinden jedes Jahr Millionen Hektar Wald. Meist entstehen daraus Weiden für Rinder oder Felder für Soja und Ölpalmen.'
+  text: >-
+    Rund 95 Prozent der Entwaldung geschehen in den Tropen, und mindestens drei Viertel davon gehen auf Landwirtschaft zurück. Eine
+    Studie für die Jahre 2005 bis 2013 schrieb Weiden für Rinder 41 Prozent zu. Mit Soja und Palmöl zusammen waren es 60 Prozent.
+    Fast die Hälfte der Fläche ging in Brasilien und Indonesien verloren. In Afrika roden dagegen oft Kleinbauern für den eigenen
+    Bedarf. Straßen und Bergbau öffnen Gebiete, die vorher unzugänglich waren. Mit dem Wald gehen Arten und der Lebensraum
+    indigener Gruppen verloren. Der im Holz gebundene Kohlenstoff wird frei, der nackte Boden wird abgespült, und es verdunstet
+    weniger Wasser, das sonst weiter im Landesinneren wieder als Regen fällt. Ein Teil der Rodung dient dem Export, die Nachfrage
+    reicht also bis nach Europa.
+  verweis: { text: Waldanteil der Länder auf der Weltkarte, pfad: '/karte?wert=wald' }
+  quellen:
+    - { titel: 'Our World in Data: Drivers of Deforestation', url: https://ourworldindata.org/drivers-of-deforestation }
+    - { titel: 'FAO: Global Forest Resources Assessment 2020', url: https://www.fao.org/interactive/forest-resources-assessment/2020/en/ }
+- id: wanderfeldbau
+  titel: Wanderfeldbau und Brandrodung
+  begriffe: [shifting cultivation, Brandrodung, Brache, Subsistenzwirtschaft, Sekundärwald, Landwechselwirtschaft]
+  einfach: 'Manche Bauern im Regenwald brennen ein Stück Wald ab. Die Asche düngt das Feld ein paar Jahre. Dann ziehen sie weiter, und der Wald wächst nach. Das klappt nur, wenn genug Zeit und Platz da sind.'
+  text: >-
+    Beim Wanderfeldbau wird eine kleine Fläche gerodet und abgebrannt. Die Asche liefert Nährstoffe für etwa ein bis drei Jahre.
+    Dann sinken die Erträge, und das Feld liegt meist sechs bis 15 Jahre brach, bis Sekundärwald den Boden erholt hat. Traditionell
+    dient die Ernte vor allem der eigenen Familie, das heißt Subsistenzwirtschaft. Wenige Menschen auf großer Fläche können so auf
+    Dauer leben. Wächst die Bevölkerung oder nehmen Plantagen das Land, werden die Brachen kürzer. Der Boden erholt sich nicht mehr,
+    jede Ernte fällt kleiner aus als die vorige, und am Ende bleibt Grasland. Beim Brennen entweicht zudem ein Teil der Nährstoffe
+    als Gas. Davon zu unterscheiden ist die Brandrodung für Weiden und Plantagen: Dort soll der Wald nicht zurückkehren.
+  verweis: { text: Woher die Nährstoffe kommen, pfad: '/leben#naehrstoffkreislauf' }
+  quellen:
+    - { titel: 'Klett, TERRA: Wanderfeldbau und Ertragsniveau', url: https://www2.klett.de/sixcms/media.php/229/29260X-2302.pdf }
+    - { titel: 'bpb, Aus Politik und Zeitgeschichte: Agrarökologische Probleme der Tropen', url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/535832/agraroekologische-probleme-der-tropen/ }
+- id: palmoel
+  titel: Plantagen, Palmöl und fairer Handel
+  begriffe: [Plantage, Monokultur, Ölpalme, cash crop, Fairtrade, RSPO, Zertifizierung]
+  einfach: 'Palmöl steckt in Keksen, Seife und Kraftstoff. Die Ölpalme liefert sehr viel Öl, aber für ihre Plantagen wurde viel Regenwald gerodet.'
+  text: >-
+    Plantagen bauen auf großer Fläche eine einzige Pflanze für den Weltmarkt an, etwa Bananen, Kautschuk oder Ölpalmen. Rund 84
+    Prozent des Palmöls kommen aus Indonesien und Malaysia. Die Ölpalme bringt im Mittel 3,4 Tonnen Öl je Hektar, Raps etwa 0,7 und
+    Soja 0,4. Ein Ersatz durch andere Öle bräuchte deshalb viel mehr Fläche. Dem stehen gerodeter Regenwald, trockengelegte Moore,
+    Landkonflikte und die Anfälligkeit der Monokultur gegenüber. Für Millionen Kleinbauern ist Palmöl zugleich ein wichtiges
+    Einkommen. Siegel wie RSPO schließen Rodungen teilweise aus, Umweltverbänden gehen sie nicht weit genug. Fairer Handel setzt beim
+    Preis an: Fairtrade garantiert Erzeugern für viele Waren einen Mindestpreis und zahlt eine Prämie für gemeinsame Projekte.
+  verweis: { text: Indonesien und Malaysia im Vergleich, pfad: '/vergleich?laender=IDN,MYS' }
+  quellen:
+    - { titel: 'OroVerde: Positionspapier Palmöl', url: https://www.regenwald-schuetzen.org/fileadmin/user_upload/pdf/Position/positionspapieroroverde-palmoel.pdf }
+    - { titel: 'WWF: Überblick zur Nachhaltigkeitsproblematik im Palmölsektor', url: https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Landwirtschaft/WWF-UBA-Ueberblick-Nachhaltigkeitsproblematik-Palmoelsektor.pdf }
+    - { titel: 'Fairtrade Deutschland: Fairtrade-Standards', url: https://www.fairtrade-deutschland.de/was-ist-fairtrade/fairtrade-standards }
+- id: agroforst
+  titel: Felder unter Bäumen
+  begriffe: [Agroforstwirtschaft, Ecofarming, Mischkultur, Stockwerkanbau, Gründüngung, Mulch, Konturpflanzung]
+  einfach: 'Manche Bauern in den Tropen pflanzen Bäume, Sträucher und Gemüse auf dasselbe Feld. Das ist wie ein kleiner Wald. Der Boden bleibt bedeckt und geschützt.'
+  text: >-
+    Agroforstwirtschaft verbindet Bäume mit Feldfrüchten oder Tieren auf derselben Fläche. Sie ahmt die Stockwerke des Regenwalds
+    nach. Tiefe Baumwurzeln holen Nährstoffe herauf, die Feldfrüchte nicht mehr erreichen. Das Laub bedeckt den Boden, bremst den
+    Regen und bringt Humus. Holz, Früchte und Futter kommen als Ernte hinzu, und verschiedene Pflanzen fallen selten alle zugleich
+    aus. In Ruanda, einem der am dichtesten besiedelten Länder Afrikas, wurde ab Ende der 1970er Jahre das Ecofarming erprobt:
+    Terrassen und Baumreihen quer zum Hang, Mischkulturen, Gründüngung, Mulch und Stallmist statt teurer Zukäufe. Die Grenzen
+    liegen im hohen Arbeitsaufwand, in kleinen Höfen und darin, dass Bäume erst nach Jahren etwas einbringen.
+  quellen:
+    - { titel: 'Klett, TERRA: Ecofarming in Ruanda', url: https://www2.klett.de/sixcms/media.php/229/29260X-4302.pdf }
+    - { titel: 'Egger und Rottach: Methods of Ecofarming in Rwanda', url: https://jarts.info/index.php/tropenlandwirt/article/view/1094 }
 - id: korallenriffe
   titel: Korallenriffe
   einfach: 'Riffe werden von winzigen Tieren gebaut, den Korallen. Sie brauchen warmes, klares und helles Wasser. Wird das Meer zu warm, bleichen sie aus und können sterben.'
@@ -96,3 +201,18 @@
   zeige: { text: Wo noch Natur übrig ist, feld: schutz }
   quellen:
     - { titel: 'IPBES: Global Assessment', url: https://www.ipbes.net/news/Media-Release-Global-Assessment }
+- id: nachhaltigkeit
+  titel: Was nachhaltig bedeutet
+  begriffe: [Nachhaltigkeit, Drei-Säulen-Modell, Nachhaltigkeitsdreieck, Vorrangmodell, Brundtland-Bericht, Carlowitz]
+  einfach: 'Nachhaltig leben heißt, nur so viel zu verbrauchen, dass auch die Menschen nach uns gut leben können. Wer einen Wald nutzt, fällt nur so viel, wie nachwächst.'
+  text: >-
+    Der Gedanke stammt aus der Forstwirtschaft. Hans Carl von Carlowitz forderte 1713, nur so viel Holz zu schlagen, wie nachwächst.
+    Der Brundtland-Bericht der Vereinten Nationen machte daraus 1987 einen Grundsatz für alle Lebensbereiche: Entwicklung soll die
+    Bedürfnisse der Gegenwart erfüllen, ohne künftigen Generationen die Möglichkeit dazu zu nehmen. Das Drei-Säulen-Modell stellt
+    Umwelt, Wirtschaft und Soziales gleichrangig nebeneinander. Kritiker wenden ein, dass dabei eine Säule schwach sein darf, solange
+    die anderen tragen. Das Nachhaltigkeitsdreieck betont deshalb den Zusammenhang aller drei. Vorrangmodelle gehen weiter: Ohne
+    intakte Umwelt gibt es auf Dauer keine Gesellschaft und ohne sie keine Wirtschaft. Wer ein Projekt beurteilt, sollte sagen,
+    welches Modell er zugrunde legt.
+  quellen:
+    - { titel: 'bpb, Aus Politik und Zeitgeschichte: Was ist Nachhaltigkeit?', url: https://www.bpb.de/shop/zeitschriften/apuz/188663/was-ist-nachhaltigkeit-dimensionen-und-chancen/ }
+    - { titel: 'Universität Potsdam: Perspektiven für morgen', url: https://publishup.uni-potsdam.de/opus4-ubp/files/5829/perspektiven_fuer_morgen_s22_40.pdf }
