@@ -9,7 +9,7 @@ Stand: 29. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
 | 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
-| 6 Simulationen | 11 fertig, für Version 1.0 folgt Stadtentwicklung, sechs weitere sind zurückgestellt |
+| 6 Simulationen | 12 fertig, alle für Version 1.0. Sechs weitere sind zurückgestellt |
 | 7 GIS-Labor | zurückgestellt, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | Deutschland und Saarland fertig bis auf die Lücken unten, andere Regionen zurückgestellt |
 | 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
@@ -96,7 +96,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Lücken im Lernsystem
 
-- Es gibt 248 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
+- Es gibt 251 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
 - Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
 - Das Kartenquiz zu Flüssen und Gebirgen zeigt nur Flüsse, die in Natural Earth stehen. Lech, Havel, Lahn, Werra und Fulda fehlen dort oder sind nicht brauchbar.
@@ -104,13 +104,12 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Stand der Simulationen
 
-Fertig sind Plattentektonik, Vulkanausbruch, Erdbebenwellen, Klimazonen, Treibhauseffekt, Gletscherschmelze, Bevölkerungswachstum, Wasserkreislauf, Meeresspiegelanstieg sowie Flussentwicklung und Erosion in einem gemeinsamen Modell. Tests prüfen sie gegen bekannte Werte und auf Erhaltung von Energie, Masse und Personenzahl.
+Fertig sind Plattentektonik, Vulkanausbruch, Erdbebenwellen, Klimazonen, Treibhauseffekt, Gletscherschmelze, Bevölkerungswachstum, Wasserkreislauf, Meeresspiegelanstieg, Stadtentwicklung sowie Flussentwicklung und Erosion in einem gemeinsamen Modell. Tests prüfen sie gegen bekannte Werte und auf Erhaltung von Energie, Masse und Personenzahl.
 
 | Offen | Für 1.0 | Was es schon gibt |
 |---|---|---|
 | Meeresströmungen | später | Strömungen aus Bojendaten, ohne Modell der Antriebe |
 | Vegetationsveränderungen, Landnutzungsänderungen | später | Karten seit 850 und Klimaraum der Lebensräume |
-| Stadtentwicklung | ja | Städtezahlen und Themen, ohne Rechnung |
 | Migration | später | Bestände und Ströme, ohne Rechnung |
 | Gebirgsbildung | später | Texte. Hebung gegen Abtragung zeigt schon das Flussmodell, die Verdickung der Kruste das Plattenmodell |
 | Kontinentaldrift | später | Rekonstruierte Karten der letzten 540 Millionen Jahre |
@@ -120,6 +119,7 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 - Plattentektonik: Ein ausgedachter Ozean mit festen Geschwindigkeiten und nur einem Graben. Welche Kräfte die Platten antreiben, wird nicht berechnet. Taucht der Rücken ab, während der Ozean noch wächst, endet das Modell mit einem Hinweis. Transformstörungen fehlen, weil alles in einer Ebene liegt.
 - Vulkanausbruch: Gleichmäßige Strömung in einem runden Schlot mit vier echten Magmen. Der Durchmesser des Schlots ist an die beobachtete Förderung angepasst, beim Kilauea auch Wassergehalt und Überdruck. Tempo, Höhe und Dauer folgen daraus. Pyroklastische Ströme, Einsturz der Kammer, Wind und Kontakt mit Grundwasser fehlen.
 - Klimazonen: Temperatur je Breitenstreifen aus der Energiebilanz, ohne Regen und damit ohne Trockenzonen. Global ergeben sich 14,5 °C, gemessen sind 14,2 °C. Im Winter friert zu viel Meer zu, die Antarktis ist im Inneren gut 10 °C zu warm, der Äquator etwa 3 °C.
+- Stadtentwicklung: Eine ausgedachte Stadt mit einem Zentrum und gleichen Einkommen. Vier Größen sind an die westdeutsche Statistik angepasst. Danach trifft das Modell ohne weitere Anpassung die Wohnfläche von 1993 auf 10 % und den Zusammenhang von Dichte und Stadtgröße in Europa. Staus, Nebenzentren, soziale Trennung und Leerstand fehlen.
 - Erdbebenwellen: Unter 15° Entfernung fehlen S-Wellen teilweise, weil die langsame Schicht im oberen Mantel eine Lücke lässt. Der Regler beginnt deshalb bei 15°.
 - Treibhauseffekt: Nach 70 Jahren mit 1 % Zuwachs ergeben sich 1,97 °C, der beste Wert des Weltklimarats ist 1,8 °C bei einer Spanne von 1,4 bis 2,2 °C.
 - Flussentwicklung: Gerechnet wird nur die Höhe des Flussbetts. Seitenerosion, Mäander, Talformen und Deltas fehlen. Wandernde Stufen flachen durch das Rechenverfahren ab.
@@ -131,9 +131,8 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 
 Der ursprüngliche Auftrag umfasst mehr, als der Unterricht braucht. Am 28. Dezember 2026 ist er deshalb gekürzt worden. Zu Version 1.0 fehlen noch:
 
-1. **Simulation Stadtentwicklung.** Sie nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
-2. **Lehrplan Erdkunde Saarland, Klassen 5 bis 10 und Grundkurs.** Das geht, sobald die Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus. Einführungsphase und Leistungskurs sind abgeglichen, siehe [LEHRPLAN.md](LEHRPLAN.md).
-3. **Schlussprüfung** der ganzen Anwendung. Dazu soll eine Lehrkraft Themen und Aufgaben gegenlesen.
+1. **Lehrplan Erdkunde Saarland, Klassen 5 bis 10 und Grundkurs.** Das geht, sobald die Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus. Einführungsphase und Leistungskurs sind abgeglichen, siehe [LEHRPLAN.md](LEHRPLAN.md).
+2. **Schlussprüfung** der ganzen Anwendung. Dazu soll eine Lehrkraft Themen und Aufgaben gegenlesen.
 
 ## Zurückgestellt
 

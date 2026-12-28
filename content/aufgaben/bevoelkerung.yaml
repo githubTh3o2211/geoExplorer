@@ -259,3 +259,32 @@ aufgaben:
       - { text: 'Weil bei genau zwei Kindern je Frau jede Bevölkerung wächst', warum: 'Unter etwa 2,1 schrumpft eine Bevölkerung ohne Zuwanderung auf lange Sicht.' }
       - { text: 'Weil jedes Jahr Millionen Menschen nach Indien einwandern', warum: 'Der Saldo ist negativ, es wandern mehr Menschen aus als ein.' }
     erklaerung: 'Das nennt man Schwung der Altersstruktur. Auf große Jahrgänge folgen viele Geburten, auch wenn jede Familie klein bleibt.'
+  - id: mitte-teuer
+    stufe: 2
+    thema: bodenpreise
+    art: wahl
+    frage: Warum ist eine gleich große Wohnung in der Stadtmitte meist teurer als am Stadtrand?
+    antworten:
+      - { text: 'Viele wollen dort wohnen, weil die Wege kurz sind', richtig: true }
+      - { text: 'In der Mitte sind die Häuser immer neuer', warum: 'Oft ist es umgekehrt. In der Mitte stehen viele alte Häuser.' }
+      - { text: 'Am Stadtrand darf man keine Miete verlangen', warum: 'Miete gibt es überall. Sie ist dort nur oft niedriger.' }
+    erklaerung: 'Der Platz in der Mitte ist knapp, und viele möchten ihn haben. Wer weiter draußen wohnt, zahlt weniger, braucht aber mehr Zeit und Geld für den Weg.'
+  - id: stadtflaeche-je-person
+    stufe: 3
+    thema: bodenpreise
+    art: zahl
+    frage: 'Eine Stadt wächst von 400.000 auf 500.000 Einwohner. Die Siedlungsfläche je Person steigt von 150 auf 300 Quadratmeter. Auf das Wievielfache wächst die Fläche der Stadt?'
+    loesung: 2.5
+    toleranz: 0.02
+    einheit: fach
+    erklaerung: 'Vorher sind es 400.000 mal 150 m², also 60 km². Nachher sind es 500.000 mal 300 m², also 150 km². Der größte Teil des Wachstums kommt vom Platz je Person: Er verdoppelt sich, die Einwohnerzahl steigt nur auf das 1,25-Fache.'
+  - id: baugrenze-folgen
+    stufe: 4
+    thema: bodenpreise
+    art: wahl
+    frage: 'Eine wachsende Stadt verbietet neue Häuser jenseits einer festen Grenze. Was sagt das Bodenrentenmodell voraus, wenn sonst alles gleich bleibt?'
+    antworten:
+      - { text: 'Die Dichte steigt, Wohnen wird teurer, und die Wohnfläche je Person bleibt kleiner', richtig: true }
+      - { text: 'Die Preise sinken, weil weniger Straßen gebaut werden müssen', warum: 'Gespart wird bei der Erschließung. Entscheidend ist aber, dass weniger Bauland zur Verfügung steht. Das hebt den Preis.' }
+      - { text: 'Nur am Rand ändert sich etwas, im Zentrum bleibt alles gleich', warum: 'Der Wohnungsmarkt hängt zusammen. Wer draußen nichts findet, sucht weiter innen, dadurch steigen die Preise überall.' }
+    erklaerung: 'Das Modell zeigt einen Zielkonflikt: weniger Flächenverbrauch und kürzere Wege gegen höhere Wohnkosten. Dichter bauen zu erlauben, mildert ihn.'

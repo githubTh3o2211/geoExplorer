@@ -456,3 +456,57 @@
   quellen:
     - { titel: 'Vereinte Nationen: World Population Prospects 2024, Methodik', url: 'https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf' }
     - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: 'https://population.un.org/wpp/' }
+- id: stadtentwicklung
+  titel: Eine Stadt wächst
+  satz: Lass eine Stadt von 1950 bis 2025 wachsen und sieh, was Wohlstand, Auto, Schnellbahn und Baugrenze aus ihr machen.
+  einfach: >-
+    Alle wollen kurze Wege. Darum ist Wohnen in der Mitte teuer, und dort stehen die Häuser dicht. Draußen ist es billiger, aber der
+    Weg ist länger. Werden die Menschen reicher, wollen sie größere Wohnungen. Fahren sie schnell mit dem Auto, können sie weiter weg
+    wohnen. Dann wächst die Stadt nach außen, auch wenn kaum mehr Menschen dazukommen. Häuser stehen aber sehr lange. Deshalb
+    sieht man einer Stadt noch nach vielen Jahren an, wie sie früher war.
+  text: >-
+    Jeder Haushalt wägt ab: nah am Zentrum wenig Fahrt und teure Fläche, am Rand viel Fahrt und billige Fläche. Weil niemand auf Dauer
+    schlechter wohnen will als andere, gleichen die Preise den Unterschied der Wege aus. Teurer Boden wird dicht bebaut, so entsteht das
+    Gefälle von der Mitte zum Rand. Zwei Kräfte haben es seit 1950 verflacht. Mit dem Einkommen stieg die Nachfrage nach
+    Wohnfläche, und das Auto machte Entfernung billig. Die Fläche der Modellstadt wächst dadurch fast auf das Dreifache, während die Zahl der
+    Einwohner nur um gut ein Drittel zunimmt. Eine Schnellbahn zieht die Stadt entlang ihrer Linien auseinander, dazwischen bleibt Land
+    frei. Eine Baugrenze hält die Stadt kompakt, aber Wohnen wird teurer und die Wohnungen bleiben kleiner. Welche Folge schwerer
+    wiegt, sagt das Modell nicht.
+  rechnung: >-
+    Grundlage ist das Stadtmodell von Alonso, Mills und Muth. Alle Arbeitsplätze liegen im Zentrum, jeder Haushalt gibt ein Viertel dessen, was nach den
+    Fahrten bleibt, fürs Wohnen aus. Für jedes Feld von 500 mal 500 Metern berechnet das Modell das günstigste Verkehrsmittel, den Preis und die
+    Dichte, bei denen alle Einwohner unterkommen und nirgends jemand durch einen Umzug besser wohnt. Gebaut wird, was sich zu diesem
+    Preis lohnt, im Jahr aber nur 8 % des Rückstands. Alte Häuser verschwinden viel langsamer. Einkommen folgen dem Bruttoinlandsprodukt je
+    Einwohner. Baukosten und Bodenpreis am Rand sind so gewählt, dass die Wohnfläche je Person für 1950 und heute stimmt und die Siedlungsfläche je
+    Person in diesem Zeitraum aufs Doppelte steigt.
+  gleichungen:
+    - { formel: 'Preis = ((Einkommen − Fahrtkosten) / Lebensstandard)⁴', text: 'Was jemand je m² Wohnfläche zahlen kann. Der Lebensstandard ist überall gleich. Die Hochzahl 4 folgt daraus, dass ein Viertel des Gelds ins Wohnen geht.' }
+    - { formel: 'Wohnfläche = (Einkommen − Fahrtkosten) / (4 · Preis)', text: 'Je Person. Am Rand ist der Preis niedriger und die Wohnung größer.' }
+    - { formel: 'Bebauung = (¾ · Preis / Baukosten)³', text: 'Wohnfläche je m² Stadtfläche, die sich lohnt. Ein Viertel der Kosten entfällt auf den Boden, drei Viertel auf den Bau.' }
+    - { formel: 'Fahrtkosten = 330 · (Zeit · Stundenwert + km · Kosten je km)', text: 'Je Person im Jahr. Eine Stunde Fahrt zählt heute 10 Euro und früher im gleichen Verhältnis zum Einkommen.' }
+  grenzen:
+    - Die Stadt ist ausgedacht. Flüsse, Berge, Nachbarstädte und die Zerstörung im Krieg fehlen.
+    - Alle Arbeitsplätze liegen im Zentrum. In Wirklichkeit gibt es Nebenzentren, Gewerbegebiete am Rand und Arbeit zu Hause.
+    - Alle Haushalte haben dasselbe Einkommen. Arme und reiche Viertel, Segregation und Gentrifizierung kann das Modell nicht zeigen.
+    - Staus fehlen. Fahren viele mit dem Auto, sinkt in Wirklichkeit das Tempo.
+    - Ob die Menschen kommen oder gehen, legst du fest. Schrumpft die Stadt, fallen im Modell die Preise, leere Wohnungen zeigt es nicht.
+    - Fahrten je Person, Stundenwert, Bautempo und das frühere Tempo sind Annahmen. Verlass dich auf die Richtung einer Änderung mehr als auf die genaue Zahl.
+    - Mietrecht, sozialer Wohnungsbau, Steuern und Bebauungspläne fehlen bis auf die Baugrenze.
+  versuche:
+    - { titel: Ohne neuen Wohlstand, text: 'Gleich viele Menschen kommen dazu, aber niemand wird reicher. Wie weit wächst die Stadt jetzt?', werte: { wohlstand: 1 } }
+    - { titel: Teures Autofahren, text: 'Jeder Kilometer kostet 60 Cent. Achte auf das Verkehrsmittel und auf die Dichte im Zentrum.', werte: { kosten: 60 } }
+    - { titel: Schnellbahn statt Auto, text: 'Vier Linien fahren 60 km/h, das Auto ist teuer. Welche Form bekommt die Stadt?', werte: { bahn: 60, kosten: 60 } }
+    - { titel: Baugrenze bei 5 Kilometern, text: 'Das Umland bleibt frei. Vergleiche Wohnkosten und Wohnfläche mit der Stadt ohne Grenze.', werte: { grenze: 5 } }
+    - { titel: Die Stadt schrumpft, text: 'Am Ende leben hier nur noch 200.000 Menschen. Die Straßen und Häuser am Rand sind trotzdem da.', werte: { einwohner: 200 } }
+  mehr:
+    - { text: Warum Wohnen in der Mitte teuer ist, pfad: '/bevoelkerung#bodenpreise' }
+    - { text: Raus aus der Stadt und zurück, pfad: '/bevoelkerung#stadt-umland' }
+    - { text: Mieten in deutschen Kreisen, pfad: '/deutschland?feld=miete' }
+  quellen:
+    - { titel: 'Duranton und Puga 2014: Urban Land Use (PDF)', url: https://realestate.wharton.upenn.edu/wp-content/uploads/2017/03/771.pdf }
+    - { titel: 'Ahlfeldt, Redding, Sturm und Wolf 2015: The Economics of Density, Berlin (PDF)', url: https://personal.lse.ac.uk/sturmd/papers/Ahlfeldt-Redding-Sturm-Wolf-ECTA-2015.pdf }
+    - { titel: 'Bundesbank: Lange Zeitreihen, Bruttoinlandsprodukt je Einwohner (PDF)', url: https://www.bundesbank.de/resource/blob/907070/9e8448470895aa510d91d1f9819dd728/mL/2023-03-30-09-22-21-lange-zeitreihen-data.pdf }
+    - { titel: 'Friedrich-Ebert-Stiftung: Wohnfläche je Person 1950 bis 1993', url: https://library.fes.de/fulltext/stabsabteilung/00518.htm }
+    - { titel: 'Umweltbundesamt: Wohnfläche je Person 2011 bis 2025 (PDF)', url: https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/2_Tab_Wohnungen-Wohnflaeche_2026-12-11.pdf }
+    - { titel: 'Umwelt im Unterricht: Siedlungsfläche je Person seit 1950 (PDF)', url: https://www.umwelt-im-unterricht.de/hintergrund/die-konkurrenz-um-knappe-flaechen/print.pdf }
+    - { titel: 'Lemoy und Caruso: Dichte in 300 europäischen Städten (PDF)', url: https://arxiv.org/pdf/1704.06508 }

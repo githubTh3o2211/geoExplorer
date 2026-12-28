@@ -114,8 +114,8 @@
       umfang: 12 Stunden
       inhalte:
         - { text: 'Was eine Stadt ist, Zentralität und Stadttypen aus verschiedenen Epochen', stand: da, pfade: ['/bevoelkerung#stadtbegriff', '/bevoelkerung#stadttypen', '/bevoelkerung#verstaedterung'] }
-        - { text: 'Aufbau der Stadt: City, Viertel und ihre Aufgaben', stand: da, pfade: ['/bevoelkerung#city', '/bevoelkerung#wohnen'] }
-        - { text: 'Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung', stand: da, pfade: ['/bevoelkerung#stadt-umland', '/bevoelkerung#gentrifizierung'] }
+        - { text: 'Aufbau der Stadt: City, Viertel und ihre Aufgaben', stand: da, pfade: ['/bevoelkerung#bodenpreise', '/bevoelkerung#city', '/bevoelkerung#wohnen'] }
+        - { text: 'Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung', stand: da, pfade: ['/simulation/stadtentwicklung', '/bevoelkerung#stadt-umland', '/bevoelkerung#gentrifizierung'] }
         - { text: 'Leitbilder von der Gartenstadt bis zur nachhaltigen Stadt', stand: da, pfade: ['/bevoelkerung#leitbilder'] }
         - { text: 'Stadtklima und Stadtökologie', stand: da, pfade: ['/bevoelkerung#stadtklima'] }
     - id: lk-europa

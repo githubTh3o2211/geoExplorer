@@ -179,6 +179,24 @@
   quellen:
     - { titel: 'Diercke: Wie entwickeln sich Städte?', url: https://diercke.de/node/3374 }
     - { titel: 'Klett, TERRA: Die City', url: https://www2.klett.de/sixcms/media.php/229/29260X-8401.pdf }
+- id: bodenpreise
+  titel: Warum Wohnen in der Mitte teuer ist
+  begriffe: [Bodenrente, Bodenrentenmodell, Alonso, Lagerente, Dichtegefälle, Flächenverbrauch, Zersiedelung, Stadtentwicklung]
+  einfach: 'Viele möchten nah an Arbeit und Läden wohnen, aber dort ist wenig Platz. Darum ist der Boden in der Mitte teuer, und man baut hoch und dicht. Weiter draußen kostet er weniger, dafür ist der Weg länger.'
+  text: >-
+    Das Bodenrentenmodell, in den 1960er-Jahren von William Alonso ausgearbeitet, erklärt die Stadt aus einem Tausch: kurzer Weg gegen viel
+    Fläche. Der Preis des Bodens sinkt vom Zentrum nach außen genau so, dass er die höheren Fahrtkosten ausgleicht. Wo Boden teuer ist, wird dichter
+    gebaut, und die Wohnungen sind kleiner. Messungen in rund 300 europäischen Städten bestätigen das Gefälle: Die Einwohnerdichte
+    nimmt nach außen ab, und größere Städte sind in der Mitte dichter. Steigende Einkommen und billigere Fahrten flachen es ab, die Stadt dehnt sich ins
+    Umland. In Deutschland kamen 1950 auf jede Person rund 300 Quadratmeter Siedlungsfläche, später 618. Weltweit gilt als Faustregel: Verdoppelt sich
+    die Einwohnerzahl, verdreifacht sich die Fläche der Stadt. Echte Städte weichen vom Modell ab, weil sie mehrere Zentren haben und weil Planung,
+    Geschichte und Gelände mitreden.
+  verweis: { text: 'Simulation: Eine Stadt wächst', pfad: '/simulation/stadtentwicklung' }
+  quellen:
+    - { titel: 'Duranton und Puga 2014: Urban Land Use (PDF)', url: https://realestate.wharton.upenn.edu/wp-content/uploads/2017/03/771.pdf }
+    - { titel: 'Lemoy und Caruso: Dichte in 300 europäischen Städten (PDF)', url: https://arxiv.org/pdf/1704.06508 }
+    - { titel: 'Umwelt im Unterricht: Siedlungsfläche je Person seit 1950 (PDF)', url: https://www.umwelt-im-unterricht.de/hintergrund/die-konkurrenz-um-knappe-flaechen/print.pdf }
+    - { titel: 'Lincoln Institute: Verdoppelte Bevölkerung, dreifache Fläche', url: https://www.lincolninst.edu/publications/articles/boundary-issues/ }
 - id: stadt-umland
   titel: Raus aus der Stadt und zurück
   begriffe: [Urbanisierung, Suburbanisierung, Desurbanisierung, Reurbanisierung, Speckgürtel, Zersiedelung, Pendler]

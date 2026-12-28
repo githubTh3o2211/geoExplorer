@@ -12,6 +12,7 @@ import * as zonen from '../../src/simulation/klimazonen.ts';
 import * as platten from '../../src/simulation/platten.ts';
 import { START, pfad, rechneAnstieg, rechneMeeresspiegel } from '../../src/simulation/meeresspiegel.ts';
 import { liesWerte, raste } from '../../src/simulation/modell.ts';
+import * as stadt from '../../src/simulation/stadt.ts';
 import { C_OBEN, C_TIEF, bodenstrahlung, rechneTreibhaus } from '../../src/simulation/treibhaus.ts';
 import * as vulkan from '../../src/simulation/vulkan.ts';
 import { ORTE, OHNE_AENDERUNG, abfluss, rechneJahr, summe as jahr, tageslaenge, verdunstungsbedarf, type Monat, type Ort } from '../../src/simulation/wasserhaushalt.ts';
@@ -26,6 +27,34 @@ const wasserort = (id: string): Ort => { const o = ORTE.find((x) => x.id === id)
 const berg = (id: string) => vulkan.VULKANE.find((x) => x.id === id)!;
 const auswahl = (id: string): string[] => (id === 'wasserkreislauf' ? ORTE.map((o) => o.id) : id === 'vulkanausbruch' ? vulkan.VULKANE.map((x) => x.id) : AUSWAHL), startwert = (id: string, x: string) => (id === 'wasserkreislauf' ? wasserort(x) : id === 'vulkanausbruch' ? berg(x) : volk(x));
 
+describe('Stadtentwicklung', () => {
+  const V = stadt.VORGABE, l = stadt.rechneStadt(V), a = l[0], z = l.at(-1)!, ende = (w: Partial<typeof V>) => stadt.rechneStadt({ ...V, ...w } as typeof V).at(-1)!, je = (x: stadt.Jahr) => (x.flaeche * 1e6) / x.einwohner, km2 = stadt.ZELLE ** 2;
+  it('das Raster deckt den Kreis ab, und alle Einwohner haben eine Wohnung', () => {
+    expect(stadt.ZELLEN.reduce((s, c) => s + c.n * km2, 0) / (Math.PI * (stadt.WEIT * stadt.ZELLE) ** 2)).toBeCloseTo(1, 1);
+    for (const v of [...l, ende({ einwohner: 200 }), ende({ grenze: 4 })]) { expect(stadt.ZELLEN.reduce((s, c, k) => s + v.dichte[k] * c.n * km2, 0) / v.einwohner).toBeCloseTo(1, 6); expect(v.anteil.auto + v.anteil.bahn + v.anteil.nah).toBeCloseTo(1, 6); }
+  });
+  it('überall lebt es sich gleich gut, und ein Viertel des Rests geht ins Wohnen', () => {
+    // Nutzen c^(3/4) · q^(1/4) aus Preis und Fahrtkosten nachgerechnet, unabhängig von der Preisformel
+    const nutzen = stadt.ZELLEN.flatMap((c, k) => { if (z.bau[k] < 0.01) return []; const rest = z.einkommen - stadt.fahrtkosten(c.x, c.y, z.jahr, z.einkommen, V).kosten, q = (z.bau[k] * 1e6) / z.dichte[k]; expect((q * z.preis[k]) / rest).toBeCloseTo(0.25, 6); return [(rest - q * z.preis[k]) ** 0.75 * q ** 0.25]; });
+    expect(nutzen.length).toBeGreaterThan(50); expect(Math.max(...nutzen) / Math.min(...nutzen)).toBeCloseTo(1, 6);
+  });
+  it('erfüllt die Bedingung von Alonso und Muth: Preisgefälle mal Wohnfläche gleich Fahrtkosten je km', () => {
+    const k = (i: number) => stadt.ZELLEN.findIndex((c) => c.i === i && c.j === 0), t = (i: number) => stadt.fahrtkosten(i * stadt.ZELLE, 0, a.jahr, a.einkommen, V).kosten;
+    for (const i of [2, 4, 6]) { const q = (a.bau[k(i)] * 1e6) / a.dichte[k(i)]; expect(((a.preis[k(i - 1)] - a.preis[k(i + 1)]) * q) / (t(i + 1) - t(i - 1))).toBeCloseTo(1, 1); }
+  });
+  it('trifft die vier Werte, an die es angepasst ist: 14 und 49,5 m² Wohnfläche, doppelte Siedlungsfläche je Person', () => { expect(a.wohnen / 14).toBeCloseTo(1, 1); expect(z.wohnen / 49.5).toBeCloseTo(1, 1); expect(je(z) / je(a) / (618 / 300)).toBeCloseTo(1, 1); expect(je(z)).toBeGreaterThan(219); expect(je(z)).toBeLessThan(618); });
+  it('trifft, woran es nicht angepasst ist: 37 m² Wohnfläche im Jahr 1993 und dichtere Zentren in größeren Städten', () => {
+    expect(Math.abs(l[1993 - 1950].wohnen / 37 - 1)).toBeLessThan(0.1);
+    // Lemoy und Caruso: Dichte im Zentrum wächst mit der dritten Wurzel der Einwohnerzahl
+    const hoch = Math.log(ende({ einwohner: 1100 }).dichte[0] / ende({ einwohner: 275 }).dichte[0]) / Math.log(4); expect(hoch).toBeGreaterThan(0.25); expect(hoch).toBeLessThan(0.45);
+  });
+  it('schnellere und billigere Fahrten dehnen die Stadt, Armut und teures Fahren halten sie dicht', () => {
+    const dicht = (x: stadt.Jahr) => x.dichte[0]; for (const [mehr, weniger] of [[ende({ auto: 60 }), ende({ auto: 15 })], [ende({ kosten: 0 }), ende({ kosten: 60 })], [ende({ wohlstand: 8 }), ende({ wohlstand: 1 })]]) { expect(mehr.flaeche).toBeGreaterThan(z.flaeche); expect(z.flaeche).toBeGreaterThan(weniger.flaeche); expect(dicht(mehr)).toBeLessThan(dicht(z)); expect(dicht(weniger)).toBeGreaterThan(dicht(z)); }
+  });
+  it('Baugrenze: kompakter, teurer, kleinere Wohnungen. Was 1950 schon stand, bleibt', () => { const g = ende({ grenze: 5 }); expect(g.flaeche).toBeLessThan(0.6 * z.flaeche); expect(stadt.mietpreis(g).zentrum).toBeGreaterThan(stadt.mietpreis(z).zentrum); expect(g.wohnen).toBeLessThan(z.wohnen); expect(g.rand).toBeLessThanOrEqual(Math.max(5, a.rand)); });
+  it('Schnellbahn: Die Stadt wächst entlang der Achsen, zwischen ihnen nicht', () => { const b = ende({ bahn: 60, kosten: 60 }), ohne = ende({ kosten: 60 }), weit = (x: stadt.Jahr, wo: (c: (typeof stadt.ZELLEN)[number]) => boolean) => Math.max(...stadt.ZELLEN.map((c, k) => (wo(c) && x.bebaut[k] > 0.05 ? c.r : 0))); expect(weit(b, (c) => c.j === 0)).toBeGreaterThan(1.5 * weit(ohne, (c) => c.j === 0)); expect(weit(b, (c) => c.i === c.j)).toBeLessThan(1.2 * weit(ohne, (c) => c.i === c.j)); expect(b.anteil.bahn).toBeGreaterThan(0.5); });
+  it('eine schrumpfende Stadt behält ihre Fläche', () => { const s = stadt.rechneStadt({ ...V, einwohner: 200 }); s.forEach((x, i) => i && expect(x.flaeche).toBeGreaterThanOrEqual(s[i - 1].flaeche - 1e-9)); expect(s.at(-1)!.dichte[0]).toBeLessThan(z.dichte[0]); expect(stadt.mietpreis(s.at(-1)!).zentrum).toBeLessThan(stadt.mietpreis(z).zentrum); });
+});
 describe('Erdbebenwellen', () => {
   const b = wellenbild(0), min = (l: typeof b.p, g: number) => ankunft(l, g)?.zeit ?? NaN;
   // Laufzeiten der Tabellen zu PREM und zum Referenzmodell ak135, auf wenige Sekunden gleich

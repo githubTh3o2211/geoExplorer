@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+- Simulation Stadtentwicklung: Eine Stadt wächst von 1950 bis 2025, je nach Wohlstand, Auto, Schnellbahn, Baugrenze und Einwohnerzahl. Mit Stadtplan, Schnitt, Wohnkosten und Dichte. Neues Thema zu Bodenpreisen mit drei Aufgaben
+- Behoben: Die Linkprüfung schnitt Adressen am Komma ab
 - Deutschland: Karte der Länder, Kreise und Gemeinden mit 18 Kennwerten aus Zensus 2022, Eurostat, Wetterdienst und amtlichen Geodaten, Vergleich zweier Gebiete mit Zeitreihen, Ranglisten, elf Themen und 13 Aufgaben
 - Saarland: Karte mit 52 Gemeinden, 396 Ortsteilen, feinem Relief, Gewässern, Flächennutzung, Schutzgebieten, Straßen, Bahnen, Gruben und Bauwerken, eigene Abschnitte zum Landkreis St. Wendel und zum Bostalsee, zwölf Themen und zwölf Aufgaben
 - Zwei neue Lernpfade: Zu Hause im Saarland, Deutschland auf Karten lesen
