@@ -24,6 +24,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/mensch` | Bevölkerungskarte, Altersaufbau, Städte und Wanderung |
 | `src/wirtschaft` | Wirtschaftskarte mit Verkehrsnetz, Anteile je Jahr als gestapelte Säulen |
 | `src/politik` | Mitgliedschaften, Staatsformen, historische Grenzen, Meereszonen, Antarktis |
+| `src/simulation` | Rechenmodelle ohne Oberfläche, in `modelle` ihre Bilder, Regler und Messwerte |
 | `src/lernen` | Aufgabenarten, Quiz aus den Daten, Karteikasten, stumme Karte |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
@@ -57,6 +58,8 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
 
 **Strömungen gestaucht gezeichnet.** Der Golfstrom ist rund zwanzigmal so schnell wie das offene Meer. Die Teilchen auf der Karte bewegen sich deshalb mit der Wurzel des Tempos, die Richtung bleibt unverändert. Zahlen in Texten und Tabellen sind immer die wahren Werte, die Seite weist darauf hin. `Stroemung` in `src/karte` zeichnet Wind und Meer mit demselben Verfahren.
+
+**Simulationen rechnen den ganzen Verlauf auf einmal.** Ein Modell ist eine reine Funktion von den Reglerwerten zu einer Liste von Zuständen. Die Oberfläche zeigt einen davon. Deshalb sind Abspielen, Einzelschritte und Zurücksetzen für alle Modelle gleich, der Verlauf hängt nicht vom Tempo des Rechners ab, und Unit-Tests prüfen jedes Modell ohne Browser. Reglerwerte stehen in der Adresse, der Zeitpunkt nicht.
 
 **Quizfragen aus den Daten, Aufgaben von Hand.** Länder, Flaggen, Städte und Klimadiagramme fragt die Anwendung aus ihren eigenen Daten ab. Unit-Tests bauen jede mögliche Frage in jeder Stufe und prüfen, ob es genau eine richtige Antwort gibt. Aufgaben mit fachlichen Zusammenhängen sind geschrieben und stützen sich auf die belegten Thementexte. Zu jeder falschen Antwort steht, was daran falsch ist, das Schema verlangt es.
 

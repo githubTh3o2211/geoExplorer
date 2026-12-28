@@ -1,0 +1,153 @@
+- id: erdbebenwellen
+  titel: Erdbebenwellen
+  satz: Lass ein Beben los und verfolge, wie seine Wellen durch die Erde laufen, sich krümmen und am Kern hängen bleiben.
+  einfach: >-
+    Bei einem Erdbeben laufen Wellen durch die ganze Erde. Die schnellen P-Wellen drücken und dehnen das Gestein wie eine
+    Ziehharmonika. Die langsameren S-Wellen schütteln es quer zur Laufrichtung. Der äußere Erdkern ist flüssig, und durch
+    Flüssigkeit kommen S-Wellen nicht hindurch. Darum gibt es auf der anderen Seite der Erde Orte, an denen keine S-Welle
+    ankommt. So haben Forscher herausgefunden, wie es im Inneren aussieht, ohne je dort gewesen zu sein.
+  text: >-
+    Mit der Tiefe nimmt die Geschwindigkeit der Wellen meist zu. Deshalb laufen sie nicht geradeaus, sondern werden nach
+    oben gebogen und tauchen in einiger Entfernung wieder auf. P-Wellen sind Druckwellen und durchqueren festes wie flüssiges
+    Material. S-Wellen sind Scherwellen und brauchen festes Gestein. An der Grenze zum flüssigen äußeren Kern sinkt die
+    Geschwindigkeit der P-Wellen sprunghaft von fast 14 auf rund 8 km/s. Sie werden dadurch zum Erdmittelpunkt hin
+    gebrochen. So entsteht ein Bereich, den keine direkte P-Welle erreicht, die Schattenzone zwischen ungefähr 100° und 140°
+    Entfernung. Schwache Wellen treffen auch dort ein, zurückgeworfen vom inneren Kern. An ihnen erkannte Inge Lehmann 1936,
+    dass es den inneren Kern gibt.
+  rechnung: >-
+    Das Modell schickt vom Herd über 1.000 Strahlen in alle Richtungen. In jeder Schale der Erde gelten die Geschwindigkeiten des
+    Referenzmodells PREM. Weg und Laufzeit folgen daraus mit dem Brechungsgesetz, ohne Anpassung an gemessene Laufzeiten.
+    Trotzdem treffen sie die bekannten Werte gut. Für 60° Entfernung ergeben sich rund 10 Minuten für die P-Welle und gut 18
+    Minuten für die S-Welle.
+  gleichungen:
+    - { formel: 'p = r · sin(i) / v(r)', text: 'Brechungsgesetz in einer Kugel. r ist der Abstand vom Erdmittelpunkt, i der Winkel gegen die Senkrechte, v die Geschwindigkeit. Der Wert p bleibt auf dem ganzen Weg gleich.' }
+    - { formel: 't = ∫ ds / v(r)', text: 'Die Laufzeit t ist die Summe aller Wegstücke ds, geteilt durch die Geschwindigkeit dort.' }
+  grenzen:
+    - Die Erde ist hier eine Kugel, in der sich das Gestein nur mit der Tiefe ändert. Echte Laufzeiten weichen je nach Gegend um einige Sekunden ab.
+    - Gezeigt werden Laufzeiten, keine Stärken. Wie heftig eine Welle ankommt, sagt das Modell nicht.
+    - Es fehlen Oberflächenwellen, die langsamer sind und oft die größten Schäden anrichten, außerdem Wellen, die an der Oberfläche oder am Kern zurückgeworfen werden oder ihre Art wechseln. Nur Strahlen, die der innere Kern vollständig zurückwirft, sind enthalten.
+    - Um den Rand des Kerns gebeugte Wellen fehlen. In Wirklichkeit ist der Rand der Schattenzone deshalb unscharf.
+    - Erdbeben lassen sich damit nicht vorhersagen.
+  versuche:
+    - { titel: Kurz vor dem Schatten, text: 'Bei 95° kommen beide Wellen noch an. Sie streifen den Kern fast.', werte: { tiefe: 10, ort: 95 } }
+    - { titel: Mitten im Schatten, text: 'Bei 110° erreicht keine direkte Welle die Station.', werte: { tiefe: 10, ort: 110 } }
+    - { titel: Auf der anderen Seite der Erde, text: 'Bei 170° kommt die P-Welle quer durch den Kern an, die S-Welle nicht.', werte: { tiefe: 10, ort: 170 } }
+    - { titel: Ein sehr tiefes Beben, text: 'Aus 600 km Tiefe ist die P-Welle bei 60° fast eine Minute früher da.', werte: { tiefe: 600, ort: 60 } }
+  mehr:
+    - { text: Erdaufbau und Plattengrenzen in der Geologie, pfad: /geologie }
+    - { text: Beben der letzten Jahrzehnte auf dem Globus, pfad: '/globus?ebenen=beben,platten' }
+  quellen:
+    - { titel: 'Dziewonski und Anderson 1981: Preliminary reference Earth model', url: 'https://doi.org/10.1016/0031-9201(81)90046-7' }
+    - { titel: 'US Geological Survey: Shadow Zone', url: 'https://www.usgs.gov/media/videos/shadow-zone' }
+- id: treibhauseffekt
+  titel: Treibhauseffekt
+  satz: Erhöhe den CO₂-Gehalt der Luft und sieh, wie die Energiebilanz der Erde kippt und warum der Ozean die Erwärmung verzögert.
+  einfach: >-
+    Die Sonne wärmt den Boden, und der Boden strahlt Wärme ab. Gase wie CO₂ halten einen Teil dieser Wärme in der Luft
+    zurück. Ohne sie wäre es auf der Erde eisig kalt. Kommt mehr CO₂ dazu, geht weniger Wärme ins All, als von der Sonne
+    ankommt. Die Erde wird wärmer, bis beides wieder gleich ist. Weil der tiefe Ozean sehr langsam warm wird, dauert das
+    viele hundert Jahre.
+  text: >-
+    Im Gleichgewicht nimmt die Erde im Mittel rund 240 W/m² Sonnenstrahlung auf und gibt ebenso viel als Wärmestrahlung ab.
+    Der Boden strahlt deutlich mehr ab, knapp 390 W/m². Den Unterschied halten Wasserdampf, Wolken, CO₂ und andere
+    Gase zurück, das ist der natürliche Treibhauseffekt. Zusätzliches CO₂ verringert die Abstrahlung ins All. Dieser Antrieb
+    wächst mit dem Logarithmus. Jede Verdopplung bringt etwa gleich viel, rund 3,9 W/m². Die Oberfläche erwärmt sich, strahlt
+    mehr ab, und der Überschuss schrumpft. Ein Teil der Wärme wandert in den tiefen Ozean. Deshalb erwärmt sich die Erde noch
+    lange weiter, auch wenn die CO₂-Konzentration nicht mehr steigt.
+  rechnung: >-
+    Zwei Schichten tauschen Wärme aus, oben die Luft mit dem oberen Ozean, unten der tiefe Ozean. Verdoppelt sich das CO₂ mit
+    1 % Zuwachs im Jahr, zeigt das Modell nach 70 Jahren knapp 2 °C Erwärmung. Der Weltklimarat nennt für diesen Fall 1,8 °C
+    als besten Wert und 1,4 bis 2,2 °C als wahrscheinliche Spanne.
+  gleichungen:
+    - { formel: 'F = 3,93 · log₂(CO₂ / 280 ppm)', text: 'Antrieb F in W/m². Der Wert 3,93 je Verdopplung stammt aus dem sechsten Bericht des Weltklimarats.' }
+    - { formel: 'C · dT/dt = F − λ · T − γ · (T − Tₜ)', text: 'Obere Schicht mit der Erwärmung T. λ = 3,93 / Klimaempfindlichkeit beschreibt die zusätzliche Abstrahlung, C = 8 W·a/(m²·K) die Wärmekapazität.' }
+    - { formel: 'Cₜ · dTₜ/dt = γ · (T − Tₜ)', text: 'Tiefer Ozean mit Cₜ = 100 W·a/(m²·K). Den Austausch bestimmt γ = 0,7 W/(m²·K).' }
+  grenzen:
+    - Das Modell kennt nur den Mittelwert der ganzen Erde. Land erwärmt sich stärker als der Ozean und die Arktis am stärksten.
+    - Nur CO₂ ändert sich. Methan, Lachgas, Schwebstoffe, Vulkane und die Sonne bleiben unverändert.
+    - Eingestellt wird der CO₂-Gehalt der Luft, nicht der Ausstoß. Wie viel Wälder und Ozeane aufnehmen, rechnet das Modell nicht.
+    - Die Klimaempfindlichkeit ist fest vorgegeben. In Wirklichkeit ändert sie sich mit der Zeit und der Temperatur, und Schwankungen von Jahr zu Jahr fehlen.
+    - Die Jahre zählen ab Beginn des Anstiegs. Es sind keine Kalenderjahre und keine Vorhersage.
+  versuche:
+    - { titel: Verdopplung in 70 Jahren, text: 'Der Vergleichsfall der Klimaforschung mit 1 % Zuwachs im Jahr', werte: { zuwachs: 1, ende: 560, ecs: 3 } }
+    - { titel: Schnell auf 420 ppm, text: 'Etwa der Gehalt von 2023. Achte darauf, wie es weitergeht, wenn das CO₂ gleich bleibt.', werte: { zuwachs: 0.6, ende: 420, ecs: 3 } }
+    - { titel: Geringe Empfindlichkeit, text: 'Dieselbe Verdopplung mit 2 °C, dem unteren Rand der Spanne', werte: { zuwachs: 1, ende: 560, ecs: 2 } }
+    - { titel: Hohe Empfindlichkeit, text: 'Dieselbe Verdopplung mit 5 °C, dem oberen Rand der Spanne', werte: { zuwachs: 1, ende: 560, ecs: 5 } }
+  mehr:
+    - { text: Gemessene Temperatur und CO₂ in der Klimakunde, pfad: /klima }
+    - { text: Klimazonen bei hohem Ausstoß auf dem Globus, pfad: '/globus?ebenen=klima&klima=2071-585' }
+  quellen:
+    - { titel: 'Weltklimarat (IPCC) 2021: Sechster Bericht, Arbeitsgruppe I, Kapitel 7', url: 'https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter07.pdf' }
+    - { titel: 'Geoffroy und andere 2013: Transient Climate Response in a Two-Layer Energy-Balance Model', url: 'https://folk.uib.no/ngfhd/EarthClim/Publications/Papers/Geoffroy_etal_2012b.pdf' }
+- id: gletscherschmelze
+  titel: Gletscherschmelze
+  satz: Erwärme das Klima über einem Talgletscher und beobachte, wie lange das Eis braucht, um darauf zu antworten.
+  einfach: >-
+    Oben am Berg fällt mehr Schnee, als im Sommer schmilzt. Der Schnee wird zu Eis, und das Eis fließt langsam ins Tal. Unten
+    schmilzt es. Wird es wärmer, schmilzt unten mehr Eis, als von oben nachkommt. Der Gletscher wird erst dünner, dann
+    kürzer. Das dauert Jahrzehnte. Darum schrumpfen Gletscher auch dann noch weiter, wenn es nicht mehr wärmer wird.
+  text: >-
+    Ob ein Gletscher wächst, entscheidet sich an der Gleichgewichtslinie. Oberhalb fällt im Jahr mehr Schnee, als schmilzt, unterhalb
+    überwiegt die Schmelze. Mit der Temperatur steigt diese Linie, und die Fläche mit Zuwachs schrumpft. Das Eis fließt
+    durch sein eigenes Gewicht, umso schneller, je dicker und steiler es ist. Verliert der Gletscher an Dicke, fließt weniger
+    nach, und die Zunge zieht sich zurück. Flache Gletscher sind dick und lang und brauchen dafür besonders lange. Steile
+    antworten schneller. Ein Gletscher zeigt also oft noch die Folgen des Klimas früherer Jahrzehnte.
+  rechnung: >-
+    Berechnet wird ein Längsschnitt durch ein gerades Tal mit Stützstellen im Abstand von 100 m. Zuerst wächst der Gletscher,
+    bis er mit dem Klima im Gleichgewicht ist. Dann steigt die Temperatur 100 Jahre lang gleichmäßig und bleibt danach
+    bestehen. Der Berg und das Tal sind ausgedacht, die Fließgesetze und Größenordnungen sind echt.
+  gleichungen:
+    - { formel: '∂H/∂t = b − ∂q/∂x', text: 'Die Eisdicke H ändert sich durch Schnee und Schmelze b und durch Eis, das zu- oder abfließt.' }
+    - { formel: 'q = 2A / (n + 2) · (ρ · g · S)ⁿ · Hⁿ⁺²', text: 'Eisfluss q nach dem Fließgesetz von Glen mit n = 3 und A = 2,4 · 10⁻²⁴ Pa⁻³ s⁻¹. S ist die Neigung der Eisoberfläche.' }
+    - { formel: 'b = 0,007 · (z − z₀), höchstens 2 m im Jahr', text: 'Massenbilanz nach der Höhe z. An der Gleichgewichtslinie z₀ ist sie null.' }
+  grenzen:
+    - Dieser Gletscher ist ausgedacht. Für einen echten Gletscher sagt das Modell nichts voraus.
+    - Das Tal ist überall gleich breit und gleich steil. Echte Täler haben Becken, Stufen und Seitengletscher.
+    - Gleiten auf dem Untergrund fehlt, das Eis fließt nur durch Verformung. Viele Gletscher sind deshalb in Wirklichkeit dünner und schneller.
+    - Schutt auf dem Eis, Schatten, Lawinen, Gletscherseen und veränderter Schneefall kommen nicht vor.
+  versuche:
+    - { titel: Mittleres Gefälle, text: '2 °C wärmer in einem Tal mit 15 % Gefälle', werte: { waerme: 2, neigung: 15, hub: 150 } }
+    - { titel: Flach und lang, text: 'Derselbe Anstieg bei 8 % Gefälle. Der Gletscher schrumpft noch lange nach dem Ende der Erwärmung.', werte: { waerme: 2, neigung: 8, hub: 150 } }
+    - { titel: Fünf Grad wärmer, text: 'Die Gleichgewichtslinie steigt über den Gipfel. Kein Eis kann sich mehr halten.', werte: { waerme: 5, neigung: 15, hub: 150 } }
+    - { titel: Ein Grad kühler, text: 'So wachsen Gletscher vor, wie in der Kleinen Eiszeit.', werte: { waerme: -1, neigung: 15, hub: 150 } }
+  mehr:
+    - { text: Gletscher und Wasser an Land, pfad: '/wasser?feld=eis' }
+    - { text: Meeresspiegel auf dem Globus verändern, pfad: /globus }
+  quellen:
+    - { titel: 'Open Global Glacier Model: Ice dynamics', url: 'https://oggm.readthedocs.io/en/latest/ice-dynamics.html' }
+    - { titel: 'AntarcticGlaciers.org: Glacier response time', url: 'https://www.antarcticglaciers.org/glaciers-and-climate/glacier-response/' }
+- id: bevoelkerungswachstum
+  titel: Bevölkerungswachstum
+  satz: Ändere Kinderzahl, Lebenserwartung und Wanderung eines Landes und sieh, wie sich sein Altersaufbau bis 2100 verschiebt.
+  einfach: >-
+    Wie viele Menschen in einem Land leben, hängt von drei Dingen ab. Wie viele Kinder kommen zur Welt? Wie alt werden die
+    Menschen? Wie viele ziehen zu oder fort? Leben in einem Land viele junge Menschen, wächst es noch jahrzehntelang, auch
+    wenn jede Familie nur zwei Kinder hat. Denn die Jungen von heute werden selbst erst noch Eltern.
+  text: >-
+    Der Altersaufbau eines Landes wirkt lange nach. In Nigeria wächst die Bevölkerung auch dann noch über Jahrzehnte, wenn die
+    Kinderzahl stark sinkt, weil große junge Jahrgänge ins Elternalter kommen. In Südkorea ist es umgekehrt. Die Jahrgänge der
+    künftigen Mütter sind schon klein, deshalb schrumpft das Land selbst bei steigender Kinderzahl. Ungefähr 2,1 Kinder je Frau
+    halten eine Bevölkerung ohne Wanderung auf Dauer stabil, wenn wenige Kinder früh sterben.
+  rechnung: >-
+    Das Modell teilt die Bevölkerung nach Geschlecht in 21 Altersgruppen und lässt sie in Schritten von fünf Jahren altern. So
+    rechnen auch die Vereinten Nationen. Ohne Änderung an den Reglern folgt es deren Annahmen, und das Ergebnis weicht bei den
+    Ländern zur Auswahl 2050 um weniger als 2 % und 2100 um weniger als 10 % von der amtlichen Projektion ab.
+  gleichungen:
+    - { formel: 'N(a + 5, t + 5) = N(a, t) · S(a) + W(a)', text: 'Wer heute a Jahre alt ist, ist in fünf Jahren mit der Wahrscheinlichkeit S noch am Leben. W sind Zuzüge minus Fortzüge.' }
+    - { formel: 'Geburten = Σ f(a) · N(Frauen, a)', text: 'Die Kinderzahl je Frau verteilt sich als Glockenkurve um das mittlere Alter der Mütter.' }
+    - { formel: 'μ(x) = c + a · exp(b · x)', text: 'Sterberisiko im Alter x nach Gompertz und Makeham, angepasst an die Lebenserwartung.' }
+  grenzen:
+    - Das Ergebnis zeigt, was unter den gewählten Annahmen geschähe. Es ist keine Vorhersage. Schon die Projektionen der Vereinten Nationen haben eine große Unsicherheit.
+    - Kriege, Seuchen und plötzliche Fluchtbewegungen kommen nicht vor.
+    - Alle Länder haben dieselbe Altersverteilung der Wandernden, überwiegend 15 bis 34 Jahre. Für Staaten mit sehr vielen Gastarbeitern passt das nicht, darum fehlen sie in der Auswahl.
+    - Die Regler wirken unabhängig voneinander. In Wirklichkeit hängen Kinderzahl, Gesundheit, Bildung und Wanderung zusammen.
+  versuche:
+    - { titel: Nigeria mit zwei Kindern je Frau, text: 'Die Bevölkerung wächst trotzdem weit über 2050 hinaus.', wahl: NGA, werte: { kinder: 2.1 } }
+    - { titel: Deutschland ohne Wanderung, text: 'Zu- und Fortzüge gleichen sich aus. Vergleiche das mit der Projektion.', wahl: DEU, werte: { zuzug: 0 } }
+    - { titel: "Südkorea mit 2,1 Kindern je Frau", text: 'Auch dann schrumpft das Land noch bis 2100.', wahl: KOR, werte: { kinder: 2.1 } }
+    - { titel: Nigeria mit vier Kindern je Frau, text: 'So viel macht ein langsamerer Rückgang aus.', wahl: NGA, werte: { kinder: 4 } }
+  mehr:
+    - { text: Altersaufbau aller Länder von 1950 bis 2100, pfad: '/bevoelkerung#alter-titel' }
+  quellen:
+    - { titel: 'Vereinte Nationen: World Population Prospects 2024, Methodik', url: 'https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf' }
+    - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: 'https://population.un.org/wpp/' }

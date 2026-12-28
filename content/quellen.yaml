@@ -392,7 +392,7 @@
   aktualisierung: 'alle zwei Jahre'
   aufloesung: 'je Land und Jahr, Altersgruppen zu fünf Jahren'
   art: prognose
-  verwendet: 'Altersaufbau, Kennzahlen und Karten auf der Seite Bevölkerung'
+  verwendet: 'Altersaufbau, Kennzahlen und Karten auf der Seite Bevölkerung, Startwerte und Annahmen der Simulation Bevölkerungswachstum'
   grenzen: 'Auch die Werte bis 2023 sind Schätzungen, in Ländern ohne aktuelle Zählung mit großer Unsicherheit. Projektionen rechnen mit Annahmen zu Geburten, Sterblichkeit und Wanderung und sind keine Vorhersagen.'
 - id: un-wup
   anbieter: 'Vereinte Nationen, Abteilung Bevölkerung'

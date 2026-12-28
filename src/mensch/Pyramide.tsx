@@ -6,7 +6,7 @@ import { altersanteile, balken, istProjektion } from './daten';
 const H = 380, O = 26, U = 26, MITTE = 58;
 export const gruppe = (i: number) => (i === 20 ? 'ab 100' : `${i * 5} bis ${i * 5 + 4}`);
 /** Altersaufbau in Prozent der ganzen Bevölkerung, Männer links, Frauen rechts. Die Linie zeigt zum Vergleich ein anderes Jahr. */
-export function Pyramide({ name, jahr, werte, umriss, umrissJahr, max }: { name: string; jahr: number; werte: number[]; umriss: number[]; umrissJahr: number; max: number }) {
+export function Pyramide({ name, jahr, werte, umriss, umrissJahr, max, art }: { /** statt „Projektion“ oder „Schätzung“ */ art?: string; name: string; jahr: number; werte: number[]; umriss: number[]; umrissJahr: number; max: number }) {
   const id = useId(), svg = useRef<SVGSVGElement>(null), [B, setB] = useState(460), [zeile, setZeile] = useState<number | null>(null);
   useLayoutEffect(() => { const o = new ResizeObserver(([e]) => setB(Math.max(260, Math.round(e.contentRect.width)))); o.observe(svg.current!); return () => o.disconnect(); }, []);
   const p = balken(werte), q = balken(umriss), W = (B - MITTE) / 2, zh = (H - O - U) / 21, y = (i: number) => O + (20 - i) * zh, l = (v: number) => (v / max) * (W - 4), links = W, rechts = W + MITTE, [jung, , alt] = altersanteile(werte);
@@ -14,7 +14,7 @@ export function Pyramide({ name, jahr, werte, umriss, umrissJahr, max }: { name:
   const schritte = [2, 4, 6, 8, 10].filter((v) => v <= max && (B > 380 || v % 4 === 0));
   return (
     <figure className="pyramide">
-      <figcaption id={id}><strong>{name} {jahr}</strong> <span className="leise">{istProjektion(jahr) ? 'Projektion' : 'Schätzung'}, Anteile in % der Bevölkerung</span></figcaption>
+      <figcaption id={id}><strong>{name} {jahr}</strong> <span className="leise">{art ?? (istProjektion(jahr) ? 'Projektion' : 'Schätzung')}, Anteile in % der Bevölkerung</span></figcaption>
       <svg ref={svg} viewBox={`0 0 ${B} ${H}`} height={H} role="img" aria-label={`Altersaufbau ${name} ${jahr}: ${eins(jung)} Prozent sind unter 15, ${eins(alt)} Prozent sind 65 oder älter.`} onPointerMove={(e) => { const r = svg.current!.getBoundingClientRect(), i = 20 - Math.floor((e.clientY - r.top - O) / zh); setZeile(i >= 0 && i <= 20 ? i : null); }} onPointerLeave={() => setZeile(null)}>
         {schritte.flatMap((v) => [links - l(v), rechts + l(v)].map((x, k) => <g key={`${v}${k}`}><line x1={x} x2={x} y1={O} y2={H - U} className="gitter" /><text x={x} y={H - 8} textAnchor="middle">{v}</text></g>))}
         <text x={links - 4} y={15} textAnchor="end" className="kopf">Männer</text><text x={rechts + 4} y={15} className="kopf">Frauen</text>

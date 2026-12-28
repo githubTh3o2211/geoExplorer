@@ -9,6 +9,7 @@ const ordner = resolve('.cache/tmp/api-test'), datei = resolve(ordner, 'nutzer.j
 let server: Server, url: string;
 beforeAll(async () => {
   server = createServer((q, s) => void handleProgress(q, s, datei));
+  server.keepAliveTimeout = 120_000; // Auf langsamen Rechnern schließt der Server sonst eine Verbindung, die der Test gerade wiederverwendet.
   await new Promise<void>((r) => server.listen(0, '127.0.0.1', r));
   url = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
 });
@@ -25,8 +26,10 @@ describe('Nutzerdaten speichern', () => {
   it('übersteht viele gleichzeitige Zugriffe', async () => {
     const alle = await Promise.all(Array.from({ length: 60 }, (_, i) => (i % 2 ? fetch(url) : put(JSON.stringify({ i })))));
     expect(alle.map((r) => r.status)).toEqual(Array(60).fill(200));
-    expect(JSON.parse(readFileSync(datei, 'utf8'))).toEqual({ i: 58 });
+    // Welche Anfrage zuletzt ankommt, ist offen. Die Datei muss aber ganz sein und einen der Stände enthalten.
+    const { i } = JSON.parse(readFileSync(datei, 'utf8')) as { i: number }; expect(i % 2).toBe(0); expect(i).toBeLessThan(60);
   });
+  it('behält bei Anfragen nacheinander immer den letzten Stand', async () => { for (let i = 0; i < 12; i++) { expect((await put(JSON.stringify({ i }))).status).toBe(200); expect(JSON.parse(readFileSync(datei, 'utf8'))).toEqual({ i }); } });
   it('lehnt Zugriffe ohne eigenen Header, defektes JSON und Übergröße ab', async () => {
     expect((await put('{}', {})).status).toBe(403);
     expect((await put('{kaputt')).status).toBe(400);

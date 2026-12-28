@@ -1,12 +1,12 @@
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { MODULE, kontinente } from '../content';
+import { MODULE, kontinente, simulationen } from '../content';
 import { ladeLaender } from '../content/laender';
 import { einmal, ladeJson } from '../geo/raster';
 import { sucheAus, type Gipfel, type Ort, type Treffer } from '../geo/suche';
 import { useDaten } from './Bausteine';
 
-const ladeSuche = () => einmal('suche', async () => { const [l, o, g] = await Promise.all([ladeLaender(), ladeJson<Ort[]>('karten/orte.json'), ladeJson<Gipfel[]>('karten/gipfel.json')]); return sucheAus(l.laender, kontinente, o, g, MODULE); });
+const ladeSuche = () => einmal('suche', async () => { const [l, o, g] = await Promise.all([ladeLaender(), ladeJson<Ort[]>('karten/orte.json'), ladeJson<Gipfel[]>('karten/gipfel.json')]); return sucheAus(l.laender, kontinente, o, g, MODULE, simulationen); });
 
 export function SearchBox({ schwebend = false, autoFocus = false, onDone, waehle, name }: { schwebend?: boolean; autoFocus?: boolean; onDone?: () => void; /** Statt zur Seite zu wechseln, einen Ort übergeben. Die Suche findet dann nur Orte. */ waehle?: (t: Treffer) => void; name?: string }) {
   const [text, setText] = useState(''), [aktiv, setAktiv] = useState(0), [offen, setOffen] = useState(true), [gebraucht, setGebraucht] = useState(autoFocus);

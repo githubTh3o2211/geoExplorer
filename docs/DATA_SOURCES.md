@@ -494,7 +494,7 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | Ausgabe 2024: Schätzungen 1950 bis 2023, Projektionen 2024 bis 2100 (mittlere Variante) |
 | Aktualisierung | alle zwei Jahre |
 | Räumliche Auflösung | je Land und Jahr, Altersgruppen zu fünf Jahren |
-| Verwendet für | Altersaufbau, Kennzahlen und Karten auf der Seite Bevölkerung |
+| Verwendet für | Altersaufbau, Kennzahlen und Karten auf der Seite Bevölkerung, Startwerte und Annahmen der Simulation Bevölkerungswachstum |
 | Einschränkungen | Auch die Werte bis 2023 sind Schätzungen, in Ländern ohne aktuelle Zählung mit großer Unsicherheit. Projektionen rechnen mit Annahmen zu Geburten, Sterblichkeit und Wanderung und sind keine Vorhersagen. |
 
 ## Vereinte Nationen, Abteilung Bevölkerung: World Urbanization Prospects 2025, Städte

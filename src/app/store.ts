@@ -39,14 +39,20 @@ export async function ladeNutzer() {
   } catch { /* Ohne Server gilt alles nur für diese Sitzung. */ } finally { zeige(); }
 }
 const PAUSEN = [1500, 4000, 10_000, 30_000];
-/** Speichert den ganzen Stand. Schlägt das fehl, folgen weitere Versuche, und die Fußzeile sagt es, bis es wieder klappt. */
-function sichere(versuch = 0) {
+let laeuft = false, nochmal = false;
+/**
+ * Speichert den ganzen Stand. Schlägt das fehl, folgen weitere Versuche, und die Fußzeile sagt es, bis es wieder klappt.
+ * Immer nur eine Anfrage auf einmal, sonst könnte ein älterer Stand nach dem neueren ankommen und ihn ersetzen. Nur beim Schließen der Seite geht es `sofort`.
+ */
+function sichere(versuch = 0, sofort = false) {
   clearTimeout(uhr); uhr = undefined;
   if (!speicherbar) return;
+  if (laeuft && !sofort) { nochmal = true; return; }
+  laeuft = true; nochmal = false;
   const gesendet = stand, text = JSON.stringify(stand);
-  fetch('/api/nutzer', { method: 'PUT', keepalive: text.length < 50_000 /* Größeres lehnt der Browser mit keepalive ab. */, headers: { 'Content-Type': 'application/json', 'X-Geography-Explorer': '1' }, body: text }).then((r) => { if (!r.ok) throw new Error(String(r.status)); melde(true); }, () => { throw new Error('Netz'); }).catch(() => {
-    melde(false); if (uhr === undefined && stand === gesendet) uhr = setTimeout(() => sichere(versuch + 1), PAUSEN[Math.min(versuch, PAUSEN.length - 1)]);
-  });
+  fetch('/api/nutzer', { method: 'PUT', signal: AbortSignal.timeout(20_000), keepalive: text.length < 50_000 /* Größeres lehnt der Browser mit keepalive ab. */, headers: { 'Content-Type': 'application/json', 'X-Geography-Explorer': '1' }, body: text }).then((r) => { if (!r.ok) throw new Error(String(r.status)); melde(true); }, () => { throw new Error('Netz'); }).catch(() => {
+    melde(false); if (!nochmal && uhr === undefined && stand === gesendet) uhr = setTimeout(() => sichere(versuch + 1), PAUSEN[Math.min(versuch, PAUSEN.length - 1)]);
+  }).finally(() => { laeuft = false; if (nochmal && uhr === undefined) sichere(); });
 }
 function melde(ok: boolean) { if (ok !== gespeichert) { gespeichert = ok; hoerer.forEach((h) => h()); } }
 export function aendere(neu: Partial<Nutzer> | ((n: Nutzer) => Partial<Nutzer>)) {
@@ -56,7 +62,7 @@ export function aendere(neu: Partial<Nutzer> | ((n: Nutzer) => Partial<Nutzer>))
 /** Merkt sich eine beantwortete Aufgabe */
 export const merke = (id: string, richtig: boolean) => aendere((x) => (x.kartei[id] || Object.keys(x.kartei).length < MAX_KARTEI ? { kartei: { ...x.kartei, [id]: naechste(x.kartei[id], richtig, heute()) } } : {}));
 export const merkeRunde = (schluessel: string, richtig: number, von: number) => aendere((x) => { const a = x.runden[schluessel], besser = !a || richtig / von > a.best / a.von || (richtig / von === a.best / a.von && von > a.von); return { runden: { ...x.runden, [schluessel]: { best: besser ? richtig : a.best, von: besser ? von : a.von, mal: (a?.mal ?? 0) + 1 } } }; });
-if (typeof window !== 'undefined') window.addEventListener('pagehide', () => { if (uhr) sichere(); });
+if (typeof window !== 'undefined') window.addEventListener('pagehide', () => { if (uhr || nochmal) sichere(0, true); });
 export const useNutzer = () => useSyncExternalStore((h) => { hoerer.add(h); return () => void hoerer.delete(h); }, () => stand);
 export const useSpeicherbar = () => useSyncExternalStore((h) => { hoerer.add(h); return () => void hoerer.delete(h); }, () => speicherbar && gespeichert);
 export const wenigBewegung = () => stand.ruhig || matchMedia('(prefers-reduced-motion: reduce)').matches;

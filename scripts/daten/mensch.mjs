@@ -11,13 +11,13 @@ function* csv(datei) {
   let von = b[0] === 0xef ? 3 : 0, kopf = null; for (let bis; von < b.length; von = bis + 1) { bis = b.indexOf(10, von); if (bis < 0) bis = b.length; const z = teile(b.toString('utf8', von, b[bis - 1] === 13 ? bis - 1 : bis)); if (!kopf) kopf = new Map(z.map((n, i) => [n, i])); else yield (n) => z[kopf.get(n)]; }
 }
 const land = JSON.parse(readFileSync(`${ZIEL}/laender.json`, 'utf8')).laender, bekannt = new Set(land.map((l) => l.id)), laenderdaten = new Map(), iso = new Map([['900', 'WLD']]);
-const L = (id) => { if (!laenderdaten.has(id)) laenderdaten.set(id, { bev: [], median: [], kinder: [], leben: [], geburten: [], sterbe: [], netto: [], netto1000: [], pyramide: [] }); return laenderdaten.get(id); };
+const L = (id) => { if (!laenderdaten.has(id)) laenderdaten.set(id, { bev: [], median: [], kinder: [], leben: [], geburten: [], sterbe: [], netto: [], netto1000: [], mutter: [], lebenMann: [], lebenFrau: [], pyramide: [] }); return laenderdaten.get(id); };
 
 // --- Kennzahlen je Land und Jahr (UN World Population Prospects 2024, mittlere Variante ab 2024)
 const zahl = (s, stellen = 4) => (s === '' || s === undefined ? null : runde(Number(s), stellen));
 for (const z of csv('mensch/wpp-werte.csv.gz')) {
   const id = z('LocID') === '900' ? 'WLD' : z('LocTypeName') === 'Country/Area' ? z('ISO3_code') : ''; if (!id) continue; const j = Number(z('Time')) - 1950; if (j < 0 || j > 150) continue; iso.set(z('LocID'), id);
-  const l = L(id); l.bev[j] = zahl(z('TPopulation1July'), 6); l.median[j] = zahl(z('MedianAgePop'), 3); l.kinder[j] = zahl(z('TFR'), 3); l.leben[j] = zahl(z('LEx'), 3); l.geburten[j] = zahl(z('CBR'), 3); l.sterbe[j] = zahl(z('CDR'), 3); l.netto[j] = zahl(z('NetMigrations'), 4); l.netto1000[j] = zahl(z('CNMR'), 3);
+  const l = L(id); l.bev[j] = zahl(z('TPopulation1July'), 6); l.median[j] = zahl(z('MedianAgePop'), 3); l.kinder[j] = zahl(z('TFR'), 3); l.leben[j] = zahl(z('LEx'), 3); l.geburten[j] = zahl(z('CBR'), 3); l.mutter[j] = zahl(z('MAC'), 3); l.lebenMann[j] = zahl(z('LExMale'), 3); l.lebenFrau[j] = zahl(z('LExFemale'), 3); l.sterbe[j] = zahl(z('CDR'), 3); l.netto[j] = zahl(z('NetMigrations'), 4); l.netto1000[j] = zahl(z('CNMR'), 3);
 }
 // --- Altersaufbau: 21 Gruppen zu fünf Jahren, erst Männer, dann Frauen, in Tausend
 for (const z of csv('mensch/wpp-alter.csv.gz')) { const id = iso.get(z('LocID')); if (!id) continue; const j = Number(z('Time')) - 1950, a = Number(z('AgeGrpStart')) / 5; if (j < 0 || j > 150) continue; const p = (L(id).pyramide[j] ??= Array(42).fill(null)); p[a] = runde(Number(z('PopMale')), 4); p[a + 21] = runde(Number(z('PopFemale')), 4); }

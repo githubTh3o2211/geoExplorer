@@ -3,7 +3,7 @@ import { NB, NH, einmal, entpacke, ladeJson } from '../geo/raster';
 
 /** Je Jahr von 1950 bis 2100 ein Wert. Bis 2023 Schätzung, ab 2024 mittlere Projektion der Vereinten Nationen. */
 export interface Landwerte {
-  /** Tausend */ bev: number[]; median: number[]; kinder: number[]; leben: number[]; /** je 1000 Einwohner */ geburten: number[]; sterbe: number[]; /** Tausend, Zuwanderung minus Abwanderung */ netto: number[]; netto1000: number[];
+  /** Tausend */ bev: number[]; median: number[]; kinder: number[]; leben: number[]; /** je 1000 Einwohner */ geburten: number[]; sterbe: number[]; /** Tausend, Zuwanderung minus Abwanderung */ netto: number[]; netto1000: number[]; /** mittleres Alter der Mütter bei der Geburt */ mutter: number[]; lebenMann: number[]; lebenFrau: number[];
   /** 21 Altersgruppen zu fünf Jahren (letzte ab 100), erst Männer, dann Frauen, in Tausend */
   pyramide: number[][];
   /** Menschen, die in einem anderen Land geboren sind, 1990 und 2024 */

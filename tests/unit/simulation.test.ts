@@ -1,0 +1,61 @@
+import { describe, expect, it } from 'vitest';
+import { simulationen } from '../../src/content/index.ts';
+import type { LaenderDaten } from '../../src/content/laender.ts';
+import { ERDRADIUS, zustand } from '../../src/erde/prem.ts';
+import type { Landwerte } from '../../src/mensch/daten.ts';
+import { MODELLE } from '../../src/simulation/index.ts';
+import { ankunft, stelle, wellenbild } from '../../src/simulation/beben.ts';
+import { AUSWAHL, annahmen, anteilAlt, rechneVolk, ueberleben } from '../../src/simulation/bevoelkerung.ts';
+import { DX, GLEICHGEWICHT, NX, fliesse, gleichgewicht, rechneGletscher } from '../../src/simulation/gletscher.ts';
+import { liesWerte, raste } from '../../src/simulation/modell.ts';
+import { C_OBEN, C_TIEF, bodenstrahlung, rechneTreibhaus } from '../../src/simulation/treibhaus.ts';
+import { json } from './hilfe.ts';
+
+const volk = (id: string) => ({ name: id, werte: json<Landwerte>(`mensch/land/${id}.json`) }), summe = (l: ArrayLike<number>) => Array.from(l).reduce((a, b) => a + b, 0);
+
+describe('Erdbebenwellen', () => {
+  const b = wellenbild(0), min = (l: typeof b.p, g: number) => ankunft(l, g)?.zeit ?? NaN;
+  // Laufzeiten der Tabellen zu PREM und zum Referenzmodell ak135, auf wenige Sekunden gleich
+  it.each([['p', 30, 370], ['p', 60, 607], ['p', 90, 780], ['s', 30, 670], ['s', 60, 1101], ['s', 90, 1434]] as const)('%s bei %i° braucht rund %i s', (art, grad, soll) => { expect(Math.abs(min(b[art], grad) - soll)).toBeLessThan(5); });
+  it('quer durch die Erde stimmt die Laufzeit mit der Summe entlang des Durchmessers überein', () => { let t = 0; for (let z = 0.5; z < ERDRADIUS; z++) t += 2 / zustand(Math.max(z, 3.2)).vp; expect(Math.abs(min(b.p, 178) - t)).toBeLessThan(3); });
+  it('lässt hinter dem Kern keine S-Welle durch und bildet eine Schattenzone für P', () => { for (let g = 105; g <= 175; g += 5) expect(ankunft(b.s, g), `S ${g}`).toBeNull(); for (let g = 100; g <= 140; g++) expect(ankunft(b.p, g)?.zweig, `P ${g}`).not.toBe('0'); expect(ankunft(b.p, 110)).toBeNull(); expect(ankunft(b.p, 95)?.zweig).toBe('0'); expect(ankunft(b.p, 150)?.zweig).toBe('2'); });
+  it('hat zwischen 15° und dem Schatten keine Lücken, und die Laufzeit wächst mit der Entfernung', () => { for (const h of [0, 10, 30, 100, 300, 700]) { const w = wellenbild(h); for (const a of ['p', 's'] as const) for (let g = 16; g <= 94; g++) expect(min(w[a], g), `${a} ${h} km ${g}°`).toBeGreaterThan(min(w[a], g - 1)); } });
+  it('tiefe Beben sind in der Ferne früher da, P immer vor S', () => { expect(min(wellenbild(600).p, 60)).toBeLessThan(min(b.p, 60) - 40); for (const g of [20, 50, 95]) expect(min(b.s, g)).toBeGreaterThan(min(b.p, g) * 1.6); });
+  it('Strahlen beginnen am Herd, bleiben in der Erde und enden an der Oberfläche', () => { for (const s of wellenbild(100).p) { expect(stelle(s, 0)![1]).toBeCloseTo(ERDRADIUS - 100, 3); for (const r of s.r) { expect(r).toBeGreaterThanOrEqual(0); expect(r).toBeLessThanOrEqual(ERDRADIUS + 1e-6); } for (let i = 1; i < s.t.length; i++) expect(s.t[i]).toBeGreaterThanOrEqual(s.t[i - 1]); if (s.an) expect(s.r.at(-1)).toBeCloseTo(ERDRADIUS, 3); } });
+});
+
+describe('Treibhauseffekt', () => {
+  const v = rechneTreibhaus({ zuwachs: 1, ende: 560, ecs: 3 });
+  it('liegt bei der Verdopplung nach 70 Jahren in der Spanne des Weltklimarats von 1,4 bis 2,2 °C', () => { expect(v[70].co2).toBeCloseTo(560, 0); expect(v[70].oben).toBeGreaterThan(1.4); expect(v[70].oben).toBeLessThan(2.2); });
+  it('erhält die Energie: Der Überschuss steckt vollständig in den beiden Schichten', () => { let rein = 0; for (let i = 1; i < v.length; i++) rein += (v[i].ueberschuss + v[i - 1].ueberschuss) / 2; const drin = C_OBEN * v.at(-1)!.oben + C_TIEF * v.at(-1)!.tief; expect(Math.abs(rein / drin - 1)).toBeLessThan(0.005); });
+  it('nähert sich der Klimaempfindlichkeit, ohne sie zu überschreiten', () => { for (const ecs of [2, 3, 5]) { const l = rechneTreibhaus({ zuwachs: 3, ende: 560, ecs }); for (let i = 1; i < l.length; i++) { expect(l[i].oben).toBeGreaterThanOrEqual(l[i - 1].oben); expect(l[i].oben).toBeLessThan(ecs); expect(l[i].tief).toBeLessThanOrEqual(l[i].oben); } expect(l.at(-1)!.oben).toBeGreaterThan(ecs * 0.8); } });
+  it('bleibt ohne zusätzliches CO₂ im Gleichgewicht', () => { for (const z of rechneTreibhaus({ zuwachs: 1, ende: 280, ecs: 3 })) { expect(z.oben).toBe(0); expect(z.ueberschuss).toBe(0); } });
+  it('der Boden strahlt bei 14 °C knapp 390 W/m² ab', () => { expect(bodenstrahlung(0)).toBeGreaterThan(380); expect(bodenstrahlung(0)).toBeLessThan(390); });
+});
+
+describe('Gletscherschmelze', () => {
+  it('erhält die Masse: Das Eis ändert sich genau um Schnee minus Schmelze', () => { const h = Float64Array.from(gleichgewicht(15)), vorher = summe(h) * DX, netto = fliesse(h, 15, () => GLEICHGEWICHT + 200, 30); expect(Math.abs(summe(h) * DX - vorher - netto)).toBeLessThan(vorher * 1e-9); expect(netto).toBeLessThan(0); });
+  it('beginnt im Gleichgewicht und bleibt dort ohne Erwärmung', () => { for (const n of [8, 15, 25]) { const v = rechneGletscher({ waerme: 0, neigung: n, hub: 150 }); expect(Math.abs(v.at(-1)!.laenge - v[0].laenge), `${n} %`).toBeLessThanOrEqual(0.1); expect(Math.abs(v.at(-1)!.flaeche / v[0].flaeche - 1)).toBeLessThan(0.01); expect(v[0].laenge * 1000).toBeLessThan(NX * DX * 0.8); } });
+  it('schrumpft umso stärker, je mehr es sich erwärmt, und wächst bei Abkühlung', () => { const l = [-1, 0, 1, 2, 3, 5].map((waerme) => rechneGletscher({ waerme, neigung: 15, hub: 150 }).at(-1)!.laenge); for (let i = 1; i < l.length; i++) expect(l[i]).toBeLessThan(l[i - 1]); expect(l.at(-1)).toBe(0); });
+  it('ein flacher Gletscher braucht länger als ein steiler', () => { const anteil = (n: number) => { const v = rechneGletscher({ waerme: 2, neigung: n, hub: 150 }), a = v[0].flaeche, e = v.at(-1)!.flaeche; return (v[50].flaeche - e) / (a - e); }; expect(anteil(8)).toBeGreaterThan(anteil(25) + 0.1); });
+  it('der längste einstellbare Gletscher passt in das Rechengebiet', () => { const v = rechneGletscher({ waerme: -1, neigung: 8, hub: 200 }); expect(Math.max(...v.map((z) => z.laenge)) * 1000).toBeLessThan(NX * DX * 0.92); });
+});
+
+describe('Bevölkerungswachstum', () => {
+  it('trifft ohne Änderung die Projektion der Vereinten Nationen', () => { for (const id of AUSWAHL) { const d = volk(id), v = rechneVolk(annahmen(d), d), ab = (j: number) => Math.abs(v.find((z) => z.jahr === j)!.summe / d.werte.bev[j - 1950] - 1); expect(ab(2025), id).toBeLessThan(0.001); expect(ab(2050), `${id} 2050`).toBeLessThan(0.02); expect(ab(2100), `${id} 2100`).toBeLessThan(0.1); expect(Math.abs(anteilAlt(v[5].menschen) - anteilAlt(d.werte.pyramide[100])), `${id} Anteil 65+`).toBeLessThan(2); } });
+  it('geht in der Bilanz auf: Geburten minus Sterbefälle plus Wanderung', () => { const d = volk('NGA'), v = rechneVolk({ ...annahmen(d), kinder: 3 }, d); for (let i = 1; i < v.length; i++) { const a = v[i - 1]; expect(Math.abs(a.summe + 5 * (a.geburten - a.sterbefaelle + a.saldo) - v[i].summe)).toBeLessThan(a.summe * 1e-9); } });
+  it('die Sterbetafel ergibt die vorgegebene Lebenserwartung', () => { for (const e of [55, 65, 75, 85, 95]) { const s = ueberleben(e); let l = 5 * s[0], t = l; for (let g = 1; g < 20; g++) { l *= s[g]; t += l; } expect(Math.abs(t - e), `${e} Jahre`).toBeLessThan(1.6); for (const x of s) { expect(x).toBeGreaterThan(0); expect(x).toBeLessThan(1); } } });
+  it('hält ohne Wanderung mit rund 2,1 Kindern je Frau die Zahl der Geburten auf Dauer', () => { const d = volk('POL'), v = rechneVolk({ kinder: 2.08, leben: annahmen(d).leben, zuzug: 0 }, d), a = v.at(-3)!, b = v.at(-1)!; expect(Math.abs(b.geburten / a.geburten - 1)).toBeLessThan(0.06); });
+  it('wächst Nigeria auch mit zwei Kindern je Frau über 2050 hinaus, Südkorea schrumpft trotzdem', () => { const lauf = (id: string) => { const d = volk(id); return rechneVolk({ ...annahmen(d), kinder: 2.1 }, d); }, n = lauf('NGA'), k = lauf('KOR'); expect(n.find((z) => z.jahr === 2075)!.summe).toBeGreaterThan(n.find((z) => z.jahr === 2050)!.summe * 1.1); expect(k.at(-1)!.summe).toBeLessThan(k[0].summe); });
+});
+
+describe('Rahmen der Simulationen', () => {
+  it('zu jedem Modell gibt es einen Text und umgekehrt', () => { expect(simulationen.map((s) => s.id).sort()).toEqual([...MODELLE.keys()].sort()); });
+  it('Vorgaben und Versuche liegen im Bereich der Regler', async () => {
+    const laender = json<LaenderDaten>('laender.json').laender.map((l) => l.id); expect(AUSWAHL.filter((x) => !laender.includes(x))).toEqual([]);
+    for (const s of simulationen) { const m = MODELLE.get(s.id)!; for (const v of s.versuche) for (const [k, x] of Object.entries(v.werte)) { const r = m.regler.find((y) => y.id === k)!; expect(r, `${s.id}: ${k}`).toBeTruthy(); expect(raste(r, x), `${s.id}: ${v.titel}`).toBeCloseTo(x, 6); if (v.wahl) expect(AUSWAHL).toContain(v.wahl); }
+      for (const d of m.wahl ? AUSWAHL.map(volk) : [null]) { const w = m.standard(d); for (const r of m.regler) { expect(w[r.id], `${s.id} ${r.id} ${d?.name}`).toBeGreaterThanOrEqual(r.min); expect(w[r.id], `${s.id} ${r.id} ${d?.name}`).toBeLessThanOrEqual(r.max); } } }
+  });
+  it('rechnet an allen Rändern der Regler ohne ungültige Zahlen', () => { for (const m of MODELLE.values()) { const d = m.wahl ? volk('NGA') : null, n = m.regler.length; for (let k = 0; k < 2 ** n; k++) { const w = Object.fromEntries(m.regler.map((r, i) => [r.id, k & (1 << i) ? r.max : r.min])), v = m.rechne(w, d), text = JSON.stringify([m.messwerte(v, v.length - 1, w, d), m.messwerte(v, 0, w, d), m.beschreibung(v, 3, w, d), m.kurven(v, w, d)]); expect(text, `${m.id} ${JSON.stringify(w)}`).not.toMatch(/NaN|Infinity|undefined|null/); } } });
+  it('liest Werte aus der Adresse und verwirft Unsinn', () => { const r = MODELLE.get('gletscherschmelze')!.regler, s = { waerme: 2, neigung: 15, hub: 150 }; expect(liesWerte(r, new URLSearchParams('waerme=99&neigung=abc&hub=163'), s)).toEqual({ waerme: 5, neigung: 15, hub: 160 }); expect(liesWerte(r, new URLSearchParams('waerme='), s)).toEqual(s); });
+});

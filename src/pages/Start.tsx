@@ -4,7 +4,7 @@ import { Breitenprofil } from '../components/Breitenprofil';
 import { useTitel } from '../components/Bausteine';
 import { Pegelregler } from '../components/Pegelregler';
 import { SearchBox } from '../components/SearchBox';
-import { MODULE, kontinente } from '../content';
+import { MODULE, kontinente, simulationen } from '../content';
 import { ladeSchwelle } from '../geo/raster';
 import { PEGELSTAENDE, meeresAnteil } from '../globus/pegel';
 
@@ -60,6 +60,11 @@ export default function Start() {
       <section className="abschnitt">
         <h2>Themen</h2>
         <ul className="themenliste">{MODULE.map((m) => <li key={m.pfad}><Link to={m.pfad}><span><strong>{m.titel}</strong><small>{m.satz}</small></span></Link></li>)}</ul>
+      </section>
+      <section className="abschnitt">
+        <h2>Ausprobieren</h2>
+        <p className="vorspann">Simulationen, bei denen du die Bedingungen selbst einstellst.</p>
+        <ul className="themenliste">{simulationen.map((s) => <li key={s.id}><Link to={`/simulation/${s.id}`}><span><strong>{s.titel}</strong><small>{s.satz}</small></span></Link></li>)}</ul>
       </section>
       <section className="abschnitt">
         <h2>Lernen und üben</h2>

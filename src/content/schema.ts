@@ -85,6 +85,12 @@ export const Aufgabentext = z.discriminatedUnion('art', [
 /** Aufgabensatz. `themen` nennt das Modul, zu dessen Themen die Aufgaben gehören. */
 export const Aufgabensatz = z.strictObject({ id: slug, titel: text, satz: text, modul: z.string().startsWith('/').optional(), quellen: z.array(Beleg).optional(), aufgaben: z.array(Aufgabentext).min(6) });
 export const Lernpfad = z.strictObject({ id: slug, titel: text, stufe: z.number().int().min(1).max(4), satz: text, schritte: z.array(z.strictObject({ text, pfad: z.string().startsWith('/') })).min(3) });
+/** Text zu einem Modell aus src/simulation, mit derselben Kennung. `werte` eines Versuchs sind Reglerwerte des Modells. */
+export const Simulation = z.strictObject({ id: slug, titel: text, satz: text, einfach: text, text, rechnung: text,
+  gleichungen: z.array(z.strictObject({ formel: text, text })).min(1), grenzen: z.array(text).min(3),
+  versuche: z.array(z.strictObject({ titel: text, text, werte: z.record(slug, z.number()), wahl: text.optional() })).min(2),
+  mehr: z.array(z.strictObject({ text, pfad: z.string().startsWith('/') })).min(1), quellen: z.array(Beleg).min(2) });
+export type Simulation = z.infer<typeof Simulation>;
 export type Aufgabentext = z.infer<typeof Aufgabentext>;
 export type Aufgabensatz = z.infer<typeof Aufgabensatz>;
 export type Lernpfad = z.infer<typeof Lernpfad>;

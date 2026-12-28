@@ -71,6 +71,14 @@ Lernpfade stehen in `content/lernpfade.yaml`. Neue Schritte ans Ende setzen, den
 
 Der Bau braucht rund 8 GB freien Arbeitsspeicher.
 
+## Eine Simulation ergänzen
+
+1. Rechnung in `src/simulation/<name>.ts` schreiben, ohne React. Konstanten mit Einheit und Herkunft kommentieren.
+2. In `src/simulation/modelle/<Name>.tsx` Regler, Messwerte, Kurven und Bild als `Modell` beschreiben und in `src/simulation/index.ts` eintragen.
+3. Text in `content/simulationen.yaml` mit derselben Kennung anlegen. Die erste Grenze steht immer unter dem Bild, sie soll die wichtigste sein.
+4. Tests in `tests/unit/simulation.test.ts`: mindestens ein bekannter Vergleichswert und eine Erhaltungsgröße. Die Ränder aller Regler prüft ein gemeinsamer Test.
+5. Die Adresse in `tests/e2e/rauch.spec.ts` und `tests/e2e/barrierefrei.spec.ts` ergänzen.
+
 ## Docker
 
 ```powershell

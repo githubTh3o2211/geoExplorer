@@ -9,7 +9,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
 | 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
-| 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
+| 6 Simulationen | begonnen, 4 von 18 fertig, siehe unten |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
 | 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
@@ -91,8 +91,29 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Gebirge und Flüsse kommen in Aufgaben vor, haben aber kein eigenes Kartenquiz.
 - Es gibt einen Lernstand je Installation, keine Konten für mehrere Personen.
 
+## Stand der Simulationen
+
+Fertig sind Erdbebenwellen, Treibhauseffekt, Gletscherschmelze und Bevölkerungswachstum. Tests prüfen sie gegen bekannte Werte und auf Erhaltung von Energie, Masse und Personenzahl.
+
+| Offen | Was es schon gibt |
+|---|---|
+| Meeresspiegelanstieg | Pegel auf dem Globus einstellbar, ohne Zeitverlauf und Ursachen |
+| Wasserkreislauf | Speicher und Flüsse in Zahlen, ohne Rechnung |
+| Meeresströmungen | Strömungen aus Bojendaten, ohne Modell der Antriebe |
+| Klimazonen | Karten für acht Zukunftsfälle, Klassifikation je Ort |
+| Vegetationsveränderungen, Landnutzungsänderungen | Karten seit 850 und Klimaraum der Lebensräume |
+| Migration, Stadtentwicklung | Bestände und Städtezahlen, ohne Rechnung |
+| Erosion, Flussentwicklung, Gebirgsbildung, Vulkanismus | Texte |
+| Plattentektonik, Kontinentaldrift | Schnitte und rekonstruierte Karten |
+
+Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
+
+- Erdbebenwellen: Unter 15° Entfernung fehlen S-Wellen teilweise, weil die langsame Schicht im oberen Mantel eine Lücke lässt. Der Regler beginnt deshalb bei 15°.
+- Treibhauseffekt: Nach 70 Jahren mit 1 % Zuwachs ergeben sich 1,97 °C, der beste Wert des Weltklimarats ist 1,8 °C bei einer Spanne von 1,4 bis 2,2 °C.
+- Bevölkerung: Bis 2100 weicht das Modell bei Südkorea um 9 % von der Projektion der Vereinten Nationen ab, bei den anderen Ländern der Auswahl um höchstens 7 %. Staaten mit vielen Gastarbeitern am Golf trifft es nicht, sie fehlen in der Auswahl.
+
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
+1. **Phase 6 in drei Gruppen.** Die erste mit klarer Mathematik ist fertig. Als Nächstes kommen Klima, Wasser und Mensch, zuletzt Fluss- und Gebirgsformen und die Bewegung der Platten. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 2. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
 3. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.

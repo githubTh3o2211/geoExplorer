@@ -2,6 +2,10 @@
 
 ## Unveröffentlicht
 
+- Simulationen: Erdbebenwellen, Treibhauseffekt, Gletscherschmelze und Bevölkerungswachstum, je mit Reglern, Abspielen, Einzelschritten, Zeitregler, Diagrammen, Versuchen, Gleichungen und Grenzen. Eingestellte Werte stehen in der Adresse
+- Die Suche findet Simulationen
+- Behoben: Bei sehr langsamem Speichern konnte ein älterer Lernstand einen neueren überschreiben. Jetzt läuft immer nur ein Speichervorgang
+- Wer die Geodaten schon gebaut hat, ruft einmal `node scripts/daten/bauen.mjs mensch` auf. Die Länderdateien enthalten jetzt auch das mittlere Alter der Mütter und die Lebenserwartung nach Geschlecht
 - Lernen: zehn Quizarten aus den Daten der Anwendung (Länder, Hauptstädte, Flaggen, Umrisse, Nachbarn, Städte, Kontinente und Ozeane, Koordinaten, Klimadiagramme, Ordnen), 115 geschriebene Aufgaben zu allen Modulen und zu Karten und GIS, vier Bildungsstufen, Erklärung zu jeder Antwort, Wiederholung nach dem Karteikasten, acht Lernpfade
 - Themenseiten verweisen auf passende Aufgaben
 - Politische Geografie: Mitglieder von zwölf Organisationen für jedes Jahr, Staatsformen, Bundesstaaten, Grenzen und abhängige Gebiete von 1886 bis 2019 mit allen Veränderungen je Jahr, Meereszonen, Ansprüche in der Antarktis, Steckbrief je Staat, 14 umstrittene Gebiete mit den Sichten der Beteiligten, 13 Themen in zwei Stufen
