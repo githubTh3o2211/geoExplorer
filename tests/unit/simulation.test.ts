@@ -6,6 +6,7 @@ import type { Landwerte } from '../../src/mensch/daten.ts';
 import { MODELLE } from '../../src/simulation/index.ts';
 import { ankunft, stelle, wellenbild } from '../../src/simulation/beben.ts';
 import { AUSWAHL, annahmen, anteilAlt, rechneVolk, ueberleben } from '../../src/simulation/bevoelkerung.ts';
+import * as fluss from '../../src/simulation/fluss.ts';
 import { DX, GLEICHGEWICHT, NX, fliesse, gleichgewicht, rechneGletscher } from '../../src/simulation/gletscher.ts';
 import { liesWerte, raste } from '../../src/simulation/modell.ts';
 import { C_OBEN, C_TIEF, bodenstrahlung, rechneTreibhaus } from '../../src/simulation/treibhaus.ts';
@@ -39,6 +40,20 @@ describe('Gletscherschmelze', () => {
   it('schrumpft umso stärker, je mehr es sich erwärmt, und wächst bei Abkühlung', () => { const l = [-1, 0, 1, 2, 3, 5].map((waerme) => rechneGletscher({ waerme, neigung: 15, hub: 150 }).at(-1)!.laenge); for (let i = 1; i < l.length; i++) expect(l[i]).toBeLessThan(l[i - 1]); expect(l.at(-1)).toBe(0); });
   it('ein flacher Gletscher braucht länger als ein steiler', () => { const anteil = (n: number) => { const v = rechneGletscher({ waerme: 2, neigung: n, hub: 150 }), a = v[0].flaeche, e = v.at(-1)!.flaeche; return (v[50].flaeche - e) / (a - e); }; expect(anteil(8)).toBeGreaterThan(anteil(25) + 0.1); });
   it('der längste einstellbare Gletscher passt in das Rechengebiet', () => { const v = rechneGletscher({ waerme: -1, neigung: 8, hub: 200 }); expect(Math.max(...v.map((z) => z.laenge)) * 1000).toBeLessThan(NX * DX * 0.92); });
+});
+
+describe('Flussentwicklung', () => {
+  const lauf = (w: Record<string, number>) => fluss.rechneFluss({ hebung: 0.1, gestein: 3, basis: 0, riegel: 1, ...w }), quelle = (v: fluss.Fluss[]) => v.map((z) => z.hoehe[0]);
+  it('das Einzugsgebiet folgt dem Gesetz von Hack, L = 1,4 · A^0,6 in Meilen', () => { for (const km of [5, 40, 120]) expect(1.4 * (fluss.gebiet(km * 1000) / 1609.344 ** 2) ** 0.6 / (km / 1.609344)).toBeCloseTo(1, 2); });
+  it('das Gleichgewicht stimmt mit der Lösung durch Integrieren überein', () => { const w = { gestein: 3, riegel: 1 }, z = fluss.gleichgewicht(0.1, w), soll = (((1 + fluss.G) * 1e-4) / 4e-6 / Math.sqrt(6.69)) * 6 * (fluss.FRONT ** (1 / 6) - fluss.X0 ** (1 / 6)); expect(Math.abs((z[0] - z[fluss.RAND]) / soll - 1)).toBeLessThan(0.03); });
+  it('jeder Schritt erfüllt die Gleichung an jeder Stelle', () => {
+    const w = { gestein: 4, riegel: 5 }, z = fluss.gleichgewicht(0.1, w), alt = Float64Array.from(z), dt = 5000, u = z.map((_, i) => (i <= fluss.RAND ? 4e-4 : 0)), f = z.map((_, i) => (fluss.abtragbarkeit(i, w) * Math.sqrt(fluss.gebiet(fluss.ort(i)))) / fluss.DX), q = fluss.schritt(z, u, f, dt);
+    for (let i = 0; i < fluss.NX - 1; i++) expect(Math.abs((z[i] - alt[i]) / dt - (u[i] - f[i] * (z[i] - z[i + 1]) + (fluss.G * q[i]) / fluss.gebiet(fluss.ort(i))))).toBeLessThan(1e-6);
+  });
+  it('bleibt ohne Änderung stehen und findet nach schnellerer Hebung ein neues Gleichgewicht', () => { const r = quelle(lauf({})); expect(Math.abs(r.at(-1)! - r[0])).toBeLessThan(0.5); const v = lauf({ hebung: 0.4, gestein: 5 }), e = v.at(-1)!; expect(e.abtragung).toBeCloseTo(0.4, 2); expect(e.hoehe[0] / fluss.gleichgewicht(0.4, { gestein: 5, riegel: 1 })[0]).toBeCloseTo(1, 2); });
+  it('schottert das Vorland nur auf, wenn sich das Gebirge schneller hebt', () => { expect(lauf({ hebung: 0.3 }).at(-1)!.schotter).toBeGreaterThan(40); for (const w of [{ hebung: 0 }, { basis: 150 }] as Record<string, number>[]) expect(Math.max(...lauf(w).map((z) => z.schotter))).toBeLessThan(1); });
+  it('nach dem Absinken des Meeres wandert die Stufe flussaufwärts, ein harter Riegel hält sie auf', () => { const an = (w: Record<string, number>, i: number) => { const v = lauf({ basis: 150, ...w }); return v.find((z) => z.hoehe[i] < v[0].hoehe[i] - 5)!.jahr; }; expect(an({}, fluss.RAND)).toBeLessThan(an({}, 95)); expect(an({}, 95)).toBeLessThan(an({}, 0)); expect(an({ riegel: 8 }, 0)).toBeGreaterThan(an({}, 0) + 5e5); });
+  it('ohne Hebung schrumpft das Gebirge, und das Flussbett fällt immer zum Meer hin', () => { const r = quelle(lauf({ hebung: 0 })); for (let i = 1; i < r.length; i++) expect(r[i]).toBeLessThan(r[i - 1]); for (const z of lauf({ hebung: 0.5, basis: 200, riegel: 10 })) for (let i = 1; i < fluss.NX; i++) expect(z.hoehe[i]).toBeLessThanOrEqual(z.hoehe[i - 1]); });
 });
 
 describe('Bevölkerungswachstum', () => {

@@ -116,6 +116,51 @@
   quellen:
     - { titel: 'Open Global Glacier Model: Ice dynamics', url: 'https://oggm.readthedocs.io/en/latest/ice-dynamics.html' }
     - { titel: 'AntarcticGlaciers.org: Glacier response time', url: 'https://www.antarcticglaciers.org/glaciers-and-climate/glacier-response/' }
+- id: flussentwicklung
+  titel: Flussentwicklung und Erosion
+  satz: Heb ein Gebirge oder senk den Meeresspiegel und sieh, wie sich ein Fluss vom Meer bis zur Quelle neu einschneidet.
+  einfach: >-
+    Ein Fluss fließt aus dem Gebirge zum Meer. Wo er steil ist, trägt er den Boden ab. Wo er flach wird, lässt er Kies und
+    Sand liegen. Hebt sich das Gebirge schneller, wird der Fluss dort steiler und gräbt stärker. Sinkt das Meer, beginnt das
+    Graben an der Mündung und wandert langsam bis zur Quelle. Nach langer Zeit trägt der Fluss genauso viel ab, wie sich das
+    Gebirge hebt. Dann bleibt es gleich hoch.
+  text: >-
+    Von der Quelle bis zur Mündung nimmt das Gefälle ab, denn unten hilft viel Wasser beim Abtragen, oben nur wenig. So entsteht
+    das typische durchhängende Längsprofil. Tiefer als bis zur Erosionsbasis, hier dem Meer, kann der Fluss sich nicht
+    einschneiden. Sinkt sie, bildet sich an der Mündung eine steile Stufe, die flussaufwärts wandert. Das heißt rückschreitende
+    Erosion. Ein harter Riegel hält sie auf. Hebt sich das Gebirge schneller, kommt mehr Schutt ins Vorland, als der Fluss dort
+    bei dem geringen Gefälle weiterträgt. Er schottert sein Tal auf, bis es steil genug ist. Am Ende halten sich Hebung und
+    Abtragung die Waage. Wie hoch ein Gebirge wird, hängt also von der Hebung und vom Gestein ab.
+  rechnung: >-
+    Berechnet wird ein 120 km langes Flussbett mit 596 Stützstellen über 5 Millionen Jahre. Die ersten 60 km liegen im Gebirge
+    und heben sich, das Vorland bleibt, wo es ist. Am Anfang ist der Fluss im Gleichgewicht mit einer Hebung von 0,1 mm im Jahr.
+    Zum Vergleich: Im Südosten der Eifel ergeben Flussterrassen für die letzten 730.000 Jahre je nach Untersuchung höchstens 140 bis
+    290 m Hebung, also 0,2 bis 0,4 mm im Jahr. Gebirge, Fluss und Gesteinswerte sind ausgedacht, liegen aber im üblichen Bereich.
+  gleichungen:
+    - { formel: '∂z/∂t = U − K · √A · S + G · Q / A', text: 'Die Höhe z des Flussbetts steigt durch Hebung U, sinkt durch Abtragung und steigt durch Ablagerung. S ist das Gefälle, Q die Fracht von oben, G = 1.' }
+    - { formel: 'K = 4 · 10⁻⁶ je Jahr bei mittlerem Gestein', text: 'Abtragbarkeit des Gesteins. Jede Stufe weicher verdoppelt sie, jede Stufe härter halbiert sie.' }
+    - { formel: 'L = 1,4 · A⁰·⁶', text: 'Gesetz von Hack, in Meilen: Je länger der Fluss L, desto größer sein Einzugsgebiet A und damit sein Abfluss.' }
+  grenzen:
+    - Dieser Fluss ist ausgedacht. Das Modell zeigt, wie ein Längsprofil reagiert, und sagt für keinen echten Fluss etwas voraus.
+    - Man sieht nur die Höhe des Flussbetts. Talform, Hänge, Mäander, Nebenflüsse und Deltas kommen nicht vor.
+    - Klima und Abfluss bleiben fünf Millionen Jahre gleich. In Wirklichkeit wechselten Kalt- und Warmzeiten, und der Meeresspiegel stieg nach jedem Absinken wieder.
+    - Fels und lockerer Kies lassen sich hier gleich leicht abtragen. Echter Kies wird viel schneller wieder ausgeräumt.
+    - Eine Stufe im Fluss wird beim Wandern flacher, als die Gleichung verlangt. Das liegt am Rechnen mit Stützstellen. Ein echter Wasserfall bleibt steil, wenn harte über weichen Schichten liegen.
+    - Das Bild ist stark überhöht. Bei mittlerem Gestein fällt der Fluss im Vorland am Anfang nur knapp einen halben Meter auf einen Kilometer.
+  versuche:
+    - { titel: Das Gebirge hebt sich schneller, text: 'Dreimal so schnell wie vorher. Der Fluss gräbt oben und schottert unten auf.', werte: { hebung: 0.3, basis: 0, gestein: 3, riegel: 1 } }
+    - { titel: Die Hebung hört auf, text: 'Ohne Nachschub von unten wird das Gebirge abgetragen, erst schnell, dann immer langsamer.', werte: { hebung: 0, basis: 0, gestein: 3, riegel: 1 } }
+    - { titel: Das Meer sinkt um 150 Meter, text: 'Eine Stufe wandert von der Mündung zur Quelle. Achte darauf, wie spät die Quelle etwas davon merkt.', werte: { hebung: 0.1, basis: 150, gestein: 3, riegel: 1 } }
+    - { titel: Ein harter Riegel im Tal, text: 'Dasselbe mit achtmal härterem Gestein bei Kilometer 28 bis 34. Dort wird der Fluss steil, und der Oberlauf bleibt länger verschont.', werte: { hebung: 0.1, basis: 150, gestein: 3, riegel: 8 } }
+  mehr:
+    - { text: Längsprofil und rückschreitende Erosion, pfad: '/geologie#laengsprofil' }
+    - { text: Talformen und Flussmündungen, pfad: '/geologie#talformen' }
+    - { text: Flüsse und Einzugsgebiete, pfad: /wasser }
+  quellen:
+    - { titel: 'Braun 2022: Comparing the transport-limited and ξ–q models for sediment transport, Earth Surface Dynamics', url: 'https://esurf.copernicus.org/articles/10/301/2022/' }
+    - { titel: 'Yuan u. a. 2019: Stream Power Law Model Taking Into Account Sediment Deposition', url: 'https://hal.science/hal-02136641' }
+    - { titel: 'Hack 1957: Studies of Longitudinal Stream Profiles in Virginia and Maryland, USGS', url: 'https://pubs.usgs.gov/publication/pp294B' }
+    - { titel: 'Demoulin und Hallot 2009: Quaternary uplift of the western Rhenish shield', url: 'https://orbi.uliege.be/handle/2268/33989' }
 - id: bevoelkerungswachstum
   titel: Bevölkerungswachstum
   satz: Ändere Kinderzahl, Lebenserwartung und Wanderung eines Landes und sieh, wie sich sein Altersaufbau bis 2100 verschiebt.

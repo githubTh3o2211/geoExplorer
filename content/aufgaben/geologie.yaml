@@ -263,3 +263,29 @@ aufgaben:
     frage: Warum ist es in diesen Wüsten so trocken?
     paare: [[Sahara, absinkende Luft am Wendekreis], [Namib, kalte Meeresströmung vor der Küste], [Gobi, weit vom Meer und hinter Gebirgen]]
     erklaerung: 'Absinkende Luft erwärmt sich, Wolken lösen sich auf. Über kaltem Wasser bildet sich Nebel, aber kein Regen. Im Inneren Asiens kommt kaum feuchte Luft an.'
+  - id: erosionsbasis-sinkt
+    stufe: 3
+    thema: laengsprofil
+    art: wahl
+    frage: Der Meeresspiegel sinkt. Wo schneidet sich ein Fluss zuerst tiefer ein?
+    antworten:
+      - { text: An der Quelle, warum: 'Die Quelle merkt davon erst sehr spät etwas. Die Stufe muss erst den ganzen Fluss hinaufwandern.' }
+      - { text: An der Mündung, richtig: true }
+      - { text: Überall gleichzeitig, warum: 'Weiter oben hat sich am Gefälle zunächst nichts geändert, also gräbt der Fluss dort wie vorher.' }
+    erklaerung: 'An der Mündung entsteht ein steiles Stück. Dort trägt das Wasser stärker ab, und die Stufe wandert flussaufwärts. Das ist rückschreitende Erosion.'
+  - id: niagara-tempo
+    stufe: 2
+    thema: laengsprofil
+    art: zahl
+    frage: Die Niagarafälle sind in rund 12.000 Jahren etwa 11 Kilometer zurückgewichen. Wie viele Zentimeter waren das im Mittel in einem Jahr?
+    loesung: 92
+    toleranz: 3
+    einheit: Zentimeter im Jahr
+    erklaerung: '11 Kilometer sind 1.100.000 Zentimeter. Geteilt durch 12.000 Jahre ergibt das rund 92 Zentimeter im Jahr. Heute ist es deutlich weniger, auch weil Kraftwerke einen Teil des Wassers abzweigen.'
+  - id: flussabschnitte
+    stufe: 2
+    thema: laengsprofil
+    art: zuordnung
+    frage: Was überwiegt in welchem Abschnitt eines Flusses?
+    paare: [[Oberlauf mit starkem Gefälle, Der Fluss gräbt sich in die Tiefe], [Mittellauf, Der Fluss trägt vor allem die Ufer ab], [Unterlauf mit wenig Gefälle, 'Kies, Sand und Schlamm bleiben liegen']]
+    erklaerung: 'Mit dem Gefälle nimmt die Kraft zum Eintiefen ab. Zuerst überwiegt die Tiefenerosion, dann die Seitenerosion, zuletzt die Ablagerung. In der Natur gibt es davon viele Ausnahmen, etwa steile Stufen im Unterlauf.'

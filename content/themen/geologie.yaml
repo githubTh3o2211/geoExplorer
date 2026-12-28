@@ -152,6 +152,24 @@
   quellen:
     - { titel: 'Klett, TERRA Physische Geographie: Fluviale Prozesse und Talformen', url: https://www2.klett.de/sixcms/media.php/229/104106-1106.pdf }
     - { titel: 'wissen.de: Flüsse formen die Landschaft', url: https://www.wissen.de/bildwb/das-wasser-fluesse-formen-die-landschaft }
+- id: laengsprofil
+  gruppe: aussen
+  titel: Längsprofil und rückschreitende Erosion
+  begriffe: [Erosionsbasis, Tiefenerosion, Seitenerosion, Oberlauf, Mittellauf, Unterlauf, Gefällsstufe, Anzapfung, Wasserfall]
+  einfach: An der Quelle ist ein Fluss steil, an der Mündung flach. Er gräbt sich von unten nach oben zurück. Darum wandern Wasserfälle langsam zur Quelle hin.
+  text: >-
+    Das Längsprofil zeigt die Höhe eines Flusses von der Quelle bis zur Mündung. Im steilen Oberlauf überwiegt die Tiefenerosion, im
+    Mittellauf die Seitenerosion, im flachen Unterlauf die Ablagerung. Die Erosionsbasis ist das Niveau, bis zu dem ein Fluss sich
+    höchstens einschneiden kann, für die meisten Flüsse das Meer. Seen und harte Gesteinsriegel wirken als örtliche Basis für alles, was
+    oberhalb liegt. An einer Stufe ist das Gefälle am größten, dort trägt das Wasser am stärksten ab. Deshalb wandert sie flussaufwärts.
+    Die Niagarafälle sind so in rund 12.000 Jahren über elf Kilometer zurückgewichen. Erreicht ein Fluss dabei das Tal eines anderen,
+    kann er ihm das Wasser abgraben. Das heißt Anzapfung.
+  ort: { name: Niagarafälle, lon: -79.07, lat: 43.08, zoom: 10 }
+  verweis: { text: 'Simulation: ein Fluss schneidet sich ein', pfad: /simulation/flussentwicklung }
+  quellen:
+    - { titel: 'Wissen.de: Erosion', url: https://www.wissen.de/lexikon/erosion-geographie }
+    - { titel: 'Spektrum, Lexikon der Geowissenschaften: Erosionsbasis', url: https://www.spektrum.de/lexikon/geowissenschaften/erosionsbasis/4306 }
+    - { titel: 'Carleton College: Niagara Falls', url: https://serc.carleton.edu/vignettes/collection/25474.html }
 - id: gletscher
   gruppe: aussen
   titel: Gletscher

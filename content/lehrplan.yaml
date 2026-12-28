@@ -15,8 +15,8 @@
         - { text: 'Erdbeben und Vulkanismus: Ursachen, Verbreitung, Vulkantypen', stand: da, pfade: ['/geologie#erdbeben', '/geologie#vulkanismus', '/geologie#hotspots', '/simulation/erdbebenwellen'] }
         - { text: 'Leben am Vulkan: Raumanalyse, etwa Ätna, Island oder Java', stand: da, pfade: ['/geologie#leben-am-vulkan', '/geologie#vulkanismus', { text: 'Island', pfad: '/land/ISL' }] }
         - { text: 'Entstehung von Faltengebirgen am Beispiel der Alpen', stand: da, pfade: ['/geologie#gebirgsbildung', '/erdgeschichte#gebirgsbildungsphasen'] }
-        - { text: 'Verwitterung, Abtragung, Transport und Ablagerung', stand: da, pfade: ['/geologie#verwitterung', '/geologie#erosion'] }
-        - { text: 'Formung durch Flüsse: Talformen, Mäander, Mündungsformen', stand: da, pfade: ['/geologie#talformen', '/geologie#flusslandschaften'] }
+        - { text: 'Verwitterung, Abtragung, Transport und Ablagerung', stand: da, pfade: ['/geologie#laengsprofil', '/simulation/flussentwicklung', '/geologie#verwitterung', '/geologie#erosion'] }
+        - { text: 'Formung durch Flüsse: Talformen, Mäander, Mündungsformen', stand: da, pfade: ['/simulation/flussentwicklung', '/geologie#talformen', '/geologie#flusslandschaften'] }
         - { text: 'Formung durch Eis: glaziale Serie', stand: da, pfade: ['/geologie#glaziale-serie', '/geologie#rundhoecker-schaeren', '/geologie#gletscher', '/erdgeschichte#heutige-landschaften', '/simulation/gletscherschmelze'] }
         - { text: 'Formung durch Wind', stand: da, pfade: ['/geologie#duenen', '/geologie#wuesten'] }
         - { text: 'Gebirge und Flüsse Deutschlands und Europas verorten', stand: da, pfade: ['/quiz/gelaende?bereich=deutschland', '/quiz/gelaende?bereich=europa'] }

@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Simulation Flussentwicklung und Erosion: Längsprofil eines Flusses über fünf Millionen Jahre mit Hebung, sinkendem Meeresspiegel, Gestein und hartem Riegel. Dazu ein Thema zu Längsprofil und rückschreitender Erosion mit drei Aufgaben
 - Lehrplan Saarland: Einführungsphase und Leistungskurs Erdkunde Inhalt für Inhalt abgeglichen, mit Links zu Themen, Lücken und einer Übungsrunde je Themenfeld
 - Lehrplan Leistungskurs: alle Lücken gefüllt. 25 neue Themen zu Entwicklung, Ernährung, Migration, Metropolen, Tourismus, Welthandel, Energie, Golfstaaten, Indien, Fischerei und den vier Raumkonzepten, mit 30 Aufgaben
 - Weltkarte, Ländervergleich und Länderseiten zeigen den HDI (UNDP, 1990 bis 2025) und den Gini-Index (Weltbank). Wer die Geodaten schon gebaut hat, ruft einmal `npm run daten:holen` und `node scripts/daten/bauen.mjs laender` auf
