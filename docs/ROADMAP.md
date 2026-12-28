@@ -9,9 +9,9 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
 | 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
-| 6 Simulationen | begonnen, 10 von 18 fertig, siehe unten |
-| 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
-| 8 Regionale Module | offen |
+| 6 Simulationen | 10 fertig, für Version 1.0 folgen Klimazonen und Stadtentwicklung, sechs weitere sind zurückgestellt |
+| 7 GIS-Labor | zurückgestellt, Messen und GeoJSON-Export gibt es auf der Karte |
+| 8 Regionale Module | für Version 1.0 nur Deutschland und Saarland, offen |
 | 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
 | 10 Qualitätssicherung | für Phase 1 bis 5 und 9 erledigt, läuft mit jeder Phase weiter |
 
@@ -95,14 +95,15 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 Fertig sind Plattentektonik, Vulkanausbruch, Erdbebenwellen, Treibhauseffekt, Gletscherschmelze, Bevölkerungswachstum, Wasserkreislauf, Meeresspiegelanstieg sowie Flussentwicklung und Erosion in einem gemeinsamen Modell. Tests prüfen sie gegen bekannte Werte und auf Erhaltung von Energie, Masse und Personenzahl.
 
-| Offen | Was es schon gibt |
-|---|---|
-| Meeresströmungen | Strömungen aus Bojendaten, ohne Modell der Antriebe |
-| Klimazonen | Karten für acht Zukunftsfälle, Klassifikation je Ort |
-| Vegetationsveränderungen, Landnutzungsänderungen | Karten seit 850 und Klimaraum der Lebensräume |
-| Migration, Stadtentwicklung | Bestände und Städtezahlen, ohne Rechnung |
-| Gebirgsbildung | Texte. Hebung gegen Abtragung zeigt schon das Flussmodell, die Verdickung der Kruste das Plattenmodell |
-| Kontinentaldrift | Rekonstruierte Karten der letzten 540 Millionen Jahre |
+| Offen | Für 1.0 | Was es schon gibt |
+|---|---|---|
+| Meeresströmungen | später | Strömungen aus Bojendaten, ohne Modell der Antriebe |
+| Klimazonen | ja | Karten für acht Zukunftsfälle, Klassifikation je Ort |
+| Vegetationsveränderungen, Landnutzungsänderungen | später | Karten seit 850 und Klimaraum der Lebensräume |
+| Stadtentwicklung | ja | Städtezahlen und Themen, ohne Rechnung |
+| Migration | später | Bestände und Ströme, ohne Rechnung |
+| Gebirgsbildung | später | Texte. Hebung gegen Abtragung zeigt schon das Flussmodell, die Verdickung der Kruste das Plattenmodell |
+| Kontinentaldrift | später | Rekonstruierte Karten der letzten 540 Millionen Jahre |
 
 Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 
@@ -115,11 +116,19 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 - Wasserkreislauf: Das Modell rechnet mit Monatsmitteln. In den vier deutschen Städten der Auswahl verdunsten im Mittel 67 % des Niederschlags, in Deutschland sind es nach der Bundesanstalt für Gewässerkunde 62 %. In trockenen Gegenden bleibt zu wenig Abfluss.
 - Bevölkerung: Bis 2100 weicht das Modell bei Südkorea um 9 % von der Projektion der Vereinten Nationen ab, bei den anderen Ländern der Auswahl um höchstens 7 %. Staaten mit vielen Gastarbeitern am Golf trifft es nicht, sie fehlen in der Auswahl.
 
-## Reihenfolge ab jetzt
+## Version 1.0
 
-Die Anwendung soll zuerst in der Schule nützen. Deshalb gilt seit dem 28. Dezember 2026:
+Der ursprüngliche Auftrag umfasst mehr, als der Unterricht braucht. Am 28. Dezember 2026 ist er deshalb gekürzt worden. Zu Version 1.0 fehlen noch:
 
-1. **Lehrplan Erdkunde Saarland.** Themen und Aufgaben abgleichen und Lücken füllen. Der Stand steht in [LEHRPLAN.md](LEHRPLAN.md). Einführungsphase und Leistungskurs sind abgeglichen, jeder Inhalt hat mindestens ein Thema. Die Klassen 5 bis 10 und der Grundkurs folgen, sobald ihre Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus.
-2. **Simulationen für den Unterricht.** Flussentwicklung und Erosion, Wasserkreislauf, Meeresspiegel, Plattentektonik und Vulkanismus sind fertig. Es folgen Gebirgsbildung, Klimazonen, Migration, Stadtentwicklung und Landnutzung. Jede nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
-3. **Deutschland und Saarland** mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
-4. **GIS-Labor** in einer einfachen Fassung: GeoJSON und CSV einlesen, Puffer, Verschneiden, Höhenprofil.
+1. **Simulationen Klimazonen und Stadtentwicklung.** Jede nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
+2. **Deutschland und Saarland** mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
+3. **Lehrplan Erdkunde Saarland, Klassen 5 bis 10 und Grundkurs.** Das geht, sobald die Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus. Einführungsphase und Leistungskurs sind abgeglichen, siehe [LEHRPLAN.md](LEHRPLAN.md).
+4. **Schlussprüfung** der ganzen Anwendung. Dazu soll eine Lehrkraft Themen und Aufgaben gegenlesen.
+
+## Zurückgestellt
+
+Diese Teile haben keinen Termin. Ohne sie ist Version 1.0 vollständig.
+
+- Simulationen Gebirgsbildung, Kontinentaldrift, Meeresströmungen, Vegetation, Landnutzung und Migration
+- GIS-Labor: GeoJSON und CSV einlesen, Puffer, Verschneiden, Höhenprofil
+- Regionale Module außerhalb Deutschlands

@@ -2,7 +2,7 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung, Wirtschaft und Verkehr sowie Politische Geografie sind fertig, dazu das Lernsystem mit Quiz, Aufgaben und Lernpfaden und zehn von 18 geplanten Simulationen. Die übrigen Simulationen, GIS-Labor und regionale Module fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung, Wirtschaft und Verkehr sowie Politische Geografie sind fertig, dazu das Lernsystem mit Quiz, Aufgaben und Lernpfaden und zehn Simulationen. Die übrigen Simulationen, GIS-Labor und regionale Module fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
