@@ -7,7 +7,7 @@ import { MODULE, aufgabensaetze, lehrplaene } from '../content';
 import { Aufgabenfeld, type Ergebnis } from '../lernen/Aufgabenfeld';
 import { BILDUNG, heute, zufall, type Aufgabe, type Bereich } from '../lernen/aufgaben';
 import { feldVon, feldaufgaben } from '../lernen/lehrplan';
-import { BEREICHE, baueRunde, gebietFuer, quizVon, type Vorrat } from '../lernen/quiz';
+import { BEREICHE, baueRunde, gebieteVon, gebietFuer, quizVon, type Vorrat } from '../lernen/quiz';
 import { Stufenknoepfe } from '../lernen/Stufenknoepfe';
 import { ladeVorrat } from '../lernen/vorrat';
 
@@ -17,13 +17,13 @@ export default function Quiz() {
   const titel = quiz?.titel ?? satz?.titel ?? feld?.titel ?? FREI[id], themenname = MODULE.find((m) => m.pfad === satz?.modul)?.themen.find((t) => t.id === thema)?.titel;
   useTitel(titel ?? 'Quiz');
   // Was die Runde braucht, steht beim Öffnen fest. Später fällige Aufgaben ändern daran nichts.
-  const [klima, setKlima] = useState(false); useEffect(() => { setKlima(quiz?.braucht === 'klima' || (id === 'wiederholen' && Object.keys(kartei).some((k) => k.startsWith('klimadiagramme.')))); /* eslint-disable-next-line */ }, [id]);
-  const { daten, fehler } = useDaten(useCallback(() => ladeVorrat(klima), [klima])), [runde, setRunde] = useState(0), wartet = quiz?.braucht === 'klima' && !daten?.klima.size;
+  const [mit, setMit] = useState({ klima: false, gelaende: false }); useEffect(() => { const noetig = (was: 'klima' | 'gelaende', q: string) => quiz?.braucht === was || (id === 'wiederholen' && Object.keys(kartei).some((k) => k.startsWith(q))); setMit({ klima: noetig('klima', 'klimadiagramme.'), gelaende: noetig('gelaende', 'gelaende.') }); /* eslint-disable-next-line */ }, [id]);
+  const { daten, fehler } = useDaten(useCallback(() => ladeVorrat(mit.klima, mit.gelaende), [mit.klima, mit.gelaende])), [runde, setRunde] = useState(0), wartet = (quiz?.braucht === 'klima' && !daten?.klima.size) || (quiz?.braucht === 'gelaende' && !daten?.gelaende.length);
   if (!titel) return <NichtGefunden />;
   return (
     <div className="seite quizseite">
       <header className="quizkopf"><p><Link to="/lernen">Zur Lernübersicht</Link></p><h1>{titel}</h1>{feld && <p><Link to={`/lehrplan#${feld.id}`}>Alle Inhalte dieses Themenfelds im Lehrplan</Link></p>}{themenname && <p>Thema: {themenname}. <Link to={`/quiz/${id}`}>Alle Aufgaben dieses Moduls</Link></p>}
-        <div className="quizwahl"><Stufenknoepfe />{quiz?.bereiche && <div className="regler"><label htmlFor="bereich">Gebiet</label><select id="bereich" value={bereich} onChange={(e) => setQ(e.target.value === 'welt' ? {} : { bereich: e.target.value }, { replace: true })}>{Object.entries(BEREICHE).filter(([k]) => !quiz.ohne?.includes(k as Bereich)).map(([k, b]) => <option key={k} value={k}>{b.name}</option>)}</select></div>}</div>
+        <div className="quizwahl"><Stufenknoepfe />{quiz?.bereiche && <div className="regler"><label htmlFor="bereich">Gebiet</label><select id="bereich" value={bereich} onChange={(e) => setQ(e.target.value === 'welt' ? {} : { bereich: e.target.value }, { replace: true })}>{gebieteVon(quiz).map((k) => <option key={k} value={k}>{BEREICHE[k].name}</option>)}</select></div>}</div>
       </header>
       {!daten || wartet ? <Lade fehler={fehler} was="Die Daten für die Fragen" /> : <Runde key={`${id}-${bereich}-${bildung}-${thema}-${runde}`} id={id} vorrat={daten} bereich={bereich} thema={thema} onNeu={() => setRunde(runde + 1)} />}
       {satz?.quellen && <details className="teil"><summary><h2>Quellen zu diesen Aufgaben</h2></summary><ul>{satz.quellen.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.titel}</a></li>)}</ul>{satz.modul && <p className="leise">Alle anderen Aussagen sind auf den Themenseiten belegt.</p>}</details>}

@@ -80,7 +80,7 @@
 .buehne-bild > .karten-flaeche { position: absolute; inset: 0; } .karten-flaeche .maplibregl-canvas { outline: none; }
 .karten-flaeche:not([data-modus='waehlen']) .maplibregl-canvas-container.maplibregl-interactive { cursor: crosshair; } .karten-flaeche[data-modus='waehlen'] .maplibregl-canvas-container.maplibregl-interactive { cursor: pointer; }
 .karten-flaeche:has(.maplibregl-canvas:focus-visible) { outline: 3px solid var(--natrium); outline-offset: -4px; } .karten-mitte { display: none; } .karten-flaeche:has(.maplibregl-canvas:focus-visible) + .karten-mitte { display: block; position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; translate: -50% -50%; border: 2px solid var(--natrium); border-radius: 50%; pointer-events: none; }
-.karten-lade { position: absolute; left: 50%; top: 50%; translate: -50% -50%; background: rgb(7 22 28 / 0.86); padding: 0.5rem 1rem; border-radius: 6px; }
+.karten-lade { color: #ecf1ec; position: absolute; left: 50%; top: 50%; translate: -50% -50%; background: rgb(7 22 28 / 0.86); padding: 0.5rem 1rem; border-radius: 6px; }
 .werkzeuge.oben-rechts { left: auto; right: 0.8rem; top: 0.8rem; bottom: auto; } .buehne.gross .ansichten { right: 15rem; }
 .maplibregl-ctrl-scale { font: 500 0.85rem var(--schrift); color: #ecf1ec; background: rgb(7 22 28 / 0.75); border-color: #ecf1ec; }
 .auswahl.erst { border-top: 0; padding-top: 0; } .messwert { font-size: 1.7rem; font-weight: 620; font-variant-numeric: tabular-nums; }

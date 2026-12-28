@@ -88,7 +88,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Zu jedem Modul gibt es elf bis dreizehn geschriebene Aufgaben, zwei bis fünf je Stufe. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
 - Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
-- Gebirge und Flüsse kommen in Aufgaben vor, haben aber kein eigenes Kartenquiz.
+- Das Kartenquiz zu Flüssen und Gebirgen zeigt nur Flüsse, die in Natural Earth stehen. Lech, Havel, Lahn, Werra und Fulda fehlen dort oder sind nicht brauchbar.
 - Es gibt einen Lernstand je Installation, keine Konten für mehrere Personen.
 
 ## Stand der Simulationen

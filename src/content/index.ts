@@ -1,7 +1,7 @@
-import { arten, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
+import { arten, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
 import type { Datenart } from './schema';
 
-export { arten, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
+export { arten, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
 /** Fachmodule in der Reihenfolge des Menüs */
 export const MODULE = [
   { pfad: '/geologie', titel: 'Geologie', satz: 'Platten, Erdbeben und Vulkane auf einer Karte, dazu Schnitte durch Subduktionszonen und der Aufbau der Erde bis zum Kern.', themen: geologiethemen },

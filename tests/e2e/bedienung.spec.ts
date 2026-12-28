@@ -313,3 +313,14 @@ test('Lehrplan: vom Themenfeld zum Thema und zur Übungsrunde', async ({ page })
   await feld.getByRole('link', { name: /Aufgaben zu diesem Themenfeld$/ }).click(); await expect(page.getByRole('heading', { level: 1, name: 'Klima als Lebensgrundlage' })).toBeVisible(); await expect(page.getByText(/^Aufgabe 1 von/)).toBeVisible();
   await page.getByRole('link', { name: 'Alle Inhalte dieses Themenfelds im Lehrplan' }).click(); await expect(page.locator('details#ep-klima')).toHaveAttribute('open', ''); await page.locator('details#ep-klima').getByRole('link', { name: 'Treibhauseffekt', exact: true }).click(); await expect(page).toHaveURL(/\/klima#treibhauseffekt$/); expect(fehler).toEqual([]);
 });
+test('Quiz: Flüsse und Gebirge auf der stummen Karte, Gebiet Deutschland', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/quiz/gelaende?bereich=deutschland'); await expect(page.getByLabel('Gebiet', { exact: true }).locator('option')).toHaveText(['Ganze Welt', 'Deutschland', 'Europa']);
+  const frage = page.locator('.aufgabe h2'), karte = page.locator('.klimakarte'), loesung = page.locator('.aufloesung'); let geklickt = 0;
+  for (let i = 1; i <= 10; i++) {
+    await expect(page.getByText(`Aufgabe ${i} von 10`)).toBeVisible(); await bildFertig(page); const benennen = /^Wie heißt/.test((await frage.textContent())!); await expect(karte.locator('canvas').first()).toHaveAttribute('data-stand', benennen ? 'deutschland-geloest' : 'deutschland-offen');
+    // Die linke obere Ecke liegt in der Nordsee, dort ist kein Ziel in der Nähe.
+    if (benennen) await page.keyboard.press('1'); else { geklickt++; await karte.click({ position: { x: 12, y: 12 } }); await expect(loesung).toContainText(/Leider falsch\. Dein Klick liegt \d+\skm vom (Fluss|Gebirge) entfernt\./); await expect(karte.locator('canvas').first()).toHaveAttribute('data-stand', 'deutschland-geloest'); }
+    await page.getByRole('button', { name: i === 10 ? 'Ergebnis ansehen' : 'Nächste Aufgabe' }).click();
+  }
+  expect(geklickt).toBeGreaterThan(0); await expect(page.getByRole('heading', { name: /^\d+ von 10 richtig$/ })).toBeVisible(); await page.goto('/lernen?bereich=deutschland'); await expect(page.locator('.themenliste a[href="/quiz/laender?bereich=europa"]')).toContainText('Hier für ganz Europa'); await expect(page.locator('a[href="/quiz/staedte?bereich=deutschland"]')).toBeVisible(); expect(fehler).toEqual([]);
+});

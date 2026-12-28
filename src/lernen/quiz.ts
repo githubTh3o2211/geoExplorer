@@ -8,14 +8,15 @@ import type { Ausschnitt } from '../karte/Weltbild';
 import { MONATE, type Klima } from '../klima/daten';
 import { koeppen } from '../klima/koeppen';
 import { faellige, mische, reihe, stelle, verdreht, type Antwort, type Aufgabe, type Bereich, type Bildung, type Kartei } from './aufgaben';
+import type { Form } from './gelaende';
 import { OZEANE } from './meere';
 
 export const BEREICHE: Record<Bereich, { name: string; ausschnitt?: Ausschnitt }> = {
-  welt: { name: 'Ganze Welt' }, europa: { name: 'Europa', ausschnitt: [-24, 34, 44, 71] }, asien: { name: 'Asien', ausschnitt: [26, -11, 148, 55] }, afrika: { name: 'Afrika', ausschnitt: [-26, -36, 60, 38] },
+  welt: { name: 'Ganze Welt' }, deutschland: { name: 'Deutschland', ausschnitt: [5.6, 47.3, 15.3, 55] }, europa: { name: 'Europa', ausschnitt: [-24, 34, 44, 71] }, asien: { name: 'Asien', ausschnitt: [26, -11, 148, 55] }, afrika: { name: 'Afrika', ausschnitt: [-26, -36, 60, 38] },
   nordamerika: { name: 'Nord- und Mittelamerika', ausschnitt: [-150, 7, -55, 70] }, suedamerika: { name: 'Südamerika', ausschnitt: [-92, -56, -33, 13] }, ozeanien: { name: 'Australien und Ozeanien', ausschnitt: [112, -48, 194, 14] },
 };
-export interface Vorrat { laender: Land[]; orte: Ort[]; /** nur für die Klimadiagramme geladen */ klima: Map<string, Klima>; klimaorte: Klimaort[]; klimazonen: Klimazone[] }
-export interface Quiz { id: string; titel: string; satz: string; /** Auswahl nach Erdteil möglich */ bereiche: boolean; /** Gebiete, in denen es zu wenige Fragen gäbe */ ohne?: Bereich[]; braucht?: 'klima'; schluessel: (v: Vorrat, b: Bereich, s: Bildung) => string[]; baue: (v: Vorrat, key: string, s: Bildung, r: () => number, b: Bereich) => Aufgabe | null }
+export interface Vorrat { laender: Land[]; orte: Ort[]; /** nur für die Klimadiagramme geladen */ klima: Map<string, Klima>; klimaorte: Klimaort[]; klimazonen: Klimazone[]; /** nur für das Quiz zu Flüssen und Gebirgen geladen */ gelaende: Form[] }
+export interface Quiz { id: string; titel: string; satz: string; /** Auswahl nach Erdteil möglich */ bereiche: boolean; /** auch für Deutschland allein */ deutschland?: boolean; /** Gebiete, in denen es zu wenige Fragen gäbe */ ohne?: Bereich[]; braucht?: 'klima' | 'gelaende'; schluessel: (v: Vorrat, b: Bereich, s: Bildung) => string[]; baue: (v: Vorrat, key: string, s: Bildung, r: () => number, b: Bereich) => Aufgabe | null }
 
 const bev = (l: Land) => l.werte.bev?.[1] ?? 0, km2 = (l: Land) => l.werte.flaeche?.[1] ?? 0, einer = <T>(l: readonly T[], r: () => number) => l[Math.floor(r() * l.length)];
 /** Welche Staaten vorkommen. In der Grundschule große und nahe, mit jeder Stufe mehr, an der Universität alle. */
@@ -77,10 +78,11 @@ const OZEANSATZ: Record<string, string> = { pazifik: 'Der Pazifische Ozean ist d
 /** Wie nah ein Klick liegen muss, in km */
 export const TREFFER: Record<Bildung, number> = { 1: 1500, 2: 1000, 3: 600, 4: 350 };
 const staedte: Quiz = {
-  id: 'staedte', titel: 'Städte auf der Karte finden', satz: 'Klicke dorthin, wo die Stadt liegt. Je höher die Stufe, desto genauer.', bereiche: true,
-  schluessel: (v, b, s) => { const da = new Map(v.laender.map((l) => [l.id, l])), hier = v.orte.filter((o) => { const l = da.get(o[5]); return l && (b === 'welt' || l.kontinent === b); }).sort((x, y) => y[3] - x[3]), l = hier.filter((o) => o[3] >= [0, 5e6, 3e6, 1.5e6, 8e5][s] * (da.get(o[5])!.kontinent === 'europa' ? 0.35 : b === 'welt' ? 1 : 0.4)); return (l.length >= 10 ? l.slice(0, 300) : hier.slice(0, 10)).map(ortKey); },
-  baue: (v, key, s, _r, b) => { const o = v.orte.find((x) => ortKey(x) === key), l = o && land(v, o[5]); if (!o || !l) return null; const eng = b === l.kontinent, km = Math.round(TREFFER[s] * (eng ? 0.5 : 1)); return { id: `staedte.${key}`, stufe: s, art: 'karte', bereich: eng ? b : 'welt', frage: `Klicke dorthin, wo diese Stadt liegt: ${o[0]}`, ziel: { ort: [o[1], o[2]], km }, erklaerung: `${o[0]} liegt bei ${koordinaten([o[1], o[2]])}. Land: ${l.name}. Als richtig zählt ein Abstand bis ${ganz(km)}${NBSP}km.`, mehr: mehr(l) }; },
+  id: 'staedte', titel: 'Städte auf der Karte finden', satz: 'Klicke dorthin, wo die Stadt liegt. Je höher die Stufe, desto genauer.', bereiche: true, deutschland: true,
+  schluessel: (v, b, s) => { const da = new Map(v.laender.map((l) => [l.id, l])), hier = v.orte.filter((o) => { const l = da.get(o[5]); return l && imGebiet(l, b); }).sort((x, y) => y[3] - x[3]), l = hier.filter((o) => o[3] >= [0, 5e6, 3e6, 1.5e6, 8e5][s] * (b === 'deutschland' ? 0.1 : da.get(o[5])!.kontinent === 'europa' ? 0.35 : b === 'welt' ? 1 : 0.4)); return (l.length >= 10 ? l.slice(0, 300) : hier.slice(0, 10)).map(ortKey); },
+  baue: (v, key, s, _r, b) => { const o = v.orte.find((x) => ortKey(x) === key), l = o && land(v, o[5]); if (!o || !l) return null; const eng = b !== 'welt' && imGebiet(l, b), km = Math.round(TREFFER[s] * (!eng ? 1 : b === 'deutschland' ? 0.1 : 0.5)); return { id: `staedte.${key}`, stufe: s, art: 'karte', bereich: eng ? b : 'welt', frage: `Klicke dorthin, wo diese Stadt liegt: ${o[0]}`, ziel: { ort: [o[1], o[2]], km }, erklaerung: `${o[0]} liegt bei ${koordinaten([o[1], o[2]])}. Land: ${l.name}. Als richtig zählt ein Abstand bis ${ganz(km)}${NBSP}km.`, mehr: mehr(l) }; },
 };
+const imGebiet = (l: Land, b: Bereich) => b === 'welt' || (b === 'deutschland' ? l.id === 'DEU' : l.kontinent === b);
 const ortKey = (o: Ort) => `${o[1].toFixed(2)}_${o[2].toFixed(2)}`;
 const koordinatenquiz: Quiz = {
   id: 'koordinaten', titel: 'Koordinaten', satz: 'Orte im Gradnetz lesen und finden.', bereiche: false,
@@ -90,6 +92,20 @@ const koordinatenquiz: Quiz = {
     if (s > 1 && r() < 0.5) return { ...kern, art: 'karte', bereich: 'welt', frage: `Klicke auf diese Stelle: ${t(p)}`, ziel: { ort: p, km: TREFFER[s] }, erklaerung: `${erklaerung} Als richtig zählt ein Abstand bis ${ganz(TREFFER[s])}${NBSP}km.` };
     const falsch: [Punkt, string][] = [[[-lon, lat], 'Hier sind West und Ost vertauscht.'], [[lon, -lat], 'Hier sind Nord und Süd vertauscht.'], [[-lon, -lat], 'Hier sind beide Richtungen vertauscht.']];
     return { ...kern, art: 'wahl', frage: 'Welche Koordinaten hat der markierte Punkt?', bild: { art: 'punkt', ort: p }, antworten: mische<Antwort>([{ text: t(p), richtig: true }, ...falsch.map(([x, warum]) => ({ text: t(x), warum }))], r) };
+  },
+};
+/** Wie nah ein Klick an einem Fluss oder Gebirge liegen muss, in km. Auf jeder Karte sind das ähnlich viele Bildpunkte. */
+const FORMTREFFER: Partial<Record<Bereich, number>> = { deutschland: 30, europa: 100, welt: 400 }, STRENGE: Record<Bildung, number> = { 1: 1.4, 2: 1, 3: 0.8, 4: 0.6 };
+const gelaendequiz: Quiz = {
+  id: 'gelaende', titel: 'Flüsse und Gebirge', satz: 'Auf der stummen Karte finden oder benennen, für Deutschland, Europa und die Welt.', bereiche: true, deutschland: true, ohne: ['asien', 'afrika', 'nordamerika', 'suedamerika', 'ozeanien'], braucht: 'gelaende',
+  schluessel: (v, b, s) => v.gelaende.filter((f) => f.stufe <= s && f.gebiete.includes(b as 'welt')).map((f) => f.id),
+  baue: (v, key, s, r, b) => {
+    const f = v.gelaende.find((x) => x.id === key); if (!f) return null; const bereich: Bereich = f.gebiete.includes(b as 'welt') ? b : f.gebiete[0], alle = v.gelaende.filter((x) => x.gebiete.includes(bereich as 'welt')), km = Math.round(FORMTREFFER[bereich]! * STRENGE[s]), fluss = f.art === 'fluss';
+    const kern = { id: `gelaende.${key}`, stufe: s, erklaerung: `${f.name}: ${f.satz}`, mehr: fluss ? { text: 'Mehr über Flüsse', pfad: '/geologie#flusslandschaften' } : { text: 'Wie Gebirge entstehen', pfad: '/geologie#gebirgsbildung' } };
+    if (r() < 0.6) return { ...kern, art: 'karte', bereich, frage: `Klicke auf ${fluss ? 'diesen Fluss' : 'dieses Gebirge'}: ${f.name}`, ziel: { form: f, alle, km } };
+    const bild = { art: 'form' as const, form: f, alle, bereich }, frage = `Wie heißt ${fluss ? 'der markierte Fluss' : 'das markierte Gebirge'}?`;
+    if (s === 4) return { ...kern, art: 'text', bild, frage, loesungen: [f.name] };
+    const falsch = mische(alle.filter((x) => x.art === f.art && x.id !== key), r).sort((x, y) => Number(x.stufe > s) - Number(y.stufe > s)).slice(0, 3); return { ...kern, art: 'wahl', bild, frage, antworten: mische<Antwort>([{ text: f.name, richtig: true }, ...falsch.map((x) => ({ text: x.name, warum: `${x.name}: ${x.satz}` }))], r) };
   },
 };
 const VERGLEICH: Kennzahl[] = ['bev', 'flaeche', 'dichte', 'leben', 'stadt', 'wald', 'bipp', 'kinder'];
@@ -122,9 +138,11 @@ const klimadiagramme: Quiz = {
     return { ...kern, art: 'wahl', frage: 'Zu welchem Ort gehört dieses Klimadiagramm?', antworten: mische<Antwort>([{ text: `${o.name}, ${o.land}`, richtig: true }, ...falsch.map((x) => { const y = v.klima.get(x.id)!, w = y.t.indexOf(Math.max(...y.t)); return { text: `${x.name}, ${x.land}`, warum: `Dort liegt das Jahresmittel bei ${ganz(Math.round(y.t.reduce((p, q) => p + q) / 12))}${NBSP}°C, im Jahr fallen rund ${ganz(Math.round(y.p.reduce((p, q) => p + q) / 10) * 10)}${NBSP}mm, am wärmsten ist es im ${MONATE[w]}.` }; })], r) };
   },
 };
-export const QUIZ: Quiz[] = [laenderquiz, hauptstaedte, flaggen, umrisse, nachbarn, staedte, kontinente, koordinatenquiz, klimadiagramme, vergleich];
+export const QUIZ: Quiz[] = [laenderquiz, hauptstaedte, flaggen, umrisse, nachbarn, staedte, gelaendequiz, kontinente, koordinatenquiz, klimadiagramme, vergleich];
 /** Das Gebiet, für das ein Quiz gestellt wird. Passt der Wunsch nicht, gilt die ganze Welt. */
-export const gebietFuer = (q: Quiz | undefined, wunsch: string): Bereich => (q?.bereiche && wunsch in BEREICHE && !q.ohne?.includes(wunsch as Bereich) ? (wunsch as Bereich) : 'welt');
+export const gebietFuer = (q: Quiz | undefined, wunsch: string): Bereich => { const da = gebieteVon(q); return da.includes(wunsch as Bereich) ? (wunsch as Bereich) : wunsch === 'deutschland' && da.includes('europa') ? 'europa' : 'welt'; };
+/** Gebiete, die sich für ein Quiz wählen lassen */
+export const gebieteVon = (q: Quiz | undefined): Bereich[] => (q?.bereiche ? (Object.keys(BEREICHE) as Bereich[]).filter((b) => !q.ohne?.includes(b) && (b !== 'deutschland' || q.deutschland)) : ['welt']);
 export const quizVon = (id: string) => QUIZ.find((q) => q.id === id);
 
 /** Link zum Thema einer geschriebenen Aufgabe */
@@ -154,5 +172,5 @@ export function baueRunde(id: string, v: Vorrat, saetze: Aufgabensatz[], module:
   if (satz) return baue(geschrieben(satz), RUNDE);
   if (id === 'wiederholen') return baue(faellige(kartei, tag), RUNDE);
   if (id !== 'alle') return [];
-  const texte = mische(saetze, r).slice(0, 6).flatMap((s) => baue(geschrieben(s), 1)), rest = mische(QUIZ.filter((x) => !x.braucht || v.klima.size), r).slice(0, RUNDE - texte.length).flatMap((x) => baue(mische(x.schluessel(v, 'welt', stufe), r).map((k) => `${x.id}.${k}`), 1)); return mische([...texte, ...rest], r);
+  const texte = mische(saetze, r).slice(0, 6).flatMap((s) => baue(geschrieben(s), 1)), rest = mische(QUIZ.filter((x) => !x.braucht || (x.braucht === 'klima' ? v.klima.size : v.gelaende.length)), r).slice(0, RUNDE - texte.length).flatMap((x) => baue(mische(x.schluessel(v, 'welt', stufe), r).map((k) => `${x.id}.${k}`), 1)); return mische([...texte, ...rest], r);
 }

@@ -87,7 +87,7 @@ export default function Geologie() {
       <section className="abschnitt">
         <Stufenwahl titel="Geologie verstehen" />
         {(Object.keys(GRUPPE) as (keyof typeof GRUPPE)[]).map((g) => <div key={g} className="themengruppe"><h3>{GRUPPE[g]}</h3>
-          <Koerper name={`Themen: ${GRUPPE[g]}`} teile={geologiethemen.filter((t) => t.gruppe === g).map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{(t.zeige || t.ort) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Ansehen: {t.zeige.text}</button>}{t.ort && <Link className="knopf klein" to={`/karte?ort=${t.ort.lon},${t.ort.lat},${t.ort.zoom}&name=${encodeURIComponent(t.ort.name)}`}>Auf der Weltkarte: {t.ort.name}</Link>}</div>}</Themenseite> }))} /></div>)}
+          <Koerper name={`Themen: ${GRUPPE[g]}`} teile={geologiethemen.filter((t) => t.gruppe === g).map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{(t.zeige || t.ort || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Ansehen: {t.zeige.text}</button>}{t.ort && <Link className="knopf klein" to={`/karte?ort=${t.ort.lon},${t.ort.lat},${t.ort.zoom}&name=${encodeURIComponent(t.ort.name)}`}>Auf der Weltkarte: {t.ort.name}</Link>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} /></div>)}
       </section>
     </div>
   );

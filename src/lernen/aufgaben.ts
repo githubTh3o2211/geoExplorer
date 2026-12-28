@@ -2,14 +2,15 @@ import type { Aufgabentext } from '../content/schema';
 import { suchform } from '../geo/format';
 import type { Punkt } from '../geo/geodaesie';
 import type { Klima } from '../klima/daten';
+import type { Form } from './gelaende';
 
 /** Bildungsstufen: 1 Grundschule bis 4 Universität */
 export type Bildung = 1 | 2 | 3 | 4;
 export const BILDUNG: Record<Bildung, string> = { 1: 'Grundschule', 2: 'Weiterführende Schule', 3: 'Oberstufe', 4: 'Universität' };
-export type Bereich = 'welt' | 'europa' | 'asien' | 'afrika' | 'nordamerika' | 'suedamerika' | 'ozeanien';
-export type Bild = { art: 'flagge' | 'umriss'; land: string } | { art: 'klima'; klima: Klima } | { art: 'punkt'; ort: Punkt };
+export type Bereich = 'welt' | 'deutschland' | 'europa' | 'asien' | 'afrika' | 'nordamerika' | 'suedamerika' | 'ozeanien';
+export type Bild = { art: 'flagge' | 'umriss'; land: string } | { art: 'klima'; klima: Klima } | { art: 'punkt'; ort: Punkt } | { art: 'form'; form: Form; alle: Form[]; bereich: Bereich };
 export interface Antwort { text: string; richtig?: boolean; /** Warum diese Antwort stimmt oder nicht */ warum?: string }
-export type Ziel = { land: string } | { ort: Punkt; km: number } | { erdteil: string } | { ozean: string };
+export type Ziel = { land: string } | { ort: Punkt; km: number } | { erdteil: string } | { ozean: string } | { /** Fluss oder Gebirge */ form: Form; /** alle, die auf dieser Karte vorkommen */ alle: Form[]; km: number };
 interface Kern { /** `quiz.schluessel`, daraus lässt sich die Aufgabe wieder bauen */ id: string; stufe: Bildung; frage: string; bild?: Bild; erklaerung: string; mehr?: { text: string; pfad: string } }
 export type Aufgabe = Kern & (
   | { art: 'wahl'; antworten: Antwort[] }

@@ -33,6 +33,7 @@ export const Geologiethema = Grundthema.extend({
   gruppe: z.enum(['innen', 'aussen', 'boden']),
   zeige: z.strictObject({ text, ebenen: z.array(GeoEbene).min(1), schnitt: slug.optional(), punkt: Ort.optional() }).optional(),
   ort: z.strictObject({ name: text, lon: z.number().min(-180).max(180), lat: z.number().min(-90).max(90), zoom: z.number().min(1).max(10) }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
 });
 export const Zeitthema = Grundthema.extend({ zeige: z.strictObject({ text, ma: z.number().int().multipleOf(5).min(0).max(540), ort: Ort.optional() }).optional() });
 /** Kurztext zu einem Abschnitt der Zeittafel */
@@ -101,6 +102,10 @@ export type Aufgabensatz = z.infer<typeof Aufgabensatz>;
 export type Lernpfad = z.infer<typeof Lernpfad>;
 export const Klimaort = z.strictObject({ id: slug, name: text, land: text, ort: z.tuple([z.number(), z.number()]) });
 export type Klimaort = z.infer<typeof Klimaort>;
+const Lage = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]);
+/** Fluss oder Gebirge für das Kartenquiz */
+export const Gelaendetext = z.strictObject({ id: slug, name: text, art: z.enum(['fluss', 'gebirge']), stufe: z.number().int().min(1).max(4), gebiete: z.array(z.enum(['deutschland', 'europa', 'welt'])).min(1), satz: text, /** Name in den Kartendaten */ karte: text.optional(), kasten: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(), achse: z.array(Lage).min(2).optional(), km: z.number().positive().optional() }).refine((x) => !x.achse === !x.km, 'Zu einer Achse gehört eine Breite');
+export type Gelaendetext = z.infer<typeof Gelaendetext>;
 export type Organisation = z.infer<typeof Organisation>;
 export type Konflikt = z.infer<typeof Konflikt>;
 export type Politikthema = z.infer<typeof Politikthema>;

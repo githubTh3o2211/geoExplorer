@@ -10,7 +10,7 @@ Noch nicht abgeglichen sind der Grundkurs der Hauptphase, die Klassen 5 bis 9 am
 
 Lehrplan Erdkunde von 2015, für das Schuljahr vor den beiden Jahren der Hauptphase. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Einführungsphase, Saarland 2015](https://edumedia-depot.gei.de/handle/11163/4004)
 
-Von 23 Inhalten sind 14 vorhanden, 7 teilweise, 2 fehlen.
+Von 23 Inhalten sind 19 vorhanden, 3 teilweise, 1 fehlen.
 
 ### Kräfte, die das Relief formen (rund 30 % der Zeit)
 
@@ -18,13 +18,13 @@ Von 23 Inhalten sind 14 vorhanden, 7 teilweise, 2 fehlen.
 |---|---|---|
 | Lithosphärenplatten, ihre Bewegung und die drei Arten von Plattengrenzen | vorhanden |  |
 | Erdbeben und Vulkanismus: Ursachen, Verbreitung, Vulkantypen | vorhanden |  |
-| Leben am Vulkan: Raumanalyse, etwa Ätna, Island oder Java | teilweise | Nutzen und Risiken für die Menschen am Vulkan |
+| Leben am Vulkan: Raumanalyse, etwa Ätna, Island oder Java | vorhanden |  |
 | Entstehung von Faltengebirgen am Beispiel der Alpen | vorhanden |  |
 | Verwitterung, Abtragung, Transport und Ablagerung | vorhanden |  |
-| Formung durch Flüsse: Talformen, Mäander, Mündungsformen | teilweise | Klamm, Sohlental und Trichtermündung im Vergleich |
-| Formung durch Eis: glaziale Serie | teilweise | Grundmoräne, Endmoräne, Sander und Urstromtal in ihrer Abfolge |
-| Formung durch Wind | teilweise | Windschliff und Dünenformen |
-| Gebirge und Flüsse Deutschlands und Europas verorten | fehlt | ein Kartenquiz zu Gebirgen und Flüssen |
+| Formung durch Flüsse: Talformen, Mäander, Mündungsformen | vorhanden |  |
+| Formung durch Eis: glaziale Serie | vorhanden |  |
+| Formung durch Wind | vorhanden |  |
+| Gebirge und Flüsse Deutschlands und Europas verorten | vorhanden |  |
 
 ### Klima als Lebensgrundlage (rund 40 % der Zeit)
 
@@ -54,7 +54,7 @@ Von 23 Inhalten sind 14 vorhanden, 7 teilweise, 2 fehlen.
 
 Lehrplan Erdkunde Leistungskurs von 2019, für die beiden letzten Schuljahre vor dem Abitur. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019](https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1)
 
-Von 75 Inhalten sind 22 vorhanden, 26 teilweise, 27 fehlen.
+Von 75 Inhalten sind 23 vorhanden, 25 teilweise, 27 fehlen.
 
 ### Klima (14 Stunden)
 
@@ -108,7 +108,7 @@ Von 75 Inhalten sind 22 vorhanden, 26 teilweise, 27 fehlen.
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Formen der Vereisung von Rundhöcker bis Urstromtal | teilweise | Rundhöcker, Schären und die glaziale Serie |
+| Formen der Vereisung von Rundhöcker bis Urstromtal | vorhanden |  |
 | Borealer Nadelwald, Tundra und Permafrost | vorhanden |  |
 | Podsol als Bodentyp kühler, feuchter Gebiete | vorhanden |  |
 | Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels | teilweise | Forstwirtschaft und Strukturwandel in Finnland |

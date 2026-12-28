@@ -76,6 +76,22 @@
   quellen:
     - { titel: 'USGS: How many active volcanoes are there on Earth?', url: https://www.usgs.gov/faqs/how-many-active-volcanoes-are-there-earth }
     - { titel: 'British Geological Survey: How volcanoes form', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form-2/ }
+- id: leben-am-vulkan
+  gruppe: innen
+  titel: Leben am Vulkan
+  begriffe: [Lahar, pyroklastischer Strom, Vulkanasche, Geothermie, Ätna, Vesuv]
+  einfach: Viele Menschen wohnen in der Nähe von Vulkanen. Die Böden sind fruchtbar, Gäste kommen, und die Wärme aus der Erde lässt sich nutzen. Bei einem Ausbruch müssen die Menschen aber schnell fort.
+  text: >-
+    Verwitterte Asche und Lava setzen Magnesium und Kalium frei und halten Wasser, deshalb gehören Böden an Vulkanen oft zu den
+    fruchtbarsten. Dazu kommen Tourismus, Baustoffe und Erdwärme: In Island stammt rund ein Viertel des Stroms daraus. Lava
+    selbst tötet selten, weil sie meist langsam fließt, sie zerstört aber alles auf ihrem Weg. Gefährlicher sind pyroklastische
+    Ströme, heiße Lawinen aus Gas und Asche, und Lahare, Schlammströme aus Asche und Wasser. Asche lässt Dächer einstürzen und
+    stört den Luftverkehr noch in großer Entfernung. Ob Menschen bleiben, ist eine Abwägung zwischen Nutzen und Risiko.
+    Messungen von Beben, Gasen und Verformungen des Bodens helfen, rechtzeitig zu warnen.
+  ort: { name: Ätna auf Sizilien, lon: 15, lat: 37.75, zoom: 9 }
+  quellen:
+    - { titel: 'British Geological Survey: Living with volcanoes', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/living-with-volcanoes/ }
+    - { titel: 'British Geological Survey: Volcanic hazards', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/volcanic-hazards/ }
 - id: hotspots
   gruppe: innen
   titel: Hotspots
@@ -119,6 +135,23 @@
   quellen:
     - { titel: 'National Park Service: Fluvial Landforms', url: https://www.nps.gov/subjects/geology/fluvial-landforms.htm }
     - { titel: 'National Geographic: Delta', url: https://education.nationalgeographic.org/resource/delta/ }
+- id: talformen
+  gruppe: aussen
+  titel: Talformen und Flussmündungen
+  begriffe: [Klamm, Kerbtal, Sohlental, Muldental, Trogtal, Dammfluss, Delta, Ästuar, Trichtermündung]
+  einfach: Ein wilder Bach gräbt ein enges Tal wie ein V. Weiter unten lagert der Fluss Kies ab, dann wird der Talboden breit und flach. An manchen Mündungen wächst Land ins Meer, an anderen reißt das Meer die Mündung weit auf.
+  text: >-
+    Die Form eines Tals zeigt, was überwiegt: Einschneiden, Abtragung der Hänge oder Ablagerung. In einer Klamm gräbt sich der
+    Fluss so schnell ein, dass die Wände fast senkrecht stehen. Im Kerbtal gibt auch der Hang nach, der Querschnitt gleicht einem
+    V. Füllt der Fluss den Talboden mit Schotter auf, entsteht ein Sohlental. Ein Muldental hat flache Hänge, die Tiefenerosion
+    ruht. Das U-förmige Trogtal hat ein Gletscher aus einem älteren Flusstal geschürft. Ganz unten kann ein Fluss sein Bett durch
+    Ablagerungen erhöhen und als Dammfluss über der Ebene fließen. An der Mündung baut er ein Delta wie an Nil und Donau, wenn das
+    Meer das Material liegen lässt. Räumen starke Gezeiten es aus, weitet sich die Mündung zum Trichter, dem Ästuar, wie an Elbe
+    und Themse.
+  ort: { name: Trichtermündung der Elbe, lon: 9.1, lat: 53.85, zoom: 8 }
+  quellen:
+    - { titel: 'Klett, TERRA Physische Geographie: Fluviale Prozesse und Talformen', url: https://www2.klett.de/sixcms/media.php/229/104106-1106.pdf }
+    - { titel: 'wissen.de: Flüsse formen die Landschaft', url: https://www.wissen.de/bildwb/das-wasser-fluesse-formen-die-landschaft }
 - id: gletscher
   gruppe: aussen
   titel: Gletscher
@@ -128,6 +161,39 @@
   quellen:
     - { titel: 'NSIDC: Glaciers', url: https://nsidc.org/learn/parts-cryosphere/glaciers }
     - { titel: 'LGRBwissen: Quartär', url: https://lgrbwissen.lgrb-bw.de/geologie/schichtenfolge/quartaer }
+- id: glaziale-serie
+  gruppe: aussen
+  titel: Glaziale Serie
+  begriffe: [Grundmoräne, Endmoräne, Sander, Urstromtal, Findling, Toteis, Weichsel-Kaltzeit, Würm]
+  einfach: In der Eiszeit lag Norddeutschland unter dickem Eis. Es hat hügeliges Land, lange Schuttwälle, Sandflächen und breite Täler zurückgelassen. Sie liegen fast immer in derselben Reihenfolge.
+  text: >-
+    Vor rund 20.000 Jahren reichten die Gletscher aus Skandinavien bis hinter Berlin, die der Alpen bis weit ins Vorland. Albrecht
+    Penck und Eduard Brückner erkannten, dass sie eine feste Abfolge hinterließen. Unter dem Eis blieb die Grundmoräne liegen, ein
+    welliges Land mit Seen und Findlingen. Am Eisrand häufte sich der Schutt zur Endmoräne, einer bogenförmigen Hügelkette. Davor
+    schütteten Schmelzwasserbäche den Sander auf, erst Kies, weiter draußen Sand. Im Norddeutschen Tiefland sammelte sich das
+    Wasser schließlich in Urstromtälern, die parallel zum Eisrand nach Nordwesten führten, denn nach Norden versperrte das Eis den
+    Weg. Die Elbe nutzt heute Teile davon. In der Natur ist die Serie oft lückenhaft oder von späteren Vorstößen überformt.
+  verweis: { text: 'Simulation: ein Gletscher zieht sich zurück', pfad: /simulation/gletscherschmelze }
+  ort: { name: Mecklenburgische Seenplatte, lon: 12.7, lat: 53.4, zoom: 8 }
+  quellen:
+    - { titel: 'Klett, TERRASSE online: Infoblatt Glaziale Serie', url: https://static.klett.de/assets/terrasse/Infoblatt_glaziale_Serie.pdf }
+- id: rundhoecker-schaeren
+  gruppe: aussen
+  titel: Rundhöcker und Schären
+  begriffe: [Schärenküste, Fjärd, Luv, Lee, Landhebung]
+  einfach: Gletscher haben Felsen in Skandinavien rund geschliffen. Als das Meer stieg, wurden viele davon zu kleinen Inseln. Sie heißen Schären.
+  text: >-
+    Fließt Eis über einen harten Felsbuckel, schleift es die zugewandte Seite flach und glatt. Auf der abgewandten Seite bricht es
+    Stücke heraus, dort bleibt der Fels steil und rau. An solchen Rundhöckern lässt sich deshalb ablesen, woher das Eis kam.
+    Überflutet das Meer eine Landschaft aus Rundhöckern, ragen die höchsten als Schären heraus. So entstanden die Schärenküsten
+    Schwedens und Finnlands. Seit das Gewicht des Eises fehlt, hebt sich das Land dort noch immer, in der Meerenge Kvarken
+    zwischen Schweden und Finnland um fast 1 Zentimeter im Jahr. Neue Schären tauchen auf, ältere wachsen mit dem Festland zusammen.
+  ort: { name: Schären vor Stockholm, lon: 18.8, lat: 59.4, zoom: 9 }
+  quellen:
+    - { titel: 'LGRBwissen: Glazialformen in Menzenschwand', url: https://lgrbwissen.lgrb-bw.de/printpdf/23685 }
+    - { titel: 'Spektrum Lexikon der Geographie: Schäre', url: https://www.spektrum.de/lexikon/geographie/schaere/6928 }
+    - { titel: 'UNESCO: High Coast / Kvarken Archipelago', url: https://whc.unesco.org/en/list/898/ }
+    - { titel: 'Finnisches Vermessungsamt: Fennoscandian land uplift', url: https://www.maanmittauslaitos.fi/en/node/1835 }
 - id: permafrost
   gruppe: aussen
   titel: Permafrost
@@ -163,6 +229,22 @@
   quellen:
     - { titel: 'USGS: What is a desert?', url: https://pubs.usgs.gov/gip/deserts/what/ }
     - { titel: 'USGS: Eolian processes', url: https://pubs.usgs.gov/gip/deserts/eolian/ }
+- id: duenen
+  gruppe: aussen
+  titel: Dünen und Windschliff
+  begriffe: [Barchan, Parabeldüne, Sterndüne, Windkanter, Yardang, Deflation, äolisch, Korrasion]
+  einfach: Wind trägt Sand fort und häuft ihn zu Dünen auf. Die Seite zum Wind ist flach, die andere steil. Fliegender Sand schleift auch Steine ab wie Schmirgelpapier.
+  text: >-
+    Wind wirkt, wo wenig wächst und feines Material offen liegt. Er bläst es aus, das heißt Deflation. Mitgeführter Sand schleift
+    Gestein ab, so entstehen Windkanter mit glatten Flächen und Yardangs, längliche Rücken in Windrichtung. Eine Düne steigt auf der
+    Windseite flach an und fällt im Lee steil ab. Ihre Form verrät den Wind. Weht er fast immer aus einer Richtung und fehlen
+    Pflanzen, wandern sichelförmige Barchane, deren Spitzen vorauseilen. Halten Pflanzen die Enden fest, zieht die Mitte voraus und
+    es entsteht eine Parabeldüne, die umgekehrte Form. Wechselt der Wind oft die Richtung, wachsen Sterndünen mit drei oder mehr
+    Armen. Dünen gibt es auch an Küsten, dort schützen sie das Land vor Sturmfluten.
+  ort: { name: Sandmeer der Namib, lon: 15.3, lat: -24.7, zoom: 9 }
+  quellen:
+    - { titel: 'National Park Service: Dune Types', url: https://www.nps.gov/grsa/learn/nature/dune-types.htm }
+    - { titel: 'National Park Service: Aeolian Landforms', url: https://www.nps.gov/subjects/geology/aeolian-landforms.htm }
 - id: bodenbildung
   gruppe: boden
   titel: Wie Boden entsteht

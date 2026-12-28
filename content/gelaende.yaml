@@ -1,0 +1,106 @@
+# Flüsse und Gebirge für das Kartenquiz. Flussläufe und große Gebirge kommen aus Natural Earth, `karte` nennt dort den Namen, wenn er abweicht.
+# `kasten` [West, Süd, Ost, Nord] schneidet Teile weg, die einen anderen Fluss oder ein anderes Gebirge gleichen Namens meinen.
+# Mittelgebirge, die dort fehlen, stehen als Achse aus wenigen Punkten mit halber Breite in km. Ein Test prüft sie am Höhenraster.
+# --- Flüsse
+- { id: rhein, name: Rhein, art: fluss, stufe: 1, gebiete: [deutschland, europa], satz: 'Er entspringt in den Schweizer Alpen und mündet in den Niederlanden in die Nordsee.' }
+- { id: elbe, name: Elbe, art: fluss, stufe: 1, gebiete: [deutschland, europa], satz: 'Sie kommt aus Tschechien, fließt durch Dresden und Hamburg und mündet in die Nordsee.' }
+- { id: donau, name: Donau, art: fluss, stufe: 1, gebiete: [deutschland, europa, welt], satz: 'Sie beginnt im Schwarzwald, fließt nach Osten und mündet ins Schwarze Meer.' }
+- { id: weser, name: Weser, art: fluss, stufe: 1, gebiete: [deutschland], kasten: [8, 51.42, 9.95, 54], satz: 'Sie entsteht bei Hann. Münden aus Werra und Fulda und mündet bei Bremerhaven in die Nordsee.' }
+- { id: oder, name: Oder, art: fluss, stufe: 1, gebiete: [deutschland, europa], satz: 'Ihr unterer Lauf bildet die Grenze zwischen Deutschland und Polen. Sie mündet in die Ostsee.' }
+- { id: main, name: Main, art: fluss, stufe: 1, gebiete: [deutschland], satz: 'Er fließt von Osten nach Westen durch Würzburg und Frankfurt und mündet bei Mainz in den Rhein.' }
+- { id: mosel, name: Mosel, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Sie kommt aus den Vogesen, fließt durch Trier und mündet in Koblenz in den Rhein.' }
+- { id: neckar, name: Neckar, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Er fließt durch Stuttgart und Heidelberg und mündet in Mannheim in den Rhein.' }
+- { id: ems, name: Ems, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Sie fließt nahe der niederländischen Grenze nach Norden und mündet bei Emden in die Nordsee.' }
+- { id: saar, name: Saar, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Sie entspringt in den Vogesen, fließt durch Saarbrücken und mündet bei Konz in die Mosel.' }
+- { id: isar, name: Isar, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Sie kommt aus dem Karwendel, fließt durch München und mündet bei Deggendorf in die Donau.' }
+- { id: inn, name: Inn, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Er fließt durch das Engadin und Innsbruck und mündet in Passau in die Donau.' }
+- { id: saale, name: Saale, art: fluss, stufe: 3, gebiete: [deutschland], satz: 'Sie kommt aus dem Fichtelgebirge, fließt durch Jena und Halle und mündet in die Elbe.' }
+- { id: ruhr, name: Ruhr, art: fluss, stufe: 2, gebiete: [deutschland], satz: 'Sie kommt aus dem Sauerland und mündet in Duisburg in den Rhein.' }
+- { id: lippe, name: Lippe, art: fluss, stufe: 3, gebiete: [deutschland], satz: 'Sie fließt am Nordrand des Ruhrgebiets nach Westen und mündet bei Wesel in den Rhein.' }
+- { id: spree, name: Spree, art: fluss, stufe: 2, gebiete: [deutschland], kasten: [13.2, 51, 15, 53], satz: 'Sie fließt durch den Spreewald und Berlin und mündet dort in die Havel.' }
+- { id: neisse, name: Lausitzer Neiße, art: fluss, stufe: 3, gebiete: [deutschland], satz: 'Sie bildet südlich der Oder die Grenze zwischen Deutschland und Polen.' }
+- { id: weichsel, name: Weichsel, art: fluss, stufe: 2, gebiete: [europa], satz: 'Sie fließt durch Krakau und Warschau und mündet bei Danzig in die Ostsee.' }
+- { id: loire, name: Loire, art: fluss, stufe: 2, gebiete: [europa], satz: 'Sie ist der längste Fluss Frankreichs und mündet bei Saint-Nazaire in den Atlantik.' }
+- { id: seine, name: Seine, art: fluss, stufe: 1, gebiete: [europa], satz: 'Sie fließt durch Paris und mündet bei Le Havre in den Ärmelkanal.' }
+- { id: rhone, name: Rhone, karte: Rhône, art: fluss, stufe: 2, gebiete: [europa], satz: 'Sie fließt durch den Genfer See und Lyon und mündet westlich von Marseille ins Mittelmeer.' }
+- { id: garonne, name: Garonne, art: fluss, stufe: 3, gebiete: [europa], satz: 'Sie kommt aus den Pyrenäen, fließt durch Toulouse und Bordeaux und erreicht über die Gironde den Atlantik.' }
+- { id: po, name: Po, art: fluss, stufe: 2, gebiete: [europa], satz: 'Er durchfließt Norditalien von Westen nach Osten und mündet mit einem Delta in die Adria.' }
+- { id: tiber, name: Tiber, art: fluss, stufe: 2, gebiete: [europa], satz: 'Er fließt durch Rom und mündet ins Mittelmeer.' }
+- { id: ebro, name: Ebro, art: fluss, stufe: 3, gebiete: [europa], satz: 'Er fließt durch Saragossa und mündet mit einem Delta ins Mittelmeer.' }
+- { id: tajo, name: Tajo, art: fluss, stufe: 3, gebiete: [europa], satz: 'Er durchquert die Iberische Halbinsel nach Westen und mündet bei Lissabon in den Atlantik.' }
+- { id: guadalquivir, name: Guadalquivir, art: fluss, stufe: 4, gebiete: [europa], satz: 'Er fließt durch Córdoba und Sevilla im Süden Spaniens und mündet in den Atlantik.' }
+- { id: themse, name: Themse, karte: Thames, art: fluss, stufe: 1, gebiete: [europa], satz: 'Sie fließt durch London und mündet mit einem breiten Trichter in die Nordsee.' }
+- { id: wolga, name: Wolga, art: fluss, stufe: 1, gebiete: [europa, welt], satz: 'Sie ist der längste Fluss Europas und mündet ins Kaspische Meer.' }
+- { id: don, name: Don, art: fluss, stufe: 4, gebiete: [europa], satz: 'Er fließt durch den Südwesten Russlands und mündet ins Asowsche Meer.' }
+- { id: dnepr, name: Dnepr, art: fluss, stufe: 2, gebiete: [europa], satz: 'Er fließt durch Kiew und mündet ins Schwarze Meer. Auf Ukrainisch heißt er Dnipro.' }
+- { id: dnister, name: Dnister, art: fluss, stufe: 4, gebiete: [europa], satz: 'Er kommt aus den Karpaten, fließt durch die Ukraine und Moldau und mündet ins Schwarze Meer.' }
+- { id: dueina, name: Düna, art: fluss, stufe: 4, gebiete: [europa], satz: 'Sie fließt durch Belarus und Lettland und mündet bei Riga in die Ostsee.' }
+- { id: nil, name: Nil, art: fluss, stufe: 1, gebiete: [welt], satz: 'Er fließt durch die Sahara nach Norden und mündet in Ägypten mit einem Delta ins Mittelmeer.' }
+- { id: kongo, name: Kongo, art: fluss, stufe: 1, gebiete: [welt], satz: 'Er fließt in einem großen Bogen durch den afrikanischen Regenwald und quert dabei zweimal den Äquator.' }
+- { id: niger, name: Niger, art: fluss, stufe: 2, gebiete: [welt], satz: 'Er fließt in Westafrika erst zum Rand der Sahara, biegt dann nach Süden ab und mündet in den Golf von Guinea.' }
+- { id: sambesi, name: Sambesi, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er stürzt über die Victoriafälle und mündet in Mosambik in den Indischen Ozean.' }
+- { id: amazonas, name: Amazonas, art: fluss, stufe: 1, gebiete: [welt], satz: 'Er führt mehr Wasser als jeder andere Fluss und mündet in Brasilien in den Atlantik.' }
+- { id: parana, name: Paraná, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er fließt aus Brasilien nach Süden und erreicht über den Río de la Plata den Atlantik.' }
+- { id: orinoco, name: Orinoco, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er fließt durch Venezuela und mündet mit einem Delta in den Atlantik.' }
+- { id: mississippi, name: Mississippi, art: fluss, stufe: 1, gebiete: [welt], satz: 'Er durchquert die USA von Norden nach Süden und mündet in den Golf von Mexiko.' }
+- { id: missouri, name: Missouri, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er kommt aus den Rocky Mountains und mündet bei St. Louis in den Mississippi.' }
+- { id: colorado, name: Colorado, art: fluss, stufe: 2, gebiete: [welt], kasten: [-116, 31, -105, 41], satz: 'Er hat den Grand Canyon eingeschnitten und erreicht das Meer wegen der vielen Entnahmen meist nicht mehr.' }
+- { id: rio-grande, name: Rio Grande, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er bildet einen großen Teil der Grenze zwischen den USA und Mexiko.' }
+- { id: yukon, name: Yukon, art: fluss, stufe: 4, gebiete: [welt], satz: 'Er fließt aus Kanada durch Alaska und mündet ins Beringmeer.' }
+- { id: mackenzie, name: Mackenzie, art: fluss, stufe: 4, gebiete: [welt], kasten: [-136, 60, -117, 70], satz: 'Er fließt durch den Nordwesten Kanadas und mündet in den Arktischen Ozean.' }
+- { id: jangtse, name: Jangtse, art: fluss, stufe: 1, gebiete: [welt], satz: 'Er ist der längste Fluss Asiens und mündet bei Shanghai ins Ostchinesische Meer.' }
+- { id: gelber-fluss, name: Gelber Fluss, art: fluss, stufe: 2, gebiete: [welt], satz: 'Er heißt auch Huang He. Seine Farbe kommt vom Löss, den er durch Nordchina mitführt.' }
+- { id: mekong, name: Mekong, art: fluss, stufe: 2, gebiete: [welt], satz: 'Er fließt durch sechs Länder und mündet im Süden Vietnams ins Südchinesische Meer.' }
+- { id: ganges, name: Ganges, art: fluss, stufe: 1, gebiete: [welt], satz: 'Er fließt am Fuß des Himalaya durch Nordindien und mündet in den Golf von Bengalen.' }
+- { id: indus, name: Indus, art: fluss, stufe: 2, gebiete: [welt], satz: 'Er durchfließt Pakistan von Norden nach Süden und mündet ins Arabische Meer.' }
+- { id: euphrat, name: Euphrat, art: fluss, stufe: 2, gebiete: [welt], satz: 'Er kommt aus der Türkei und fließt durch Syrien und den Irak. Dort vereinigt er sich mit dem Tigris.' }
+- { id: ob, name: Ob, art: fluss, stufe: 4, gebiete: [welt], satz: 'Er fließt durch Westsibirien nach Norden und mündet in den Arktischen Ozean.' }
+- { id: jenissei, name: Jenissei, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er fließt durch die Mitte Sibiriens nach Norden und mündet in den Arktischen Ozean.' }
+- { id: lena, name: Lena, art: fluss, stufe: 3, gebiete: [welt], satz: 'Sie fließt durch Ostsibirien und mündet mit einem großen Delta in den Arktischen Ozean.' }
+- { id: amur, name: Amur, art: fluss, stufe: 4, gebiete: [welt], satz: 'Er bildet einen Teil der Grenze zwischen Russland und China.' }
+- { id: murray, name: Murray, art: fluss, stufe: 3, gebiete: [welt], satz: 'Er kommt aus den Australischen Alpen und mündet bei Adelaide in den Indischen Ozean.' }
+# --- Gebirge
+- { id: alpen, name: Alpen, art: gebirge, stufe: 1, gebiete: [deutschland, europa, welt], satz: 'Sie reichen von Frankreich bis Slowenien. Höchster Berg ist der Mont Blanc.' }
+- { id: harz, name: Harz, art: gebirge, stufe: 1, gebiete: [deutschland], satz: 'Er ist das höchste Gebirge Norddeutschlands. Höchster Berg ist der Brocken.' }
+- { id: erzgebirge, name: Erzgebirge, art: gebirge, stufe: 2, gebiete: [deutschland], satz: 'Über seinen Kamm läuft die Grenze zwischen Sachsen und Tschechien. Höchster Berg ist der Keilberg.' }
+- { id: schwarzwald, name: Schwarzwald, art: gebirge, stufe: 1, gebiete: [deutschland], achse: [[7.95, 47.75], [8.0, 47.95], [8.15, 48.2], [8.25, 48.6]], km: 14, satz: 'Er liegt östlich des Oberrheins in Baden-Württemberg. Höchster Berg ist der Feldberg.' }
+- { id: schwaebische-alb, name: Schwäbische Alb, art: gebirge, stufe: 2, gebiete: [deutschland], achse: [[8.8, 48.1], [9.2, 48.3], [9.6, 48.5], [10.0, 48.7]], km: 14, satz: 'Sie besteht aus Kalkstein, deshalb gibt es dort viele Höhlen. Höchster Berg ist der Lemberg.' }
+- { id: bayerischer-wald, name: Bayerischer Wald, art: gebirge, stufe: 2, gebiete: [deutschland], achse: [[12.8, 49.18], [13.13, 49.11], [13.4, 48.95], [13.7, 48.8]], km: 14, satz: 'Er liegt an der Grenze zu Tschechien. Höchster Berg ist der Große Arber.' }
+- { id: fichtelgebirge, name: Fichtelgebirge, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[11.85, 50.05], [12.0, 50.02]], km: 14, satz: 'Es liegt im Nordosten Bayerns. Höchster Berg ist der Schneeberg.' }
+- { id: thueringer-wald, name: Thüringer Wald, art: gebirge, stufe: 2, gebiete: [deutschland], achse: [[10.4, 50.87], [10.75, 50.66], [11.05, 50.5]], km: 11, satz: 'Über seinen Kamm führt der Rennsteig. Höchster Berg ist der Große Beerberg.' }
+- { id: rhoen, name: Rhön, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[10.0, 50.35], [9.95, 50.5], [10.05, 50.62]], km: 12, satz: 'Dort treffen Hessen, Bayern und Thüringen aufeinander. Höchster Berg ist die Wasserkuppe.' }
+- { id: vogelsberg, name: Vogelsberg, art: gebirge, stufe: 4, gebiete: [deutschland], achse: [[9.23, 50.53], [9.25, 50.5]], km: 18, satz: 'Er liegt in Hessen und war im Miozän ein Vulkangebiet. Höchster Berg ist der Taufstein.' }
+- { id: spessart, name: Spessart, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[9.4, 49.88], [9.4, 50.08]], km: 14, satz: 'Der Main umfließt ihn auf drei Seiten. Höchster Berg ist der Geiersberg.' }
+- { id: odenwald, name: Odenwald, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[8.95, 49.5], [8.85, 49.7]], km: 14, satz: 'Er liegt zwischen Rhein, Main und Neckar. Höchster Berg ist der Katzenbuckel.' }
+- { id: taunus, name: Taunus, art: gebirge, stufe: 2, gebiete: [deutschland], achse: [[8.0, 50.12], [8.46, 50.23], [8.6, 50.35]], km: 11, satz: 'Er liegt nördlich von Frankfurt und Wiesbaden. Höchster Berg ist der Große Feldberg.' }
+- { id: hunsrueck, name: Hunsrück, art: gebirge, stufe: 2, gebiete: [deutschland], achse: [[6.85, 49.63], [7.09, 49.73], [7.5, 49.93]], km: 14, satz: 'Er liegt südlich der Mosel und reicht bis ins Saarland. Höchster Berg ist der Erbeskopf.' }
+- { id: eifel, name: Eifel, art: gebirge, stufe: 1, gebiete: [deutschland], achse: [[6.4, 50.35], [6.7, 50.3], [7.02, 50.38]], km: 20, satz: 'Sie liegt nördlich der Mosel und ist für ihre Vulkane und Maare bekannt. Höchster Berg ist die Hohe Acht.' }
+- { id: westerwald, name: Westerwald, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[7.8, 50.62], [8.1, 50.68]], km: 15, satz: 'Er liegt östlich des Rheins zwischen Lahn und Sieg. Höchster Berg ist die Fuchskaute.' }
+- { id: rothaargebirge, name: Rothaargebirge, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[8.25, 50.95], [8.45, 51.1], [8.56, 51.27]], km: 13, satz: 'Es gehört zum Sauerland. Höchster Berg ist der Langenberg.' }
+- { id: teutoburger-wald, name: Teutoburger Wald, art: gebirge, stufe: 3, gebiete: [deutschland], achse: [[8.2, 52.1], [8.6, 51.98], [8.9, 51.87]], km: 7, satz: 'Er ist ein schmaler Höhenzug am Rand des Norddeutschen Tieflands. An seinem Fuß liegt Bielefeld.' }
+- { id: pyrenaeen, name: Pyrenäen, art: gebirge, stufe: 1, gebiete: [europa], satz: 'Sie trennen Spanien und Frankreich. Höchster Berg ist der Pico de Aneto.' }
+- { id: karpaten, name: Karpaten, art: gebirge, stufe: 2, gebiete: [europa], satz: 'Sie ziehen in einem Bogen von der Slowakei bis nach Rumänien. Höchster Berg ist die Gerlsdorfer Spitze.' }
+- { id: skanden, name: Skandinavisches Gebirge, art: gebirge, stufe: 1, gebiete: [europa, welt], satz: 'Es zieht sich durch Norwegen und Schweden. Höchster Berg ist der Galdhøpiggen.' }
+- { id: apennin, name: Apennin, karte: Ligurischer Apennin, art: gebirge, stufe: 2, gebiete: [europa], satz: 'Er durchzieht Italien von Norden nach Süden. Höchster Berg ist der Gran Sasso.' }
+- { id: balkangebirge, name: Balkangebirge, art: gebirge, stufe: 3, gebiete: [europa], satz: 'Es durchzieht Bulgarien von Westen nach Osten und gab der Balkanhalbinsel den Namen.' }
+- { id: dinariden, name: Dinarisches Gebirge, art: gebirge, stufe: 3, gebiete: [europa], satz: 'Es verläuft an der Ostseite der Adria und ist für seinen Karst bekannt.' }
+- { id: kaukasus, name: Kaukasus, art: gebirge, stufe: 2, gebiete: [europa, welt], satz: 'Er liegt zwischen dem Schwarzen und dem Kaspischen Meer. Höchster Berg ist der Elbrus.' }
+- { id: sierra-nevada, name: Sierra Nevada in Spanien, karte: Sierra Nevada, art: gebirge, stufe: 3, gebiete: [europa], kasten: [-6, 36, -1, 39], satz: 'Sie liegt im Süden Spaniens. Dort steht der höchste Berg des spanischen Festlands, der Mulhacén.' }
+- { id: kantabrien, name: Kantabrisches Gebirge, art: gebirge, stufe: 4, gebiete: [europa], satz: 'Es verläuft an der Nordküste Spaniens und hält dort den Regen vom Atlantik zurück.' }
+- { id: jura, name: Jura, art: gebirge, stufe: 3, gebiete: [europa], satz: 'Er liegt an der Grenze zwischen Frankreich und der Schweiz und gab einem Erdzeitalter den Namen.' }
+- { id: pindos, name: Pindos, art: gebirge, stufe: 4, gebiete: [europa], satz: 'Er durchzieht das griechische Festland von Norden nach Süden.' }
+- { id: sudeten, name: Sudeten, art: gebirge, stufe: 3, gebiete: [europa], satz: 'Sie liegen an der Grenze zwischen Polen und Tschechien. Höchster Berg ist die Schneekoppe.' }
+- { id: himalaya, name: Himalaya, art: gebirge, stufe: 1, gebiete: [welt], satz: 'Er ist das höchste Gebirge der Erde. Dort steht der Mount Everest.' }
+- { id: anden, name: Anden, art: gebirge, stufe: 1, gebiete: [welt], satz: 'Sie ziehen sich an der ganzen Westküste Südamerikas entlang. Höchster Berg ist der Aconcagua.' }
+- { id: rocky-mountains, name: Rocky Mountains, art: gebirge, stufe: 1, gebiete: [welt], satz: 'Sie liegen im Westen Nordamerikas. Höchster Berg ist der Mount Elbert.' }
+- { id: ural, name: Ural, art: gebirge, stufe: 1, gebiete: [welt], satz: 'Er verläuft in Russland von Norden nach Süden. An ihm trennt man üblicherweise Europa und Asien.' }
+- { id: atlas, name: Atlas, art: gebirge, stufe: 2, gebiete: [welt], satz: 'Er liegt im Nordwesten Afrikas. Höchster Berg ist der Toubkal in Marokko.' }
+- { id: appalachen, name: Appalachen, art: gebirge, stufe: 3, gebiete: [welt], satz: 'Sie liegen im Osten Nordamerikas und sind viel älter und flacher als die Rocky Mountains.' }
+- { id: hindukusch, name: Hindukusch, art: gebirge, stufe: 3, gebiete: [welt], satz: 'Er liegt vor allem in Afghanistan und Pakistan. Höchster Berg ist der Tirich Mir.' }
+- { id: tian-shan, name: Tian Shan, art: gebirge, stufe: 4, gebiete: [welt], satz: 'Er liegt in Zentralasien, vor allem in Kirgisistan und China.' }
+- { id: altai, name: Altai, art: gebirge, stufe: 4, gebiete: [welt], satz: 'Er liegt dort, wo Russland, Kasachstan, China und die Mongolei zusammentreffen.' }
+- { id: zagros, name: Zagros-Gebirge, karte: Zāgros-Gebirge, art: gebirge, stufe: 4, gebiete: [welt], satz: 'Es zieht sich durch den Westen des Iran. Hier stößt die Arabische Platte gegen die Eurasische.' }
+- { id: great-dividing-range, name: Great Dividing Range, art: gebirge, stufe: 2, gebiete: [welt], satz: 'Sie verläuft an der Ostküste Australiens und fängt den Regen vom Pazifik ab.' }
+- { id: drakensberge, name: Drakensberge, art: gebirge, stufe: 3, gebiete: [welt], satz: 'Sie liegen in Südafrika und Lesotho.' }
+- { id: abessinien, name: Hochland von Abessinien, art: gebirge, stufe: 3, gebiete: [welt], satz: 'Es liegt in Äthiopien. Dort entspringt der Blaue Nil.' }
+- { id: neuseelaendische-alpen, name: Neuseeländische Alpen, art: gebirge, stufe: 2, gebiete: [welt], satz: 'Sie liegen auf der Südinsel Neuseelands. Höchster Berg ist der Aoraki oder Mount Cook.' }

@@ -164,3 +164,95 @@ aufgaben:
       - { text: 'Smektit wandelt sich bei Verlust von Humus sofort in Kaolinit um', warum: 'Eine solche Umwandlung dauert sehr lange und folgt aus Verwitterung, nicht aus Humusverlust.' }
       - { text: 'Eisenoxide geben ihre Kationen erst bei hohem Humusgehalt frei', warum: 'Eisenoxide binden im sauren Bereich eher Anionen und tragen wenig zum Austausch von Kationen bei.' }
     erklaerung: 'Smektit hat eine dauerhafte, hohe negative Ladung. Fällt auf dem Ferralsol der Humus weg, bleiben Kaolinit und Oxide mit geringer Austauschkapazität.'
+  - id: vulkan-boden
+    stufe: 1
+    thema: leben-am-vulkan
+    art: wahl
+    frage: Warum bauen viele Menschen an Vulkanen Obst und Gemüse an?
+    antworten:
+      - { text: Der Boden ist dort oft sehr fruchtbar, richtig: true }
+      - { text: Die Lava hält die Felder im Winter warm, warum: 'Felder liegen nicht auf fließender Lava. Erst wenn das Gestein verwittert ist, wächst darauf etwas.' }
+      - { text: Vulkane brechen nie zweimal am selben Ort aus, warum: 'Doch, viele Vulkane brechen immer wieder aus. Die Menschen leben mit diesem Risiko.' }
+    erklaerung: 'Verwitterte Asche gibt Nährstoffe wie Kalium und Magnesium frei und hält Wasser gut fest.'
+  - id: vulkan-gefahren
+    stufe: 3
+    thema: leben-am-vulkan
+    art: zuordnung
+    frage: Welche Gefahr ist gemeint?
+    paare: [[Schlammstrom aus Asche und Wasser, Lahar], [heiße Lawine aus Gas und Asche, pyroklastischer Strom], [meist langsam fließende Schmelze, Lavastrom], [feine Teilchen in großer Höhe, Aschewolke]]
+    erklaerung: 'Vor Lava können Menschen meist fliehen. Pyroklastische Ströme und Lahare kommen viel schneller, Asche stört den Luftverkehr noch weit entfernt.'
+  - id: talformen-zuordnen
+    stufe: 2
+    thema: talformen
+    art: zuordnung
+    frage: Welche Talform passt?
+    paare: [[fast senkrechte Wände, Klamm], [Querschnitt wie ein V, Kerbtal], [breiter flacher Boden aus Schotter, Sohlental], ['Querschnitt wie ein U, vom Eis geformt', Trogtal]]
+    erklaerung: 'Je stärker der Fluss sich einschneidet, desto enger das Tal. Lagert er ab, wird der Boden breit. Trogtäler hat ein Gletscher geschürft.'
+  - id: aestuar
+    stufe: 3
+    thema: talformen
+    art: wahl
+    frage: Warum hat die Elbe eine Trichtermündung und kein Delta?
+    antworten:
+      - { text: Kräftige Gezeiten räumen das abgelagerte Material immer wieder aus, richtig: true }
+      - { text: 'Die Elbe führt so klares Wasser, dass sich nichts ablagern kann', warum: 'Auch die Elbe bringt Sand und Schlick mit. Im Hafen von Hamburg wird deshalb gebaggert.' }
+      - { text: 'Die Nordsee ist an der Mündung zu tief, um sie aufzufüllen', warum: 'Die Nordsee ist dort flach, vor der Mündung liegt das Wattenmeer.' }
+      - { text: Ein Gletscher hat die Mündung in der letzten Eiszeit ausgeschürft, warum: 'So entstehen Fjorde. In der letzten Eiszeit lag das Eis östlich der heutigen Mündung.' }
+    erklaerung: 'Deltas wachsen, wo ein Fluss mehr ablagert, als das Meer forträgt. An der Nordsee ziehen Ebbe und Flut täglich zweimal durch die Mündung und weiten sie auf.'
+  - id: serie-folge
+    stufe: 2
+    thema: glaziale-serie
+    art: folge
+    frage: 'Du gehst in Norddeutschland vom ehemaligen Eis nach außen. Was folgt aufeinander?'
+    von: Unter dem Eis
+    bis: Weit vor dem Eis
+    reihe: [Grundmoräne, Endmoräne, Sander, Urstromtal]
+    erklaerung: 'Die Grundmoräne lag unter dem Eis, die Endmoräne am Rand. Davor schütteten die Schmelzwässer den Sander auf und flossen im Urstromtal ab.'
+  - id: urstromtal-richtung
+    stufe: 4
+    thema: glaziale-serie
+    art: wahl
+    frage: Warum verlaufen die Urstromtäler Norddeutschlands meist von Südost nach Nordwest?
+    antworten:
+      - { text: 'Das Wasser musste am Eisrand entlang fließen, weil das Eis den Weg nach Norden versperrte', richtig: true }
+      - { text: 'Die Gletscher haben die Täler selbst ausgeschürft, während sie sich nach Nordwesten bewegten', warum: 'Das Eis kam aus Norden und Nordosten. Urstromtäler hat Schmelzwasser geformt, nicht das Eis.' }
+      - { text: 'Sie folgen alten Grabenbrüchen, in denen sich das Wasser nach der Eiszeit sammeln konnte', warum: 'Ihre Lage richtet sich nach dem Eisrand, nicht nach Brüchen im Untergrund.' }
+      - { text: 'Der Westwind trieb das Schmelzwasser über die ebenen Flächen vor sich her zur Nordsee', warum: 'Wind bestimmt die Richtung großer Flüsse nicht. Westwind würde außerdem nach Osten treiben.' }
+    erklaerung: 'Flüsse aus dem Mittelgebirge und das Schmelzwasser stauten sich vor dem Eis und bogen nach Nordwesten ab. Die Elbe nutzt heute Teile dieser Täler.'
+  - id: rundhoecker-richtung
+    stufe: 3
+    thema: rundhoecker-schaeren
+    art: wahl
+    frage: Ein Rundhöcker ist auf der Nordseite flach und glatt, auf der Südseite steil und rau. Woher kam das Eis?
+    antworten:
+      - { text: Von Norden, richtig: true }
+      - { text: Von Süden, warum: 'Dann wäre die Südseite glatt geschliffen.' }
+      - { text: Von Westen, warum: 'Dann läge die glatte Seite im Westen.' }
+      - { text: Das lässt sich nicht erkennen, warum: 'Doch, die glatte Seite zeigt zum ankommenden Eis.' }
+    erklaerung: 'Das Eis schleift die Seite, auf die es trifft, flach und glatt. Auf der abgewandten Seite bricht es Stücke heraus.'
+  - id: landhebung
+    stufe: 3
+    thema: rundhoecker-schaeren
+    art: zahl
+    frage: In der Meerenge zwischen Schweden und Finnland hebt sich das Land um rund 9 Millimeter im Jahr. Eine Untiefe liegt 63 Zentimeter unter dem Wasser. Nach wie vielen Jahren taucht sie als Schäre auf, wenn der Meeresspiegel gleich bleibt?
+    loesung: 70
+    toleranz: 1
+    einheit: Jahre
+    erklaerung: '63 Zentimeter sind 630 Millimeter, geteilt durch 9 ergibt das 70. In Wirklichkeit steigt auch der Meeresspiegel, dann dauert es länger.'
+  - id: duenenformen
+    stufe: 4
+    thema: duenen
+    art: zuordnung
+    frage: Welche Bedingungen führen zu welcher Form?
+    paare: [['eine Windrichtung, kaum Pflanzen', Barchan], ['eine Windrichtung, Pflanzen halten die Enden fest', Parabeldüne], [häufig wechselnde Windrichtungen, Sterndüne], [Sand schleift festes Gestein in Windrichtung, Yardang]]
+    erklaerung: 'Beim Barchan eilen die Spitzen voraus, bei der Parabeldüne die Mitte. Sterndünen haben mehrere Arme. Yardangs sind keine Dünen, sondern abgetragene Rücken.'
+  - id: duenenseite
+    stufe: 2
+    thema: duenen
+    art: wahl
+    frage: Eine Düne ist im Westen flach und im Osten steil. Woher weht der Wind meistens?
+    antworten:
+      - { text: Aus Westen, richtig: true }
+      - { text: Aus Osten, warum: 'Dann wäre die Ostseite die flache.' }
+      - { text: Aus Norden, warum: 'Dann läge die flache Seite im Norden.' }
+    erklaerung: 'Der Wind treibt den Sand die flache Seite hinauf. Hinter dem Kamm rutscht er steil hinunter.'

@@ -8,6 +8,7 @@ import { Klimadiagramm, rahmen } from '../klima/Klimadiagramm';
 import { Aufgabenkarte, type Loesung } from './Aufgabenkarte';
 import { Umriss } from './Umriss';
 import { liesZahl, textStimmt, type Aufgabe } from './aufgaben';
+import { trifftForm } from './gelaende';
 import { OZEANE, ozeanBei } from './meere';
 import { trifftLand } from './quiz';
 
@@ -27,6 +28,7 @@ export function Aufgabenfeld({ aufgabe: a, laender, onFertig }: { aufgabe: Aufga
       {a.bild?.art === 'umriss' && <Umriss land={a.bild.land} />}
       {a.bild?.art === 'klima' && <Klimadiagramm klima={a.bild.klima} name="Gesuchter Ort" r={rahmen([a.bild.klima])} />}
       {a.bild?.art === 'punkt' && <Aufgabenkarte name="Markierter Punkt im Gradnetz" bereich="welt" gradnetz klick={null} loesung={null} punkt={a.bild.ort} />}
+      {a.bild?.art === 'form' && <Aufgabenkarte name="Karte ohne Namen mit einer Markierung" bereich={a.bild.bereich} gradnetz={false} klick={null} loesung={null} formen={a.bild.alle} form={a.bild.form} />}
       {a.art === 'wahl' && <Wahl a={a} {...t} />}{a.art === 'zuordnung' && <Zuordnung a={a} {...t} />}{a.art === 'folge' && <Folge a={a} {...t} />}{(a.art === 'zahl' || a.art === 'text') && <Eingabe a={a} {...t} />}{a.art === 'karte' && <Karte a={a} laender={laender} {...t} />}
       <div role="status" className={`aufloesung${fertig ? (fertig.richtig ? ' gut' : ' schlecht') : ''}`}>{fertig && <><p><strong>{fertig.richtig ? 'Richtig.' : 'Leider falsch.'}</strong> {fertig.text}</p><p>{a.erklaerung}</p>{a.mehr && <p><Link to={a.mehr.pfad} target="_blank">{a.mehr.text}</Link></p>}</>}</div>
     </div>
@@ -60,10 +62,11 @@ function Eingabe({ a, fertig, melde }: Teil<'zahl' | 'text'>) {
 }
 function Karte({ a, laender, fertig, melde }: Teil<'karte'> & { laender: Land[] }) {
   const { ziel } = a, [klick, setKlick] = useState<Punkt | null>(null), [getroffen, setGetroffen] = useState<string | null>(null), [hinweis, setHinweis] = useState('');
-  const loesung = useMemo((): Loesung | null => (!fertig ? null : 'land' in ziel ? { laender: [ziel.land], falsch: fertig.richtig ? null : getroffen, ort: fertig.richtig ? undefined : laender.find((l) => l.id === ziel.land)?.punkt } : 'erdteil' in ziel ? { laender: laender.filter((l) => l.kontinent === ziel.erdteil).map((l) => l.id) } : 'ozean' in ziel ? { ort: OZEANE[ziel.ozean].ort } : { ort: ziel.ort, km: ziel.km }), [fertig, ziel, getroffen, laender]);
+  const loesung = useMemo((): Loesung | null => (!fertig ? null : 'land' in ziel ? { laender: [ziel.land], falsch: fertig.richtig ? null : getroffen, ort: fertig.richtig ? undefined : laender.find((l) => l.id === ziel.land)?.punkt } : 'erdteil' in ziel ? { laender: laender.filter((l) => l.kontinent === ziel.erdteil).map((l) => l.id) } : 'ozean' in ziel ? { ort: OZEANE[ziel.ozean].ort } : 'form' in ziel ? {} : { ort: ziel.ort, km: ziel.km }), [fertig, ziel, getroffen, laender]);
   const waehle = (p: Punkt) => {
     if (fertig) return; setHinweis('');
     if ('ort' in ziel) { const km = entfernung(p, ziel.ort) / 1000; setKlick(p); return melde({ richtig: km <= ziel.km, text: `Dein Klick liegt ${ganz(km < 100 ? Math.round(km) : Math.round(km / 10) * 10)}${NBSP}km entfernt.` }); }
+    if ('form' in ziel) { const t = trifftForm(ziel.form, ziel.alle, p, ziel.km), was = ziel.form.art === 'fluss' ? 'vom Fluss' : 'vom Gebirge', weit = `${ganz(t.km < 100 ? Math.max(1, Math.round(t.km)) : Math.round(t.km / 10) * 10)}${NBSP}km`; setKlick(p); return melde({ richtig: t.richtig, text: t.richtig ? undefined : `Dein Klick liegt ${weit} ${was} entfernt.${t.naechste.id === ziel.form.id ? '' : ` Näher daran liegt: ${t.naechste.name}.`}` }); }
     void ladeStaatSucheFein().then((s) => {
       const id = s(p), l = laender.find((x) => x.id === id);
       if ('ozean' in ziel) { if (id) return setHinweis('Dort liegt Land. Klicke ins Meer.'); const o = ozeanBei(p); setKlick(p); return melde({ richtig: o === ziel.ozean, text: o === ziel.ozean ? undefined : `Du hast hier geklickt: ${OZEANE[o].name}.` }); }
@@ -72,7 +75,7 @@ function Karte({ a, laender, fertig, melde }: Teil<'karte'> & { laender: Land[] 
       setKlick(p); setGetroffen(id); melde({ richtig: gut, text: gut ? undefined : `Du hast auf dieses Land geklickt: ${l!.name}.` });
     }, () => setHinweis('Die Ländergrenzen ließen sich nicht laden. Prüfe, ob der lokale Server läuft.'));
   };
-  return <><Aufgabenkarte name={a.frage} bereich={a.bereich} gradnetz={'ort' in ziel} klick={klick} loesung={loesung} onWahl={waehle} /><p className="kartenhinweis" role="status">{hinweis}</p></>;
+  return <><Aufgabenkarte name={a.frage} bereich={a.bereich} gradnetz={'ort' in ziel} klick={klick} loesung={loesung} onWahl={waehle} formen={'form' in ziel ? ziel.alle : undefined} form={fertig && 'form' in ziel ? ziel.form : undefined} /><p className="kartenhinweis" role="status">{hinweis}</p></>;
 }
 /** Staaten auf zwei Kontinenten zählen je nach Stelle oder zu beiden. */
 export function erdteile(l: Pick<Land, 'id' | 'kontinent'>, [lon]: Punkt): string[] {
