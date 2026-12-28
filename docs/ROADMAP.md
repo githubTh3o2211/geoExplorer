@@ -86,7 +86,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 ## Lücken im Lernsystem
 
 - Zu jedem Modul gibt es elf bis dreizehn geschriebene Aufgaben, zwei bis fünf je Stufe. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
-- Die Aufgaben sind keinem Lehrplan eines Bundeslandes zugeordnet und nicht von Lehrkräften geprüft.
+- Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
 - Gebirge und Flüsse kommen in Aufgaben vor, haben aber kein eigenes Kartenquiz.
 - Es gibt einen Lernstand je Installation, keine Konten für mehrere Personen.
@@ -112,8 +112,11 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 - Treibhauseffekt: Nach 70 Jahren mit 1 % Zuwachs ergeben sich 1,97 °C, der beste Wert des Weltklimarats ist 1,8 °C bei einer Spanne von 1,4 bis 2,2 °C.
 - Bevölkerung: Bis 2100 weicht das Modell bei Südkorea um 9 % von der Projektion der Vereinten Nationen ab, bei den anderen Ländern der Auswahl um höchstens 7 %. Staaten mit vielen Gastarbeitern am Golf trifft es nicht, sie fehlen in der Auswahl.
 
-## Vorgeschlagene Reihenfolge
+## Reihenfolge ab jetzt
 
-1. **Phase 6 in drei Gruppen.** Die erste mit klarer Mathematik ist fertig. Als Nächstes kommen Klima, Wasser und Mensch, zuletzt Fluss- und Gebirgsformen und die Bewegung der Platten. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
-2. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
-3. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
+Die Anwendung soll zuerst in der Schule nützen. Deshalb gilt seit dem 28. Dezember 2026:
+
+1. **Lehrplan Erdkunde Saarland.** Themen und Aufgaben abgleichen und Lücken füllen. Der Stand steht in [LEHRPLAN.md](LEHRPLAN.md). Begonnen ist die Oberstufe, die Klassen 5 bis 9 und der Grundkurs folgen.
+2. **Simulationen für den Unterricht.** Plattentektonik, Vulkanismus, Gebirgsbildung, Erosion, Flussentwicklung, Wasserkreislauf, Klimazonen, Meeresspiegel, Migration, Stadtentwicklung und Landnutzung. Jede nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
+3. **Deutschland und Saarland** mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
+4. **GIS-Labor** in einer einfachen Fassung: GeoJSON und CSV einlesen, Puffer, Verschneiden, Höhenprofil.

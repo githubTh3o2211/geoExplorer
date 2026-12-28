@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Lehrplan Saarland: Einführungsphase und Leistungskurs Erdkunde Inhalt für Inhalt abgeglichen, mit Links zu Themen, Lücken und einer Übungsrunde je Themenfeld
 - Simulationen: Erdbebenwellen, Treibhauseffekt, Gletscherschmelze und Bevölkerungswachstum, je mit Reglern, Abspielen, Einzelschritten, Zeitregler, Diagrammen, Versuchen, Gleichungen und Grenzen. Eingestellte Werte stehen in der Adresse
 - Die Suche findet Simulationen
 - Behoben: Bei sehr langsamem Speichern konnte ein älterer Lernstand einen neueren überschreiben. Jetzt läuft immer nur ein Speichervorgang

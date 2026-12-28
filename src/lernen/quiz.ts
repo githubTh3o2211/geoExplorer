@@ -135,18 +135,21 @@ export function ausKennung(id: string, v: Vorrat, saetze: Aufgabensatz[], module
   const i = id.indexOf('.'), q = quizVon(id.slice(0, i)), key = id.slice(i + 1); if (q) return q.baue(v, key, s, r, b);
   const satz = saetze.find((x) => x.id === id.slice(0, i)), t = satz?.aufgaben.find((x) => x.id === key); return satz && t ? stelle(t, satz.id, verweisVon(satz, t.thema, module), r) : null;
 }
+/** Reihenfolge der Stufen: die gewählte, dann leichtere, dann schwerere */
+const weite = (stufe: number, s: Bildung) => (stufe <= s ? s - stufe : 4 + stufe - s);
 /** Geschriebene Aufgaben: die gewählte Stufe zuerst, dann leichtere, dann solche der nächsten Stufe. Zu einem einzelnen Thema gibt es wenige, dort kommen alle. */
-export const kennungen = (satz: Aufgabensatz, s: Bildung, thema?: string) => satz.aufgaben.filter((a) => (thema ? a.thema === thema : a.stufe <= s + 1)).map((a) => ({ id: `${satz.id}.${a.id}`, weit: a.stufe <= s ? s - a.stufe : 4 + a.stufe - s }));
+export const kennungen = (satz: Aufgabensatz, s: Bildung, thema?: string) => satz.aufgaben.filter((a) => (thema ? a.thema === thema : a.stufe <= s + 1)).map((a) => ({ id: `${satz.id}.${a.id}`, weit: weite(a.stufe, s) }));
 /** Trifft ein Klick das gesuchte Land? Sehr kleine Länder zählen auch bei einem Klick daneben. */
 export const trifftLand = (l: Land, id: string | null, p: Punkt) => id === l.id || (km2(l) < 3000 && entfernung(l.punkt, p) < 200_000);
 export const klein = (l: Land) => km2(l) < 3000;
 
 export const RUNDE = 10;
-export interface Rundenwunsch { bereich: Bereich; stufe: Bildung; thema?: string; kartei: Record<string, Kartei>; tag: number }
-/** Stellt eine Runde zusammen. `id` ist ein Quiz, ein Aufgabensatz, `alle` oder `wiederholen`. */
+export interface Rundenwunsch { bereich: Bereich; stufe: Bildung; thema?: string; /** nur diese geschriebenen Aufgaben, etwa zu einem Themenfeld des Lehrplans */ nur?: Set<string>; kartei: Record<string, Kartei>; tag: number }
+/** Stellt eine Runde zusammen. `id` ist ein Quiz, ein Aufgabensatz, `alle` oder `wiederholen`. Mit `nur` zählt allein diese Auswahl. */
 export function baueRunde(id: string, v: Vorrat, saetze: Aufgabensatz[], module: Module, w: Rundenwunsch, r: () => number): Aufgabe[] {
   const { bereich, stufe, kartei, tag } = w, baue = (ids: string[], n: number) => { const aus: Aufgabe[] = []; for (const x of ids) { if (aus.length >= n) break; const a = ausKennung(x, v, saetze, module, stufe, r, bereich); if (a) aus.push(a); } return aus; };
-  const q = quizVon(id), satz = saetze.find((s) => s.id === id), geschrieben = (s: Aufgabensatz) => { const k = kennungen(s, stufe, w.thema), faellig = new Set(reihe(k.map((x) => x.id), kartei, tag, r).filter((x) => !kartei[x] || kartei[x][1] <= tag)); return mische(k, r).sort((a, b) => Number(!faellig.has(a.id)) - Number(!faellig.has(b.id)) || a.weit - b.weit).map((x) => x.id); };
+  const q = quizVon(id), satz = saetze.find((s) => s.id === id), ordne = (k: ReturnType<typeof kennungen>) => { const faellig = new Set(reihe(k.map((x) => x.id), kartei, tag, r).filter((x) => !kartei[x] || kartei[x][1] <= tag)); return mische(k, r).sort((a, b) => Number(!faellig.has(a.id)) - Number(!faellig.has(b.id)) || a.weit - b.weit).map((x) => x.id); }, geschrieben = (s: Aufgabensatz) => ordne(kennungen(s, stufe, w.thema));
+  if (w.nur) return baue(ordne(saetze.flatMap((s) => s.aufgaben.map((a) => ({ id: `${s.id}.${a.id}`, weit: weite(a.stufe, stufe) }))).filter((x) => w.nur!.has(x.id))), RUNDE);
   if (q) return baue(reihe(q.schluessel(v, bereich, stufe).map((k) => `${q.id}.${k}`), kartei, tag, r), RUNDE);
   if (satz) return baue(geschrieben(satz), RUNDE);
   if (id === 'wiederholen') return baue(faellige(kartei, tag), RUNDE);

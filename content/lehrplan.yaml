@@ -1,0 +1,198 @@
+# Abgleich mit Lehrplänen für Erdkunde im Saarland. Die Inhalte stehen in eigenen Worten, maßgeblich ist der Plan selbst.
+# stand: da = Text und Belege decken den Inhalt ab, teils = ein genannter Teil fehlt, fehlt = nichts vorhanden.
+# Bei „teils“ und „fehlt“ sagt `luecke`, was fehlt. `pfade` führen zu Seiten, Themen, Quiz und Simulationen.
+- id: einfuehrungsphase
+  titel: Einführungsphase der Oberstufe
+  klasse: das Schuljahr vor den beiden Jahren der Hauptphase
+  stand: Lehrplan Erdkunde von 2015
+  beleg: { titel: 'Lehrplan Erdkunde, Gymnasiale Oberstufe, Einführungsphase, Saarland 2015', url: https://edumedia-depot.gei.de/handle/11163/4004 }
+  felder:
+    - id: ep-relief
+      titel: Kräfte, die das Relief formen
+      umfang: rund 30 % der Zeit
+      inhalte:
+        - { text: 'Lithosphärenplatten, ihre Bewegung und die drei Arten von Plattengrenzen', stand: da, pfade: ['/geologie#plattentektonik', '/geologie#spreizung', '/geologie#subduktion', '/geologie#transform'] }
+        - { text: 'Erdbeben und Vulkanismus: Ursachen, Verbreitung, Vulkantypen', stand: da, pfade: ['/geologie#erdbeben', '/geologie#vulkanismus', '/geologie#hotspots', '/simulation/erdbebenwellen'] }
+        - { text: 'Leben am Vulkan: Raumanalyse, etwa Ätna, Island oder Java', stand: teils, pfade: ['/geologie#vulkanismus', { text: 'Island', pfad: '/land/ISL' }], luecke: 'Nutzen und Risiken für die Menschen am Vulkan' }
+        - { text: 'Entstehung von Faltengebirgen am Beispiel der Alpen', stand: da, pfade: ['/geologie#gebirgsbildung', '/erdgeschichte#gebirgsbildungsphasen'] }
+        - { text: 'Verwitterung, Abtragung, Transport und Ablagerung', stand: da, pfade: ['/geologie#verwitterung', '/geologie#erosion'] }
+        - { text: 'Formung durch Flüsse: Talformen, Mäander, Mündungsformen', stand: teils, pfade: ['/geologie#flusslandschaften'], luecke: 'Klamm, Sohlental und Trichtermündung im Vergleich' }
+        - { text: 'Formung durch Eis: glaziale Serie', stand: teils, pfade: ['/geologie#gletscher', '/erdgeschichte#heutige-landschaften', '/simulation/gletscherschmelze'], luecke: 'Grundmoräne, Endmoräne, Sander und Urstromtal in ihrer Abfolge' }
+        - { text: 'Formung durch Wind', stand: teils, pfade: ['/geologie#wuesten'], luecke: 'Windschliff und Dünenformen' }
+        - { text: 'Gebirge und Flüsse Deutschlands und Europas verorten', stand: fehlt, luecke: 'ein Kartenquiz zu Gebirgen und Flüssen' }
+    - id: ep-klima
+      titel: Klima als Lebensgrundlage
+      umfang: rund 40 % der Zeit
+      inhalte:
+        - { text: 'Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde', stand: fehlt, luecke: 'Zenitstand, Wendekreise, Polartag und die Ursache der Jahreszeiten' }
+        - { text: 'Klimaelemente und Klimafaktoren, Klimadiagramme auswerten', stand: da, pfade: ['/klima#wetter-und-klima', '/klima#temperatur', '/klima', '/quiz/klimadiagramme'] }
+        - { text: 'Wie Niederschlag entsteht: Zenital-, Steigungs- und Frontregen, Luv und Lee', stand: teils, pfade: ['/klima#niederschlag', '/klima#luftfeuchtigkeit'], luecke: 'die Fachbegriffe und der Regen an Fronten' }
+        - { text: 'Thermische und dynamische Druckgebiete', stand: teils, pfade: ['/klima#luftdruck-und-wind'], luecke: 'Hitzetief, Kältehoch und der Unterschied zu dynamisch entstandenen Druckgebieten' }
+        - { text: 'Druck- und Windgürtel der Erde, Passatkreislauf und innertropische Konvergenzzone', stand: teils, pfade: ['/klima#luftdruck-und-wind', '/klima#niederschlag', '/klima#jetstream'], luecke: 'der Passatkreislauf als Ganzes und die polaren Ostwinde' }
+        - { text: 'Land-See-Wind und Monsun', stand: teils, pfade: ['/klima#monsun'], luecke: 'Land-See-Wind' }
+        - { text: 'Klima der Tropen und der Mittelmeerländer', stand: teils, pfade: ['/klima#klimazonen', '/leben'], luecke: 'Winterregen am Mittelmeer und seine Folgen für Landwirtschaft und Tourismus' }
+        - { text: 'Treibhauseffekt, Klimawandel und seine Folgen', stand: da, pfade: ['/klima#treibhauseffekt', '/klima#klimawandel', '/klima#extremwetter', '/simulation/treibhauseffekt'] }
+    - id: ep-wirtschaft
+      titel: Wirtschaftsräume im Wandel
+      umfang: rund 30 % der Zeit
+      inhalte:
+        - { text: 'Deutschland in Europa: Lage, Länder, Städte', stand: da, pfade: [{ text: 'Deutschland', pfad: '/land/DEU' }, '/politik#deutschland', '/politik#gliederung', '/quiz/staedte?bereich=europa'] }
+        - { text: 'Wirtschaftssektoren und Tertiärisierung', stand: da, pfade: ['/wirtschaft#sektoren'] }
+        - { text: 'Strukturwandel in altindustriellen Räumen', stand: teils, pfade: ['/wirtschaft#industrie'], luecke: 'Standortfaktoren und das Ruhrgebiet' }
+        - { text: 'Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa', stand: teils, pfade: ['/bevoelkerung#laendliche-raeume', '/bevoelkerung#verteilung'], luecke: 'Aktiv- und Passivräume und ihre Merkmale' }
+        - { text: 'Fossile und erneuerbare Energieträger, Energiewende', stand: teils, pfade: ['/wirtschaft#energie', '/wirtschaft#strom'], luecke: 'die Energiewende in Deutschland mit Zielen und Streitpunkten' }
+        - { text: 'CO₂-Fußabdruck und ökologischer Fußabdruck', stand: fehlt, luecke: 'beide Maße mit ihren Grenzen' }
+
+- id: leistungskurs
+  titel: Leistungskurs der Hauptphase
+  klasse: die beiden letzten Schuljahre vor dem Abitur
+  stand: Lehrplan Erdkunde Leistungskurs von 2019
+  beleg: { titel: 'Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019', url: 'https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1' }
+  felder:
+    - id: lk-klima
+      titel: Klima
+      umfang: 14 Stunden
+      inhalte:
+        - { text: 'Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg', stand: teils, pfade: ['/klima#klimazonen', '/klima', '/quiz/klimadiagramme'], luecke: 'das Verfahren von Siegmund und Frankenberg mit der Landschaftsverdunstung' }
+        - { text: 'Atmosphärische Zirkulation mit Jetstream, Passat und Monsun', stand: teils, pfade: ['/klima#luftdruck-und-wind', '/klima#jetstream', '/klima#monsun', '/klima#el-nino'], luecke: 'der Passatkreislauf als Ganzes' }
+        - { text: 'Meeres- und Landklima, Tages- und Jahreszeitenklima', stand: teils, pfade: ['/klima#temperatur'], luecke: 'Tageszeitenklima der Tropen' }
+    - id: lk-vegetation
+      titel: Vegetation
+      umfang: 6 Stunden
+      inhalte:
+        - { text: 'Vegetationszonen und ihr Zusammenhang mit dem Klima', stand: da, pfade: ['/leben#klima-und-pflanzen', '/leben', '/leben#hoehenstufen'] }
+        - { text: 'Potenzielle natürliche und heutige Vegetation', stand: teils, pfade: ['/leben#landnutzung', '/leben#waelder'], luecke: 'der Begriff der potenziellen natürlichen Vegetation' }
+        - { text: 'Kälte- und Trockengrenzen', stand: teils, pfade: ['/leben#hoehenstufen'], luecke: 'Trockengrenze und Grenzen des Anbaus' }
+    - id: lk-boden
+      titel: Boden und Bodenbildung
+      umfang: 8 Stunden
+      inhalte:
+        - { text: 'Bodenbildung, Bodenhorizonte, Humus und Mineralisierung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Bodentypen: Braunerde, Schwarzerde, Podsol und tropische Roterden', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Tonminerale, Austauschkapazität und Bodenfruchtbarkeit', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Gefährdung und Schutz des Bodens', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-tropen
+      titel: Die Tropen und Eingriffe des Menschen
+      umfang: 14 Stunden
+      inhalte:
+        - { text: 'Tropischer Regenwald: Stockwerke, Artenvielfalt, kurzgeschlossener Nährstoffkreislauf', stand: teils, pfade: ['/leben', '/leben#artenvielfalt'], luecke: 'der Nährstoffkreislauf mit der Rolle der Wurzelpilze' }
+        - { text: 'Wanderfeldbau, Brandrodung und Subsistenzwirtschaft', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Plantagen, Weltmarkt und fairer Handel am Beispiel Palmöl', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Agroforstwirtschaft und andere angepasste Nutzungen', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Zerstörung des Regenwalds, ihre Ursachen und Folgen', stand: teils, pfade: ['/leben#waelder', '/leben#landnutzung'], luecke: 'Ursachen in einzelnen Regionen und die Folgen für das Klima' }
+        - { text: 'Nachhaltigkeit und ihre Modelle', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-trocken
+      titel: Trockene Räume und der Umgang mit Wasser
+      umfang: 12 Stunden
+      inhalte:
+        - { text: 'Arten von Wüsten nach ihrer Entstehung', stand: teils, pfade: ['/geologie#wuesten', '/leben'], luecke: 'Wendekreis-, Küsten- und Binnenwüsten im Vergleich' }
+        - { text: 'Anpassung von Pflanzen an Trockenheit', stand: da, pfade: ['/leben#klima-und-pflanzen', '/leben'] }
+        - { text: 'Formung durch Wind und Wasser, Fremdlingsflüsse', stand: teils, pfade: ['/geologie#wuesten', '/wasser#fluesse'], luecke: 'Windschliff und der Begriff Fremdlingsfluss' }
+        - { text: 'Bewässerung und Bodenversalzung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Desertifikation', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Aralsee und der Syndromansatz', stand: teils, pfade: ['/wasser#aralsee'], luecke: 'der Syndromansatz' }
+        - { text: 'Wasserknappheit und virtuelles Wasser', stand: teils, pfade: ['/wasser#wasserknappheit', { text: 'Wasserstress auf der Weltkarte', pfad: '/karte?wert=stress' }], luecke: 'virtuelles Wasser' }
+    - id: lk-skandinavien
+      titel: Skandinavien, ein vom Eis geformter Raum
+      umfang: 12 Stunden
+      inhalte:
+        - { text: 'Formen der Vereisung von Rundhöcker bis Urstromtal', stand: teils, pfade: ['/geologie#gletscher', '/erdgeschichte#eiszeiten', '/geologie#kuesten'], luecke: 'Rundhöcker, Schären und die glaziale Serie' }
+        - { text: 'Borealer Nadelwald, Tundra und Permafrost', stand: da, pfade: ['/leben', '/geologie#permafrost'] }
+        - { text: 'Podsol als Bodentyp kühler, feuchter Gebiete', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Wirtschaft im Norden, etwa in Finnland, und Folgen des Klimawandels', stand: teils, pfade: [{ text: 'Finnland', pfad: '/land/FIN' }, { text: 'Finnland, Schweden und Norwegen im Vergleich', pfad: '/vergleich?laender=FIN,SWE,NOR' }, '/klima#klimawandel'], luecke: 'Forstwirtschaft und Strukturwandel in Finnland' }
+    - id: lk-wirtschaft
+      titel: Wirtschaftsräume im Wandel
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Harte und weiche Standortfaktoren', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Montanindustrie, Krise und Strukturwandel in Ruhrgebiet und Saarland', stand: teils, pfade: ['/wirtschaft#industrie', '/erdgeschichte#steinkohle'], luecke: 'das Ruhrgebiet und die Umnutzung alter Flächen' }
+        - { text: 'Lange Wellen der Konjunktur nach Kondratieff', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Drei Sektoren und das Dreiecksdiagramm', stand: teils, pfade: ['/wirtschaft#sektoren'], luecke: 'das Dreiecksdiagramm lesen' }
+        - { text: 'Neue Standorte für Forschung und Technik', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-stadt
+      titel: Städte im Wandel
+      umfang: 12 Stunden
+      inhalte:
+        - { text: 'Was eine Stadt ist, Zentralität und Stadttypen aus verschiedenen Epochen', stand: teils, pfade: ['/bevoelkerung#verstaedterung'], luecke: 'Zentralität und historische Stadttypen' }
+        - { text: 'Aufbau der Stadt: City, Viertel und ihre Aufgaben', stand: teils, pfade: ['/bevoelkerung#wohnen'], luecke: 'City und funktionale Gliederung' }
+        - { text: 'Suburbanisierung, Reurbanisierung, Segregation und Gentrifizierung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Leitbilder von der Gartenstadt bis zur nachhaltigen Stadt', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Stadtklima und Stadtökologie', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-europa
+      titel: Europa zwischen Zusammenwachsen und Ungleichheit
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Schritte der europäischen Einigung, Binnenmarkt und Währungsunion', stand: teils, pfade: ['/politik#europa', { text: 'EU-Mitglieder in jedem Jahr', pfad: '/politik?bund=eu&jahr=2004' }], luecke: 'Montanunion und die Stufen bis zur Europäischen Union' }
+        - { text: 'Wirtschaftliche Unterschiede zwischen Regionen und ihre Förderung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Strukturschwache ländliche Räume', stand: da, pfade: ['/bevoelkerung#laendliche-raeume'] }
+    - id: lk-entwicklung
+      titel: Ungleiche Entwicklung in der Welt
+      umfang: 24 Stunden
+      inhalte:
+        - { text: 'Entwicklung messen: Wirtschaftsleistung, Kaufkraft, HDI, Gini', stand: teils, pfade: ['/wirtschaft#wohlstand', '/wirtschaft#armut', { text: 'Länder vergleichen', pfad: '/vergleich' }], luecke: 'Index der menschlichen Entwicklung und Gini-Index' }
+        - { text: 'Nachhaltigkeitsziele und Agenda 2030', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Demografischer Übergang und Formen der Bevölkerungspyramide', stand: da, pfade: ['/bevoelkerung#uebergang', '/bevoelkerung#altern', '/bevoelkerung#kinderzahl', '/simulation/bevoelkerungswachstum'] }
+        - { text: 'Kolonialzeit in Afrika, Unabhängigkeit und Folgen', stand: da, pfade: ['/politik#entkolonialisierung', '/politik#grenzen', { text: 'Grenzen und Kolonien 1914', pfad: '/politik?feld=grenzen&jahr=1914' }] }
+        - { text: 'Terms of Trade und die Stellung im Welthandel', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Theorien der Entwicklung und fragmentierende Entwicklung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Ökologischer Fußabdruck und ökologischer Rucksack', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-ernaehrung
+      titel: Ernährung der Weltbevölkerung
+      umfang: 16 Stunden
+      inhalte:
+        - { text: 'Hunger und Mangelernährung, ihre Ursachen', stand: teils, pfade: ['/wirtschaft#landwirtschaft'], luecke: 'versteckter Hunger' }
+        - { text: 'Tragfähigkeit der Erde', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Agrarregionen und Formen der Landwirtschaft', stand: teils, pfade: ['/wirtschaft#landwirtschaft', '/leben#landnutzung'], luecke: 'Agrarregionen im Überblick' }
+        - { text: 'Konventionelle und ökologische Landwirtschaft im Vergleich', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Grüne Revolution, Gentechnik und Landgrabbing', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-migration
+      titel: Globale Migration
+      umfang: 8 Stunden
+      inhalte:
+        - { text: 'Gründe für Wanderung: Push- und Pull-Faktoren, Arbeitsmigration', stand: teils, pfade: ['/bevoelkerung#migration', { text: 'Karte der Wanderung', pfad: '/bevoelkerung?feld=netto' }], luecke: 'das Modell von Push und Pull mit seinen Grenzen' }
+        - { text: 'Flucht und Vertreibung', stand: da, pfade: ['/bevoelkerung#flucht'] }
+        - { text: 'Folgen für Herkunfts- und Zielländer', stand: teils, pfade: ['/bevoelkerung#migration'], luecke: 'Folgen für die Zielländer' }
+    - id: lk-metropolen
+      titel: Metropolen und Marginalisierung
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Verstädterung und Megastädte', stand: da, pfade: ['/bevoelkerung#verstaedterung', '/bevoelkerung#megastaedte', { text: 'Karte der Städte seit 1975', pfad: '/bevoelkerung?staedte=1' }] }
+        - { text: 'Global City, Primatstadt und Metropolisierung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Slums, bewachte Wohnanlagen und Marginalisierung, etwa in São Paulo', stand: teils, pfade: ['/bevoelkerung#wohnen'], luecke: 'bewachte Wohnanlagen und ein Stadtbeispiel' }
+        - { text: 'Verwundbarkeit großer Städte', stand: teils, pfade: ['/bevoelkerung#megastaedte'], luecke: 'der Begriff der Vulnerabilität' }
+    - id: lk-tourismus
+      titel: Tourismus als Entwicklungschance
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Wachstum und Folgen des Tourismus', stand: da, pfade: ['/wirtschaft#tourismus', { text: 'Karte der Gäste aus dem Ausland', pfad: '/wirtschaft?feld=gaeste' }] }
+        - { text: 'Massentourismus, sanfter Tourismus und Entwicklungseffekte, etwa auf Bali', stand: teils, pfade: ['/wirtschaft#tourismus'], luecke: 'Einnahmen, die im Land bleiben, und sanfter Tourismus' }
+        - { text: 'Die vier Raumkonzepte', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-globalisierung
+      titel: 'Wahlmodul: Globalisierung'
+      umfang: 6 Stunden
+      inhalte:
+        - { text: 'Arbeitsteilung, Lieferketten und Welthandel', stand: da, pfade: ['/wirtschaft#globalisierung', '/wirtschaft#seehandel', { text: 'Karte des Außenhandels', pfad: '/wirtschaft?feld=handel' }] }
+        - { text: 'Freihandel, Protektionismus und Handelsblöcke', stand: teils, pfade: ['/politik#buendnisse', '/wirtschaft#globalisierung'], luecke: 'Argumente für Freihandel und Schutzzölle' }
+    - id: lk-ozeane
+      titel: 'Wahlmodul: Ozeane'
+      umfang: 8 Stunden
+      inhalte:
+        - { text: 'Strömungen und ihre Bedeutung für das Klima', stand: da, pfade: ['/ozeane#oberflaechenstroemungen', '/ozeane#umwaelzzirkulation', '/ozeane#auftrieb'] }
+        - { text: 'Fischerei, Überfischung und Aquakultur', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Verschmutzung, Erwärmung und Versauerung', stand: da, pfade: ['/ozeane#plastik', '/ozeane#versauerung', '/ozeane#korallenriffe'] }
+        - { text: 'Ansprüche auf Meeresgebiete und Seewege', stand: da, pfade: ['/politik#seerecht', { text: 'Karte der Meereszonen', pfad: '/politik?feld=meer' }, '/wirtschaft#seehandel'] }
+    - id: lk-energie
+      titel: 'Wahlmodul: Energie und Naher Osten'
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Reserven, Ressourcen und Reichweite von Energierohstoffen', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Förderung, Verbrauch und Abhängigkeit, OPEC', stand: teils, pfade: [{ text: 'Mitglieder der OPEC', pfad: '/politik?bund=opec' }, '/wirtschaft#energie', { text: 'Einnahmen aus Rohstoffen auf der Weltkarte', pfad: '/karte?wert=renten' }], luecke: 'Verteilung der Vorräte und Fracking' }
+        - { text: 'Golfstaaten im Wandel', stand: fehlt, luecke: 'das ganze Thema' }
+    - id: lk-indien
+      titel: 'Wahlmodul: Indien'
+      umfang: 14 Stunden
+      inhalte:
+        - { text: 'Naturraum und Monsun', stand: da, pfade: ['/klima#monsun', { text: 'Indien', pfad: '/land/IND' }, { text: 'Luftdruck und Wind im Juli', pfad: '/klima?feld=druck&monat=7&wind=1&a=72.88,19.08,Mumbai' }] }
+        - { text: 'Bevölkerung und Verstädterung', stand: teils, pfade: [{ text: 'Altersaufbau Indiens', pfad: '/bevoelkerung?land=IND' }, { text: 'Indien', pfad: '/land/IND' }], luecke: 'ein Text zu Indien' }
+        - { text: 'Landwirtschaft und Grüne Revolution', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Dienstleistungen und Informationstechnik, etwa in Bengaluru', stand: fehlt, luecke: 'das ganze Thema' }

@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { bereinige } from '../../src/app/store.ts';
-import { MODULE, aufgabensaetze, klimaorte, klimazonen, lernpfade } from '../../src/content/index.ts';
+import { MODULE, aufgabensaetze, klimaorte, klimazonen, lehrplaene, lernpfade, simulationen } from '../../src/content/index.ts';
+import { KENNZAHLEN } from '../../src/content/kennzahlen.ts';
 import type { Land } from '../../src/content/laender.ts';
 import type { Ort } from '../../src/geo/suche.ts';
 import { erdteile } from '../../src/lernen/Aufgabenfeld.tsx';
 import { PAUSE, faellige, heute, liesZahl, naechste, reihe, textStimmt, verdreht, zufall, type Aufgabe, type Bereich, type Bildung, type Kartei } from '../../src/lernen/aufgaben.ts';
+import { feldVon, feldaufgaben, zaehle, zielname } from '../../src/lernen/lehrplan.ts';
 import { OZEANE, ozeanBei } from '../../src/lernen/meere.ts';
 import { BEREICHE, QUIZ, RUNDE, ausKennung, baueRunde, quizVon, type Vorrat } from '../../src/lernen/quiz.ts';
 import { klimaAus, json } from './hilfe.ts';
@@ -88,4 +90,21 @@ describe('Geschriebene Aufgaben', () => {
     for (const p of lernpfade) for (const { pfad } of p.schritte) { const [weg, anker] = pfad.split('?')[0].split('#'), [, art, id] = weg.split('/'); if (art === 'quiz') expect(quizVon(id) ?? aufgabensaetze.find((s) => s.id === id), pfad).toBeTruthy(); else if (art === 'land') expect(laender, pfad).toContain(id); else expect(seiten, pfad).toContain(weg); if (anker) expect(MODULE.find((m) => m.pfad === weg)?.themen.map((t) => t.id), pfad).toContain(anker); const b = pfad.match(/bereich=(\w+)/)?.[1]; if (b) expect(bereiche, pfad).toContain(b); }
     for (const n of STUFEN) expect(lernpfade.filter((p) => p.stufe === n).length).toBeGreaterThan(0);
   });
+});
+describe('Lehrplan', () => {
+  const namen = { module: MODULE, simulationen, quiz: [...QUIZ, ...aufgabensaetze] }, felder = lehrplaene.flatMap((p) => p.felder);
+  it('verweist nur auf Ziele, die es gibt, und nennt jedes beim Namen', () => {
+    expect(new Set(felder.map((f) => f.id)).size).toBe(felder.length);
+    const seiten = new Set(['/karte', '/vergleich', '/globus', ...MODULE.map((m) => m.pfad)]);
+    for (const f of felder) for (const i of f.inhalte) for (const x of i.pfade ?? []) {
+      if (typeof x === 'string') { expect(zielname(x, namen), `${f.id}: ${x}`).toBeTruthy(); const [, art, id] = x.split('?')[0].split('/'); if (art === 'quiz') expect(quizVon(id) ?? aufgabensaetze.find((s) => s.id === id), x).toBeTruthy(); continue; }
+      const u = new URL(x.pfad, 'http://x'), [, art, id] = u.pathname.split('/'); if (art === 'land') expect(laender, x.pfad).toContain(id); else expect(seiten, x.pfad).toContain(u.pathname);
+      if (u.pathname === '/karte') expect(Object.keys(KENNZAHLEN), x.pfad).toContain(u.searchParams.get('wert')); for (const l of u.searchParams.get('laender')?.split(',') ?? []) expect(laender).toContain(l);
+    }
+  });
+  it('stellt Runden nur aus Aufgaben des Themenfelds, die gewählte Stufe zuerst', () => {
+    const f = feldVon(lehrplaene, 'lehrplan-ep-klima')!, nur = feldaufgaben(f, aufgabensaetze); expect(nur.size).toBeGreaterThan(3); const runde = baueRunde('lehrplan-ep-klima', v, aufgabensaetze, MODULE, { bereich: 'welt', stufe: 3, nur, kartei: {}, tag: 1 }, zufall(1));
+    expect(runde.length).toBe(Math.min(10, nur.size)); for (const a of runde) expect(nur).toContain(a.id); expect(runde[0].stufe).toBe(3); expect(feldVon(lehrplaene, 'lehrplan-gibtesnicht')).toBeUndefined(); expect(feldVon(lehrplaene, 'klima')).toBeUndefined();
+  });
+  it('zählt den Stand richtig', () => { for (const p of lehrplaene) { const alle = p.felder.flatMap((f) => f.inhalte), z = zaehle(alle); expect(z.da + z.teils + z.fehlt).toBe(alle.length); expect(z.da).toBeGreaterThan(0); } });
 });

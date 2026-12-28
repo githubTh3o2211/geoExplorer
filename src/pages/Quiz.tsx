@@ -3,17 +3,18 @@ import { Link, useParams, useSearchParams } from 'react-router';
 import { NichtGefunden } from '../app/App';
 import { merke, merkeRunde, useNutzer } from '../app/store';
 import { Lade, useDaten, useTitel } from '../components/Bausteine';
-import { MODULE, aufgabensaetze } from '../content';
+import { MODULE, aufgabensaetze, lehrplaene } from '../content';
 import { Aufgabenfeld, type Ergebnis } from '../lernen/Aufgabenfeld';
 import { BILDUNG, heute, zufall, type Aufgabe, type Bereich } from '../lernen/aufgaben';
+import { feldVon, feldaufgaben } from '../lernen/lehrplan';
 import { BEREICHE, baueRunde, gebietFuer, quizVon, type Vorrat } from '../lernen/quiz';
 import { Stufenknoepfe } from '../lernen/Stufenknoepfe';
 import { ladeVorrat } from '../lernen/vorrat';
 
 const FREI: Record<string, string> = { alle: 'Alles gemischt', wiederholen: 'Wiederholen' };
 export default function Quiz() {
-  const { id = '' } = useParams(), [q, setQ] = useSearchParams(), { kartei, bildung } = useNutzer(), quiz = quizVon(id), satz = aufgabensaetze.find((s) => s.id === id), wunsch = q.get('bereich') ?? '', bereich = gebietFuer(quiz, wunsch), thema = q.get('thema') ?? undefined;
-  const titel = quiz?.titel ?? satz?.titel ?? FREI[id], themenname = MODULE.find((m) => m.pfad === satz?.modul)?.themen.find((t) => t.id === thema)?.titel;
+  const { id = '' } = useParams(), [q, setQ] = useSearchParams(), { kartei, bildung } = useNutzer(), quiz = quizVon(id), satz = aufgabensaetze.find((s) => s.id === id), feld = feldVon(lehrplaene, id), wunsch = q.get('bereich') ?? '', bereich = gebietFuer(quiz, wunsch), thema = q.get('thema') ?? undefined;
+  const titel = quiz?.titel ?? satz?.titel ?? feld?.titel ?? FREI[id], themenname = MODULE.find((m) => m.pfad === satz?.modul)?.themen.find((t) => t.id === thema)?.titel;
   useTitel(titel ?? 'Quiz');
   // Was die Runde braucht, steht beim Öffnen fest. Später fällige Aufgaben ändern daran nichts.
   const [klima, setKlima] = useState(false); useEffect(() => { setKlima(quiz?.braucht === 'klima' || (id === 'wiederholen' && Object.keys(kartei).some((k) => k.startsWith('klimadiagramme.')))); /* eslint-disable-next-line */ }, [id]);
@@ -21,7 +22,7 @@ export default function Quiz() {
   if (!titel) return <NichtGefunden />;
   return (
     <div className="seite quizseite">
-      <header className="quizkopf"><p><Link to="/lernen">Zur Lernübersicht</Link></p><h1>{titel}</h1>{themenname && <p>Thema: {themenname}. <Link to={`/quiz/${id}`}>Alle Aufgaben dieses Moduls</Link></p>}
+      <header className="quizkopf"><p><Link to="/lernen">Zur Lernübersicht</Link></p><h1>{titel}</h1>{feld && <p><Link to={`/lehrplan#${feld.id}`}>Alle Inhalte dieses Themenfelds im Lehrplan</Link></p>}{themenname && <p>Thema: {themenname}. <Link to={`/quiz/${id}`}>Alle Aufgaben dieses Moduls</Link></p>}
         <div className="quizwahl"><Stufenknoepfe />{quiz?.bereiche && <div className="regler"><label htmlFor="bereich">Gebiet</label><select id="bereich" value={bereich} onChange={(e) => setQ(e.target.value === 'welt' ? {} : { bereich: e.target.value }, { replace: true })}>{Object.entries(BEREICHE).filter(([k]) => !quiz.ohne?.includes(k as Bereich)).map(([k, b]) => <option key={k} value={k}>{b.name}</option>)}</select></div>}</div>
       </header>
       {!daten || wartet ? <Lade fehler={fehler} was="Die Daten für die Fragen" /> : <Runde key={`${id}-${bereich}-${bildung}-${thema}-${runde}`} id={id} vorrat={daten} bereich={bereich} thema={thema} onNeu={() => setRunde(runde + 1)} />}
@@ -29,8 +30,9 @@ export default function Quiz() {
     </div>
   );
 }
+const feldauswahl = (id: string) => { const f = feldVon(lehrplaene, id); return f && feldaufgaben(f, aufgabensaetze); };
 function Runde({ id, vorrat, bereich, thema, onNeu }: { id: string; vorrat: Vorrat; bereich: Bereich; thema?: string; onNeu: () => void }) {
-  const { kartei, bildung } = useNutzer(), [start] = useState(() => ({ kartei, saat: Math.floor(Math.random() * 2 ** 31) })), aufgaben = useMemo(() => baueRunde(id, vorrat, aufgabensaetze, MODULE, { bereich, stufe: bildung, thema, kartei: start.kartei, tag: heute() }, zufall(start.saat)), [id, vorrat, bereich, bildung, thema, start]);
+  const { kartei, bildung } = useNutzer(), [start] = useState(() => ({ kartei, saat: Math.floor(Math.random() * 2 ** 31) })), aufgaben = useMemo(() => baueRunde(id, vorrat, aufgabensaetze, MODULE, { bereich, stufe: bildung, thema, nur: feldauswahl(id), kartei: start.kartei, tag: heute() }, zufall(start.saat)), [id, vorrat, bereich, bildung, thema, start]);
   const [nr, setNr] = useState(0), [erg, setErg] = useState<(Ergebnis | 'weg' | null)[]>([]), weiter = useRef<HTMLButtonElement>(null), a = aufgaben[nr] as Aufgabe | undefined, jetzt = erg[nr];
   useEffect(() => { if (jetzt) weiter.current?.focus({ preventScroll: true }); }, [jetzt]);
   if (!aufgaben.length) return id === 'wiederholen' ? <div className="hinweis"><p>Heute ist nichts zu wiederholen. Gelöste Aufgaben kommen nach einem Tag, drei Tagen, einer Woche und später noch einmal.</p><Link className="knopf" to="/quiz/alle">Neue Aufgaben lösen</Link></div> : <p>Zu dieser Auswahl gibt es keine Aufgaben.</p>;

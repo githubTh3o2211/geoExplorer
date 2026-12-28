@@ -49,6 +49,7 @@ Alles, was man speichert, liegt in `data/nutzer.json`. Diese Datei zu löschen s
 | [BESTANDSAUFNAHME.md](docs/BESTANDSAUFNAHME.md) | Ausgangslage, Referenzprojekte, Werkzeuge, Risiken |
 | [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Aufbau und Entscheidungen |
 | [ROADMAP.md](docs/ROADMAP.md) | Stand der zehn Phasen, offene Punkte |
+| [LEHRPLAN.md](docs/LEHRPLAN.md) | Abgleich mit dem Lehrplan Erdkunde im Saarland |
 | [DEVELOPMENT.md](docs/DEVELOPMENT.md) | Entwickeln, Testen, Daten erneuern |
 | [DATA_SOURCES.md](docs/DATA_SOURCES.md) | Alle Datensätze mit Stand und Einschränkungen |
 | [DATA_LICENSES.md](docs/DATA_LICENSES.md) | Lizenzen und Pflichten |

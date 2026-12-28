@@ -189,3 +189,15 @@
 .beben .herd { fill: #ff6a4d; stroke: var(--buehne); stroke-width: 2; } .beben text { paint-order: stroke; stroke: rgb(7 22 28 / 0.6); stroke-width: 3px; } .beben .station { fill: var(--buehne); stroke: var(--text); stroke-width: 2.5; } .beben .station.p { fill: #6fb1ff; } .beben .station.s { fill: #55d39c; }
 .treibhaus .all { fill: #050f18; } .treibhaus .luft { fill: #17394a; } .treibhaus .co2 { fill: #8fb0b6; } .treibhaus .neu { fill: #ffb27a; } .treibhaus .sonne { fill: #f5b94a; opacity: 0.9; } .treibhaus .waerme { fill: #ef7f5a; opacity: 0.9; } .treibhaus .schrift text { fill: #fff; paint-order: stroke; stroke: rgb(5 15 24 / 0.75); stroke-width: 3px; } .treibhaus.sim-bild .stark { font-weight: 700; font-size: 16px; }
 .gletscher .gitter { stroke: var(--linie); stroke-width: 0.6; } .gletscher .fels { fill: #5a4a3c; } .gletscher .eis { fill: #cfeaf5; } .gletscher .einst { fill: #6f97a8; opacity: 0.45; } .gletscher .grenze { stroke: var(--natrium); stroke-width: 1.6; stroke-dasharray: 7 5; } .gletscher .hell { fill: var(--text); }
+
+/* Lehrplan */
+.lehrplan { list-style: none; padding: 0; display: grid; gap: 1.1rem; }
+.lehrplan > li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.3rem 1.2rem; align-items: baseline; }
+.lehrplan strong { font-weight: 600; }
+.lehrplan ul { list-style: none; padding: 0; margin: 0.3rem 0 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; }
+.planstand { font-size: 0.95rem; white-space: nowrap; display: flex; gap: 0.55rem; align-items: center; }
+.planstand::before { content: ''; flex: none; width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--natrium); }
+.planstand.da::before { background: var(--natrium); }
+.planstand.teils::before { background: linear-gradient(90deg, var(--natrium) 50%, transparent 50%); }
+.planstand.fehlt { color: var(--leise); } .planstand.fehlt::before { border-color: var(--leise); }
+@media (max-width: 600px) { .lehrplan > li { grid-template-columns: 1fr; } }

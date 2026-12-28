@@ -90,6 +90,11 @@ export const Simulation = z.strictObject({ id: slug, titel: text, satz: text, ei
   gleichungen: z.array(z.strictObject({ formel: text, text })).min(1), grenzen: z.array(text).min(3),
   versuche: z.array(z.strictObject({ titel: text, text, werte: z.record(slug, z.number()), wahl: text.optional() })).min(2),
   mehr: z.array(z.strictObject({ text, pfad: z.string().startsWith('/') })).min(1), quellen: z.array(Beleg).min(2) });
+const Lehrplaninhalt = z.strictObject({ text, stand: z.enum(['da', 'teils', 'fehlt']), /** Ziel mit eigenem Text oder ein Pfad, dessen Titel die Anwendung kennt */ pfade: z.array(z.union([z.string().startsWith('/'), z.strictObject({ text, pfad: z.string().startsWith('/') })])).min(1).optional(), /** Was noch fehlt */ luecke: text.optional() })
+  .refine((i) => !!i.pfade === (i.stand !== 'fehlt'), '`pfade` gehören zu „da“ und „teils“').refine((i) => !!i.luecke === (i.stand !== 'da'), '`luecke` gehört zu „teils“ und „fehlt“');
+/** Abgleich mit einem amtlichen Lehrplan. An der Kennung eines Feldes hängt seine Übungsrunde. */
+export const Lehrplan = z.strictObject({ id: slug, titel: text, klasse: text, stand: text, beleg: Beleg, felder: z.array(z.strictObject({ id: slug, titel: text, umfang: text, inhalte: z.array(Lehrplaninhalt).min(2) })).min(1) });
+export type Lehrplan = z.infer<typeof Lehrplan>;
 export type Simulation = z.infer<typeof Simulation>;
 export type Aufgabentext = z.infer<typeof Aufgabentext>;
 export type Aufgabensatz = z.infer<typeof Aufgabensatz>;

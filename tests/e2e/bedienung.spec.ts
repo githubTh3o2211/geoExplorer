@@ -306,3 +306,10 @@ test('Speichern: nie zwei Anfragen zugleich, der letzte Stand kommt an', async (
   await page.goto('/quellen'); const schalter = page.getByLabel('Weniger Bewegung'); for (let i = 0; i < 3; i++) { await schalter.click(); await page.waitForTimeout(600); }
   await expect(schalter).toBeChecked(); await expect.poll(() => [staende.length, staende.at(-1), offen], { timeout: 10_000 }).toEqual([2, true, 0]); expect(meist).toBe(1);
 });
+
+test('Lehrplan: vom Themenfeld zum Thema und zur Übungsrunde', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true, bildung: 3 }); await page.goto('/lernen'); await page.getByRole('link', { name: 'Themen und Aufgaben nach dem Lehrplan' }).click(); await expect(page.getByRole('heading', { level: 1, name: 'Lehrplan Saarland' })).toBeVisible();
+  const feld = page.locator('details#ep-klima'); await feld.locator('summary').click(); await expect(feld.getByText('Vorhanden', { exact: true }).first()).toBeVisible(); await expect(feld.getByText(/^Es fehlt: /).first()).toBeVisible();
+  await feld.getByRole('link', { name: /Aufgaben zu diesem Themenfeld$/ }).click(); await expect(page.getByRole('heading', { level: 1, name: 'Klima als Lebensgrundlage' })).toBeVisible(); await expect(page.getByText(/^Aufgabe 1 von/)).toBeVisible();
+  await page.getByRole('link', { name: 'Alle Inhalte dieses Themenfelds im Lehrplan' }).click(); await expect(page.locator('details#ep-klima')).toHaveAttribute('open', ''); await page.locator('details#ep-klima').getByRole('link', { name: 'Treibhauseffekt', exact: true }).click(); await expect(page).toHaveURL(/\/klima#treibhauseffekt$/); expect(fehler).toEqual([]);
+});
