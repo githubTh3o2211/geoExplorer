@@ -189,3 +189,31 @@ aufgaben:
       - { text: 'Sie verwendet nur die Jahresmitteltemperatur und lässt Regen weg', warum: 'Das beschreibt die erste Stufe bei Siegmund und Frankenberg, und deren Verfahren ist effektiv.' }
       - { text: 'Sie gilt nur für vergangene Klimate der Erdgeschichte', warum: 'Beide Arten lassen sich auf heutiges und früheres Klima anwenden.' }
     erklaerung: 'Effektive Verfahren wie das von Köppen und Geiger nutzen Messwerte und deren Wirkung. Genetische erklären, warum es an einem Ort so ist.'
+  - id: erde-ohne-neigung
+    stufe: 2
+    thema: ursachen-klimazonen
+    art: wahl
+    frage: Stell dir vor, die Erdachse stünde genau senkrecht. Was wäre anders?
+    antworten:
+      - { text: 'Es gäbe fast keine Jahreszeiten mehr', richtig: true }
+      - { text: 'Überall auf der Erde wäre es gleich warm', warum: 'Das Licht träfe die Pole weiterhin flach. Dort bliebe es kalt.' }
+      - { text: 'Es gäbe keinen Wechsel von Tag und Nacht', warum: 'Tag und Nacht entstehen, weil sich die Erde um sich selbst dreht. Die Neigung ist dafür nicht nötig.' }
+    erklaerung: 'Die Sonne stünde mittags das ganze Jahr senkrecht über dem Äquator. Jeder Ort bekäme jeden Tag fast gleich viel Licht. Die Klimazonen blieben, aber Sommer und Winter fielen weg.'
+  - id: sonne-flach
+    stufe: 3
+    thema: ursachen-klimazonen
+    art: zahl
+    frage: Steht die Sonne senkrecht, treffen 1.000 Watt auf einen Quadratmeter Boden. Wie viel Watt sind es bei einer Sonnenhöhe von 30 Grad? Rechne mit dem Sinus und ohne Verluste in der Luft.
+    loesung: 500
+    toleranz: 5
+    einheit: Watt
+    erklaerung: 'Der Sinus von 30 Grad ist 0,5. Das Licht verteilt sich auf die doppelte Fläche, also kommen 500 Watt auf jeden Quadratmeter. In Wirklichkeit ist es noch weniger, weil der Weg durch die Luft länger ist.'
+  - id: eis-rueckkopplung
+    stufe: 3
+    thema: ursachen-klimazonen
+    art: folge
+    frage: Es wird etwas wärmer. Ordne, wie sich die Erwärmung durch das Eis selbst verstärkt.
+    von: Zuerst
+    bis: Zuletzt
+    reihe: ['Die Luft wird etwas wärmer', 'Schnee und Eis schmelzen', 'Dunkles Meer und dunkler Boden liegen frei', 'Die Fläche nimmt mehr Sonnenlicht auf', 'Es wird noch wärmer']
+    erklaerung: 'Das ist die Eis-Albedo-Rückkopplung. Sie wirkt auch umgekehrt: Wird es kälter, wächst das Eis und kühlt weiter. Sie ist ein Grund, warum sich die Arktis schneller erwärmt als der Rest der Erde.'

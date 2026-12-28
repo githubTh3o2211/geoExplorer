@@ -73,7 +73,7 @@ export default function Klima() {
           <Themenseite thema={t}>
             {t.reihe && <Messreihe art={t.reihe} />}
             {t.id === 'klimawandel' && <Verschiebung />}
-            {t.zeige && <div className="reihe"><button type="button" className="knopf klein" onClick={() => zeigeThema(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button></div>}
+            {(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeigeThema(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}
           </Themenseite>) }))} />
       </section>
     </div>

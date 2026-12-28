@@ -26,7 +26,7 @@ const Grundthema = z.strictObject({ id: slug, titel: text, /** Fachbegriffe im T
 /** `reihe` blendet eine Messreihe ein. */
 export const Klimathema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['t', 'p', 'druck']), monat: z.number().int().min(0).max(12), wind: z.boolean().optional(), orte: z.array(Ort).max(2).optional() }).optional(),
-  reihe: z.enum(['temp', 'co2', 'oni']).optional(),
+  reihe: z.enum(['temp', 'co2', 'oni']).optional(), verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
 });
 export const GeoEbene = z.enum(['grenzen', 'bewegung', 'beben', 'vulkane']);
 export const Geologiethema = Grundthema.extend({

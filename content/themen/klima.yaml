@@ -16,6 +16,22 @@
   quellen:
     - { titel: 'Beck et al. (2023), Scientific Data', url: https://doi.org/10.1038/s41597-023-02549-6 }
     - { titel: 'Peel et al. (2007), Hydrology and Earth System Sciences', url: https://hess.copernicus.org/articles/11/1633/2007/ }
+- id: ursachen-klimazonen
+  titel: Warum es Klimazonen gibt
+  begriffe: [Strahlungsbilanz, Albedo, Eis-Albedo-Rückkopplung, Wärmetransport, Einfallswinkel, Milanković-Zyklen, solare Klimazonen, Strahlungsklimazonen]
+  einfach: Am Äquator scheint die Sonne steil auf den Boden, an den Polen flach. Darum ist es am Äquator warm und an den Polen kalt. Wind und Meer bringen einen Teil der Wärme zu den Polen.
+  text: >-
+    Die Erde ist eine Kugel, deshalb trifft das Sonnenlicht die Tropen steil und die Pole flach. In den Tropen nimmt sie übers Jahr mehr
+    Energie auf, als sie dort abstrahlt, an den Polen ist es umgekehrt. Luft und Meer gleichen das zum Teil aus und tragen Wärme polwärts.
+    Schnee und Eis verstärken den Gegensatz, denn sie werfen viel Licht zurück. Den Anteil des zurückgeworfenen Lichts nennt man Albedo.
+    Schmilzt Eis, nimmt der dunklere Untergrund mehr Wärme auf, und es wird noch wärmer. Allein nach dem Licht lägen die Zonen genau
+    zwischen Wendekreisen und Polarkreisen. Die wirklichen Klimazonen weichen davon ab, weil Land, Meer, Höhe, Wind und Strömungen
+    mitwirken. Auch die Neigung der Erdachse ist nicht fest. Sie schwankt in rund 41.000 Jahren zwischen 22,1 und 24,5 Grad. Zusammen mit
+    Änderungen der Umlaufbahn gab das den Takt der Eiszeiten vor.
+  verweis: { text: 'Simulation: Klimazonen selbst verschieben', pfad: /simulation/klimazonen }
+  quellen:
+    - { titel: 'NASA: Climate and Earth’s Energy Budget', url: https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/ }
+    - { titel: 'NASA: Milankovitch (Orbital) Cycles', url: https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/ }
 - id: klimaklassifikation
   titel: Klima nach Siegmund und Frankenberg einteilen
   begriffe: [Klimaklassifikation, Landschaftsverdunstung, Siegmund, Frankenberg, arid, humid, effektive Klassifikation, genetische Klassifikation]
@@ -205,6 +221,7 @@
   einfach: Manche Gase in der Luft wirken wie eine Decke. Sie lassen Sonnenlicht herein und halten einen Teil der Wärme zurück. Ohne sie wäre es auf der Erde eisig kalt. Mit mehr davon wird es wärmer.
   text: Sonnenlicht erwärmt den Boden, der die Energie als Wärmestrahlung abgibt. Wasserdampf, Kohlendioxid, Methan und andere Gase nehmen einen Teil dieser Strahlung auf und senden ihn in alle Richtungen aus, auch zurück zum Boden. Ohne diesen natürlichen Effekt läge die mittlere Temperatur der Erde rechnerisch bei rund −18 °C statt bei etwa +15 °C. Das Verbrennen von Kohle, Öl und Gas, die Abholzung und die Landwirtschaft erhöhen den Gehalt an Treibhausgasen. Das Diagramm zeigt die Messreihe vom Mauna Loa auf Hawaii, die 1958 begann. Vor der Industrialisierung enthielt die Luft rund 280 ppm Kohlendioxid, das ist aus Eisbohrkernen bekannt.
   reihe: co2
+  verweis: { text: 'Simulation: Treibhauseffekt', pfad: /simulation/treibhauseffekt }
   quellen:
     - { titel: 'NASA: What is the greenhouse effect?', url: https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/ }
     - { titel: 'NOAA Global Monitoring Laboratory: Trends in CO₂', url: https://gml.noaa.gov/ccgg/trends/ }

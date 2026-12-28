@@ -155,6 +155,58 @@
   quellen:
     - { titel: 'Dziewonski und Anderson 1981: Preliminary reference Earth model', url: 'https://doi.org/10.1016/0031-9201(81)90046-7' }
     - { titel: 'US Geological Survey: Shadow Zone', url: 'https://www.usgs.gov/media/videos/shadow-zone' }
+- id: klimazonen
+  titel: Klimazonen
+  satz: Kipp die Erdachse, ändere Sonne, Kohlendioxid und Wärmetransport und sieh, wie sich Tropen, milde und kalte Zonen verschieben.
+  einfach: >-
+    Am Äquator steht die Sonne hoch, an den Polen tief. Deshalb ist es am Äquator heiß und an den Polen kalt. Weil die Erde schräg
+    steht, bekommt mal der Norden mehr Licht und mal der Süden. So entstehen die Jahreszeiten. Wind und Meer tragen Wärme zu den Polen.
+    Ohne sie wäre es dort noch viel kälter und am Äquator viel heißer.
+  text: >-
+    Klimazonen entstehen zuerst durch das Licht. Fällt es flach ein, verteilt sich dieselbe Energie auf mehr Boden. Die Neigung der Achse
+    lässt die Breite, über der die Sonne senkrecht steht, im Jahr zwischen den Wendekreisen wandern. Dazu kommen drei weitere Einflüsse.
+    Luft und Meer tragen Wärme aus den Tropen zu den Polen. Land erwärmt sich schneller als Wasser und kühlt schneller ab, deshalb hat es
+    kältere Winter und wärmere Sommer. Und Schnee und Eis werfen viel Licht zurück. Wird es kälter, wächst das Eis, und es wird noch
+    kälter. Diese Rückkopplung kann im Modell die ganze Erde zufrieren lassen. Deshalb decken sich die Beleuchtungszonen, deren Grenzen
+    gestrichelt sind, nur ungefähr mit den Klimazonen.
+  rechnung: >-
+    Das Modell teilt die Erde in 36 Streifen von je 5 Breitengraden, jeden mit seinem wirklichen Anteil an Land und Meer und der mittleren
+    Höhe des Lands. In Schritten von fünf Tagen rechnet es aus, was jeder Streifen an Licht aufnimmt, als Wärme abstrahlt und mit den
+    Nachbarn tauscht, bis sich der Jahreslauf wiederholt. Fast alle Größen stammen unverändert aus Wagner und Eisenman 2015. Nur der Austausch
+    zwischen Boden und Luft ist an Messwerte angepasst. Für die heutige Erde ergeben sich 14,5 °C, gemessen sind rund 14,2 °C. Verdoppelt
+    sich das Kohlendioxid, wird es im Modell 2,8 °C wärmer, der Weltklimabericht nennt 2,5 bis 4 °C.
+  gleichungen:
+    - { formel: 'C · dT/dt = S · (1 − α) − (A + B · T) + Transport', text: 'Änderung der Wärme gleich aufgenommenes Licht minus Abstrahlung plus Wärme von den Nachbarn. C ist der Wärmespeicher: für Meer wie 74 m Wasser, für Land wie 2 m.' }
+    - { formel: 'S = S₀/π · (h · sin φ · sin δ + cos φ · cos δ · sin h)', text: 'Mittleres Licht eines Tags bei der Breite φ. δ ist die Breite, über der die Sonne senkrecht steht, h die halbe Tageslänge als Winkel.' }
+    - { formel: 'A + B · T = 193 + 2,1 · T', text: 'Abstrahlung ins All in W/m², T in °C. Mehr Kohlendioxid senkt A um 5,35 · ln(CO₂ / 360 ppm).' }
+    - { formel: 'α = 0,3 + 0,1 · sin² φ, auf Eis 0,6', text: 'Anteil des Lichts, den Wolken, Luft und Boden zurückwerfen. Mit Schnee und Eis verdoppelt er sich fast.' }
+  grenzen:
+    - Regen fehlt. Trockene Zonen wie die Sahara kann das Modell nicht zeigen, sie erscheinen nach ihrer Temperatur als Tropen oder mild.
+    - Alles gilt für einen ganzen Breitenstreifen. Unterschiede zwischen West- und Ostküsten, etwa durch den Golfstrom, gibt es nicht.
+    - Bei heutigen Werten friert im Winter zu viel Meer zu, im Norden rund 22 statt 15,5 Millionen km², im Süden rund 34 statt 18,5. Die Antarktis ist im Inneren gut 10 °C zu warm.
+    - Der Sommer auf dem Land ist in den mittleren Breiten einige Grad zu kühl, der Äquator etwa 3 °C zu warm.
+    - Wolken, Wind und Strömungen ändern sich im Modell nicht mit dem Klima. Bei starken Änderungen zeigt es nur die Richtung.
+    - Gezeigt wird das Klima, nachdem sich alles eingestellt hat. In Wirklichkeit dauert das Jahrzehnte bis Jahrhunderte. Gerechnet wird immer von einer warmen Erde aus.
+  versuche:
+    - { titel: Erde ohne Neigung, text: 'Die Jahreszeiten verschwinden. Lass das Jahr ablaufen.', werte: { neigung: 0 } }
+    - { titel: Achse stark gekippt, text: 'Ab etwa 54° bekommen die Pole im Jahr mehr Licht als der Äquator.', werte: { neigung: 70 } }
+    - { titel: Ohne Wind und Strömung, text: 'Keine Wärme gelangt zu den Polen. Vergleiche Äquator und Pol.', werte: { transport: 0 } }
+    - { titel: Doppeltes Kohlendioxid, text: 'Achte darauf, welche Zone wächst und welche schrumpft.', werte: { co2: 720 } }
+    - { titel: Zehn Prozent weniger Sonne, text: 'Das Eis wächst und kühlt die Erde weiter, bis alles gefroren ist.', werte: { sonne: 90 } }
+  mehr:
+    - { text: Warum es Klimazonen gibt, pfad: '/klima#ursachen-klimazonen' }
+    - { text: Sonnenstand und Jahreszeiten, pfad: '/klima#jahreszeiten' }
+    - { text: 'Klimazonen heute und in Zukunft auf dem Globus', pfad: '/globus?ebenen=klima' }
+    - { text: 'Simulation: Treibhauseffekt', pfad: /simulation/treibhauseffekt }
+  quellen:
+    - { titel: 'Wagner und Eisenman 2015: How Climate Model Complexity Influences Sea Ice Stability', url: 'https://escholarship.org/uc/item/67q0r9m0' }
+    - { titel: 'North, Cahalan und Coakley 1981: Energy Balance Climate Models', url: 'https://eisenman.ucsd.edu/courses/2024-sioc224/files/north-1981.pdf' }
+    - { titel: 'McKinnon und Huybers 2014: Wärmespeicher von Land und Meer', url: 'https://doi.org/10.1002/2014gl060404' }
+    - { titel: 'Rose, Cronin und Bitz 2017: Ice Caps and Ice Belts, Eis bei stark geneigter Achse', url: 'https://doi.org/10.3847/1538-4357/aa8306' }
+    - { titel: 'NASA: Milankovitch Cycles, Neigung zwischen 22,1 und 24,5 Grad', url: 'https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/' }
+    - { titel: 'National Snow and Ice Data Center: Sea Ice', url: 'https://nsidc.org/learn/parts-cryosphere/sea-ice' }
+    - { titel: 'CHELSA V2.1, Temperatur 1981 bis 2010', url: 'https://www.chelsa-climate.org/' }
+    - { titel: 'Weltklimabericht 2021, Zusammenfassung: Klimaempfindlichkeit', url: 'https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/' }
 - id: treibhauseffekt
   titel: Treibhauseffekt
   satz: Erhöhe den CO₂-Gehalt der Luft und sieh, wie die Energiebilanz der Erde kippt und warum der Ozean die Erwärmung verzögert.

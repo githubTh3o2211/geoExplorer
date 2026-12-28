@@ -8,13 +8,16 @@ import { ankunft, stelle, wellenbild } from '../../src/simulation/beben.ts';
 import { AUSWAHL, annahmen, anteilAlt, rechneVolk, ueberleben } from '../../src/simulation/bevoelkerung.ts';
 import * as fluss from '../../src/simulation/fluss.ts';
 import { DX, GLEICHGEWICHT, NX, fliesse, gleichgewicht, rechneGletscher } from '../../src/simulation/gletscher.ts';
+import * as zonen from '../../src/simulation/klimazonen.ts';
 import * as platten from '../../src/simulation/platten.ts';
 import { START, pfad, rechneAnstieg, rechneMeeresspiegel } from '../../src/simulation/meeresspiegel.ts';
 import { liesWerte, raste } from '../../src/simulation/modell.ts';
 import { C_OBEN, C_TIEF, bodenstrahlung, rechneTreibhaus } from '../../src/simulation/treibhaus.ts';
 import * as vulkan from '../../src/simulation/vulkan.ts';
 import { ORTE, OHNE_AENDERUNG, abfluss, rechneJahr, summe as jahr, tageslaenge, verdunstungsbedarf, type Monat, type Ort } from '../../src/simulation/wasserhaushalt.ts';
-import { json, klimaAus } from './hilfe.ts';
+import { OHNE } from '../../src/klima/daten.ts';
+import { json, klimaAus, lies } from './hilfe.ts';
+import { entrolle16 } from '../../src/geo/raster.ts';
 
 const volk = (id: string) => ({ name: id, werte: json<Landwerte>(`mensch/land/${id}.json`) }), summe = (l: ArrayLike<number>) => Array.from(l).reduce((a, b) => a + b, 0);
 
@@ -111,6 +114,21 @@ describe('Vulkanausbruch', () => {
   it('entweicht das Gas, wächst aus derselben Schmelze ein Lavadom, viel langsamer', () => { const l = lauf('helens', { verlust: 100, schlot: 10, menge: -1.1 }); expect(l.every((a) => a.art === 'dom')).toBe(true); expect(stunden(l) / 8766).toBeGreaterThan(1); expect(stunden(l) / 8766).toBeLessThan(10); expect(l[50].rate).toBeLessThan(lauf('helens')[50].rate / 1000); });
   it('mehr Gas und ein weiterer Schlot treiben den Ausbruch an, die Menge geht auf', () => { expect(lauf('kilauea', { wasser: 1 })[50].hoehe).toBeGreaterThan(3 * lauf('kilauea')[50].hoehe); expect(lauf('pinatubo', { schlot: 40 })[50].hoehe).toBeLessThan(lauf('pinatubo')[50].hoehe / 1.5); const l = lauf('helens'); expect(l.at(-1)!.menge).toBeCloseTo(10 ** -0.6 * 1e9, 0); let m = 0; for (let i = 1; i < l.length; i++) m += Math.sqrt(l[i].rate * l[i - 1].rate) * (l[i].t - l[i - 1].t); expect(m / l.at(-1)!.menge).toBeCloseTo(1, 6); });
   it('VEI: Mount St. Helens Stufe 5, Pinatubo und Laacher See Stufe 6, Schwellen je Zehnerschritt', () => { const stufe = (id: string) => { const v = berg(id); return vulkan.vei((10 ** v.vorgabe.menge * 1e9 * v.dichte) / vulkan.LOCKER); }; expect(stufe('helens')).toBe(5); expect(stufe('pinatubo')).toBe(6); expect(stufe('laach')).toBe(6); expect([9e3, 1e4, 1e6, 1e7, 1e8, 1e9, 1e10, 1e11, 1e12, 1e14].map(vulkan.vei)).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8, 8]); });
+});
+
+describe('Klimazonen', () => {
+  const HEUTE = { neigung: 23.5, co2: 360, sonne: 100, transport: 100 }, lauf = (w: Record<string, number> = {}) => zonen.rechneKlima({ ...HEUTE, ...w }), mittel = (w: Record<string, number> = {}) => zonen.mittelErde(zonen.jahresmittel(lauf(w).monate)), land = (w: Record<string, number>, b: number) => lauf(w).monate.map((m) => m.land[b]);
+  // Mittlere Monatstemperatur je Band aus den Messdaten (CHELSA). Jeder zweite Punkt, Land und Meer zusammen
+  const messung = () => Array.from({ length: 12 }, (_, m) => { const t = entrolle16(lies(`klima/monat/t-${String(m + 1).padStart(2, '0')}.dat`), 1440); return Array.from({ length: 34 }, (_, b) => { let s = 0, n = 0; for (let y = 0; y < 20; y++) for (let x = 0; x < 1440; x += 2) { const v = t[((35 - b) * 20 + y) * 1440 + x]; if (v !== OHNE) { s += v / 10; n++; } } return s / n; }); });
+  it('Einstrahlung stimmt mit bekannten Werten überein', () => { const e = zonen.einstrahlung; expect(e(90, 171.5 / 365, 23.44)).toBeGreaterThan(515); expect(e(90, 171.5 / 365, 23.44)).toBeLessThan(530); expect(e(80, 354.5 / 365, 23.44)).toBe(0); let s = 0, g = 0; for (let b = 0; b < 36; b++) for (let k = 0; k < 73; k++) { const w = Math.cos((zonen.breite(b) * Math.PI) / 180); s += w * e(zonen.breite(b), k / 73, 23.44); g += w; } expect(Math.abs(s / g - zonen.SOLAR / 4)).toBeLessThan(1); });
+  it('die Sonne steht zur Sonnenwende über den Wendekreisen und im März und September über dem Äquator', () => { expect(zonen.zenit(172 / 365, 23.44)).toBeCloseTo(23.44, 1); expect(zonen.zenit(355 / 365, 23.44)).toBeCloseTo(-23.44, 1); expect(Math.abs(zonen.zenit(79 / 365, 23.44))).toBeLessThan(0.5); expect(Math.abs(zonen.zenit(266 / 365, 23.44))).toBeLessThan(1); });
+  it('keine Wärme geht verloren: Was die Erde mehr aufnimmt als abstrahlt, steckt in Land, Meer, Eis und Luft', () => { for (const w of [{}, { neigung: 0 }, { neigung: 90 }, { transport: 0 }, { sonne: 90 }, { co2: 1440, sonne: 110 }] as Record<string, number>[]) { const r = lauf(w); expect(Math.abs(r.ueberschuss - r.gespeichert), JSON.stringify(w)).toBeLessThan(1e-6); expect(Math.abs(r.ueberschuss)).toBeLessThan(1); } });
+  it('die heutige Erde: Mittel auf 1 °C, jedes Band im Jahr außerhalb der Antarktis auf 4 °C wie gemessen', () => { const j = zonen.jahresmittel(lauf().monate); expect(Math.abs(mittel() - 14.2)).toBeLessThan(1); for (let b = 5; b < 35; b++) expect(Math.abs(j[b] - zonen.GEMESSEN[b]!), `${zonen.breite(b)}°`).toBeLessThan(4); });
+  it('der Jahreslauf trifft die Messung im Mittel auf 4 °C, auch die gespeicherten Vergleichswerte stimmen', () => { const o = messung(), m = lauf().monate; let s = 0, g = 0; for (let b = 0; b < 34; b++) { const w = Math.cos((zonen.breite(b) * Math.PI) / 180); let jahr = 0; for (let k = 0; k < 12; k++) { const v = zonen.LAND[b] * m[k].land[b] + (1 - zonen.LAND[b]) * m[k].meer[b]; s += w * (v - o[k][b]) ** 2; g += w; jahr += o[k][b] / 12; } expect(Math.abs(jahr - zonen.GEMESSEN[b]!), `${zonen.breite(b)}°`).toBeLessThan(0.7); } expect(Math.sqrt(s / g)).toBeLessThan(4); });
+  it('Klimagruppen wie beim Verfahren nach Köppen auf der Karte', () => { for (const [t, z] of [[[26, 27], 'A'], [[3, 20], 'C'], [[-5, 18], 'D'], [[-30, 5], 'E'], [[18, 30], 'A'], [[0, 20], 'D']] as [number[], string][]) expect(zonen.zone(t)).toBe(z); });
+  it('ohne Neigung verschwinden die Jahreszeiten fast, ab 54° sind die Pole im Jahr heller als der Äquator', () => { const s = (n: number, b: number) => Math.max(...land({ neigung: n }, b)) - Math.min(...land({ neigung: n }, b)); expect(s(0, 27)).toBeLessThan(4); expect(s(23.5, 27)).toBeGreaterThan(20); const licht = (n: number, lat: number) => Array.from({ length: 73 }, (_, k) => zonen.einstrahlung(lat, k / 73, n)).reduce((a, b) => a + b, 0); expect(licht(52, 89.9)).toBeLessThan(licht(52, 0)); expect(licht(56, 89.9)).toBeGreaterThan(licht(56, 0)); const j = zonen.jahresmittel(lauf({ neigung: 70 }).monate); expect(j[35]).toBeGreaterThan(j[18]); });
+  it('doppeltes Kohlendioxid erwärmt um 2,5 bis 4 °C wie im Weltklimabericht, die Arktis am stärksten', () => { const d = mittel({ co2: 720 }) - mittel(); expect(d).toBeGreaterThan(2.5); expect(d).toBeLessThan(4); const a = zonen.jahresmittel(lauf().monate), b = zonen.jahresmittel(lauf({ co2: 720 }).monate); expect(b[34] - a[34]).toBeGreaterThan(b[18] - a[18]); });
+  it('ohne Transport wächst der Unterschied zwischen Äquator und Pol, mit zehn Prozent weniger Sonne friert alles zu', () => { const u = (w: Record<string, number>) => { const j = zonen.jahresmittel(lauf(w).monate); return j[18] - j[35]; }; expect(u({ transport: 0 })).toBeGreaterThan(u({}) + 40); expect(u({ transport: 200 })).toBeLessThan(u({}) - 10); const kalt = lauf({ sonne: 90 }).monate; expect(kalt.every((m) => m.eis.every((d, b) => zonen.LAND[b] === 1 || d > 0.05))).toBe(true); });
 });
 
 describe('Bevölkerungswachstum', () => {

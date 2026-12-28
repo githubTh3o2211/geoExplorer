@@ -24,7 +24,7 @@
       titel: Klima als Lebensgrundlage
       umfang: rund 40 % der Zeit
       inhalte:
-        - { text: 'Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde', stand: da, pfade: ['/klima#jahreszeiten'] }
+        - { text: 'Sonnenstand, Jahreszeiten und Beleuchtungszonen der Erde', stand: da, pfade: ['/klima#jahreszeiten', '/klima#ursachen-klimazonen', '/simulation/klimazonen'] }
         - { text: 'Klimaelemente und Klimafaktoren, Klimadiagramme auswerten', stand: da, pfade: ['/klima#wetter-und-klima', '/klima#temperatur', '/klima', '/quiz/klimadiagramme'] }
         - { text: 'Wie Niederschlag entsteht: Zenital-, Steigungs- und Frontregen, Luv und Lee', stand: da, pfade: ['/klima#regenarten', '/klima#niederschlag', '/klima#luftfeuchtigkeit'] }
         - { text: 'Thermische und dynamische Druckgebiete', stand: da, pfade: ['/klima#druckgebiete', '/klima#luftdruck-und-wind'] }
@@ -53,7 +53,7 @@
       titel: Klima
       umfang: 14 Stunden
       inhalte:
-        - { text: 'Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg', stand: da, pfade: ['/klima#klimaklassifikation', '/klima#klimazonen', '/klima', '/quiz/klimadiagramme'] }
+        - { text: 'Klimaklassifikation, etwa nach Köppen und Geiger oder Siegmund und Frankenberg', stand: da, pfade: ['/klima#klimaklassifikation', '/klima#klimazonen', '/simulation/klimazonen', '/klima', '/quiz/klimadiagramme'] }
         - { text: 'Atmosphärische Zirkulation mit Jetstream, Passat und Monsun', stand: da, pfade: ['/klima#passatkreislauf', '/klima#luftdruck-und-wind', '/klima#jetstream', '/klima#monsun', '/klima#el-nino'] }
         - { text: 'Meeres- und Landklima, Tages- und Jahreszeitenklima', stand: da, pfade: ['/klima#tropenklima', '/klima#temperatur'] }
     - id: lk-vegetation

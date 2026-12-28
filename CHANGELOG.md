@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+- Simulation Klimazonen: Achsneigung, Sonne, Kohlendioxid und Wärmetransport ändern, dazu Licht, Temperatur und Zonen nach der Breite im Jahreslauf. Neues Thema zu den Ursachen der Klimazonen mit drei Aufgaben
+- Roadmap auf Version 1.0 gekürzt: Es fehlen Stadtentwicklung, Deutschland und Saarland, die Klassen 5 bis 10 und die Schlussprüfung
 - Simulation Vulkanausbruch: Magma von Kilauea, Mount St. Helens, Pinatubo und Laacher See steigt auf, je nach Gas, Zähigkeit und Schlot als Lavafontäne, Lavadom oder Aschesäule. Dazu ein Thema zu den Ausbruchsarten mit drei Aufgaben
 - Simulation Plattentektonik: Ein Kontinent zerbricht, ein Ozean wächst, seine Platte taucht ab, und die Kontinente stoßen zusammen. Mit Alter und Tiefe des Meeresbodens, abtauchender Platte, Bebenzone und Vulkanen. Dazu ein Thema zum Wilson-Zyklus mit drei Aufgaben
 - Simulation Meeresspiegelanstieg bis 2200 mit den Beiträgen von Wärmeausdehnung, Gletschern, Grönland, Antarktis und Landwasser, dazu Hebung oder Senkung der Küste. Neues Thema zum Küstenschutz und drei Aufgaben
