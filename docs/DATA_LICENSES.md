@@ -20,12 +20,15 @@
 | NOAA CPC, Oceanic Niño Index | gemeinfrei | keine, Nennung erbeten |
 | Scotese und Wright, PALEOMAP | CC BY 4.0 | Nennung beider Veröffentlichungen, Hinweis auf Änderungen |
 | Internationale Kommission für Stratigraphie, Zeittafel | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
+| NOAA NCEI, World Ocean Atlas 2023 | gemeinfrei | keine, Nennung erbeten |
+| NOAA AOML und University of Miami, Global Drifter Program | CC BY 4.0 | Nennung der Veröffentlichung, Hinweis auf Änderungen |
+| NOAA Laboratory for Satellite Altimetry, Meeresspiegel | gemeinfrei | Nennung im vorgegebenen Wortlaut erbeten |
 | Dziewonski und Anderson, PREM | Zahlenwerte aus einer Fachveröffentlichung | Nennung der Veröffentlichung |
 | flag-icons | MIT | Lizenztext beilegen |
 
 Den genauen Wortlaut der Nennungen enthält [DATA_SOURCES.md](DATA_SOURCES.md). Die Anwendung zeigt sie auf der Seite „Quellen“.
 
-**Änderungen an den Daten:** Umrisse sind vereinfacht, Höhen gemittelt, Klimaraster umgepackt oder auf gröbere Zellen gemittelt, Kennzahlen gerundet dargestellt. Einzelne Angaben sind nach `config/staaten.yaml` berichtigt.
+**Änderungen an den Daten:** Umrisse sind vereinfacht, Höhen gemittelt, Klima- und Meeresraster umgepackt oder auf gröbere Zellen gemittelt, Kennzahlen gerundet dargestellt. Einzelne Angaben sind nach `config/staaten.yaml` berichtigt.
 
 Wer `geodaten/` weitergibt, muss die Nennungen mitgeben. Karten im PNG-Export enthalten Daten derselben Quellen, bei Veröffentlichung gehören die Nennungen dazu.
 

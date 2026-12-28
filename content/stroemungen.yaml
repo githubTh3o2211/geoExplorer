@@ -1,0 +1,19 @@
+# Große Meeresströmungen. `ort` ist eine Stelle im Kern der Strömung, dort liest die Anwendung Tempo und Richtung aus den Bojendaten ab.
+# `art`: Eine warme Strömung bringt Wasser aus wärmeren Gebieten, eine kalte aus kälteren. `nach` prüft ein Test gegen die Daten.
+- { id: golfstrom, name: Golfstrom, art: warm, ort: [-74, 35.8], nach: Nordosten, satz: 'Verlässt den Golf von Mexiko durch die Floridastraße und löst sich vor North Carolina von der Küste.' }
+- { id: nordatlantikstrom, name: Nordatlantikstrom, art: warm, ort: [-32, 49], nach: Nordosten, satz: 'Setzt den Golfstrom nach Europa fort, breiter und langsamer.' }
+- { id: kanarenstrom, name: Kanarenstrom, art: kalt, ort: [-18, 25], nach: Südwesten, satz: 'Schließt den Wirbel des Nordatlantiks entlang der Küste Nordwestafrikas.' }
+- { id: brasilstrom, name: Brasilstrom, art: warm, ort: [-45.5, -26], nach: Südwesten, satz: 'Westlicher Rand des Wirbels im Südatlantik.' }
+- { id: benguelastrom, name: Benguelastrom, art: kalt, ort: [13, -28], nach: Nordwesten, satz: 'Fließt vor der Namib nach Norden. Der Auftrieb an der Küste macht das Wasser dort besonders kühl.' }
+- { id: agulhasstrom, name: Agulhasstrom, art: warm, ort: [31, -31], nach: Südwesten, satz: 'Einer der schnellsten Ströme der Südhalbkugel, dicht vor Südafrika.' }
+- { id: kuroshio, name: Kuroshio, art: warm, ort: [137, 33], nach: Osten, satz: 'Das Gegenstück zum Golfstrom im Nordpazifik.' }
+- { id: kalifornienstrom, name: Kalifornienstrom, art: kalt, ort: [-126, 37], nach: Süden, satz: 'Östlicher Rand des Wirbels im Nordpazifik.' }
+- { id: alaskastrom, name: Alaskastrom, art: warm, ort: [-150, 57.5], nach: Südwesten, satz: 'Folgt der Küste Alaskas zu den Aleuten.' }
+- { id: nordaequatorialstrom, name: Nordäquatorialstrom, art: aequator, ort: [-150, 13], nach: Westen, satz: 'Angetrieben vom Nordostpassat.' }
+- { id: gegenstrom, name: Äquatorialer Gegenstrom, art: aequator, ort: [-140, 6], nach: Osten, satz: 'Fließt zwischen den beiden Äquatorialströmen in die Gegenrichtung.' }
+- { id: suedaequatorialstrom, name: Südäquatorialstrom, art: aequator, ort: [-130, -3], nach: Westen, satz: 'Angetrieben vom Südostpassat.' }
+- { id: humboldtstrom, name: Humboldtstrom, art: kalt, ort: [-74, -28], nach: Nordwesten, satz: 'Fließt vor Chile und Peru nach Norden. Auch Perustrom genannt.' }
+- { id: ostaustralstrom, name: Ostaustralstrom, art: warm, ort: [153.8, -30], nach: Süden, satz: 'Westlicher Rand des Wirbels im Südpazifik.' }
+- { id: labradorstrom, name: Labradorstrom, art: kalt, ort: [-52, 54], nach: Südosten, satz: 'Bringt kaltes Wasser und Eisberge aus der Arktis in den Nordatlantik.' }
+- { id: ostgroenlandstrom, name: Ostgrönlandstrom, art: kalt, ort: [-35, 65.5], nach: Südwesten, satz: 'Trägt Meereis aus dem Nordpolarmeer nach Süden.' }
+- { id: zirkumpolarstrom, name: Antarktischer Zirkumpolarstrom, art: kalt, ort: [80, -47], nach: Osten, satz: 'Umrundet als einziger Strom die ganze Erde.' }

@@ -228,6 +228,46 @@
   art: modell
   verwendet: Aufbau der Erde bis zum Mittelpunkt
   grenzen: 'Mittelwerte für die ganze Erde. Die Kruste ist überall gleich dick angenommen und trägt überall 3 km Ozean.'
+- id: woa
+  anbieter: 'NOAA National Centers for Environmental Information (USA)'
+  datensatz: 'World Ocean Atlas 2023, Temperatur und Salzgehalt, Mittel 1991 bis 2020'
+  url: https://www.ncei.noaa.gov/products/world-ocean-atlas
+  lizenz: Gemeinfrei
+  nennung: 'Locarnini, R. A. und andere (2024): World Ocean Atlas 2023, Volume 1: Temperature. NOAA Atlas NESDIS 89. Reagan, J. R. und andere (2024): World Ocean Atlas 2023, Volume 2: Salinity. NOAA Atlas NESDIS 90'
+  nutzung: Freie Nutzung ohne Bedingungen. NOAA bittet um Nennung.
+  stand: 'Fassung 2023, Mittel 1991 bis 2020'
+  aktualisierung: alle paar Jahre eine neue Fassung
+  aufloesung: '1 Grad, hier 33 Tiefen bis 5.500 m'
+  art: messung
+  verwendet: 'Karten, Tiefenprofile und Jahreslauf auf der Seite Ozeane'
+  grenzen: 'Aus unregelmäßig verteilten Messungen auf ein Raster berechnet und geglättet. Schmale Strömungen und Küstengewässer sind unscharf. In wenig befahrenen Gebieten beruhen die Werte auf wenigen Messungen.'
+- id: drifter
+  anbieter: 'NOAA Atlantic Oceanographic and Meteorological Laboratory und University of Miami (USA)'
+  datensatz: 'Global Drifter Program, Klimatologie der oberflächennahen Strömungen, Monatsmittel'
+  url: https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_monthlymeans/index.html
+  lizenz: CC BY 4.0
+  lizenzUrl: https://creativecommons.org/licenses/by/4.0/
+  nennung: 'Laurindo, L. C., Mariano, A. J. und Lumpkin, R. (2017): An improved near-surface velocity climatology for the global ocean from drifter observations. Deep-Sea Research I 124, 73 bis 92, doi:10.1016/j.dsr.2017.04.009'
+  nutzung: Nutzung und Bearbeitung frei mit Nennung. Hier von 0,25 auf 0,5 Grad gemittelt.
+  stand: Abruf 28. Dezember 2026
+  aktualisierung: unregelmäßig
+  aufloesung: '0,25 Grad im Original, 0,5 Grad in der Anwendung'
+  art: messung
+  verwendet: Meeresströmungen auf Karte und in der Übersicht
+  grenzen: 'Mittelwerte. Wirbel, Gezeiten und einzelne Jahre sind nicht zu sehen, die Strömung an einem bestimmten Tag kann ganz anders sein. Rund ein Zehntel der Meeresfläche hat keine Werte, vor allem unter Meereis. Nicht für die Navigation geeignet.'
+- id: meeresspiegel
+  anbieter: 'NOAA Laboratory for Satellite Altimetry (USA)'
+  datensatz: 'Mittlerer Meeresspiegel aus Satellitenmessungen, Jahresgang entfernt'
+  url: https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/
+  lizenz: Gemeinfrei
+  nennung: Altimetry data are provided by NOAA Laboratory for Satellite Altimetry.
+  nutzung: Freie Nutzung. Die NOAA bittet um die genannte Nennung.
+  stand: '1993 bis 2024, Abruf 28. Dezember 2026'
+  aktualisierung: laufend, hier beim Neubau der Geodaten
+  aufloesung: 'ein Wert für alle Meere zwischen 66° Süd und 66° Nord, hier als Jahresmittel'
+  art: messung
+  verwendet: Diagramm zum Meeresspiegel
+  grenzen: 'Ohne Korrektur für die Landhebung nach der Eiszeit, sie würde den Anstieg um 0,2 bis 0,5 mm im Jahr erhöhen. Örtliche Pegel können stark abweichen.'
 - id: flaggen
   anbieter: 'flag-icons, Panayiotis Lipiridis und Beitragende'
   datensatz: Flaggen als SVG

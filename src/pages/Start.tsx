@@ -13,6 +13,7 @@ const FRAGEN: [string, string][] = [
   ['Warum bebt die Erde fast nur entlang schmaler Linien?', '/geologie'],
   ['Wo lag das Saarland, als dort Steinkohle entstand?', '/erdgeschichte?ma=310'],
   ['Wie sieht eine Platte aus, die unter Japan versinkt?', '/geologie?schnitt=japan#schnitt'],
+  ['Wohin fließt der Golfstrom, und wie warm ist das Meer in der Tiefe?', '/ozeane'],
   ['Wo leben die meisten Menschen auf engem Raum?', '/karte?wert=dichte'],
   ['Wie verschieben sich die Klimazonen bei hohem Ausstoß?', '/globus?ebenen=klima&klima=2071-585'],
   ['Welche Länder altern, welche sind jung?', '/karte?wert=a0'],

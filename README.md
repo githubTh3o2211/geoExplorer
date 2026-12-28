@@ -2,7 +2,7 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie und Erdgeschichte sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte und Ozeane sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
@@ -11,6 +11,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie und Erdgeschichte
 - **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und zwölf Themen vom Passat bis zum Klimawandel.
 - **Geologie** mit Plattengrenzen, Plattenbewegung, Erdbeben und Vulkanen, Schnitten durch Subduktionszonen und dem Aufbau der Erde bis zum Mittelpunkt.
 - **Erdgeschichte** mit Karten der letzten 540 Millionen Jahre. Zu jedem heutigen Ort zeigt sie, wo er damals lag.
+- **Ozeane** mit Wassertemperatur, Salzgehalt, Meeresboden und Strömungen aus Bojendaten. Jede Stelle im Meer zeigt, wie warm und salzig es dort bis in die Tiefe ist.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln, Themen und Koordinaten.
 

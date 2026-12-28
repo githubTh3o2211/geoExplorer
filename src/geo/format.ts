@@ -18,5 +18,8 @@ export const kurzZahl = (v: number) => { const a = Math.abs(v); return a >= 1e12
 export const strecke = (m: number) => (m < 1000 ? `${ganz(m)}${NBSP}m` : `${m < 100_000 ? f1.format(m / 1000) : ganz(m / 1000)}${NBSP}km`);
 export const flaechenmass = (m2: number) => (m2 < 1e6 ? `${m2 < 1e4 ? `${ganz(m2)}${NBSP}m²` : `${zahl(m2 / 1e4)}${NBSP}ha`}` : `${zahl(m2 / 1e6)}${NBSP}km²`);
 export const meter = (m: number) => `${ganz(m)}${NBSP}m`;
+const WINDROSE = ['Norden', 'Nordosten', 'Osten', 'Südosten', 'Süden', 'Südwesten', 'Westen', 'Nordwesten'];
+/** Grad im Uhrzeigersinn von Norden als Wort */
+export const himmelsrichtung = (grad: number) => WINDROSE[Math.round((((grad % 360) + 360) % 360) / 45) % 8];
 export const hoehenText = (m: number) => (m < 0 ? `${ganz(-m)}${NBSP}m unter dem Meeresspiegel` : `${ganz(m)}${NBSP}m über dem Meeresspiegel`);
 export const suchform = (s: string) => s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’ʻ'‘.-]/g, ' ').replace(/\s+/g, ' ').trim();

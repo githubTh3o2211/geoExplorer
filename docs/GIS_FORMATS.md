@@ -38,6 +38,10 @@ Anforderungen an jeden Import:
 | `erde/zeittafel.json` | Zeitabschnitte mit Rang, Alter und Farbe |
 | `erde/bewegung.json` | Heutige Plattengrenzen mit Art und Bewegung, Winkelgeschwindigkeit je Platte |
 | `erde/beben-tief.dat` | Beben ab Magnitude 5,5 als fünf Spalten: Länge und Breite in Hundertstelgrad, Tiefe in Zehntelkilometern, Magnitude mal 100, Tage seit 1970 |
+| `meer/t-MM.dat`, `meer/salz.dat` | Temperatur und Salzgehalt der Oberfläche in Hundertstel °C und g/kg, 360 × 180 Zellen (1 Grad). MM = 00 ist das Jahr. −32 768 heißt ohne Wert. |
+| `meer/profil.dat` | Jahresmittel in 33 Tiefen, erst Temperatur, dann Salzgehalt, je 360 × 180 Zellen. Die Tiefen stehen in `infos.json`. |
+| `meer/strom-MM.dat` | Strömung nach Osten, danach nach Norden in cm/s, 720 × 316 Zellen (0,5 Grad) von 85° Nord bis 73° Süd |
+| `meer/namen.dat`, `meer/infos.json` | Nummer des Meeres je Zelle (0,25 Grad). Namen, Tiefen, Meeresspiegel je Jahr, Anteile des Meeresbodens nach Tiefe |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

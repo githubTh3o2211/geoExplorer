@@ -12,14 +12,13 @@ import { GRENZART, ladeBewegung, ladePlattenflaechen, ladeTiefbeben, naechsteGre
 import { tempo } from '../erde/drehung';
 import { SCHNITTE, schnitt } from '../erde/schnitt';
 import { TIEFENSTUFEN, ladeVulkane } from '../geo/ebenen';
-import { NBSP, ganz, zahl } from '../geo/format';
+import { NBSP, ganz, himmelsrichtung, zahl } from '../geo/format';
 import { entfernung, koordinaten, type Punkt } from '../geo/geodaesie';
 import { ladeHoehe } from '../geo/raster';
 import { alsText, liesMarke, type Marke } from '../karte/marke';
 
 const EBENEN: Record<GeoEbene, string> = { grenzen: 'Plattengrenzen', bewegung: 'Bewegung der Platten', beben: 'Erdbeben ab Magnitude 5,5 seit 1980', vulkane: 'Vulkane' };
 const ALLE = Object.keys(EBENEN) as GeoEbene[]; // Reihenfolge im Bedienfeld und in der Adresse
-const WINDROSE = ['Norden', 'Nordosten', 'Osten', 'Südosten', 'Süden', 'Südwesten', 'Westen', 'Nordwesten'];
 const ladeAlles = async () => { const [bewegung, platten, beben, vulkane, hoehe] = await Promise.all([ladeBewegung(), ladePlattenflaechen(), ladeTiefbeben(), ladeVulkane(), ladeHoehe()]); return { ...bewegung, platten, beben, vulkane, hoehe }; };
 type Alles = Awaited<ReturnType<typeof ladeAlles>>;
 export const KUERZESTER = 200, LAENGSTER = 3500;
@@ -103,7 +102,7 @@ function Ort({ marke, daten }: { marke: Marke; daten: Alles }) {
     <dl className="fakten eng gestapelt">
       {marke.name !== koordinaten(ort) && <><dt>Lage</dt><dd>{koordinaten(ort)}</dd></>}
       <dt>Platte</dt><dd>{p?.name ?? 'keine Angabe'}</dd>
-      {t && <><dt>Bewegung</dt><dd>{mm(t.mm)}{t.mm >= 1 && ` nach ${WINDROSE[Math.round(t.richtung / 45) % 8]}`}</dd></>}
+      {t && <><dt>Bewegung</dt><dd>{mm(t.mm)}{t.mm >= 1 && ` nach ${himmelsrichtung(t.richtung)}`}</dd></>}
       <dt>Nächste Plattengrenze</dt><dd>{g.km < 10 ? `unter 10${NBSP}km` : `rund ${ganz(Number(g.km.toPrecision(2)))}${NBSP}km`} entfernt, {GRENZART[g.g.art].kurz}: {name(g.g.a)} und {name(g.g.b)}.{(quer || seit) && ` ${quer}${seit}.`}</dd>
       <dt>Beben im Umkreis von 300{NBSP}km</dt><dd>{nah.n ? `${ganz(nah.n)} seit 1980 ab Magnitude 5,5, das stärkste mit ${zahl(nah.stark)}, das tiefste in ${ganz(nah.tief)}${NBSP}km` : 'keines ab Magnitude 5,5 seit 1980'}</dd>
       <dt>Nächster Vulkan</dt><dd>{vulkan.name}, {vulkan.km < 10 ? `unter 10${NBSP}km` : `${ganz(Number(vulkan.km.toPrecision(2)))}${NBSP}km`} entfernt</dd>

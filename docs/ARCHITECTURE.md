@@ -18,6 +18,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/karte` | `Kartenwerk` kapselt MapLibre, `ausfuhr` erzeugt Exportdateien, `Weltbild` ist die gemeinsame Canvas-Karte der Fachmodule |
 | `src/erde` | Plattendrehungen, frühere Lage von Orten, Schnitte, Erdmodell PREM und ihre Darstellungen |
 | `src/klima` | Klimakarte auf Canvas, Klimadiagramm, Klassifikation nach Köppen |
+| `src/meer` | Meereskarte, Tiefenprofile, Zugriff auf Temperatur, Salzgehalt und Strömung |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |
@@ -48,6 +49,8 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Plattenbewegung ohne Bezugsplatte.** PB2002 gibt Bewegungen gegenüber der Pazifischen Platte an. Für die Pfeile sind sie so umgerechnet, dass sich die Drehung der gesamten Erdoberfläche aufhebt (No-Net-Rotation). Bewegungen an den Grenzen hängen davon nicht ab.
 
 **Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
+
+**Strömungen gestaucht gezeichnet.** Der Golfstrom ist rund zwanzigmal so schnell wie das offene Meer. Die Teilchen auf der Karte bewegen sich deshalb mit der Wurzel des Tempos, die Richtung bleibt unverändert. Zahlen in Texten und Tabellen sind immer die wahren Werte, die Seite weist darauf hin. `Stroemung` in `src/karte` zeichnet Wind und Meer mit demselben Verfahren.
 
 **Nutzerdaten als Datei.** Wie in den anderen Explorern liegt alles in `data/nutzer.json`. Der Browser speichert nichts, auch keinen Zwischenspeicher (`no-store`).
 

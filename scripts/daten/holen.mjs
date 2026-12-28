@@ -5,11 +5,13 @@ import { dirname, join } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { holeKlima } from './klimaquellen.mjs';
+import { holeMeer } from './meerquellen.mjs';
 import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
 import { ROH, WURZEL } from './werkzeug.mjs';
 import { INDIKATOREN } from './indikatoren.mjs';
 
 const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson', WB = 'https://api.worldbank.org/v2/country/all/indicator', NOAA = 'https://www.ngdc.noaa.gov', PLATTEN = 'https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae', PALEO = 'https://repo.gplates.org/webdav/pmm/paleomap', BEBEN = 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson';
+const WOA = 'https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DATA';
 const sparql = (f) => `https://query.wikidata.org/sparql?query=${encodeURIComponent(readFileSync(join(WURZEL, 'config', f), 'utf8'))}`;
 const dateien = {
   ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'rivers_europe', 'rivers_lake_centerlines'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
@@ -25,6 +27,10 @@ const dateien = {
   'zeittafel.ttl': 'https://raw.githubusercontent.com/i-c-stratigraphy/chart/6c565a046be6b2e8e9a9a7c59251e8c4991bd1af/chart.ttl',
   'wikidata.json': sparql('wikidata-staaten.rq'), 'wikidata-berg.json': sparql('wikidata-berge.rq'),
   'gistemp.csv': 'https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv', 'co2.csv': 'https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv', 'oni.txt': 'https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt',
+  // World Ocean Atlas 2023, Mittel 1991 bis 2020: Temperatur je Monat und im Jahr, Salzgehalt im Jahr
+  ...Object.fromEntries(Array.from({ length: 13 }, (_, m) => [`woa/t-${String(m).padStart(2, '0')}.csv.gz`, `${WOA}/temperature/csv/decav91C0/1.00/woa23_decav91C0_t${String(m).padStart(2, '0')}an01.csv.gz`])),
+  'woa/s-00.csv.gz': `${WOA}/salinity/csv/decav91C0/1.00/woa23_decav91C0_s00an01.csv.gz`,
+  'meeresspiegel.csv': 'https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/slr/slr_sla_gbl_free_ref_90.csv',
   'factbook.tgz': 'https://codeload.github.com/factbook/factbook.json/tar.gz/refs/heads/master',
   'koppen.zip': 'https://ndownloader.figshare.com/files/61012822',
 };
@@ -55,4 +61,5 @@ for (const [ordner, eintraege, zielname] of [
   ['koppen', () => ausZip(join(ROH, 'koppen.zip')), (n) => (/(^|\/)koppen_geiger_0p1\.tif$/.test(n) ? n : null)],
 ]) if (!existsSync(join(ROH, ordner))) console.log(`${ordner}: ${entpacke(eintraege(), join(ROH, ordner), zielname)} Dateien entpackt`);
 await holeKlima();
+await holeMeer();
 console.log('Rohdaten vollständig. Weiter mit: npm run daten:bauen');

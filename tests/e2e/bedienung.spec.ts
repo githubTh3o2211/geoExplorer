@@ -144,3 +144,22 @@ test('Themen: Übersicht führt zum Abschnitt und die Suche findet Themen', asyn
   await mitStand(page, { ruhig: true }); await page.goto('/themen'); await page.getByRole('link', { name: 'Hotspots' }).click(); await expect(page).toHaveURL(/\/geologie#hotspots$/); await expect(page.locator('#hotspots')).toBeInViewport();
   await page.keyboard.press('Control+k'); await page.getByRole('dialog').getByRole('combobox').fill('superkontinente'); await expect(page.getByRole('option').first()).toContainText('Superkontinente'); await page.keyboard.press('Enter'); await expect(page).toHaveURL(/\/erdgeschichte#superkontinente$/);
 });
+test('Ozeane: Karte, Meerwahl, Strömungen und Themen wirken zusammen', async ({ page }) => {
+  const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/ozeane'); await bildFertig(page); const karte = page.locator('.klimakarte'), grund = karte.locator('canvas').first(), stellen = page.locator('.klima-ort');
+  await expect(grund).toHaveAttribute('data-stand', 'temperatur-0-strom'); await expect(stellen).toHaveCount(2); await expect(stellen.first()).toContainText('Tropischer Atlantik');
+  await page.getByLabel('Zeitraum').fill('8'); await expect(grund).toHaveAttribute('data-stand', 'temperatur-8-strom'); await page.getByLabel('Strömungen an der Oberfläche').uncheck(); await expect(grund).toHaveAttribute('data-stand', 'temperatur-8');
+  await page.getByLabel('Karte zeigt').selectOption('salz'); await expect(grund).toHaveAttribute('data-stand', 'salz-0'); await page.getByLabel('Meer für Stelle A').selectOption('Ostsee'); await expect(stellen.first()).toContainText('A: Ostsee');
+  // Klick in die Sahara ändert nichts und sagt, warum. Klick in den Indischen Ozean setzt Stelle B.
+  const r = (await karte.boundingBox())!; await karte.click({ position: { x: r.width * 0.555, y: r.height * 0.33 } }); await expect(page.getByRole('status').filter({ hasText: 'Dort ist Land' })).toBeVisible(); await expect(stellen.first()).toContainText('A: Ostsee');
+  await page.getByRole('button', { name: 'Stelle B ändern' }).click(); await karte.click({ position: { x: r.width * 0.72, y: r.height * 0.6 } }); await expect(stellen.nth(1)).toContainText('B: Indischer Ozean'); await expect(page.getByText('Dort ist Land')).toBeHidden();
+  const profil = page.locator('.linien').filter({ hasText: 'Temperatur nach Tiefe' }); await profil.getByText('Als Tabelle').click(); await expect(profil.getByRole('rowheader', { name: '1.000\u00a0m' })).toBeVisible();
+  await page.getByRole('button', { name: 'Kuroshio auf der Karte zeigen' }).click(); await expect(grund).toHaveAttribute('data-stand', 'temperatur-0-strom'); await expect(stellen.first()).toContainText('A: Kuroshio'); await expect(stellen.first()).toContainText('nach Osten');
+  await page.getByRole('button', { name: /Auf der Karte zeigen: Relief des Meeresbodens/ }).click(); await expect(grund).toHaveAttribute('data-stand', 'tiefe-0'); await expect(page.locator('.bodenanteile li')).toHaveCount(8);
+  expect(fehler).toEqual([]);
+});
+test('Ozeane: Zeigerwerte, Tastatur und Abspielen', async ({ page }) => {
+  await mitStand(page); await page.goto('/ozeane?monat=11&a=-30,0,Start&b='); await bildFertig(page); const karte = page.locator('.klimakarte'), grund = karte.locator('canvas').first(), r = (await karte.boundingBox())!;
+  await karte.hover({ position: { x: r.width * 0.72, y: r.height * 0.6 } }); await expect(page.locator('.klima-wert')).toContainText(/Indischer Ozean.*°C, Strömung \d+/);
+  await karte.focus(); await page.keyboard.press('Shift+ArrowDown'); await page.keyboard.press('Enter'); await expect(page.locator('.klima-ort').first()).toContainText(/° S/);
+  await page.getByRole('button', { name: 'Jahr abspielen' }).click(); await expect(grund).toHaveAttribute('data-stand', 'temperatur-12-strom'); await expect(grund).toHaveAttribute('data-stand', 'temperatur-1-strom'); await page.getByRole('button', { name: 'Anhalten' }).click();
+});

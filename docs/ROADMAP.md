@@ -8,7 +8,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 2 Architektur und Konzept | fertig |
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
-| 5 Wissenschaftliche Module | 2 von 7: Klima sowie Geologie mit Erdgeschichte. Hydrologie, Ozeanografie, Biogeografie, Humangeografie und politische Geografie sind offen |
+| 5 Wissenschaftliche Module | 3 von 7: Klima, Geologie mit Erdgeschichte und Ozeane. Hydrologie, Biogeografie, Humangeografie und politische Geografie sind offen |
 | 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
@@ -27,7 +27,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 
 Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Beck et al. überein, bei den Hauptgruppen auf 94 %.
 
-- Der Jetstream, Meeresströmungen und Luftfeuchtigkeit haben keine eigene Karte. Meeresströmungen gehören zum Modul Ozeane.
+- Der Jetstream und die Luftfeuchtigkeit haben keine eigene Karte.
 - Aktuelles Wetter fehlt bewusst: Es bräuchte zur Laufzeit einen fremden Dienst.
 - Frühere und künftige Temperatur- und Niederschlagskarten fehlen. Die Veränderung zeigen bisher Messreihe, Klimazonen und Flächenanteile.
 
@@ -39,9 +39,16 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Der Aufbau der Erde ist ein maßstäblicher Schnitt, kein räumliches Modell.
 - Verwitterung, Erosion, Gletscher, Karst und Küsten sind Texte mit Beispielorten auf der Weltkarte. Bewegte Darstellungen gehören zu Phase 6.
 
+## Lücken im Modul Ozeane
+
+- Gezeiten, Wellen und die Umwälzung in der Tiefe sind Texte ohne Karte. Ein Gezeitenmodell gehört zu Phase 6.
+- Die Strömungen sind Mittelwerte. Einzelne Wirbel, El-Niño-Jahre und Strömungen in der Tiefe zeigt die Karte nicht. Rund ein Zehntel der Meeresfläche hat keine Strömungswerte, vor allem unter Meereis.
+- Eine Karte der Korallenriffe fehlt. Weltweite Datensätze sind auf ihre Lizenz zu prüfen.
+- Veränderungen der Wassertemperatur über die Jahrzehnte sind noch nicht dargestellt.
+
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 5, Ozeane und Gewässer.** Mittlere Wassertemperaturen aus ERA5 sind geholt, aber noch nicht verwendet.
+1. **Phase 5, Wasser an Land.** Wasserkreislauf mit Speichern und Flüssen, Einzugsgebiete, Seen, Grundwasser, Hochwasser, Wasserknappheit und Gletscher.
 2. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
 3. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 4. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.

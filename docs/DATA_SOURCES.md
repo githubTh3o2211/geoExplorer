@@ -293,6 +293,57 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Verwendet für | Aufbau der Erde bis zum Mittelpunkt |
 | Einschränkungen | Mittelwerte für die ganze Erde. Die Kruste ist überall gleich dick angenommen und trägt überall 3 km Ozean. |
 
+## NOAA National Centers for Environmental Information (USA): World Ocean Atlas 2023, Temperatur und Salzgehalt, Mittel 1991 bis 2020
+
+| | |
+|---|---|
+| Anbieter | NOAA National Centers for Environmental Information (USA) |
+| Datensatz | World Ocean Atlas 2023, Temperatur und Salzgehalt, Mittel 1991 bis 2020 |
+| Adresse | <https://www.ncei.noaa.gov/products/world-ocean-atlas> |
+| Art der Daten | Messwerte |
+| Lizenz | Gemeinfrei |
+| Nutzungsbedingungen | Freie Nutzung ohne Bedingungen. NOAA bittet um Nennung. |
+| Nennung | Locarnini, R. A. und andere (2024): World Ocean Atlas 2023, Volume 1: Temperature. NOAA Atlas NESDIS 89. Reagan, J. R. und andere (2024): World Ocean Atlas 2023, Volume 2: Salinity. NOAA Atlas NESDIS 90 |
+| Datenstand | Fassung 2023, Mittel 1991 bis 2020 |
+| Aktualisierung | alle paar Jahre eine neue Fassung |
+| Räumliche Auflösung | 1 Grad, hier 33 Tiefen bis 5.500 m |
+| Verwendet für | Karten, Tiefenprofile und Jahreslauf auf der Seite Ozeane |
+| Einschränkungen | Aus unregelmäßig verteilten Messungen auf ein Raster berechnet und geglättet. Schmale Strömungen und Küstengewässer sind unscharf. In wenig befahrenen Gebieten beruhen die Werte auf wenigen Messungen. |
+
+## NOAA Atlantic Oceanographic and Meteorological Laboratory und University of Miami (USA): Global Drifter Program, Klimatologie der oberflächennahen Strömungen, Monatsmittel
+
+| | |
+|---|---|
+| Anbieter | NOAA Atlantic Oceanographic and Meteorological Laboratory und University of Miami (USA) |
+| Datensatz | Global Drifter Program, Klimatologie der oberflächennahen Strömungen, Monatsmittel |
+| Adresse | <https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_monthlymeans/index.html> |
+| Art der Daten | Messwerte |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei mit Nennung. Hier von 0,25 auf 0,5 Grad gemittelt. |
+| Nennung | Laurindo, L. C., Mariano, A. J. und Lumpkin, R. (2017): An improved near-surface velocity climatology for the global ocean from drifter observations. Deep-Sea Research I 124, 73 bis 92, doi:10.1016/j.dsr.2017.04.009 |
+| Datenstand | Abruf 28. Dezember 2026 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | 0,25 Grad im Original, 0,5 Grad in der Anwendung |
+| Verwendet für | Meeresströmungen auf Karte und in der Übersicht |
+| Einschränkungen | Mittelwerte. Wirbel, Gezeiten und einzelne Jahre sind nicht zu sehen, die Strömung an einem bestimmten Tag kann ganz anders sein. Rund ein Zehntel der Meeresfläche hat keine Werte, vor allem unter Meereis. Nicht für die Navigation geeignet. |
+
+## NOAA Laboratory for Satellite Altimetry (USA): Mittlerer Meeresspiegel aus Satellitenmessungen, Jahresgang entfernt
+
+| | |
+|---|---|
+| Anbieter | NOAA Laboratory for Satellite Altimetry (USA) |
+| Datensatz | Mittlerer Meeresspiegel aus Satellitenmessungen, Jahresgang entfernt |
+| Adresse | <https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/> |
+| Art der Daten | Messwerte |
+| Lizenz | Gemeinfrei |
+| Nutzungsbedingungen | Freie Nutzung. Die NOAA bittet um die genannte Nennung. |
+| Nennung | Altimetry data are provided by NOAA Laboratory for Satellite Altimetry. |
+| Datenstand | 1993 bis 2024, Abruf 28. Dezember 2026 |
+| Aktualisierung | laufend, hier beim Neubau der Geodaten |
+| Räumliche Auflösung | ein Wert für alle Meere zwischen 66° Süd und 66° Nord, hier als Jahresmittel |
+| Verwendet für | Diagramm zum Meeresspiegel |
+| Einschränkungen | Ohne Korrektur für die Landhebung nach der Eiszeit, sie würde den Anstieg um 0,2 bis 0,5 mm im Jahr erhöhen. Örtliche Pegel können stark abweichen. |
+
 ## flag-icons, Panayiotis Lipiridis und Beitragende: Flaggen als SVG
 
 | | |

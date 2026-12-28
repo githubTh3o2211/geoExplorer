@@ -1,0 +1,111 @@
+# Themen der Seite Ozeane. `zeige` stellt Karte, Monat und die beiden Stellen ein. `zusatz` blendet ein Diagramm ein.
+- id: weltmeer
+  titel: Ein Weltmeer, fünf Ozeane
+  einfach: Alle Ozeane hängen zusammen. Eigentlich gibt es nur ein einziges großes Meer. Menschen haben es in Teile gegliedert und ihnen Namen gegeben.
+  text: 'Das Meer bedeckt rund 71 Prozent der Erde. Die Wasserfläche ist zusammenhängend, die Gliederung in Ozeane eine Vereinbarung. Pazifik, Atlantik, Indischer Ozean und Nordpolarmeer sind lange etabliert. Das Südpolarmeer südlich von 60 Grad Süd, auch Südlicher Ozean genannt, erkennen heute viele Länder als fünften Ozean an, in der Internationalen Hydrographischen Organisation ist diese Grenze nicht endgültig beschlossen. Nebenmeere wie Nordsee, Ostsee oder Mittelmeer sind durch Inseln, Halbinseln oder Schwellen abgegrenzt.'
+  quellen:
+    - { titel: 'NOAA: How many oceans are there?', url: https://oceanservice.noaa.gov/facts/howmanyoceans.html }
+- id: meeresboden
+  titel: Berge und Ebenen unter Wasser
+  einfach: Auch unter Wasser gibt es Gebirge, Vulkane und tiefe Gräben. An den Küsten ist das Meer zuerst flach. Weiter draußen fällt der Boden steil ab.
+  text: 'Vor den Küsten liegt der flache Schelf. An seinem Rand fällt der Boden am Kontinentalhang zu den Tiefseeebenen ab. Dazwischen zieht sich das Gebirge der mittelozeanischen Rücken über fast 65.000 Kilometer durch alle Ozeane, sein Kamm liegt im Mittel 2.500 Meter unter der Oberfläche. Am tiefsten sind die Gräben über abtauchenden Platten. Das Challengertief im Marianengraben misst rund 10.935 Meter. Satelliten haben den ganzen Meeresboden grob erfasst, genaue Karten aus Schallmessungen gibt es erst für einen Teil.'
+  zeige: { text: Relief des Meeresbodens, feld: tiefe, monat: 0, strom: false }
+  zusatz: boden
+  quellen:
+    - { titel: 'NOAA Ocean Exploration: Mid-ocean ridge', url: https://oceanexplorer.noaa.gov/facts/mid-ocean-ridge.html }
+    - { titel: 'NOAA Ocean Exploration: Ocean depth', url: https://oceanexplorer.noaa.gov/facts/ocean-depth.html }
+    - { titel: 'NOAA: How much of the ocean have we explored?', url: https://oceanservice.noaa.gov/facts/exploration.html }
+- id: tiefsee
+  titel: Leben ohne Sonnenlicht
+  einfach: Schon ab 200 Metern Tiefe ist es im Meer fast dunkel. Dort wachsen keine Algen mehr. Trotzdem leben selbst ganz unten Tiere.
+  text: 'Nur in den oberen 200 Metern reicht das Licht für Photosynthese. Bis etwa 1.000 Meter dringt ein schwacher Rest vor, darunter ist es vollständig dunkel. An Vulkanrücken tritt heißes, mineralreiches Wasser aus hydrothermalen Quellen aus. Es kann über 370 Grad heiß sein und siedet wegen des hohen Drucks nicht. Bakterien gewinnen dort Energie aus chemischen Reaktionen und ernähren ganze Lebensgemeinschaften. Entdeckt wurden sie 1977 nahe den Galapagosinseln.'
+  quellen:
+    - { titel: 'NOAA: How far does light travel in the ocean?', url: https://oceanservice.noaa.gov/facts/light_travel.html }
+    - { titel: 'NOAA: What is a hydrothermal vent?', url: https://oceanservice.noaa.gov/facts/vents.html }
+- id: schichtung
+  titel: Warm oben, kalt unten
+  einfach: Die Sonne wärmt nur die oberste Wasserschicht. Tief unten ist das Meer überall kalt, auch in den Tropen.
+  text: 'Wind und Wellen durchmischen die oberste Schicht. Darunter liegt die Sprungschicht, in der die Temperatur mit der Tiefe schnell fällt. In den Tropen besteht sie das ganze Jahr, in gemäßigten Breiten wechselt sie mit den Jahreszeiten, in Polarmeeren fehlt sie fast. Nach den Daten auf dieser Seite sind rund drei Viertel des Meerwassers kälter als 4 Grad. Die warme Schicht wirkt wie ein Deckel: Sie trennt das Licht an der Oberfläche von den Nährstoffen der Tiefe.'
+  zeige: { text: Tropischer Atlantik und Südpolarmeer im Vergleich, feld: temperatur, monat: 0, strom: false, orte: [[-25, 0, Tropischer Atlantik], [0, -62, Südpolarmeer]] }
+  quellen:
+    - { titel: 'NOAA: What is a thermocline?', url: https://oceanservice.noaa.gov/facts/thermocline.html }
+    - { titel: 'NOAA: World Ocean Atlas 2023', url: https://www.ncei.noaa.gov/products/world-ocean-atlas }
+- id: salzgehalt
+  titel: Salzgehalt
+  einfach: In einem Liter Meerwasser stecken im Mittel etwa 35 Gramm Salz. In der Ostsee ist es viel weniger, im Roten Meer mehr.
+  text: 'Regen löst Minerale aus Gesteinen, Flüsse tragen sie ins Meer. Weitere Stoffe kommen aus heißen Quellen am Meeresboden. Weil nur das Wasser verdunstet, hat sich das Salz angereichert. Im Mittel sind es knapp 35 Gramm je Kilogramm Wasser. Salziger ist das Meer, wo viel verdunstet und wenig Süßwasser zufließt, etwa im Roten Meer. Regen, Flüsse und schmelzendes Eis verdünnen es, am stärksten in Randmeeren wie der Ostsee.'
+  zeige: { text: Ostsee und Rotes Meer im Vergleich, feld: salz, monat: 0, strom: false, orte: [[19.5, 57, Ostsee], [38.5, 21, Rotes Meer]] }
+  quellen:
+    - { titel: 'NOAA: Why is the ocean salty?', url: https://oceanservice.noaa.gov/facts/whysalty.html }
+    - { titel: 'NOAA: World Ocean Atlas 2023', url: https://www.ncei.noaa.gov/products/world-ocean-atlas }
+- id: oberflaechenstroemungen
+  titel: Oberflächenströmungen
+  einfach: Der Wind schiebt das Wasser an. Weil sich die Erde dreht und Kontinente im Weg stehen, entstehen riesige Kreise. Warmes Wasser fließt so zu den Polen, kaltes zurück.
+  text: 'Passate und Westwinde treiben die oberen rund 100 Meter des Meeres an. Die Erddrehung lenkt die Bewegung ab, auf der Nordhalbkugel nach rechts, auf der Südhalbkugel nach links. So entstehen fünf große Wirbel, im Uhrzeigersinn im Norden, dagegen im Süden. An ihrer Westseite sind die Ströme schmal und schnell wie Golfstrom und Kuroshio, an der Ostseite breit und langsam wie Kanaren- und Kalifornienstrom. Im nördlichen Indischen Ozean kehrt der Monsun die Strömung vor Somalia im Jahreslauf um.'
+  zeige: { text: Golfstrom und Kanarenstrom, feld: temperatur, monat: 0, strom: true, orte: [[-74, 35.8, Golfstrom], [-18, 25, Kanarenstrom]] }
+  quellen:
+    - { titel: 'NOAA: Surface ocean currents', url: https://oceanservice.noaa.gov/education/tutorial_currents/04currents2.html }
+    - { titel: 'NOAA: Boundary currents', url: https://oceanservice.noaa.gov/education/tutorial_currents/04currents3.html }
+    - { titel: 'NOAA: What is a gyre?', url: https://oceanservice.noaa.gov/facts/gyre.html }
+- id: umwaelzzirkulation
+  titel: Umwälzung bis in die Tiefe
+  einfach: Kaltes, salziges Wasser ist schwer und sinkt ab. Tief unten fließt es sehr langsam durch die Ozeane, bis es wieder aufsteigt. Eine Runde kann tausend Jahre dauern.
+  text: 'Dichteunterschiede durch Temperatur und Salzgehalt treiben eine zweite, langsame Bewegung an. Im hohen Nordatlantik und rund um die Antarktis kühlt Oberflächenwasser stark ab. Gefriert ein Teil, bleibt das Salz zurück. Das schwere Wasser sinkt, breitet sich in der Tiefe aus und steigt andernorts wieder auf. Ein Umlauf wird auf rund 1.000 Jahre geschätzt. Das bekannte Bild vom Förderband ist stark vereinfacht. Der atlantische Teil heißt AMOC. Wie stark er sich im Klimawandel abschwächt, ist Gegenstand der Forschung.'
+  quellen:
+    - { titel: 'NOAA: Thermohaline circulation', url: https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html }
+    - { titel: 'NOAA: The global conveyor belt', url: https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html }
+    - { titel: 'NOAA: What is the AMOC?', url: https://oceanservice.noaa.gov/facts/amoc.html }
+- id: auftrieb
+  titel: Auftrieb und Fischreichtum
+  einfach: An manchen Küsten drückt der Wind das Wasser vom Land weg. Dann steigt kaltes Wasser aus der Tiefe auf. Es bringt Nährstoffe mit, deshalb gibt es dort viele Fische.
+  text: 'Weht der Wind längs einer Küste, treibt er das Oberflächenwasser zusammen mit der Erddrehung seewärts. Kaltes Tiefenwasser rückt nach und bringt Nährstoffe ins Licht. Algen gedeihen, und mit ihnen die ganze Nahrungskette. Bekannte Gebiete liegen vor Peru, Kalifornien, Nordwestafrika und Namibia. In El-Niño-Jahren lässt der Auftrieb vor Südamerika nach.'
+  zeige: { text: Peru und Korallenmeer auf gleicher Breite, feld: temperatur, monat: 8, strom: true, orte: [[-78.5, -12.5, Vor Peru], [165, -12.5, Korallenmeer]] }
+  quellen:
+    - { titel: 'NOAA: What is upwelling?', url: https://oceanservice.noaa.gov/facts/upwelling.html }
+    - { titel: 'NOAA: What are El Niño and La Niña?', url: https://oceanservice.noaa.gov/facts/ninonina.html }
+- id: gezeiten
+  titel: Gezeiten
+  einfach: An den meisten Küsten steigt und fällt das Meer zweimal am Tag. Schuld ist vor allem die Anziehung des Mondes, zusammen mit der Sonne.
+  text: 'Der Mond zieht das Wasser auf der ihm zugewandten Seite stärker an als die Erde insgesamt, auf der abgewandten schwächer. So entstehen zwei Flutberge, unter denen sich die Erde hindurchdreht. Weil der Mond weiterwandert, dauert ein Umlauf 24 Stunden und 50 Minuten, zwischen zwei Hochwassern liegen etwa 12 Stunden und 25 Minuten. Bei Neu- und Vollmond verstärken sich Mond und Sonne zur Springtide, sieben Tage später folgt die schwächere Nipptide. Wie hoch das Wasser wirklich steigt, bestimmen Küstenform und Meeresbecken. Den größten Unterschied der Welt hat die Bay of Fundy in Kanada.'
+  quellen:
+    - { titel: 'NOAA: What causes tides?', url: https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html }
+    - { titel: 'NOAA: The lunar day', url: https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html }
+    - { titel: 'NOAA: Where is the highest tide?', url: https://oceanservice.noaa.gov/facts/highesttide.html }
+- id: wellen
+  titel: Wellen und Tsunamis
+  einfach: Der Wind macht die meisten Wellen. Dabei wandert die Welle weiter, das Wasser selbst kreist fast auf der Stelle. Ein Tsunami entsteht dagegen meist durch ein Seebeben.
+  text: 'Reibung zwischen Wind und Wasser erzeugt Wellen. Sie tragen Energie über ganze Ozeane, das Wasser bewegt sich dabei nur auf Kreisbahnen. Tsunamis entstehen, wenn Seebeben, Vulkanausbrüche oder Rutschungen große Wassermengen verschieben. Ihr Tempo hängt von der Wassertiefe ab. Über tiefem Wasser sind sie so schnell wie ein Flugzeug und kaum zu bemerken. Im flachen Wasser werden sie langsamer und türmen sich auf. Mit den Gezeiten haben sie nichts zu tun, der alte Name Flutwelle führt in die Irre.'
+  quellen:
+    - { titel: 'NOAA: Why does the ocean have waves?', url: https://oceanservice.noaa.gov/facts/wavesinocean.html }
+    - { titel: 'NOAA: What is a tsunami?', url: https://oceanservice.noaa.gov/facts/tsunami.html }
+- id: korallenriffe
+  titel: Korallenriffe
+  einfach: Korallen sind kleine Tiere. Aus ihren Kalkskeletten wachsen über lange Zeit Riffe. Wird das Wasser zu warm, verlieren sie ihre Algen und bleichen aus.
+  text: 'Steinkorallen leben mit Algen zusammen, die ihnen Nahrung und Farbe geben. Weil die Algen Licht brauchen, liegen Riffe meist in flachem, warmem Wasser zwischen 35 Grad Nord und 35 Grad Süd. Viele Arten wachsen am besten bei 23 bis 29 Grad. Bei Hitze stoßen die Korallen ihre Algen ab und werden weiß. Sie sind dann nicht tot, sterben aber, wenn der Stress anhält. Auch Verschmutzung, Überfischung und die Versauerung des Meeres schaden den Riffen.'
+  zeige: { text: Wassertemperatur im wärmsten Monat der Südhalbkugel, feld: temperatur, monat: 2, strom: false, orte: [[147.5, -17.5, Großes Barriereriff], [-87.5, 17.5, Karibik vor Belize]] }
+  quellen:
+    - { titel: 'NOAA: Where are corals found?', url: https://oceanservice.noaa.gov/education/tutorial_corals/coral05_distribution.html }
+    - { titel: 'NOAA: What is coral bleaching?', url: https://oceanservice.noaa.gov/facts/coral_bleach.html }
+    - { titel: 'US-Umweltbehörde EPA: Coral reefs', url: https://www.epa.gov/coral-reefs/basic-information-about-coral-reefs }
+- id: meeresspiegel
+  titel: Der Meeresspiegel steigt
+  einfach: Das Meer steigt. Warmes Wasser braucht mehr Platz als kaltes, und schmelzendes Eis vom Land bringt zusätzliches Wasser.
+  text: 'Seit 1880 ist der mittlere Meeresspiegel um 21 bis 24 Zentimeter gestiegen. Zwei Ursachen überwiegen: Gletscher und Eisschilde verlieren Eis, und erwärmtes Wasser dehnt sich aus. Schmelzendes Meereis trägt dagegen kaum bei, denn es schwimmt schon. Der Anstieg wird schneller. Er lag im größten Teil des 20. Jahrhunderts bei etwa 1,4 Millimetern im Jahr und zwischen 2006 und 2015 bei 3,6. Vor Ort weicht er davon ab, weil sich Land hebt oder senkt und Strömungen das Wasser umverteilen.'
+  zusatz: spiegel
+  quellen:
+    - { titel: 'NOAA Climate.gov: Global sea level', url: https://www.climate.gov/news-features/understanding-climate/climate-change-global-sea-level }
+    - { titel: 'NOAA: Is sea level rising?', url: https://oceanservice.noaa.gov/facts/sealevel.html }
+- id: versauerung
+  titel: Versauerung
+  einfach: Das Meer nimmt einen Teil des Kohlendioxids aus der Luft auf. Dadurch wird das Wasser etwas saurer. Muscheln und Korallen können ihre Schalen dann schlechter aufbauen.
+  text: 'Etwa 30 Prozent des ausgestoßenen Kohlendioxids nimmt das Meer auf. Im Wasser entsteht daraus Kohlensäure, der pH-Wert sinkt. Meerwasser bleibt dabei leicht basisch. Entscheidend ist, dass weniger Karbonat gelöst ist, das Korallen, Muscheln und viele Planktonarten für ihren Kalk brauchen. Das trifft auch Nahrungsketten und Fischerei.'
+  quellen:
+    - { titel: 'NOAA: What is ocean acidification?', url: https://oceanservice.noaa.gov/facts/acidification.html }
+- id: plastik
+  titel: Plastik im Meer
+  einfach: In den großen Meereswirbeln sammelt sich Müll. Eine feste Insel ist das nicht. Das meiste sind kleine Plastikteile im Wasser.
+  text: 'Wirbel führen treibenden Abfall zusammen, am bekanntesten ist der Nordpazifik. Von einer geschlossenen Müllinsel kann keine Rede sein. Vieles sind kleine Teile, die sich in der oberen Wasserschicht verteilen und aus der Ferne unsichtbar bleiben. Größe und Menge lassen sich nur schwer bestimmen, weil Wind und Strömung die Gebiete ständig verändern. Tiere verschlucken die Teile oder verfangen sich darin.'
+  zeige: { text: Strömungswirbel im Nordpazifik, feld: temperatur, monat: 0, strom: true, orte: [[-140, 32, Nordpazifik], [-126, 37, Kalifornienstrom]] }
+  quellen:
+    - { titel: 'NOAA: What is the Great Pacific Garbage Patch?', url: https://oceanservice.noaa.gov/facts/garbagepatch.html }
+    - { titel: 'NOAA: What is a gyre?', url: https://oceanservice.noaa.gov/facts/gyre.html }

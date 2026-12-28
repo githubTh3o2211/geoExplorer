@@ -13,7 +13,7 @@ import { ROH } from './werkzeug.mjs';
 const CHELSA = 'https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010';
 const ERA = 'https://storage.googleapis.com/weatherbench2/datasets/era5-hourly-climatology/1990-2019_6h_240x121_equiangular_with_poles_conservative.zarr';
 export const KB = 1440, KH = 720, OHNE = -32768;
-const FELDER = { druck: 'mean_sea_level_pressure', u: '10m_u_component_of_wind', v: '10m_v_component_of_wind', sst: 'sea_surface_temperature' };
+const FELDER = { druck: 'mean_sea_level_pressure', u: '10m_u_component_of_wind', v: '10m_v_component_of_wind' };
 const teilen = (v, m) => join(ROH, 'chelsa', `${v}-${String(m).padStart(2, '0')}.i16`);
 async function versuche(was, tu) { for (let i = 1; ; i++) try { return await tu(); } catch (e) { if (i >= 4) throw new Error(`${was}: ${e.message}`); await new Promise((s) => setTimeout(s, 2000 * i)); } }
 
@@ -85,6 +85,6 @@ export async function holeKlima() {
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const teil = Number(process.argv[2]), karten = ['tas', 'pr'].flatMap((v) => Array.from({ length: 12 }, (_, m) => [v, m + 1]));
-  await era(Object.keys(FELDER)[teil]);
+  const feld = Object.keys(FELDER)[teil]; if (feld) await era(feld);
   for (const [i, k] of karten.entries()) if (i % 4 === teil) await chelsa(...k);
 }
