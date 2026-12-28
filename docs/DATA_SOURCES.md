@@ -18,8 +18,8 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | Version 5.1.2 |
 | Aktualisierung | unregelmäßig |
 | Räumliche Auflösung | Maßstab 1:10 000 000, für die Anwendung zusätzlich vereinfacht |
-| Verwendet für | Staaten, Verwaltungsgebiete, umstrittene Gebiete, Städte, Flüsse, Seen, Landschaften, Gipfel |
-| Einschränkungen | Für den Überblick gedacht, nicht für Grundstücke oder Rechtsfragen. Die Einwohnerzahlen der Städte haben unterschiedliche Bezugsjahre. Verwaltungsgebiete können veraltet sein. |
+| Verwendet für | Staaten, Verwaltungsgebiete, umstrittene Gebiete, Städte, Flüsse, Seen, Landschaften, Gipfel, Straßen, Bahnstrecken, Häfen, Flughäfen |
+| Einschränkungen | Für den Überblick gedacht, nicht für Grundstücke oder Rechtsfragen. Die Einwohnerzahlen der Städte haben unterschiedliche Bezugsjahre. Verwaltungsgebiete können veraltet sein. Straßen und Bahnen sind eine Auswahl großer Strecken und nicht in jeder Region gleich vollständig, neue Strecken können fehlen. |
 
 ## Weltbank: World Development Indicators
 
@@ -35,8 +35,8 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | Abruf Dezember 2026, das Bezugsjahr steht bei jedem Wert |
 | Aktualisierung | mehrmals im Jahr |
 | Räumliche Auflösung | je Staat und Jahr |
-| Verwendet für | Bevölkerung, Wirtschaft, Umwelt und Infrastruktur auf Länderseiten, im Vergleich und auf der Karte |
-| Einschränkungen | Viele Werte sind Schätzungen oder stammen aus Modellen. Länder melden unterschiedlich oft, daher weichen die Bezugsjahre voneinander ab. Für Taiwan führt die Weltbank keine eigenen Werte. |
+| Verwendet für | Bevölkerung, Wirtschaft, Umwelt und Infrastruktur auf Länderseiten, im Vergleich und auf der Karte. Beschäftigte, Strom, Energie, Handel und Tourismus auf der Seite Wirtschaft und Verkehr |
+| Einschränkungen | Viele Werte sind Schätzungen oder stammen aus Modellen. Länder melden unterschiedlich oft, daher weichen die Bezugsjahre voneinander ab. Für Taiwan führt die Weltbank keine eigenen Werte. Ein Teil der Reihen stammt von anderen Stellen: Beschäftigte von der Internationalen Arbeitsorganisation, Strom und Energie von der Internationalen Energieagentur, Gäste von UN Tourism. Die Anteile der Stromquellen sind nur bis 2021 vollständig, die Gästezahlen nur bis 2019 brauchbar. |
 
 ## Central Intelligence Agency (USA): The World Factbook, maschinenlesbare Fassung des Projekts factbook.json
 

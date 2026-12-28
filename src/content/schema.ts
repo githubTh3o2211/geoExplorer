@@ -59,6 +59,11 @@ export const Lebensthema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(LEBENSFELDER), jahr: z.number().int().optional(), ort: Ort.optional(), art: slug.optional(), riffe: z.boolean().optional() }).optional(),
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['landnutzung']).optional(),
 });
+export const Wirtschaftsthema = Grundthema.extend({
+  zeige: z.strictObject({ text, feld: z.enum(['bipp', 'bauern', 'energie', 'fossil', 'handel', 'gaeste']), jahr: z.number().int().optional(), land: z.string().length(3).optional(), mit: z.string().length(3).optional(), wege: z.string().regex(/^(strassen|bahnen|haefen|flughaefen)(,(strassen|bahnen|haefen|flughaefen))*$/).optional(), nah: z.boolean().optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
+});
+export type Wirtschaftsthema = z.infer<typeof Wirtschaftsthema>;
 export const Bevoelkerungsthema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['dichte', 'median', 'kinder', 'netto']), jahr: z.number().int().optional(), land: z.string().length(3).optional(), mit: z.string().length(3).optional(), staedte: z.boolean().optional(), wege: z.enum(['her', 'hin']).optional(), nah: z.boolean().optional() }).optional(),
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['welt', 'uebergang', 'verteilung']).optional(),

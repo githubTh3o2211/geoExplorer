@@ -49,10 +49,12 @@ export const wertText = (k: Kennzahl, v: number) => (KENNZAHLEN[k].zeige ?? zahl
 /** Farbklassen von niedrig (dunkel) nach hoch (hell), auf dunklem Kartengrund. Die Helligkeit steigt gleichmäßig, das trägt auch bei Farbfehlsichtigkeit. */
 const FOLGE = ['#1d4a5c', '#1f6675', '#2c8583', '#55a487', '#8fc08a', '#cbd894', '#fbeeb0'];
 const ZWEI = ['#b3654f', '#d99c80', '#b9c7c4', '#8cc3c0', '#55a3a8', '#2f7f8c', '#1f5d6d'];
+/** `n` Farben aus der Folge, gleichmäßig verteilt */
+export const folge = (n: number) => Array.from({ length: n }, (_, j) => FOLGE[Math.round((j * (FOLGE.length - 1)) / (n - 1))]);
 export function klassenfarben(k: Kennzahl): string[] {
   const i = KENNZAHLEN[k], n = (i.klassen?.length ?? 0) + 1;
   if (i.skala === 'zweiseitig') return ZWEI.slice(0, n);
-  return Array.from({ length: n }, (_, j) => FOLGE[Math.round((j * (FOLGE.length - 1)) / (n - 1))]);
+  return folge(n);
 }
 export const klasseVon = (grenzen: number[], v: number) => { let i = 0; while (i < grenzen.length && v >= grenzen[i]) i++; return i; };
 export const OHNE_WERT = '#3a4a50';

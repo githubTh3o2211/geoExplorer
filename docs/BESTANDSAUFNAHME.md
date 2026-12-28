@@ -19,7 +19,7 @@ Alle vier Projekte wurden nur gelesen. Es wurde dort nichts installiert, gebaut 
 
 Server, Speicher-Schnittstelle, `lauf.mjs`, `env.ps1` und das Dockerfile sind in allen vier Projekten weitgehend gleich und wurden angepasst. Der Geography Explorer nutzt Port 4573, in der Entwicklung 5573.
 
-Zur Lizenzfrage beim History Explorer siehe [DATA_LICENSES.md](DATA_LICENSES.md#offene-punkte).
+Zur Lizenzfrage beim History Explorer siehe [DATA_LICENSES.md](DATA_LICENSES.md#eigene-arbeit).
 
 ## Werkzeuge
 

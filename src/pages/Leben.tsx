@@ -5,6 +5,7 @@ import { Koerper, Lade, QuellenLink, Stufenwahl, Themenseite, useDaten, useTitel
 import { Linien, type Laengsachse } from '../components/Linien';
 import { SearchBox } from '../components/SearchBox';
 import { arten, lebensraeume, lebensthemen } from '../content';
+import { legendenfarbe } from '../karte/Weltbild';
 import type { Lebensfeld, Lebensthema, Tierart } from '../content/schema';
 import { NBSP, ganz, grob, gross, zahl } from '../geo/format';
 import { koordinaten, type Punkt } from '../geo/geodaesie';
@@ -68,7 +69,7 @@ export default function Leben() {
           <output className="klima-wert">{wert || 'Zeiger auf das Land halten oder tippen, um Werte zu lesen'}</output>
           <label className="schalter"><input type="checkbox" checked={riffe} onChange={() => setze({ riffe: riffe ? null : '1' })} />Korallenriffe</label>
           {(art || riffe) && <div className="legende-block"><strong>{art ? `Funde: ${art.name}` : 'Zusätzlich'}</strong><ul>{art && <li><i className="punkt" style={{ background: HEIMAT }} aria-hidden="true" />heimisch</li>}{art?.fremd && <li><i className="raute" style={{ background: FREMD }} aria-hidden="true" />vom Menschen gebracht</li>}{riffe && <li><i style={{ background: RIFF }} aria-hidden="true" />größere Korallenriffe</li>}</ul></div>}
-          <Legende feld={feld} />
+          <Legende feld={feld} blass={art !== null} />
         </aside>
         <p className="modell"><strong>Zu dieser Karte</strong><span>{zeit ? <>Landnutzung: <QuellenLink id="luh3" kurz="LUH3" />, ein <b>Rechenmodell</b> auf Zellen von 0,25 Grad. Vor 1961 ist es eine Rekonstruktion, je älter, desto unsicherer.</> : HINWEIS[feld as Exclude<Lebensfeld, 'acker' | 'weide'>]}{riffe && <> Riffe: <QuellenLink id="natural-earth" kurz="Natural Earth" />.</>}</span></p>
       </div>
@@ -97,9 +98,9 @@ export default function Leben() {
   );
 }
 
-function Legende({ feld }: { feld: Lebensfeld }) {
+function Legende({ feld, blass }: { feld: Lebensfeld; blass: boolean }) {
   const info = LEBENSFELD[feld], zeilen = feld === 'biom' ? lebensraeume.map((l) => [l.farbe, l.name]) : feld === 'reich' ? REICHE.map((r) => [r.farbe, r.name]) : feld === 'schutz' ? [...SCHUTZSTUFEN.map((s) => [s.farbe, s.name]), [biomfarbe(0), 'Fels und Eis']] : info.klassen.map((k, i) => [k.farbe, klassenText(info.klassen, i, ganz)]);
-  return <div className="legende-block"><strong>{info.name}{info.einheit && ` in ${info.einheit}`}</strong><ul>{zeilen.map(([f, n]) => <li key={n}><i style={{ background: f }} aria-hidden="true" />{n}</li>)}</ul></div>;
+  return <div className="legende-block"><strong>{info.name}{info.einheit && ` in ${info.einheit}`}</strong><ul>{zeilen.map(([f, n]) => <li key={n}><i style={{ background: legendenfarbe(f, blass && 0.5) }} aria-hidden="true" />{n}</li>)}</ul></div>;
 }
 
 function Profil({ l, region, marke }: { l: Daten; region: number; marke: Marke }) {

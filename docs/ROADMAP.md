@@ -8,7 +8,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 2 Architektur und Konzept | fertig |
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
-| 5 Wissenschaftliche Module | 5 von 7: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land und Lebensräume. Von der Humangeografie ist die Bevölkerung fertig, Wirtschaft und Verkehr fehlen. Politische Geografie ist offen |
+| 5 Wissenschaftliche Module | 6 von 7: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume und Humangeografie. Politische Geografie ist offen |
 | 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
@@ -17,7 +17,7 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 
 ## Lücken in Phase 4
 
-- **Kartenebenen ohne Daten:** Straßen und Infrastruktur, Schutzgebiete als Flächen, Gesteine. Landnutzung gibt es auf der Seite Lebensräume, nicht als Ebene. Die Karte nennt fehlende Ebenen unter „Zu dieser Karte“. Bevölkerungsdichte gibt es als Raster auf der Seite Bevölkerung, auf der Weltkarte nur je Land.
+- **Kartenebenen ohne Daten:** Schutzgebiete als Flächen, Gesteine, Leitungen und Kraftwerke. Landnutzung gibt es auf der Seite Lebensräume, nicht als Ebene. Die Karte nennt fehlende Ebenen unter „Zu dieser Karte“. Bevölkerungsdichte gibt es als Raster auf der Seite Bevölkerung, auf der Weltkarte nur je Land.
 - **Länderseiten:** Geschichte, Kultur, Tierwelt und längere Texte zur Naturgeografie fehlen.
 - **Höhenauflösung:** rund 2 km. Für Mittelgebirge ist das grob, Phase 8 braucht feinere Daten.
 - **Klima und Länderfarben zugleich:** Die Klimaebene verdeckt die Einfärbung.
@@ -65,7 +65,10 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Lücken in der Humangeografie
 
-- Wirtschaft, Verkehr, Energie, Landwirtschaft, Industrie, Tourismus und Rohstoffe fehlen noch. Sie bilden den zweiten Teil.
+- Landwirtschaft, Industrie und Rohstoffe sind Texte mit Kennzahlen je Land. Karten von Anbau, Lagerstätten oder Fabriken fehlen.
+- Handel zeigt, wie viel ein Land handelt, nicht mit wem. Schifffahrtswege und Verkehrsmengen fehlen.
+- Straßen und Bahnen sind eine Auswahl großer Strecken im heutigen Stand, nicht überall gleich vollständig. Häfen tragen die Namen der Quelle, meist auf Englisch oder in der Landessprache.
+- Die Stromquellen reichen nur bis 2021, die Gästezahlen bis 2019. Danach melden in den Reihen der Weltbank zu wenige Länder.
 - Die Dichtekarte hat Felder von 0,1 Grad. Dörfer und Stadtteile sind darin nicht zu erkennen.
 - Städte haben Zahlen erst ab 1975, weil die einheitliche Abgrenzung auf Satellitenbildern beruht.
 - Wanderung zeigt den Bestand 1990 und 2024, keine jährlichen Bewegungen. Flucht hat einen Text, aber keine eigene Karte.
@@ -73,7 +76,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 5, Wirtschaft und Verkehr.** Zweiter Teil der Humangeografie: Straßen, Bahnen, Häfen und Flughäfen, Energie, Landwirtschaft, Handel und Tourismus. Danach politische Geografie.
+1. **Phase 5, Politische Geografie.** Staaten und Grenzen, Verwaltungsgliederung, internationale Organisationen, Grenzveränderungen und umstrittene Gebiete, sachlich und mit Quellen. Danach ist Phase 5 abgeschlossen.
 2. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
 3. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 4. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.

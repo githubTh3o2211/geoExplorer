@@ -33,6 +33,8 @@ export const rgb = (f: string) => parseInt(f.slice(1, 7), 16);
 export const MEERFARBE = 0x0d2b36, OHNE = 0x3b4745, RAND = 'rgb(7 22 28 / 0.9)';
 /** Gedämpfte Farbe für alles, was gerade nicht gemeint ist */
 export const matt = (f: number, a = 0.62) => { const [r, g, b] = [f >> 16, (f >> 8) & 255, f & 255].map((v, i) => Math.round(v * a + [30, 44, 48][i] * (1 - a))); return (r << 16) | (g << 8) | b; };
+/** Dieselbe Farbe für die Legende, damit sie zur gedämpften Karte passt */
+export const legendenfarbe = (f: string, a: number | false) => (a ? `#${matt(rgb(f), a).toString(16).padStart(6, '0')}` : f);
 export interface Bildmass { p: GeoProjection; B: number; H: number; dpr: number; kugel: boolean; bei: (x: number, y: number) => Punkt | null }
 export interface Zeichner extends Bildmass {
   x: CanvasRenderingContext2D;

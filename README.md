@@ -2,12 +2,12 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume und Bevölkerung sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung sowie Wirtschaft und Verkehr sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
 - **Globus** mit Relief über und unter Wasser. Der Meeresspiegel lässt sich von −11 000 bis +80 m verschieben. Dazu kommen Klimazonen, Platten, Erdbeben, Vulkane und ein Höhenprofil entlang jedes Breitenkreises.
-- **Weltkarte** mit 16 Ebenen, drei Kartenbildern, Kugelansicht und räumlichem Gelände. Sie misst Strecken und Flächen auf dem Ellipsoid, zeigt Höhe und Koordinaten, färbt Länder nach Kennzahlen, speichert Punkte und Ansichten und exportiert PNG und GeoJSON.
+- **Weltkarte** mit 20 Ebenen, drei Kartenbildern, Kugelansicht und räumlichem Gelände. Sie misst Strecken und Flächen auf dem Ellipsoid, zeigt Höhe und Koordinaten, färbt Länder nach Kennzahlen, speichert Punkte und Ansichten und exportiert PNG und GeoJSON.
 - **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und zwölf Themen vom Passat bis zum Klimawandel.
 - **Geologie** mit Plattengrenzen, Plattenbewegung, Erdbeben und Vulkanen, Schnitten durch Subduktionszonen und dem Aufbau der Erde bis zum Mittelpunkt.
 - **Erdgeschichte** mit Karten der letzten 540 Millionen Jahre. Zu jedem heutigen Ort zeigt sie, wo er damals lag.
@@ -15,6 +15,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 - **Wasser an Land** mit Einzugsgebieten, Abfluss, Grundwasser, Seen und Gletschern. Von jedem Ort aus zeigt die Karte den Weg eines Regentropfens bis zum Meer.
 - **Lebensräume** vom Regenwald bis zur Tundra: was an jedem Ort von Natur aus wächst, bei welchem Klima, wo 14 Arten vorkommen und wie sich Äcker und Weiden seit dem Jahr 850 verändert haben.
 - **Bevölkerung** von 1950 bis zur Projektion für 2100: wo Menschen leben, wie alt sie sind, woher sie kamen, wohin sie gingen und wie 898 Städte wachsen.
+- **Wirtschaft und Verkehr** seit 1990: wovon Menschen leben, woraus Strom entsteht, wie viel Energie und Handel auf jedes Land entfallen, dazu Straßen, Bahnen, Häfen und Flughäfen.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln, Themen und Koordinaten.
 

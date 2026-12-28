@@ -145,3 +145,8 @@
 .pyramide { margin: 0; display: grid; gap: 0.6rem; min-width: 0; } .pyramide svg { width: 100%; display: block; } .pyramide text { font: 13px var(--schrift); fill: var(--leise); font-variant-numeric: tabular-nums; } .pyramide .kopf { font-weight: 600; fill: var(--text); } .pyramide .gitter { stroke: var(--linie); stroke-width: 0.6; }
 .pyramide .mann { fill: var(--reihe-1); } .pyramide .frau { fill: var(--reihe-3); } .pyramide .umriss { fill: none; stroke: var(--text); stroke-width: 1.6; } .umrisszeichen { display: inline-block; width: 1.2rem; height: 0; border-top: 2px solid var(--text); vertical-align: 0.3em; }
 .alterszeit { margin: 1rem 0 1.6rem; } .wanderung th[scope='row'] i { display: block; height: 5px; border-radius: 0 3px 3px 0; margin-top: 0.3rem; min-width: 2px; } .wanderung th[scope='row'] { width: 55%; }
+/* Sechs Farben für gestapelte Anteile. Die Reihenfolge ist auf Abstand benachbarter Farben geprüft, auch bei Farbfehlsichtigkeit. */
+:root { --mix-1: #e76624; --mix-2: #9887ef; --mix-3: #e24d8b; --mix-4: #d28e05; --mix-5: #338ced; --mix-6: #0aac23; }
+:root[data-darstellung='hell'] { --mix-1: #f47230; --mix-2: #6a4ce2; --mix-3: #ee7fac; --mix-4: #f2a600; --mix-5: #257de0; --mix-6: #008a17; }
+.stapel { margin: 0; display: grid; gap: 0.6rem; min-width: 0; } .stapel svg { width: 100%; display: block; touch-action: pan-y; } .stapel text { font: 13px var(--schrift); fill: var(--leise); font-variant-numeric: tabular-nums; } .stapel .gitter { stroke: var(--linie); stroke-width: 1; opacity: 0.6; }
+.stapelwerte { width: auto; min-width: min(100%, 20rem); } .stapelwerte th i { display: inline-block; width: 0.85rem; height: 0.85rem; border-radius: 3px; margin-right: 0.55rem; vertical-align: -0.08rem; }

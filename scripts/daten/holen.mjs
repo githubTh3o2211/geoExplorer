@@ -11,15 +11,15 @@ import { holeMeer } from './meerquellen.mjs';
 import { holeWasser } from './wasserquellen.mjs';
 import { ausTarGz, ausZip, entpacke } from './entpacken.mjs';
 import { ROH, WURZEL } from './werkzeug.mjs';
-import { INDIKATOREN } from './indikatoren.mjs';
+import { INDIKATOREN, WIRTSCHAFT } from './indikatoren.mjs';
 
 const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson', WB = 'https://api.worldbank.org/v2/country/all/indicator', NOAA = 'https://www.ngdc.noaa.gov', PLATTEN = 'https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae', PALEO = 'https://repo.gplates.org/webdav/pmm/paleomap', BEBEN = 'https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson';
 const UNPOP = 'https://population.un.org';
 const WOA = 'https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DATA';
 const sparql = (f) => `https://query.wikidata.org/sparql?query=${encodeURIComponent(readFileSync(join(WURZEL, 'config', f), 'utf8'))}`;
 const dateien = {
-  ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'reefs', 'rivers_europe', 'rivers_lake_centerlines'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
-  ...Object.fromEntries(Object.values(INDIKATOREN).map((c) => [`wb/${c}.json`, `${WB}/${c}?format=json&per_page=20000&date=1960:2026`])),
+  ...Object.fromEntries(['admin_0_countries_deu', 'admin_0_disputed_areas', 'admin_1_states_provinces', 'airports', 'geography_marine_polys', 'geography_regions_elevation_points', 'geography_regions_polys', 'glaciated_areas', 'lakes', 'lakes_europe', 'populated_places', 'ports', 'railroads', 'reefs', 'rivers_europe', 'rivers_lake_centerlines', 'roads'].map((n) => [`ne_10m_${n}.geojson`, `${NE}/ne_10m_${n}.geojson`])),
+  ...Object.fromEntries([...Object.values(INDIKATOREN), ...Object.values(WIRTSCHAFT)].map((c) => [`wb/${c}.json`, `${WB}/${c}?format=json&per_page=20000&date=1960:2026`])),
   ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [`vulkane-${i + 1}.json`, `${NOAA}/hazel/hazard-service/api/v1/volcanolocs?itemsPerPage=200&page=${i + 1}`])),
   'beben.json': `${BEBEN}&minmagnitude=6.5&starttime=1950-01-01&endtime=2026-01-01&orderby=magnitude`,
   'platten.json': `${PLATTEN}/GeoJSON/PB2002_plates.json`, 'platten-grenzen.json': `${PLATTEN}/GeoJSON/PB2002_boundaries.json`, 'pb2002-schritte.csv': `${PLATTEN}/original/PB2002_steps.csv`, 'pb2002-pole.txt': `${PLATTEN}/original/PB2002_poles.dat.txt`,

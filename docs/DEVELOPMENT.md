@@ -50,6 +50,8 @@ Für die Lebensräume holt `scripts/daten/lebenquellen.mjs` Funde von GBIF und e
 
 Für die Bevölkerung lädt `scripts/daten/menschquellen.mjs` sechs Raster mit je rund 400 MB, summiert sie auf 0,1 Grad und löscht das Original. Heißt eine Stadt im Deutschen anders oder tragen zwei Städte denselben Namen, hilft ein Eintrag in `config/staedte.yaml`.
 
+Welche Reihen der Weltbank die Seite Wirtschaft und Verkehr nutzt, steht unter `WIRTSCHAFT` in `scripts/daten/indikatoren.mjs`. Reicht eine Reihe nach einem neuen Abruf weiter, ist das letzte Jahr in `FELDER` in `src/wirtschaft/Wirtschaftskarte.tsx` anzupassen. Ein Datentest prüft, ob dort genug Länder Werte haben.
+
 Der Bau braucht rund 8 GB freien Arbeitsspeicher.
 
 ## Docker

@@ -56,8 +56,9 @@ Nur zum Entwickeln dienen TypeScript und Playwright (Apache 2.0), axe-core (MPL 
 
 Quelltext: MIT. Texte in `content/` und `docs/`: CC BY 4.0.
 
+`src/components/SearchBox.tsx` und `src/app/App.tsx` sind nach dem Vorbild des History Explorers entstanden, der unter GPL-3.0 steht. Der Rechteinhaber hat am 28. Dezember 2026 bestätigt, alle Rechte daran zu halten. Hier stehen diese Teile unter MIT.
+
 ## Offene Punkte
 
-- **Teile aus dem History Explorer:** `src/components/SearchBox.tsx` und `src/app/App.tsx` sind nach dem Vorbild des History Explorers entstanden, der unter GPL-3.0 steht. Wer alle Rechte daran hält, kann diese Teile auch unter MIT stellen. Das muss der Rechteinhaber vor einer Veröffentlichung bestätigen. Sonst sind die beiden Dateien neu zu schreiben oder der Geography Explorer ist unter GPL-3.0 zu stellen.
 - Der Widerspruch in den Lizenzangaben von LUH3 lässt sich nur durch Rückfrage bei den Urhebern klären.
 - Der Artikel zu den Klimakarten (DOI 10.1038/s41597-023-02549-6) antwortete auf die automatische Linkprüfung mit 503. Der Link ist von Hand zu prüfen.

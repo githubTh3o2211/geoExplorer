@@ -1,0 +1,96 @@
+# Themen der Seite Wirtschaft und Verkehr. `zeige` stellt Karte, Jahr, Land und Verkehrsnetz ein.
+- id: sektoren
+  titel: Vom Acker ins Büro
+  einfach: 'Früher arbeiteten fast alle Menschen auf dem Feld. Heute bauen Maschinen vieles an und stellen vieles her. In reichen Ländern arbeiten die meisten in Läden, Büros, Krankenhäusern oder Schulen.'
+  text: 'Man teilt die Wirtschaft in drei Bereiche: Landwirtschaft und Rohstoffe, Industrie und Bau, Dienstleistungen. Weltweit sank der Anteil der Beschäftigten in der Landwirtschaft seit 1991 von 43 auf 26 Prozent. Maschinen, Dünger und bessere Sorten machen Arbeitskräfte frei, Fabriken und Dienste nehmen sie auf. Nicht jedes Land geht diesen Weg über die Industrie: In vielen Ländern Afrikas wechseln Menschen vom Feld direkt in Handel und einfache Dienste. In Statistiken fehlt oft ein Teil der unbezahlten Arbeit, etwa in Haushalt, Pflege und auf dem eigenen Feld.'
+  zeige: { text: Arbeit in der Landwirtschaft 1991, feld: bauern, jahr: 1991 }
+  quellen:
+    - { titel: 'Weltbank: Beschäftigte in der Landwirtschaft (Schätzung der ILO)', url: https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS }
+- id: wohlstand
+  titel: Wie misst man Wohlstand?
+  einfach: 'Oft teilt man alles, was ein Land in einem Jahr herstellt, durch die Zahl seiner Einwohner. Das zeigt, wie stark die Wirtschaft ist. Es sagt nicht, ob es allen gut geht.'
+  text: 'Das Bruttoinlandsprodukt zählt Waren und Dienste, die in einem Jahr im Land entstehen. Weil ein Dollar nicht überall gleich viel kauft, vergleicht man nach Kaufkraft. Die Zahl hat Lücken: Sie enthält weder Hausarbeit noch Umweltschäden, und sie verrät nicht, wie das Geld verteilt ist. In Irland und Luxemburg ist sie besonders hoch, weil dort Gewinne großer Konzerne und Arbeit von Pendlern mitzählen. Deshalb nutzt man weitere Maße, etwa Lebenserwartung, Schulbildung oder den Anteil der Armen.'
+  zeige: { text: Wirtschaftsleistung je Kopf, feld: bipp }
+  verweis: { text: Länder nach vielen Kennzahlen vergleichen, pfad: '/vergleich?laender=DEU,IRL,NGA' }
+  quellen:
+    - { titel: 'Weltbank: BIP je Kopf nach Kaufkraft', url: https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD }
+- id: armut
+  titel: Armut und Ungleichheit
+  einfach: 'Jeder zehnte Mensch lebt in extremer Armut. Das sind weniger als drei Dollar am Tag für alles zusammen. Seit 1990 ist die Zahl stark gesunken, zuletzt kaum noch.'
+  text: 'Die Weltbank zieht die Grenze extremer Armut seit 2025 bei drei internationalen Dollar am Tag, umgerechnet nach Kaufkraft. Nach dieser Rechnung sank die Zahl der Betroffenen von rund 2,3 Milliarden im Jahr 1990 auf 811 Millionen im Jahr 2026. Der größte Rückgang fand in Ostasien statt, vor allem in China, und in Südasien. Heute ballt sich extreme Armut in Afrika südlich der Sahara und in Ländern mit bewaffneten Konflikten. Begriffe wie Entwicklungsland verdecken Unterschiede: Auch innerhalb von Ländern liegen Wohlstand und Armut oft dicht beieinander.'
+  zeige: { text: Wirtschaftsleistung je Kopf 1990, feld: bipp, jahr: 1990 }
+  quellen:
+    - { titel: 'Weltbank: Überblick Armut', url: https://www.worldbank.org/en/topic/poverty }
+    - { titel: 'Weltbank: Neue Armutsgrenze, Juni 2025', url: https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines }
+- id: landwirtschaft
+  titel: Landwirtschaft und Hunger
+  einfach: 'Manche Bauern ernähren mit großen Maschinen viele Menschen. Andere bauen auf kleinen Feldern gerade genug für die eigene Familie an. Obwohl es genug Essen gibt, hungern Hunderte Millionen Menschen.'
+  text: 'Klima, Boden, Kapital und Markt bestimmen, was wo wächst. Bewässerte Reisfelder in Asien brauchen viel Arbeit auf wenig Fläche, Getreidefarmen in Nordamerika viel Fläche und wenige Menschen, wandernde Hirten nutzen Trockengebiete, die für Äcker nicht taugen. 2025 hungerten nach Schätzung der Vereinten Nationen rund 645 Millionen Menschen, 7,8 Prozent der Menschheit. In Afrika waren es rund 309 Millionen, in Asien 292 Millionen. Ursachen sind meist Armut, Krieg, Dürren und hohe Preise, nicht ein weltweiter Mangel an Nahrung.'
+  zeige: { text: Arbeit in der Landwirtschaft heute, feld: bauern, land: BDI, mit: DEU }
+  verweis: { text: Karte der Äcker seit dem Jahr 850, pfad: '/leben?feld=acker' }
+  quellen:
+    - { titel: 'FAO: Bericht zur Ernährungslage 2026', url: https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en }
+- id: industrie
+  titel: Industrie und Strukturwandel im Saarland
+  einfach: 'Fabriken entstehen dort, wo es Rohstoffe, Arbeitskräfte und Verkehrswege gibt. Im Saarland waren das Kohle und Stahl. Als die Gruben schlossen, brauchten viele Menschen neue Arbeit.'
+  text: 'Im 19. Jahrhundert wuchs an der mittleren Saar ein Zentrum der Schwerindustrie, weil Kohle dort im Boden lag. Der Anteil der Beschäftigten in der Schwerindustrie sank von 56,7 Prozent im Jahr 1959 auf 8 Prozent im Jahr 1988. Kohle aus Übersee war billiger, Öl ersetzte sie, dann traf die Stahlkrise Europa. Nach einem heftigen Beben durch den Bergbau am 23. Februar 2008 beschloss das Land das Ende der Förderung, am 30. Juni 2012 war Schluss. Stahl wird weiter hergestellt, dazu kamen Fahrzeugbau und Forschung. Heute hängt der Standort auch davon ab, ob Stahl ohne Kohle gelingt.'
+  zeige: { text: Deutschland mit Bahnen und Straßen, feld: bipp, land: DEU, nah: true, wege: 'strassen,bahnen' }
+  quellen:
+    - { titel: 'bpb: Land Saarland', url: https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/ }
+- id: energie
+  titel: Wer verbraucht wie viel Energie?
+  einfach: 'Energie steckt in Strom, Heizung, Benzin und in allem, was Fabriken herstellen. Ein Mensch in Island verbraucht im Schnitt hundertmal so viel wie einer im Jemen.'
+  text: 'Der Verbrauch hängt von Wohlstand, Klima, Verkehr und Industrie ab. Weltweit sind es rund 60 Kilowattstunden je Kopf und Tag, in Deutschland rund 90. Island, Katar und Trinidad und Tobago liegen weit vorn, weil dort Aluminiumhütten, Gasverflüssigung und Chemiewerke mitzählen, die für die ganze Welt produzieren. Am unteren Ende fehlt vielen Menschen Energie zum Kochen und Kühlen. Wer mit Holz oder Dung kocht, atmet gefährlichen Rauch ein. Gezählt ist Primärenergie, also auch die Wärme, die in Kraftwerken und Motoren verloren geht.'
+  zeige: { text: Energieverbrauch je Kopf, feld: energie }
+  verweis: { text: Zugang zu Strom auf der Weltkarte, pfad: '/karte?wert=strom' }
+  quellen:
+    - { titel: 'Weltbank: Energieverbrauch je Kopf (Daten der IEA)', url: https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE }
+- id: strom
+  titel: Woher der Strom kommt
+  einfach: 'Strom entsteht aus Kohle, Gas, Kernkraft, Wasser, Wind und Sonne. Jedes Land mischt anders, je nachdem, was es hat. 2025 kam weltweit zum ersten Mal mehr Strom aus erneuerbaren Quellen als aus Kohle.'
+  text: 'Länder mit Gebirge und viel Regen wie Norwegen setzen auf Wasserkraft, Frankreich auf Kernkraft, Polen und China auf Kohle, die Golfstaaten auf Öl und Gas. 2025 lieferten erneuerbare Quellen weltweit 33,8 Prozent des Stroms, Kohle 33,0 Prozent. Wind und Sonne brauchen viel Platz, starke Leitungen und Speicher, weil sie nicht immer liefern. Strom ist nur ein Teil des Verbrauchs: Verkehr, Heizung und Industrie hängen noch stark an Öl und Gas. Die Diagramme auf dieser Seite enden 2021, neuere Angaben sind in der verwendeten Quelle unvollständig.'
+  zeige: { text: 'Strom aus Kohle, Öl und Gas', feld: fossil, land: NOR, mit: POL }
+  quellen:
+    - { titel: 'Ember: Global Electricity Review 2026', url: https://ember-energy.org/latest-insights/global-electricity-review-2026/ }
+- id: rohstoffe
+  titel: Begehrte Rohstoffe
+  einfach: 'In Handys, Akkus und Windrädern stecken seltene Metalle. Viele davon kommen aus wenigen Ländern. Der Abbau bringt Geld, kann aber Menschen und Natur schaden.'
+  text: 'Lagerstätten sind ungleich verteilt, weil sie an geologische Vorgänge gebunden sind. Rund 73 Prozent des geförderten Kobalts kamen 2025 aus der Demokratischen Republik Kongo, rund 69 Prozent der Seltenen Erden aus China, rund 32 Prozent des Lithiums aus Australien, ohne die geheim gehaltene Menge der USA. So entstehen Abhängigkeiten. Reichtum an Rohstoffen macht ein Land nicht von selbst wohlhabend: Schwankende Preise, Korruption und Konflikte um Einnahmen können die übrige Wirtschaft bremsen. Norwegen oder Botsuana zeigen, dass es mit starken Institutionen anders geht.'
+  verweis: { text: Einnahmen aus Rohstoffen auf der Weltkarte, pfad: '/karte?wert=renten' }
+  quellen:
+    - { titel: 'USGS: Mineral Commodity Summaries 2026, Kobalt', url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf }
+    - { titel: 'USGS: Mineral Commodity Summaries 2026, Seltene Erden', url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf }
+    - { titel: 'USGS: Mineral Commodity Summaries 2026, Lithium', url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf }
+- id: globalisierung
+  titel: Eine vernetzte Weltwirtschaft
+  einfach: 'Ein T-Shirt kann aus Baumwolle eines Landes sein, in einem zweiten genäht und in einem dritten verkauft werden. So sind Länder miteinander verbunden. Das macht vieles billiger, aber auch anfällig.'
+  text: 'Billiger Transport, Container, Internet und niedrigere Zölle haben die Produktion auf viele Länder verteilt. Kleine Länder wie Singapur oder Luxemburg handeln mit mehr, als sie selbst erwirtschaften, weil Waren und Dienste durchlaufen. Große Länder wie die USA haben einen riesigen Binnenmarkt und deshalb einen kleineren Anteil. Vom Handel haben viele profitiert, andere verloren ihre Arbeit oder schuften unter schlechten Bedingungen. Pandemie, Kriege und Zölle haben gezeigt, wie schnell Lieferketten reißen. Viele Firmen verteilen ihre Zulieferer seitdem breiter.'
+  zeige: { text: Außenhandel gemessen an der Wirtschaft, feld: handel, land: SGP, mit: USA }
+  quellen:
+    - { titel: 'Weltbank: Handel in Prozent des BIP', url: https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS }
+- id: seehandel
+  titel: Die Welt auf dem Wasser
+  einfach: 'Die meisten Waren reisen mit dem Schiff. Einige Meerengen und Kanäle sind besonders wichtig. Ist einer davon gesperrt, müssen Schiffe lange Umwege fahren.'
+  text: 'Über 80 Prozent des Warenhandels, gemessen am Gewicht, gehen über See. Schiffe sind langsam, aber je Tonne unschlagbar billig. Der Verkehr bündelt sich an Engstellen: Straße von Malakka, Suezkanal, Straße von Hormus, Panamakanal. Nach Angriffen auf Schiffe im Roten Meer fuhren viele Reedereien um Afrika herum. Im Mai 2025 lag die durch den Suezkanal fahrende Tonnage noch rund 70 Prozent unter dem Mittel von 2023. Der Umweg kostet Zeit und Treibstoff. Am Panamakanal kann auch Trockenheit bremsen, denn seine Schleusen brauchen Süßwasser.'
+  zeige: { text: Häfen der Welt, feld: handel, wege: haefen }
+  verweis: { text: Der Suezkanal auf der Weltkarte, pfad: '/karte?ebenen=grenzen,namen,orte,gewaesser,haefen&ort=32.45,30.3,5.5' }
+  quellen:
+    - { titel: 'UNCTAD: Seeverkehr 2025', url: https://unctad.org/news/stormy-seas-global-shipping-unctad-warns-uncertainty-volatility-and-rising-costs }
+    - { titel: 'UNCTAD: Review of Maritime Transport 2025, Überblick (PDF)', url: https://unctad.org/system/files/official-document/rmt2025overview_en.pdf }
+- id: verkehr
+  titel: Straßen, Schienen und Flughäfen
+  einfach: 'Straßen und Bahnen verbinden Menschen, Städte und Häfen. Wo sie fehlen, sind Schule, Arzt und Markt oft weit weg. Manche alten Bahnlinien führen nur vom Bergwerk zum Hafen.'
+  text: 'Verkehrsnetze zeigen, wofür sie gebaut wurden. In Europa und Indien sind die Schienennetze dicht verknüpft. In vielen Teilen Afrikas führen Strecken aus der Kolonialzeit vom Bergwerk oder von der Plantage zum Hafen, Verbindungen zwischen Nachbarländern fehlen oft. Neue Straßen bringen Märkte, Schulen und Krankenhäuser näher, sie öffnen aber auch Regenwälder für Rodung. Flughäfen verbinden vor allem große Städte. Die Karte zeigt eine Auswahl großer Strecken, sie ist nicht in allen Ländern gleich vollständig und sagt nichts über den Zustand.'
+  zeige: { text: Bahnstrecken und Häfen, feld: bipp, wege: 'bahnen,haefen' }
+  verweis: { text: Verkehrsnetz auf der Weltkarte erkunden, pfad: '/karte?ebenen=grenzen,namen,strassen,bahnen,haefen,flughaefen' }
+  quellen:
+    - { titel: 'Natural Earth: Straßen', url: https://www.naturalearthdata.com/downloads/10m-cultural-vectors/roads/ }
+    - { titel: 'Natural Earth: Bahnstrecken', url: https://www.naturalearthdata.com/downloads/10m-cultural-vectors/railroads/ }
+- id: tourismus
+  titel: Tourismus
+  einfach: 'Im Jahr 2025 gab es rund anderthalb Milliarden Reisen ins Ausland mit Übernachtung. Reisen schafft Arbeit. Kommen zu viele Menschen auf einmal, leiden Natur und Anwohner.'
+  text: 'Rund 1,52 Milliarden Ankünfte aus dem Ausland zählte die Weltorganisation für Tourismus im Jahr 2025, gut die Hälfte davon in Europa. In kleinen Inselstaaten und in Orten wie Andorra kommen im Jahr weit mehr Gäste als Menschen dort wohnen. Das bringt Einkommen, macht aber abhängig: In der Pandemie brach es fast völlig weg. Mieten, Wasserverbrauch, Müll und Flugverkehr sorgen für Streit. Manche Städte begrenzen deshalb Kreuzfahrtschiffe oder Ferienwohnungen. Die Karte endet 2019, weil die Quelle danach kaum noch Länder enthält, und zählt je nach Land auch Tagesgäste mit.'
+  zeige: { text: Gäste aus dem Ausland 2019, feld: gaeste }
+  quellen:
+    - { titel: 'UN Tourism: Ankünfte 2025', url: https://www.untourism.int/news/international-tourist-arrivals-up-4-in-2025-reflecting-strong-travel-demand-around-the-world }
+    - { titel: 'Weltbank: Ankünfte aus dem Ausland', url: https://data.worldbank.org/indicator/ST.INT.ARVL }

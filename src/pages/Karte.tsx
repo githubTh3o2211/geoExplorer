@@ -16,6 +16,7 @@ import { Legende } from './Globus';
 
 type Modus = 'waehlen' | Messart | 'punkt';
 const MODI: [Modus, string][] = [['waehlen', 'Auswählen'], ['strecke', 'Strecke messen'], ['flaeche', 'Fläche messen'], ['punkt', 'Punkt setzen']];
+const VERKEHR: { ebene: Ebene; name: string; farbe: string }[] = [{ ebene: 'strassen', name: 'Straße', farbe: '#ffb469' }, { ebene: 'bahnen', name: 'Bahnstrecke', farbe: '#f3f1ff' }, { ebene: 'haefen', name: 'Hafen', farbe: '#5fd0e6' }, { ebene: 'flughaefen', name: 'Flughafen', farbe: '#ffffff' }];
 const FEHLT: Record<string, string> = { staaten: 'Die Staatsgrenzen', ...Object.fromEntries(EBENEN.map(([e, n]) => [`ebene-${e}`, `Die Ebene „${n}“`])) };
 const START = { lon: 15, lat: 30, zoom: 1.6 };
 const liesOrt = (q: URLSearchParams) => { const t = (q.get('ort') ?? '').split(',').map(Number); return t.length === 3 && t.every(Number.isFinite) && Math.abs(t[0]) <= 180 && Math.abs(t[1]) <= 90 ? { lon: t[0], lat: Math.max(-85, Math.min(85, t[1])), zoom: Math.max(0.6, Math.min(10, t[2])) } : null; };
@@ -118,6 +119,7 @@ export default function Karte() {
           {ebenen.has('regionen') && !landId && <p>Verwaltungsgrenzen erscheinen für das gewählte Land. Klicke dafür ein Land an.</p>}
           {ebenen.has('klima') && <><div className="regler"><label htmlFor="stand">Zeitraum der Klimazonen</label><select id="stand" value={stand.id} onChange={(e) => setze({ klima: e.target.value })}>{KLIMASTAENDE.map((k) => <option key={k.id} value={k.id}>{k.name}</option>)}</select>{stand.projektion && <small>Projektion aus Klimamodellen unter der Annahme dieses Ausstoßes, keine Vorhersage.</small>}</div><details><summary>Farben der Klimazonen</summary><Legende titel="" zeilen={klimazonen.map((k) => ({ name: `${k.code}: ${k.name}`, farbe: k.farbe }))} /></details></>}
           {ebenen.has('lebensraeume') && <details><summary>Farben der Lebensräume</summary><Legende titel="" zeilen={lebensraeume} /></details>}
+          {(['strassen', 'bahnen', 'haefen', 'flughaefen'] as const).some((e) => ebenen.has(e)) && <Legende titel="Verkehr" zeilen={VERKEHR.filter((v) => ebenen.has(v.ebene))} text="Beim Heranzoomen erscheinen auch kleinere Strecken, Häfen und Flughäfen." />}
           {ebenen.has('beben') && <Legende titel="Tiefe der Erdbeben" zeilen={TIEFENSTUFEN} text="Magnitude ab 6,5. Je größer der Punkt, desto stärker." />}
           {ebenen.has('vulkane') && <Legende titel="Vulkane" zeilen={VULKANSTUFEN} />}
           <section className="auswahl"><h2>Meine Punkte</h2>
@@ -132,7 +134,7 @@ export default function Karte() {
             <p className="leise">GeoJSON enthält deine Punkte, die Messung und den Umriss des gewählten Gebiets.</p><p role="status">{meldung}</p>
           </section>
         </aside>
-        <p className="modell"><strong>Zu dieser Karte</strong><span>Grenzen und Orte: <Link to="/quellen#natural-earth">Natural Earth</Link> in der Fassung „DEU“, <Link to="/quellen#umstritten">mehr zu umstrittenen Gebieten</Link>. Relief: <Link to="/quellen#etopo">ETOPO 2022</Link>, Land unter dem Meeresspiegel erscheint in der Farbe des tiefsten Lands. {ebenen.has('klima') && <><Link to="/quellen#koeppen">Klimazonen</Link>. </>}{ebenen.has('lebensraeume') && <><Link to="/quellen#oekoregionen">Lebensräume</Link> ohne Eingriffe des Menschen. </>}{ebenen.has('platten') && <><Link to="/quellen#platten">Plattengrenzen</Link>. </>}{ebenen.has('beben') && <><Link to="/quellen#usgs">Erdbeben</Link>. </>}{ebenen.has('vulkane') && <><Link to="/quellen#ncei-vulkane">Vulkane</Link>. </>}{!kugel && 'Die flache Karte vergrößert Gebiete nahe den Polen stark, Messungen rechnen trotzdem auf dem Ellipsoid. '}Straßen, Schutzgebiete und Geologie fehlen noch, Landnutzung zeigt die Seite <Link to="/leben?feld=acker">Lebensräume</Link>.</span></p>
+        <p className="modell"><strong>Zu dieser Karte</strong><span>Grenzen und Orte: <Link to="/quellen#natural-earth">Natural Earth</Link> in der Fassung „DEU“, <Link to="/quellen#umstritten">mehr zu umstrittenen Gebieten</Link>. Relief: <Link to="/quellen#etopo">ETOPO 2022</Link>, Land unter dem Meeresspiegel erscheint in der Farbe des tiefsten Lands. {ebenen.has('klima') && <><Link to="/quellen#koeppen">Klimazonen</Link>. </>}{ebenen.has('lebensraeume') && <><Link to="/quellen#oekoregionen">Lebensräume</Link> ohne Eingriffe des Menschen. </>}{ebenen.has('platten') && <><Link to="/quellen#platten">Plattengrenzen</Link>. </>}{ebenen.has('beben') && <><Link to="/quellen#usgs">Erdbeben</Link>. </>}{ebenen.has('vulkane') && <><Link to="/quellen#ncei-vulkane">Vulkane</Link>. </>}{!kugel && 'Die flache Karte vergrößert Gebiete nahe den Polen stark, Messungen rechnen trotzdem auf dem Ellipsoid. '}{(ebenen.has('strassen') || ebenen.has('bahnen')) && 'Straßen und Bahnen sind eine Auswahl großer Strecken und nicht überall gleich vollständig. '}Schutzgebiete und Geologie fehlen noch, Landnutzung zeigt die Seite <Link to="/leben?feld=acker">Lebensräume</Link>.</span></p>
       </div>
     </div>
   );
@@ -158,6 +160,8 @@ function FundZeile({ f: { art, eig } }: { f: Fund }) {
   if (art === 'umstritten') return <p><strong>Umstritten: {eig.name}.</strong> {eig.text}</p>;
   if (art === 'region') return <p><strong>{eig.name}</strong>{eig.typ && eig.typ !== 'null' && `, ${eig.typ}`}, rund {ganz(Number(eig.km2))} km²</p>;
   if (art === 'lebensraum') return <p>Natürlicher Lebensraum: <strong>{lebensraeume.find((l) => l.nr === Number(eig.biom))?.name}</strong></p>;
+  if (art === 'hafen') return <p><strong>Hafen {eig.name}</strong></p>;
+  if (art === 'flughafen') return <p><strong>{/flughafen|airport|air base|airfield/i.test(String(eig.name)) ? eig.name : `Flughafen ${eig.name}`}</strong>{eig.kuerzel && ` (${eig.kuerzel})`}</p>;
   if (art === 'landschaft') return <p><strong>{eig.name}</strong> ({eig.art})</p>;
   return <p>{eig.name}</p>;
 }

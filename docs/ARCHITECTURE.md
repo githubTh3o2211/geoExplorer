@@ -22,6 +22,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/wasser` | Flussgebiete, Weg des Wassers bis zum Meer, Wasserkreislauf |
 | `src/leben` | Lebensräume, Klimaraum, Landnutzung, Artenfunde |
 | `src/mensch` | Bevölkerungskarte, Altersaufbau, Städte und Wanderung |
+| `src/wirtschaft` | Wirtschaftskarte mit Verkehrsnetz, Anteile je Jahr als gestapelte Säulen |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |
@@ -35,7 +36,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 
 **Zwei Darstellungen statt einer.** Die Weltkarte nutzt MapLibre GL, weil Zoomen, Beschriftung, Ebenen und Messen dort ausgereift sind. Es kann auch als Kugel zeichnen. Der Meeresspiegel braucht dagegen einen eigenen Shader, der jede Zelle mit ihrer Überflutungsschwelle vergleicht. Dafür gibt es einen eigenen Globus auf Three.js. Beide laden ihre großen Bibliotheken erst auf ihrer Seite. CesiumJS schied aus, weil es deutlich größer ist und auf Online-Gelände ausgelegt.
 
-**Alle Daten lokal.** Karten- und Höhendaten werden einmal geholt, verkleinert und mit ausgeliefert. Das hält die Anwendung offline nutzbar und verhindert, dass Kartendienste Bewegungen auf der Karte sehen. Der Preis ist eine begrenzte Auflösung: Für Straßen und Gebäude reicht sie nicht.
+**Alle Daten lokal.** Karten- und Höhendaten werden einmal geholt, verkleinert und mit ausgeliefert. Das hält die Anwendung offline nutzbar und verhindert, dass Kartendienste Bewegungen auf der Karte sehen. Der Preis ist eine begrenzte Auflösung: Große Straßen und Bahnstrecken sind enthalten, für Ortsstraßen und Gebäude reicht sie nicht.
 
 **Datenkette nur mit Node.** GDAL oder PostGIS wären nützlich, müssten aber zusätzlich installiert werden. Für die jetzigen Rechenschritte genügen `geotiff`, TopoJSON und eigene Worker.
 

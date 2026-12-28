@@ -54,6 +54,10 @@ Anforderungen an jeden Import:
 | `mensch/land/*.json` | Je Land und für die Welt (`WLD`) Kennzahlen und Altersaufbau für jedes Jahr von 1950 bis 2100, Wanderung 1990 und 2024. Typ `Landwerte` in `src/mensch/daten.ts` |
 | `mensch/karte.json` | Mittleres Alter, Kinder je Frau und Wanderungssaldo aller Länder in Schritten von fünf Jahren |
 | `mensch/staedte.json` | Städte mit Name, Land, Länge, Breite, Hauptstadt ja oder nein und Einwohnern in Tausend von 1975 bis 2050 |
+| `karten/strassen.json`, `karten/bahnen.json` | TopoJSON mit einem Objekt je Rang: 0 Hauptnetz, 1 Nebennetz |
+| `karten/haefen.json`, `karten/flughaefen.json` | Name, Länge, Breite, Rang (klein heißt bedeutend), bei Flughäfen dazu das Kürzel der IATA |
+| `wirtschaft/karte.json` | Sechs Kennzahlen je Land, ein Wert für jedes Jahr ab 1990, `null` ohne Angabe |
+| `wirtschaft/profile.json` | Stromquellen und Beschäftigte je Land und für die Welt (`WLD`) als Zeilen aus Jahr und Anteilen in %. Jahre mit unvollständigen Anteilen fehlen |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

@@ -2,6 +2,9 @@
 
 ## Unveröffentlicht
 
+- Wirtschaft und Verkehr: Karten zu Wirtschaftsleistung, Arbeit in der Landwirtschaft, Energieverbrauch, Strom aus Kohle, Öl und Gas, Außenhandel und Gästen aus dem Ausland für jedes Jahr ab 1990, zwei Länder im Vergleich mit Beschäftigten und Stromquellen, Verkehrsnetz über der Karte, zwölf Themen in zwei Stufen
+- Weltkarte: neue Ebenen Straßen, Bahnstrecken, Häfen und Flughäfen
+- Behoben: Die Legende zeigt gedämpfte Farben, wenn Funde, Wanderung oder Verkehr über der Karte liegen
 - Bevölkerung: Dichtekarte in sechs Jahren von 1975 bis 2025, Karten zu mittlerem Alter, Kindern je Frau und Wanderungssaldo von 1950 bis zur Projektion für 2100, Altersaufbau zweier Länder im Vergleich zum Abspielen, Herkunft und Ziele der Wanderung je Land, 898 Städte von 1975 bis 2050, elf Themen in zwei Stufen
 - Behoben: Ein sehr kleines Gebiet wurde beim Vereinfachen der Ländergrenzen umgedreht und konnte Karten ganz übermalen
 - Lebensräume: Karten der 15 Lebensräume, der Reiche der Tier- und Pflanzenwelt, der heimischen Baumarten und des Zustands der Natur, Steckbrief für jeden Ort, Klimadiagramm aller Lebensräume mit Reglern, Acker und Weide von 850 bis 2024 zum Abspielen, Funde von 14 heimischen und eingeschleppten Arten, größere Korallenriffe, zwölf Themen in zwei Stufen
