@@ -3,6 +3,9 @@
 ## Unveröffentlicht
 
 - Lehrplan Saarland: Einführungsphase und Leistungskurs Erdkunde Inhalt für Inhalt abgeglichen, mit Links zu Themen, Lücken und einer Übungsrunde je Themenfeld
+- Lehrplan Leistungskurs: alle Lücken gefüllt. 25 neue Themen zu Entwicklung, Ernährung, Migration, Metropolen, Tourismus, Welthandel, Energie, Golfstaaten, Indien, Fischerei und den vier Raumkonzepten, mit 30 Aufgaben
+- Weltkarte, Ländervergleich und Länderseiten zeigen den HDI (UNDP, 1990 bis 2025) und den Gini-Index (Weltbank). Wer die Geodaten schon gebaut hat, ruft einmal `npm run daten:holen` und `node scripts/daten/bauen.mjs laender` auf
+- Lange Themenseiten haben ein Seitenverzeichnis mit Abschnitten. Am Handy lässt es sich jetzt aufklappen, vorher fehlte es dort
 - Geologie: vier Themen zu Böden (Entstehung, Bodentypen, Fruchtbarkeit, Schutz) mit sechs Aufgaben
 - Wirtschaft: zehn Themen von Standortfaktoren über Ruhrgebiet und Energiewende bis zum Fußabdruck, dazu ein Dreiecksdiagramm der Beschäftigten für alle Länder von 1991 bis 2025
 - Bevölkerung: sieben Themen zur Stadt, von zentralen Orten und Stadttypen bis zu Gentrifizierung und Stadtklima. Politik: Schritte der europäischen Einigung. Zusammen 21 Aufgaben

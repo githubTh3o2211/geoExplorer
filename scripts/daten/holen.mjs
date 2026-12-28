@@ -36,6 +36,7 @@ const dateien = {
   ...Object.fromEntries(Array.from({ length: 13 }, (_, m) => [`woa/t-${String(m).padStart(2, '0')}.csv.gz`, `${WOA}/temperature/csv/decav91C0/1.00/woa23_decav91C0_t${String(m).padStart(2, '0')}an01.csv.gz`])),
   'woa/s-00.csv.gz': `${WOA}/salinity/csv/decav91C0/1.00/woa23_decav91C0_s00an01.csv.gz`,
   'meeresspiegel.csv': 'https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/slr/slr_sla_gbl_free_ref_90.csv',
+  'hdi.csv': 'https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv',
   'factbook.tgz': 'https://codeload.github.com/factbook/factbook.json/tar.gz/refs/heads/master',
   // Ökoregionen mit Biomen (149 MB) und Zahl der heimischen Baumarten je Ökoregion
   'leben/oekoregionen.zip': 'https://storage.googleapis.com/teow2016/Ecoregions2017.zip', 'leben/baumarten.txt': 'https://zenodo.org/api/records/13166796/files/EcoregionsTreeFinder_ecoregions.txt/content',

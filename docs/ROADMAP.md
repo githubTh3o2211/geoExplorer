@@ -85,7 +85,7 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Lücken im Lernsystem
 
-- Zu jedem Modul gibt es elf bis dreizehn geschriebene Aufgaben, zwei bis fünf je Stufe. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
+- Es gibt 205 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
 - Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
 - Das Kartenquiz zu Flüssen und Gebirgen zeigt nur Flüsse, die in Natural Earth stehen. Lech, Havel, Lahn, Werra und Fulda fehlen dort oder sind nicht brauchbar.
@@ -116,7 +116,7 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 
 Die Anwendung soll zuerst in der Schule nützen. Deshalb gilt seit dem 28. Dezember 2026:
 
-1. **Lehrplan Erdkunde Saarland.** Themen und Aufgaben abgleichen und Lücken füllen. Der Stand steht in [LEHRPLAN.md](LEHRPLAN.md). Begonnen ist die Oberstufe, die Klassen 5 bis 9 und der Grundkurs folgen.
+1. **Lehrplan Erdkunde Saarland.** Themen und Aufgaben abgleichen und Lücken füllen. Der Stand steht in [LEHRPLAN.md](LEHRPLAN.md). Einführungsphase und Leistungskurs sind abgeglichen, jeder Inhalt hat mindestens ein Thema. Die Klassen 5 bis 10 und der Grundkurs folgen, sobald ihre Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus.
 2. **Simulationen für den Unterricht.** Plattentektonik, Vulkanismus, Gebirgsbildung, Erosion, Flussentwicklung, Wasserkreislauf, Klimazonen, Meeresspiegel, Migration, Stadtentwicklung und Landnutzung. Jede nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
 3. **Deutschland und Saarland** mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
 4. **GIS-Labor** in einer einfachen Fassung: GeoJSON und CSV einlesen, Puffer, Verschneiden, Höhenprofil.

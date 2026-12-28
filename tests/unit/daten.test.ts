@@ -39,6 +39,11 @@ describe('Kennzahlen', () => {
   it('passen untereinander: Altersgruppen ergeben 100 %, Dichte ist Bevölkerung durch Fläche', () => {
     for (const x of l.filter(istStaat)) { const { a0, a15, a65, bev, land, dichte } = x.werte; if (a0 && a15 && a65 && a0[0] === a65[0]) expect(a0[1] + a15[1] + a65[1], x.id).toBeCloseTo(100, 0); /* Georgien: Die Weltbank rechnet die Dichte ohne Abchasien und Südossetien, die Fläche aber mit ihnen. */ if (x.id !== 'GEO' && bev && land && dichte && !dichte[2] && !land[2]) expect(Math.abs(bev[1] / land[1] / dichte[1] - 1), x.id).toBeLessThan(0.15); }
   });
+  it('enthalten HDI und Gini im gültigen Bereich, mit Quelle und Rangfolge aus dem Bericht 2026', () => {
+    const h = l.filter((x) => x.werte.hdi), wert = (id: string) => nach.get(id)!.werte.hdi![1]; expect(h.length).toBe(193); for (const x of h) { expect(x.werte.hdi![2], x.id).toBe('u'); expect(x.werte.hdi![1]).toBeGreaterThan(0.35); expect(x.werte.hdi![1]).toBeLessThan(1); }
+    expect([wert('ISL'), wert('DEU'), wert('SSD')]).toEqual([0.975, 0.963, 0.41]); expect(h.every((x) => x.werte.hdi![1] <= wert('ISL'))).toBe(true);
+    const g = l.filter((x) => x.werte.gini).map((x) => x.werte.gini![1]); expect(g.length).toBeGreaterThan(150); expect(Math.min(...g)).toBeGreaterThan(20); expect(Math.max(...g)).toBeLessThan(65);
+  });
   it('summieren sich zur Weltbevölkerung', () => { const welt = d.welt.bev!.at(-1)![1], s = summe(l, 'bev'); expect(Math.abs(s.wert / welt - 1)).toBeLessThan(0.01); expect(s.von).toBeGreaterThan(jahr - 8); });
   it('enden in der Zeitreihe beim gezeigten Wert', () => { const r = json<Reihen>('reihen/DEU.json'); for (const [k, w] of Object.entries(nach.get('DEU')!.werte) as [Kennzahl, [number, number, string?]][]) if (!w[2]) expect(r[k]?.at(-1), k).toEqual([w[0], w[1]]); });
   it('haben für jede Klasse der Karte eine eigene Farbe', () => { for (const k of KARTENWERTE) { const f = klassenfarben(k); expect(f.length).toBe(KENNZAHLEN[k].klassen!.length + 1); expect(new Set(f).size, k).toBe(f.length); expect([...KENNZAHLEN[k].klassen!].sort((a, b) => a - b)).toEqual(KENNZAHLEN[k].klassen); } expect([klasseVon([10, 20], 5), klasseVon([10, 20], 10), klasseVon([10, 20], 20)]).toEqual([0, 1, 2]); });

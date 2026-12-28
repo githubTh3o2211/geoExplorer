@@ -1,6 +1,7 @@
 # Themen des Klima-Explorers. `zeige` setzt die Karte und die beiden Orte darüber passend zum Text.
 # Werte, die aus den Daten der Anwendung folgen, stehen nicht im Text, sondern erscheinen in Karte und Diagramm.
 - id: wetter-und-klima
+  abschnitt: 'Grundlagen und Zonen'
   titel: Wetter und Klima
   einfach: Wetter ist das, was gerade draußen passiert. Klima ist, wie das Wetter an einem Ort meistens ist. Dafür schaut man sich viele Jahre an.
   text: Wetter beschreibt den Zustand der Atmosphäre zu einem Zeitpunkt an einem Ort. Klima fasst das Wetter über lange Zeit zusammen, üblicherweise über 30 Jahre, mit Mittelwerten, Schwankungen und Extremen. Ein einzelner kalter Winter widerlegt daher keinen Erwärmungstrend, und eine einzelne Hitzewelle beweist ihn nicht. Die Karten auf dieser Seite zeigen Klima, keine Wettervorhersage.
@@ -50,6 +51,7 @@
     - { titel: 'National Geographic: Solstice', url: https://education.nationalgeographic.org/resource/solstice/ }
     - { titel: 'Spektrum Lexikon der Geographie: Polarkreise', url: https://www.spektrum.de/lexikon/geographie/polarkreise/6116 }
 - id: temperatur
+  abschnitt: 'Temperatur und Niederschlag'
   titel: Temperatur
   einfach: Je steiler die Sonne steht, desto wärmer wird es. Am Meer sind Sommer und Winter milder als weit im Landesinneren. Auf Bergen ist es kälter als im Tal.
   text: Drei Einflüsse bestimmen die Temperatur eines Ortes vor allem. Mit der geografischen Breite sinkt der Sonnenstand und damit die eingestrahlte Energie je Fläche. Mit der Höhe wird es im Mittel um rund 6,5 °C je Kilometer kälter. Und Wasser erwärmt sich langsamer und kühlt langsamer aus als Land, deshalb sind die Unterschiede zwischen Sommer und Winter im Inneren der Kontinente am größten. Bergen und Jakutsk liegen fast auf derselben Breite und zeigen diesen Gegensatz.
@@ -82,6 +84,7 @@
     - { titel: 'Spektrum Lexikon der Geographie: Frontalniederschläge', url: https://www.spektrum.de/lexikon/geographie/frontalniederschlaege/2705 }
     - { titel: 'WetterOnline: Tiefdruckgebiet', url: https://www.wetteronline.de/wetterlexikon/tiefdruckgebiet }
 - id: luftdruck-und-wind
+  abschnitt: 'Druck und Wind'
   titel: Luftdruck, Wind und Passat
   einfach: Luft strömt von hohem zu niedrigem Druck. Das spüren wir als Wind. Weil sich die Erde dreht, weht der Wind nicht gerade, sondern im Bogen.
   text: Unterschiede im Luftdruck setzen Luft in Bewegung. Die Erddrehung lenkt sie auf der Nordhalbkugel nach rechts und auf der Südhalbkugel nach links ab, das ist die Corioliskraft. So entstehen aus den Hochdruckgürteln um 30° die Passate, die in den Tropen beständig aus östlicher Richtung zum Äquator wehen, und in den mittleren Breiten die Westwinde. Auf der Südhalbkugel bremst dort kaum Land, deshalb ist der Wind über dem Südpolarmeer besonders stark. Die Karte zeigt gemittelte Winde. Einzelne Stürme sind darin nicht zu erkennen.
@@ -150,6 +153,7 @@
   quellen:
     - { titel: 'Met Office: Monsoons', url: https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/wind/monsoons }
 - id: tropenklima
+  abschnitt: 'Klimate und Schwankungen'
   titel: Klima ohne Jahreszeiten
   begriffe: [Tageszeitenklima, Jahreszeitenklima, wechselfeuchte Tropen, immerfeuchte Tropen, Regenzeit, Trockenzeit]
   einfach: Nahe am Äquator ist es das ganze Jahr fast gleich warm. Zwischen Tag und Nacht ist der Unterschied größer als zwischen Januar und Juli. Statt Sommer und Winter gibt es oft Regenzeit und Trockenzeit.
@@ -180,7 +184,7 @@
   zeige: { text: Palermo und Saarbrücken im Vergleich, feld: p, monat: 7, orte: [[13.35, 38.05, Palermo], [7, 49.23, Saarbrücken]] }
   quellen:
     - { titel: 'MedECC 2020: Klima- und Umweltveränderungen im Mittelmeerbecken, Zusammenfassung', url: https://www.medecc.org/wp-content/uploads/2020/11/MedECC_MAR1_SPM_GER.pdf }
-    - { titel: 'wetter.de: Mittelmeerklima', url: https://www.wetter.de/cms/wetterlexikon-mittelmeerklima-2399354.html }
+    - { titel: 'wetter.net: Mittelmeerklima', url: https://www.wetter.net/lexikon/mittelmeerklima.html }
 - id: el-nino
   titel: El Niño und La Niña
   einfach: Alle paar Jahre wird das Wasser im Pazifik am Äquator ungewöhnlich warm. Dann regnet es an manchen Orten viel mehr als sonst und an anderen viel weniger.
@@ -196,6 +200,7 @@
   quellen:
     - { titel: 'Deutscher Wetterdienst: Wetterlexikon, Luftfeuchtigkeit', url: 'https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101518&lv3=101616' }
 - id: treibhauseffekt
+  abschnitt: 'Klimawandel'
   titel: Treibhauseffekt
   einfach: Manche Gase in der Luft wirken wie eine Decke. Sie lassen Sonnenlicht herein und halten einen Teil der Wärme zurück. Ohne sie wäre es auf der Erde eisig kalt. Mit mehr davon wird es wärmer.
   text: Sonnenlicht erwärmt den Boden, der die Energie als Wärmestrahlung abgibt. Wasserdampf, Kohlendioxid, Methan und andere Gase nehmen einen Teil dieser Strahlung auf und senden ihn in alle Richtungen aus, auch zurück zum Boden. Ohne diesen natürlichen Effekt läge die mittlere Temperatur der Erde rechnerisch bei rund −18 °C statt bei etwa +15 °C. Das Verbrennen von Kohle, Öl und Gas, die Abholzung und die Landwirtschaft erhöhen den Gehalt an Treibhausgasen. Das Diagramm zeigt die Messreihe vom Mauna Loa auf Hawaii, die 1958 begann. Vor der Industrialisierung enthielt die Luft rund 280 ppm Kohlendioxid, das ist aus Eisbohrkernen bekannt.

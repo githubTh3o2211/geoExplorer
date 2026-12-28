@@ -129,70 +129,70 @@
       titel: Ungleiche Entwicklung in der Welt
       umfang: 24 Stunden
       inhalte:
-        - { text: 'Entwicklung messen: Wirtschaftsleistung, Kaufkraft, HDI, Gini', stand: teils, pfade: ['/wirtschaft#wohlstand', '/wirtschaft#armut', { text: 'Länder vergleichen', pfad: '/vergleich' }], luecke: 'Index der menschlichen Entwicklung und Gini-Index' }
-        - { text: 'Nachhaltigkeitsziele und Agenda 2030', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Entwicklung messen: Wirtschaftsleistung, Kaufkraft, HDI, Gini', stand: da, pfade: ['/wirtschaft#hdi-gini', { text: 'Weltkarte der Ungleichheit', pfad: '/karte?wert=gini' }, '/wirtschaft#wohlstand', '/wirtschaft#armut', { text: 'Länder vergleichen', pfad: '/vergleich' }] }
+        - { text: 'Nachhaltigkeitsziele und Agenda 2030', stand: da, pfade: ['/wirtschaft#agenda-2030'] }
         - { text: 'Demografischer Übergang und Formen der Bevölkerungspyramide', stand: da, pfade: ['/bevoelkerung#uebergang', '/bevoelkerung#altern', '/bevoelkerung#kinderzahl', '/simulation/bevoelkerungswachstum'] }
         - { text: 'Kolonialzeit in Afrika, Unabhängigkeit und Folgen', stand: da, pfade: ['/politik#entkolonialisierung', '/politik#grenzen', { text: 'Grenzen und Kolonien 1914', pfad: '/politik?feld=grenzen&jahr=1914' }] }
-        - { text: 'Terms of Trade und die Stellung im Welthandel', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Theorien der Entwicklung und fragmentierende Entwicklung', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Terms of Trade und die Stellung im Welthandel', stand: da, pfade: ['/wirtschaft#terms-of-trade'] }
+        - { text: 'Theorien der Entwicklung und fragmentierende Entwicklung', stand: da, pfade: ['/wirtschaft#entwicklungstheorien'] }
         - { text: 'Ökologischer Fußabdruck und ökologischer Rucksack', stand: da, pfade: ['/wirtschaft#fussabdruck'] }
     - id: lk-ernaehrung
       titel: Ernährung der Weltbevölkerung
       umfang: 16 Stunden
       inhalte:
-        - { text: 'Hunger und Mangelernährung, ihre Ursachen', stand: teils, pfade: ['/wirtschaft#landwirtschaft'], luecke: 'versteckter Hunger' }
-        - { text: 'Tragfähigkeit der Erde', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Agrarregionen und Formen der Landwirtschaft', stand: teils, pfade: ['/wirtschaft#landwirtschaft', '/leben#landnutzung'], luecke: 'Agrarregionen im Überblick' }
-        - { text: 'Konventionelle und ökologische Landwirtschaft im Vergleich', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Grüne Revolution, Gentechnik und Landgrabbing', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Hunger und Mangelernährung, ihre Ursachen', stand: da, pfade: ['/wirtschaft#versteckter-hunger', '/wirtschaft#landwirtschaft'] }
+        - { text: 'Tragfähigkeit der Erde', stand: da, pfade: ['/bevoelkerung#tragfaehigkeit'] }
+        - { text: 'Agrarregionen und Formen der Landwirtschaft', stand: da, pfade: ['/wirtschaft#agrarregionen', '/wirtschaft#landwirtschaft', '/leben#landnutzung'] }
+        - { text: 'Konventionelle und ökologische Landwirtschaft im Vergleich', stand: da, pfade: ['/wirtschaft#oekolandbau'] }
+        - { text: 'Grüne Revolution, Gentechnik und Landgrabbing', stand: da, pfade: ['/wirtschaft#gruene-revolution', '/wirtschaft#gentechnik', '/wirtschaft#landgrabbing'] }
     - id: lk-migration
       titel: Globale Migration
       umfang: 8 Stunden
       inhalte:
-        - { text: 'Gründe für Wanderung: Push- und Pull-Faktoren, Arbeitsmigration', stand: teils, pfade: ['/bevoelkerung#migration', { text: 'Karte der Wanderung', pfad: '/bevoelkerung?feld=netto' }], luecke: 'das Modell von Push und Pull mit seinen Grenzen' }
+        - { text: 'Gründe für Wanderung: Push- und Pull-Faktoren, Arbeitsmigration', stand: da, pfade: ['/bevoelkerung#push-pull', '/bevoelkerung#migration', { text: 'Karte der Wanderung', pfad: '/bevoelkerung?feld=netto' }] }
         - { text: 'Flucht und Vertreibung', stand: da, pfade: ['/bevoelkerung#flucht'] }
-        - { text: 'Folgen für Herkunfts- und Zielländer', stand: teils, pfade: ['/bevoelkerung#migration'], luecke: 'Folgen für die Zielländer' }
+        - { text: 'Folgen für Herkunfts- und Zielländer', stand: da, pfade: ['/bevoelkerung#migrationsfolgen', '/bevoelkerung#migration'] }
     - id: lk-metropolen
       titel: Metropolen und Marginalisierung
       umfang: 10 Stunden
       inhalte:
         - { text: 'Verstädterung und Megastädte', stand: da, pfade: ['/bevoelkerung#verstaedterung', '/bevoelkerung#megastaedte', { text: 'Karte der Städte seit 1975', pfad: '/bevoelkerung?staedte=1' }] }
-        - { text: 'Global City, Primatstadt und Metropolisierung', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Slums, bewachte Wohnanlagen und Marginalisierung, etwa in São Paulo', stand: teils, pfade: ['/bevoelkerung#wohnen'], luecke: 'bewachte Wohnanlagen und ein Stadtbeispiel' }
-        - { text: 'Verwundbarkeit großer Städte', stand: teils, pfade: ['/bevoelkerung#megastaedte'], luecke: 'der Begriff der Vulnerabilität' }
+        - { text: 'Global City, Primatstadt und Metropolisierung', stand: da, pfade: ['/bevoelkerung#global-city'] }
+        - { text: 'Slums, bewachte Wohnanlagen und Marginalisierung, etwa in São Paulo', stand: da, pfade: ['/bevoelkerung#sao-paulo', '/bevoelkerung#wohnen'] }
+        - { text: 'Verwundbarkeit großer Städte', stand: da, pfade: ['/bevoelkerung#vulnerabilitaet', '/bevoelkerung#megastaedte'] }
     - id: lk-tourismus
       titel: Tourismus als Entwicklungschance
       umfang: 10 Stunden
       inhalte:
         - { text: 'Wachstum und Folgen des Tourismus', stand: da, pfade: ['/wirtschaft#tourismus', { text: 'Karte der Gäste aus dem Ausland', pfad: '/wirtschaft?feld=gaeste' }] }
-        - { text: 'Massentourismus, sanfter Tourismus und Entwicklungseffekte, etwa auf Bali', stand: teils, pfade: ['/wirtschaft#tourismus'], luecke: 'Einnahmen, die im Land bleiben, und sanfter Tourismus' }
-        - { text: 'Die vier Raumkonzepte', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Massentourismus, sanfter Tourismus und Entwicklungseffekte, etwa auf Bali', stand: da, pfade: ['/wirtschaft#tourismusformen', '/wirtschaft#tourismus'] }
+        - { text: 'Die vier Raumkonzepte', stand: da, pfade: ['/politik#raumkonzepte', '/wirtschaft#tourismusformen'] }
     - id: lk-globalisierung
       titel: 'Wahlmodul: Globalisierung'
       umfang: 6 Stunden
       inhalte:
         - { text: 'Arbeitsteilung, Lieferketten und Welthandel', stand: da, pfade: ['/wirtschaft#globalisierung', '/wirtschaft#seehandel', { text: 'Karte des Außenhandels', pfad: '/wirtschaft?feld=handel' }] }
-        - { text: 'Freihandel, Protektionismus und Handelsblöcke', stand: teils, pfade: ['/politik#buendnisse', '/wirtschaft#globalisierung'], luecke: 'Argumente für Freihandel und Schutzzölle' }
+        - { text: 'Freihandel, Protektionismus und Handelsblöcke', stand: da, pfade: ['/wirtschaft#freihandel', '/politik#buendnisse', '/wirtschaft#globalisierung'] }
     - id: lk-ozeane
       titel: 'Wahlmodul: Ozeane'
       umfang: 8 Stunden
       inhalte:
         - { text: 'Strömungen und ihre Bedeutung für das Klima', stand: da, pfade: ['/ozeane#oberflaechenstroemungen', '/ozeane#umwaelzzirkulation', '/ozeane#auftrieb'] }
-        - { text: 'Fischerei, Überfischung und Aquakultur', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Fischerei, Überfischung und Aquakultur', stand: da, pfade: ['/ozeane#fischerei'] }
         - { text: 'Verschmutzung, Erwärmung und Versauerung', stand: da, pfade: ['/ozeane#plastik', '/ozeane#versauerung', '/ozeane#korallenriffe'] }
         - { text: 'Ansprüche auf Meeresgebiete und Seewege', stand: da, pfade: ['/politik#seerecht', { text: 'Karte der Meereszonen', pfad: '/politik?feld=meer' }, '/wirtschaft#seehandel'] }
     - id: lk-energie
       titel: 'Wahlmodul: Energie und Naher Osten'
       umfang: 10 Stunden
       inhalte:
-        - { text: 'Reserven, Ressourcen und Reichweite von Energierohstoffen', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Förderung, Verbrauch und Abhängigkeit, OPEC', stand: teils, pfade: [{ text: 'Mitglieder der OPEC', pfad: '/politik?bund=opec' }, '/wirtschaft#energie', { text: 'Einnahmen aus Rohstoffen auf der Weltkarte', pfad: '/karte?wert=renten' }], luecke: 'Verteilung der Vorräte und Fracking' }
-        - { text: 'Golfstaaten im Wandel', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Reserven, Ressourcen und Reichweite von Energierohstoffen', stand: da, pfade: ['/wirtschaft#reserven-reichweite'] }
+        - { text: 'Förderung, Verbrauch und Abhängigkeit, OPEC', stand: da, pfade: ['/wirtschaft#oelmacht', { text: 'Mitglieder der OPEC', pfad: '/politik?bund=opec' }, '/wirtschaft#energie', { text: 'Einnahmen aus Rohstoffen auf der Weltkarte', pfad: '/karte?wert=renten' }] }
+        - { text: 'Golfstaaten im Wandel', stand: da, pfade: ['/wirtschaft#golfstaaten'] }
     - id: lk-indien
       titel: 'Wahlmodul: Indien'
       umfang: 14 Stunden
       inhalte:
         - { text: 'Naturraum und Monsun', stand: da, pfade: ['/klima#monsun', { text: 'Indien', pfad: '/land/IND' }, { text: 'Luftdruck und Wind im Juli', pfad: '/klima?feld=druck&monat=7&wind=1&a=72.88,19.08,Mumbai' }] }
-        - { text: 'Bevölkerung und Verstädterung', stand: teils, pfade: [{ text: 'Altersaufbau Indiens', pfad: '/bevoelkerung?land=IND' }, { text: 'Indien', pfad: '/land/IND' }], luecke: 'ein Text zu Indien' }
-        - { text: 'Landwirtschaft und Grüne Revolution', stand: fehlt, luecke: 'das ganze Thema' }
-        - { text: 'Dienstleistungen und Informationstechnik, etwa in Bengaluru', stand: fehlt, luecke: 'das ganze Thema' }
+        - { text: 'Bevölkerung und Verstädterung', stand: da, pfade: ['/bevoelkerung#indien-bevoelkerung', { text: 'Altersaufbau Indiens', pfad: '/bevoelkerung?land=IND' }, { text: 'Indien', pfad: '/land/IND' }] }
+        - { text: 'Landwirtschaft und Grüne Revolution', stand: da, pfade: ['/wirtschaft#gruene-revolution'] }
+        - { text: 'Dienstleistungen und Informationstechnik, etwa in Bengaluru', stand: da, pfade: ['/wirtschaft#indien-dienste'] }

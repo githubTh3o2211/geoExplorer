@@ -78,7 +78,7 @@ function Seite({ land, daten }: { land: LandDaten; daten: LaenderDaten }) {
           <div className="block">
             <div className="diagramme">{kurve('bipk', 'Bruttoinlandsprodukt je Kopf', 'US-Dollar, nicht um Inflation bereinigt')}</div>
             {!!land.rohstoffe.length && <p className="lesetext"><span><strong>Rohstoffe und natürliche Grundlagen:</strong> {land.rohstoffe.join(', ')}. <span className="leise">Aufzählung des <QuellenLink id="factbook" />, ohne Angabe zu Mengen oder Abbau.</span></span></p>}
-            {werteTeil(['bip', 'bipk', 'bipp', 's1', 's2', 's3', 'renten', 'strom', 'internet'])}
+            {werteTeil(['bip', 'bipk', 'bipp', 'hdi', 'gini', 's1', 's2', 's3', 'renten', 'strom', 'internet'])}
           </div>) },
         { id: 'umwelt', titel: 'Umwelt', inhalt: <div className="block"><div className="diagramme">{kurve('co2', 'CO₂-Ausstoß je Kopf', 't im Jahr')}</div>{werteTeil(['co2', 'erneuerbar', 'pm25', 'wasser', 'stress', 'vorrat'])}</div> },
         gebiete.length > 0 && { id: 'gebiete', titel: 'Abhängige und besondere Gebiete', inhalt: <ul className="nachbarn">{gebiete.map((g) => <li key={g.id}><Link to={`/land/${g.id}`}><Flagge land={g} />{g.name}</Link></li>)}</ul> },

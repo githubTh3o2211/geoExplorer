@@ -1,5 +1,6 @@
 # Themen der Seite Lebensräume. `zeige` stellt Karte, Jahr, Ort oder Art ein.
 - id: klima-und-pflanzen
+  abschnitt: 'Pflanzen und Tiere'
   titel: Klima bestimmt die Pflanzen
   einfach: 'Ob irgendwo Wald, Gras oder Wüste ist, hängt vor allem von Wärme und Regen ab. Viel von beidem ergibt Regenwald. Wenig Regen ergibt Wüste. Ist es zu kalt, wachsen keine Bäume.'
   text: 'Trägt man Jahrestemperatur und Niederschlag gegeneinander auf, nimmt jeder Lebensraum einen eigenen Bereich ein. Das Diagramm auf dieser Seite macht das mit den Daten jeder Stelle an Land. Die Bereiche überlappen, denn auch Jahresgang des Regens, Boden, Feuer, Weidetiere und Menschen entscheiden mit. Savanne und Trockenwald etwa kommen bei ähnlichem Klima vor. Pflanzen verschiedener Erdteile sehen sich unter gleichem Klima oft ähnlich, obwohl sie nicht verwandt sind: Kakteen in Amerika und Wolfsmilchgewächse in Afrika speichern beide Wasser im Stamm.'
@@ -84,6 +85,7 @@
     - { titel: 'IPBES: Invasive alien species report', url: https://www.ipbes.net/IASmediarelease }
     - { titel: 'Bundesamt für Naturschutz: Neobiota', url: https://www.bfn.de/neobiota }
 - id: naturvegetation
+  abschnitt: 'Nutzung durch Menschen'
   titel: Was hier ohne Menschen wüchse
   begriffe: [potenzielle natürliche Vegetation, PNV, reale Vegetation, Naturnähe]
   einfach: 'Ohne Menschen wäre Deutschland fast ganz von Wald bedeckt, meist von Buchen. Heute sehen wir Felder, Wiesen, Städte und gepflanzte Forste.'
@@ -186,6 +188,7 @@
     - { titel: 'NOAA Coral Reef Watch: Global bleaching', url: https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php }
     - { titel: 'GCRMN: Status of Coral Reefs 2020', url: https://gcrmn.net/2020-report/ }
 - id: schutzgebiete
+  abschnitt: 'Schutz'
   titel: Schutzgebiete
   einfach: 'In Schutzgebieten dürfen Tiere und Pflanzen möglichst ungestört leben. Fast jedes Land hat welche. Bis 2030 sollen es viel mehr werden.'
   text: '2022 haben die Staaten in Kunming und Montreal vereinbart, bis 2030 mindestens 30 Prozent der Land- und Meeresfläche wirksam zu schützen. Ende 2026 waren rund 17,5 Prozent des Landes und 9,7 Prozent des Meeres als Schutzgebiet gemeldet. Fläche allein sagt wenig: Es zählt, ob die Gebiete artenreiche Räume abdecken, verbunden sind und wirklich betreut werden. Die Karte ordnet Ökoregionen danach, wie viel natürlicher Lebensraum geschützt oder noch vorhanden ist. Das Ziel, die Hälfte der Natur zu erhalten, ist ein Vorschlag von Fachleuten, kein Beschluss.'

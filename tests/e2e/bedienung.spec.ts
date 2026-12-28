@@ -327,3 +327,14 @@ test('Quiz: Flüsse und Gebirge auf der stummen Karte, Gebiet Deutschland', asyn
   }
   expect(geklickt).toBeGreaterThan(0); await expect(page.getByRole('heading', { name: /^\d+ von 10 richtig$/ })).toBeVisible(); await page.goto('/lernen?bereich=deutschland'); await expect(page.locator('.themenliste a[href="/quiz/laender?bereich=europa"]')).toContainText('Hier für ganz Europa'); await expect(page.locator('a[href="/quiz/staedte?bereich=deutschland"]')).toBeVisible(); expect(fehler).toEqual([]);
 });
+test('Seitenverzeichnis: Abschnitte am Rechner, aufklappbar am Handy', async ({ page }) => {
+  await page.goto('/wirtschaft'); const nav = page.getByRole('navigation', { name: 'Auf dieser Seite' }), knopf = nav.getByRole('button', { name: 'Auf dieser Seite' });
+  await expect(nav.getByText('Landwirtschaft und Ernährung', { exact: true })).toBeVisible(); await expect(knopf).toBeHidden();
+  await page.setViewportSize({ width: 390, height: 800 }); await expect(nav.getByRole('link', { name: 'Terms of Trade' })).toBeHidden();
+  await knopf.click(); await nav.getByRole('link', { name: 'Terms of Trade' }).click(); await expect(page.locator('#terms-of-trade h2')).toBeInViewport(); await expect(knopf).toHaveAttribute('aria-expanded', 'false');
+});
+test('HDI und Gini: Karte, Vergleich und Quelle', async ({ page }) => {
+  await page.goto('/karte?wert=hdi'); await expect(page.getByText('Alle Werte gelten für 2025.')).toBeVisible();
+  await page.goto('/vergleich?laender=DEU,IND'); const zeile = page.getByRole('row', { name: /^Index der menschlichen Entwicklung/ }); await expect(zeile).toContainText('0,963'); await expect(zeile).toContainText('0,700'); await expect(page.getByRole('row', { name: /^Ungleichheit der Einkommen/ })).toContainText('23');
+  await page.goto('/land/DEU'); await expect(page.getByRole('row', { name: /^Index der menschlichen Entwicklung/ }).getByRole('link', { name: 'UNDP' })).toHaveAttribute('href', '/quellen#undp');
+});

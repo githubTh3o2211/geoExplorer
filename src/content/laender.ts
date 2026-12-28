@@ -1,9 +1,9 @@
 import { ladeJson } from '../geo/raster';
 import type { KontinentId } from './schema';
 
-/** [Jahr, Wert, Quelle]. Quelle „f“ steht für das World Factbook, sonst Weltbank. Jahr 0: kein Bezugsjahr angegeben. */
-export type Wert = [jahr: number, wert: number, quelle?: 'f'];
-export type Kennzahl = 'bev' | 'wachstum' | 'dichte' | 'stadt' | 'leben' | 'kinder' | 'geburten' | 'sterbe' | 'a0' | 'a15' | 'a65' | 'wander' | 'flaeche' | 'land' | 'wald' | 'agrar' | 'bip' | 'bipk' | 'bipp' | 's1' | 's2' | 's3' | 'renten' | 'strom' | 'erneuerbar' | 'internet' | 'pm25' | 'co2' | 'wasser' | 'schutz' | 'stress' | 'vorrat';
+/** [Jahr, Wert, Quelle]. Quelle „f“ steht für das World Factbook, „u“ für das UNDP, sonst Weltbank. Jahr 0: kein Bezugsjahr angegeben. */
+export type Wert = [jahr: number, wert: number, quelle?: 'f' | 'u'];
+export type Kennzahl = 'bev' | 'wachstum' | 'dichte' | 'stadt' | 'leben' | 'kinder' | 'geburten' | 'sterbe' | 'a0' | 'a15' | 'a65' | 'wander' | 'flaeche' | 'land' | 'wald' | 'agrar' | 'bip' | 'bipk' | 'bipp' | 's1' | 's2' | 's3' | 'renten' | 'strom' | 'erneuerbar' | 'internet' | 'pm25' | 'co2' | 'wasser' | 'schutz' | 'stress' | 'vorrat' | 'gini' | 'hdi';
 export interface Land {
   id: string; iso2: string; name: string; art: 'un' | 'beobachter' | 'weitere' | 'gebiet'; status?: string; zu?: string; kontinent: KontinentId; region: string;
   hauptstadt: { name: string; lon?: number; lat?: number }[]; hauptstadtHinweis?: string; sprachen: string[]; sprachenHinweis?: string; waehrung: string[]; staatsform?: string; unSeit?: number;

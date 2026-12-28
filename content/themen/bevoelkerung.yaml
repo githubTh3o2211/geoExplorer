@@ -1,5 +1,6 @@
 # Themen der Seite Bevölkerung. `zeige` stellt Karte, Jahr, Land und Zusätze ein.
 - id: verteilung
+  abschnitt: 'Bevölkerung'
   titel: Wo Menschen leben
   einfach: 'Die Menschen sind sehr ungleich verteilt. In Flusstälern und an Küsten Asiens ist es voll. In Wüsten, im hohen Norden und im dichten Regenwald lebt fast niemand.'
   text: 'Dicht besiedelt sind vor allem Gebiete mit fruchtbarem Boden, genug Wasser und gemäßigtem oder feuchtwarmem Klima: die Ebenen von Ganges und Huang He, Java, das Niltal und weite Teile Europas. Trockenheit, Kälte, große Höhe und nährstoffarme Böden halten andere Räume leer. Das erklärt nicht alles. Häfen, Bodenschätze, Industrie, Kolonialgeschichte und politische Entscheidungen haben Schwerpunkte geschaffen oder verschoben. Die mittlere Dichte eines Landes sagt deshalb wenig: In Ägypten leben fast alle Menschen auf einem schmalen Streifen am Nil.'
@@ -15,6 +16,15 @@
   zusatz: welt
   quellen:
     - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/ }
+- id: tragfaehigkeit
+  titel: Wie viele Menschen trägt die Erde?
+  begriffe: [Tragfähigkeit, Malthus, Penck, Überbevölkerung, agrare Tragfähigkeit]
+  einfach: 'Schon vor über 200 Jahren glaubte ein Forscher, die Erde sei fast voll. Damals lebten weniger als eine Milliarde Menschen. Wie viele es sein können, hängt davon ab, wie wir leben.'
+  text: 'Tragfähigkeit meint die Zahl der Menschen, die ein Raum auf Dauer ernähren kann. Thomas Malthus hielt 1798 die Grenze fast für erreicht, bei knapp einer Milliarde. Er unterschätzte Dünger, Maschinen und neue Sorten. Albrecht Penck berechnete 1924 eine Obergrenze aus Klima, Boden und Fläche und ließ Technik und Gesellschaft weitgehend außer Acht. Heute gilt: Eine feste Zahl gibt es nicht. Sie hängt davon ab, wie viel Fleisch, Energie und Fläche jeder Mensch verbraucht, wie gerecht verteilt wird und ob Böden und Wasser erhalten bleiben. Der Begriff wurde auch missbraucht, um Menschen als überzählig abzustempeln. Darum fragt man besser nach dem Verbrauch als nur nach der Kopfzahl.'
+  verweis: { text: Den ökologischen Fußabdruck nachlesen, pfad: '/wirtschaft#fussabdruck' }
+  quellen:
+    - { titel: 'bpb: Geschichte der Bevölkerungswissenschaft', url: https://www.bpb.de/shop/zeitschriften/izpb/bevoelkerungsentwicklung-282/55917/geschichte-der-bevoelkerungswissenschaft/ }
+    - { titel: 'Rosa-Luxemburg-Stiftung: Tragfähigkeit, ein Begriff im Wandel (PDF)', url: https://www.rosalux.de/fileadmin/rls_uploads/pdfs/165_166-weiss.pdf }
 - id: uebergang
   titel: Der demografische Übergang
   einfach: 'Früher bekamen Familien viele Kinder, und viele Menschen starben jung. Zuerst sterben weniger Menschen, erst später werden weniger Kinder geboren. In der Zeit dazwischen wächst die Bevölkerung schnell.'
@@ -39,6 +49,7 @@
   quellen:
     - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: https://population.un.org/wpp/ }
 - id: migration
+  abschnitt: 'Wanderung'
   titel: Warum Menschen wandern
   einfach: 'Rund 304 Millionen Menschen leben in einem anderen Land als dem, in dem sie geboren sind. Das ist etwa jeder siebenundzwanzigste. Sie suchen Arbeit, folgen der Familie, studieren oder müssen fliehen.'
   text: 'Der Anteil der Menschen, die außerhalb ihres Geburtslandes leben, liegt bei 3,7 Prozent und ist seit 1990 nur langsam gestiegen. Die meisten Menschen, die umziehen, bleiben im eigenen Land. Oft wirken mehrere Gründe zusammen: Lohnunterschiede, Familie, Ausbildung, Gewalt, Umweltveränderungen. Bestehende Verbindungen lenken die Wege, etwa Sprache, frühere Kolonialherrschaft, Anwerbeabkommen oder Verwandte am Ziel. Die Ärmsten wandern selten weit, denn auch der Weg kostet Geld. Für Herkunftsländer sind Rücküberweisungen wichtig, zugleich fehlen dort Fachkräfte.'
@@ -46,6 +57,24 @@
   quellen:
     - { titel: 'Destatis: 304 Millionen Migrantinnen und Migranten weltweit', url: https://www.destatis.de/DE/Themen/Laender-Regionen/Internationales/Thema/bevoelkerung-arbeit-soziales/bevoelkerung/Migration.html }
     - { titel: 'Vereinte Nationen: International Migrant Stock', url: https://www.un.org/development/desa/pd/content/international-migrant-stock }
+- id: push-pull
+  titel: Das Modell von Push und Pull
+  begriffe: [Push-Faktor, Pull-Faktor, Everett Lee, Schubfaktor, Sogfaktor, Migrationstheorie]
+  einfach: 'Manches drängt Menschen fort, etwa Krieg oder fehlende Arbeit. Anderes zieht sie an, etwa Sicherheit oder Verwandte. Das Modell hilft beim Sortieren, erklärt aber nicht alles.'
+  text: 'Push-Faktoren wirken am Herkunftsort, Pull-Faktoren am Ziel. Everett Lee baute daraus 1966 eine Theorie. Bei ihm hat jeder Ort Vor- und Nachteile, dazwischen liegen Hindernisse wie Entfernung, Kosten und Gesetze, und verschiedene Menschen bewerten dasselbe unterschiedlich. In der Forschung gilt das einfache Schema heute als zu mechanisch und unhistorisch. Es erklärt nicht, warum aus demselben Dorf eine Familie geht und die Nachbarn bleiben. Es übersieht Netzwerke, die Wege vorzeichnen, und die Geschichte zwischen Ländern. Auch die Trennung in freiwillig und erzwungen ist selten sauber. Zum Ordnen von Gründen taugt das Modell, für Vorhersagen nicht.'
+  verweis: { text: Wanderungssaldo auf der Weltkarte, pfad: '/bevoelkerung?feld=netto' }
+  quellen:
+    - { titel: 'Wissenschaftliche Dienste des Bundestags: Push- und Pull-Faktoren (PDF)', url: https://bundestag.de/resource/blob/799860/b555457732e3ec012177cdf4357110a0/WD-1-027-20-pdf-data.pdf }
+- id: migrationsfolgen
+  titel: Was Wanderung in beiden Ländern verändert
+  begriffe: [Zielland, Herkunftsland, Brain Drain, Rücküberweisungen, Fachkräftemangel, Integration, Arbeitsmarkt]
+  einfach: 'Im Zielland helfen Zugewanderte, wenn Arbeitskräfte fehlen. Zugleich braucht es Wohnungen und Sprachkurse. In der Heimat fehlen sie, dafür schicken viele Geld nach Hause.'
+  text: 'Zielländer gewinnen Arbeitskräfte. Zwischen 2014 und 2024 sank in Deutschland die Zahl der Deutschen im Erwerbsalter um rund 3,9 Millionen, die der Menschen mit ausländischem Pass stieg um 3,4 Millionen. Löhne und Beschäftigung der Einheimischen ändern sich nach den meisten Studien mittelfristig kaum oder leicht zum Guten. Kurzfristig kann es für gering Qualifizierte enger werden, und Schulen, Wohnungen und Sprachkurse kosten zunächst Geld. In Herkunftsländern fehlen Pflegekräfte oder Fachleute, das nennt man Brain Drain. Dagegen stehen Rücküberweisungen, die Familien direkt erreichen und auch im Ort Nachfrage schaffen, aber selten in neue Betriebe fließen. Ob ein Land unterm Strich gewinnt, hängt davon ab, wer geht und wer zurückkehrt.'
+  zeige: { text: 'Ziele der Ausgewanderten aus Indien', feld: netto, land: IND, wege: hin }
+  quellen:
+    - { titel: 'bpb: Wirtschaftliche Auswirkungen von Zuwanderung', url: https://www.bpb.de/themen/migration-integration/kurzdossiers/344326/die-wirtschaftlichen-auswirkungen-von-zuwanderung/ }
+    - { titel: 'bpb: Folgen für die Herkunftsländer', url: https://www.bpb.de/themen/migration-integration/kurzdossiers/344328/wie-sich-migration-auf-die-herkunftslaender-auswirkt }
+    - { titel: 'Bundesagentur für Arbeit: Beschäftigung und Zuwanderung', url: https://www.arbeitsagentur.de/presse/2026-25-beschaeftigungswachstum-wird-von-auslaendischen-arbeitnehmern-getragen }
 - id: flucht
   titel: Flucht und Vertreibung
   einfach: 'Rund 118 Millionen Menschen waren Ende 2025 auf der Flucht. Die meisten bleiben im eigenen Land oder gehen ins Nachbarland. Krieg und Verfolgung sind die häufigsten Gründe.'
@@ -55,6 +84,7 @@
     - { titel: 'UNHCR: Global Trends', url: https://www.unhcr.org/global-trends }
     - { titel: 'UNHCR: Global Trends 2025 (PDF)', url: https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf }
 - id: verstaedterung
+  abschnitt: 'Städte weltweit'
   titel: Die Welt wird städtisch
   einfach: 'Immer mehr Menschen leben in Städten. Dort gibt es mehr Arbeit, Schulen und Krankenhäuser. Besonders schnell wachsen Städte in Afrika und Asien.'
   text: 'Städte wachsen durch Zuzug vom Land, durch Geburten und weil umliegende Orte mit ihnen verschmelzen. Was als Stadt zählt, legen Staaten verschieden fest. Die Vereinten Nationen verwenden deshalb seit 2025 eine einheitliche Abgrenzung aus Bevölkerungsdichte und Größe. Danach lebten 2025 rund 45 Prozent der Menschheit in Städten und 36 Prozent in kleineren Orten und dicht bebauten Vororten. Nach den Angaben der Staaten selbst kommt man auf etwa 58 Prozent städtische Bevölkerung. Vergleiche von Zahlen aus verschiedenen Quellen führen darum leicht in die Irre.'
@@ -77,7 +107,36 @@
   zeige: { text: Lagos und Umgebung, feld: dichte, land: NGA, nah: true, staedte: true }
   quellen:
     - { titel: 'UN-Habitat: Bericht zu Nachhaltigkeitsziel 11 (2026)', url: https://unhabitat.org/media/news/delivering-housing-and-transforming-slums-is-key-to-achieving-sdg-11-new-un-report-says }
+- id: global-city
+  titel: Global City und Primatstadt
+  begriffe: [Metropolisierung, Saskia Sassen, Primacy-Index, Metropole, unternehmensnahe Dienstleistungen, Weltstadt]
+  einfach: 'Eine Global City lenkt die Weltwirtschaft mit, auch wenn sie nicht riesig ist. Eine Primatstadt ist im eigenen Land viel größer und wichtiger als alle anderen Städte.'
+  text: 'Eine Megastadt ist groß, eine Global City mächtig. Saskia Sassen meint damit Städte wie New York, London oder Tokio, in denen Banken, Kanzleien und Beratungen die weltweiten Geschäfte großer Firmen steuern. Eine Primatstadt überragt dagegen alle Städte des eigenen Landes. Man teilt die Einwohnerzahl der größten durch die der zweitgrößten Stadt, ab etwa 2 spricht man von einer Primatstadt. Für 2025 ergibt das in Peru mit Lima und Arequipa 10,8, in Frankreich 7,8 und in Deutschland nur 1,3. Metropolisierung heißt der Vorgang, bei dem sich Macht, Geld und Menschen auf eine oder wenige Städte konzentrieren, während der Rest des Landes zurückbleibt.'
+  zeige: { text: Peru mit Lima, feld: dichte, land: PER, nah: true, staedte: true }
+  quellen:
+    - { titel: 'Saskia Sassen: The Global City (PDF)', url: https://www.columbia.edu/~sjs2/PDFs/globalcity.introconcept.2005.pdf }
+    - { titel: 'Klett: Demografische und entwicklungspolitische Begriffe (PDF)', url: https://www2.klett.de/sixcms/media.php/229/DOC_3-12-006928_u8cy64.pdf }
+    - { titel: 'Vereinte Nationen: World Urbanization Prospects 2025', url: https://population.un.org/wup/ }
+- id: sao-paulo
+  titel: 'São Paulo, eine Stadt der Mauern'
+  begriffe: [Favela, Gated Community, bewachte Wohnanlage, Segregation, Marginalisierung, Fragmentierung, Alphaville, Paraisópolis]
+  einfach: 'In São Paulo liegen Hütten und Luxuswohnungen manchmal direkt nebeneinander. Reiche ziehen in bewachte Anlagen mit Mauern. Ärmere bauen selbst, oft ohne sichere Rechte.'
+  text: 'Die Favela Paraisópolis grenzt an eines der reichsten Viertel São Paulos, viele ihrer Bewohner arbeiten dort. Am Rand der Stadt entstand Alphaville, eine der ersten bewachten Wohnanlagen Brasiliens mit Mauern, Wachpersonal, eigenen Restaurants und einer privaten Mautstraße. Wer hier wie dort lebt, trifft kaum noch aufeinander. Diese räumliche Trennung nennt man Segregation. Marginalisierung heißt, dass Menschen an den Rand gedrängt werden: durch unsichere Arbeit, weite Wege, schlechte Schulen und fehlende Rechte am Boden. 2022 lebten in ganz Brasilien 16,4 Millionen Menschen in Favelas, 8,1 Prozent der Bevölkerung. Leitungen, Wege und Besitztitel können helfen, treiben mitunter aber die Mieten hoch.'
+  zeige: { text: São Paulo und Umgebung, feld: dichte, land: BRA, nah: true, staedte: true }
+  quellen:
+    - { titel: 'UN-Habitat: São Paulo, a tale of two cities (PDF)', url: https://unhabitat.org/sites/default/files/download-manager-files/Sao%20Paulo%20A%20tale%20of%20two%20cities.pdf }
+    - { titel: 'IBGE: Volkszählung 2022 zu Favelas', url: https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/41813-2022-census-16-4-million-persons-in-brazil-lived-in-favelas-and-urban-communities }
+- id: vulnerabilitaet
+  titel: Warum große Städte verwundbar sind
+  begriffe: [Vulnerabilität, Verwundbarkeit, Exposition, Resilienz, Katastrophenrisiko, Anfälligkeit, Weltrisikobericht]
+  einfach: 'Ein Sturm wird erst zur Katastrophe, wenn er auf Menschen trifft, die sich nicht schützen können. Wer am Hang in einer Hütte wohnt, ist stärker gefährdet als jemand in einem festen Haus.'
+  text: 'Risiko entsteht aus drei Dingen: einer Gefahr, der Lage von Menschen und Bauten in ihrem Bereich, also der Exposition, und der Verwundbarkeit. Der Weltrisikobericht teilt die Verwundbarkeit in Anfälligkeit, fehlende Bewältigung im Notfall und fehlende Anpassung auf lange Sicht. Städte bündeln Menschen, Leitungen und Wege, darum kann ein Ausfall viele weitere nach sich ziehen. Viele liegen an Küsten. Informelle Siedlungen stehen oft an Hängen oder in Flussauen, weil nur dort Platz ist. Zugleich können Städte im Vorteil sein: Krankenhäuser, Feuerwehr und Schulen sind nah. Ein gleich starkes Beben trifft Tokio und Port-au-Prince deshalb ganz verschieden.'
+  verweis: { text: Dieselbe Frage bei Vulkanen, pfad: '/geologie#leben-am-vulkan' }
+  quellen:
+    - { titel: 'Weltrisikobericht 2014: Schwerpunkt Stadt (PDF)', url: https://www.medico.de/fileadmin/_migrated_/document_media/1/weltrisikobericht-2014.pdf }
+    - { titel: 'Vereinte Nationen, PreventionWeb: Verwundbarkeit', url: https://www.preventionweb.net/understanding-disaster-risk/component-risk/vulnerability }
 - id: stadtbegriff
+  abschnitt: 'Aufbau und Wandel der Stadt'
   titel: Was eine Stadt ausmacht
   begriffe: [Stadtbegriff, Großstadt, Mittelstadt, Kleinstadt, Zentralität, zentraler Ort, Oberzentrum, Mittelzentrum, Grundzentrum, Christaller]
   einfach: 'Eine Stadt hat viele Menschen, dichte Häuser und Dinge, die auch Leute aus der Umgebung brauchen. Brötchen gibt es überall, eine Universitätsklinik nur in wenigen Städten.'
@@ -163,7 +222,7 @@
   quellen:
     - { titel: 'bpb, Aus Politik und Zeitgeschichte: Leitbilder der Stadtentwicklung in der Bundesrepublik Deutschland', url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/533936/leitbilder-der-stadtentwicklung-in-der-bundesrepublik-deutschland/ }
     - { titel: 'Astleithner: Das Leitbild „Nachhaltige Stadt“', url: https://boku.ac.at/fileadmin/data/H03000/H73000/H73700/Publikationen/Working_Papers/working-paper-59-web.pdf }
-    - { titel: 'Neue Leipzig-Charta 2020 (PDF)', url: https://amenagement-territoire.public.lu/content/dam/amenagement_territoire/fr/developpement_regional_poles_urbains/08-2021/neue-leipzig-charta-2020-de.pdf }
+    - { titel: 'BTU Cottbus: Beiträge zur Neuen Leipzig-Charta (PDF)', url: 'https://www-docs.b-tu.de/fg-stadtmanagement/public/veroeffentlichung_stadtmanagement_neue%20leipzig%20charta.pdf' }
 - id: stadtklima
   titel: Warum es in der Stadt wärmer ist
   begriffe: [Stadtklima, städtische Wärmeinsel, Versiegelung, Kaltluftschneise, Tropennacht, Stadtökologie, Schwammstadt, Dachbegrünung]
@@ -179,9 +238,19 @@
   quellen:
     - { titel: 'Deutscher Wetterdienst: Städtische Wärmeinsel', url: https://www.dwd.de/DE/klimaumwelt/klimaforschung/klimawirk/stadtpl/projekt_waermeinseln/projekt_waermeinseln_node.html }
 - id: laendliche-raeume
+  abschnitt: 'Land und Beispiele'
   titel: Ländliche Räume
   einfach: 'Auf dem Land leben weniger Menschen auf viel Fläche. Manche Dörfer schrumpfen, weil Junge wegziehen. Andere wachsen, weil Wohnen dort günstiger ist und die Stadt nah liegt.'
   text: 'Was ländlich ist, hängt von der Abgrenzung ab. Nach dem Thünen-Institut leben in Deutschland rund 57 Prozent der Menschen in ländlichen Räumen, auf 91 Prozent der Fläche. Das Bundesinstitut für Bau-, Stadt- und Raumforschung zählt enger und kommt auf 32 Millionen Menschen und 68 Prozent der Fläche. Ländliche Räume sind sehr verschieden: Orte im Umland großer Städte wachsen oft, abgelegene verlieren Schulen, Läden und Busverbindungen, wenn Junge fortziehen. Landwirtschaft prägt die Landschaft, gibt aber nur noch wenigen Arbeit. Schnelles Internet und Heimarbeit können Orte wieder attraktiver machen.'
   zeige: { text: Deutschland, feld: dichte, land: DEU, nah: true }
   quellen:
     - { titel: 'bpb: Ländliche Räume in Deutschland, ein Überblick', url: https://www.bpb.de/themen/stadt-land/laendliche-raeume/334146/laendliche-raeume-in-deutschland-ein-ueberblick/ }
+- id: indien-bevoelkerung
+  titel: 'Indien, das bevölkerungsreichste Land'
+  begriffe: [Indien, Geburtenziffer, demografische Dividende, Binnenwanderung, Kerala, Bihar, Verstädterung]
+  einfach: 'In Indien leben rund 1,46 Milliarden Menschen, mehr als in jedem anderen Land. Familien haben heute im Schnitt nur noch zwei Kinder. Die Bevölkerung wächst trotzdem noch eine Weile weiter.'
+  text: 'Eine Frau in Indien bekommt im Schnitt noch 2,0 Kinder, knapp unter dem Wert, bei dem eine Bevölkerung langfristig gleich bleibt. Dass sie weiter wächst, liegt an den vielen jungen Menschen, die erst noch Eltern werden. Dahinter stecken große Unterschiede: In Bihar im Norden waren es zuletzt 3,0, in Sikkim nur 1,0, und 31 Bundesstaaten und Gebiete liegen unter 2,1. Viele Menschen im Erwerbsalter können die Wirtschaft stärken, wenn es genug Schulen und Arbeit gibt. Erst gut ein Drittel lebt in Städten. Weil das bei so vielen Menschen über 500 Millionen sind, gehören Delhi, Kalkutta und Mumbai zu den größten Städten der Welt.'
+  zeige: { text: Altersaufbau von Indien und Deutschland, feld: kinder, land: IND, mit: DEU }
+  quellen:
+    - { titel: 'UNFPA: Indien im Weltbevölkerungsbericht 2025 (PDF)', url: https://asro.unfpa.org/sites/default/files/pub-pdf/2025-06/India%20Insight%20SOWP%202025.pdf }
+    - { titel: 'Weltbank: Städtische Bevölkerung in Prozent', url: https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS }

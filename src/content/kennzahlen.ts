@@ -9,6 +9,7 @@ export interface KennzahlInfo {
   zeige?: (v: number) => string;
 }
 const p = (v: number) => `${zahl(v)}${NBSP}%`;
+const dreistellig = (v: number) => v.toLocaleString('de-DE', { minimumFractionDigits: 3, maximumFractionDigits: 3 });
 export const KENNZAHLEN: Record<Kennzahl, KennzahlInfo> = {
   bev: { name: 'Bevölkerung', einheit: 'Einwohner', art: 'schaetzung', erklaerung: 'Alle Menschen, die in einem Land leben, unabhängig von der Staatsangehörigkeit. Schätzung zur Jahresmitte.', zeige: (v) => gross(v) },
   wachstum: { name: 'Bevölkerungswachstum', einheit: '% im Jahr', art: 'schaetzung', erklaerung: 'Veränderung gegenüber dem Vorjahr durch Geburten, Sterbefälle und Wanderung.', klassen: [-0.5, 0, 0.5, 1, 2, 3], skala: 'zweiseitig', zeige: p },
@@ -33,6 +34,8 @@ export const KENNZAHLEN: Record<Kennzahl, KennzahlInfo> = {
   s2: { name: 'Industrie und Bau', einheit: '% des BIP', art: 'schaetzung', erklaerung: 'Beitrag des sekundären Sektors zur Wirtschaftsleistung, einschließlich Bergbau.', zeige: p },
   s3: { name: 'Dienstleistungen', einheit: '% des BIP', art: 'schaetzung', erklaerung: 'Beitrag des tertiären Sektors zur Wirtschaftsleistung.', zeige: p },
   renten: { name: 'Erträge aus Rohstoffen', einheit: '% des BIP', art: 'schaetzung', erklaerung: 'Einnahmen aus Öl, Gas, Kohle, Erzen und Holz abzüglich der Förderkosten. Hohe Werte zeigen eine starke Abhängigkeit.', klassen: [1, 3, 10, 20, 35], skala: 'folge', zeige: p },
+  hdi: { name: 'Index der menschlichen Entwicklung', einheit: 'HDI von 0 bis 1', art: 'schaetzung', erklaerung: 'Fasst Lebenserwartung, Schulbildung und Einkommen je Kopf zusammen. Unter 0,55 gilt die Entwicklung als niedrig, ab 0,8 als sehr hoch. Wie ungleich ein Land ist, zeigt der Wert nicht.', klassen: [0.55, 0.7, 0.8, 0.9], skala: 'folge', zeige: dreistellig },
+  gini: { name: 'Ungleichheit der Einkommen', einheit: 'Gini-Index von 0 bis 100', art: 'schaetzung', erklaerung: '0 heißt, alle haben gleich viel. 100 heißt, eine Person hat alles. Einige Länder erheben das Einkommen, andere die Ausgaben. Ausgaben sind gleichmäßiger verteilt, deshalb sind solche Werte nur mit Vorsicht vergleichbar.', klassen: [28, 32, 36, 40, 48], skala: 'folge' },
   strom: { name: 'Zugang zu Strom', einheit: '% der Bevölkerung', art: 'schaetzung', erklaerung: 'Anteil der Menschen mit Stromanschluss.', klassen: [25, 50, 75, 90, 99], skala: 'folge', zeige: p },
   erneuerbar: { name: 'Erneuerbare Energie', einheit: '% des Endverbrauchs', art: 'schaetzung', erklaerung: 'Enthält auch Brennholz. Deshalb haben einige arme Länder sehr hohe Werte.', klassen: [5, 15, 30, 50, 75], skala: 'folge', zeige: p },
   internet: { name: 'Internetnutzung', einheit: '% der Bevölkerung', art: 'schaetzung', erklaerung: 'Anteil der Menschen, die das Internet in den letzten drei Monaten genutzt haben.', klassen: [25, 45, 65, 80, 90], skala: 'folge', zeige: p },

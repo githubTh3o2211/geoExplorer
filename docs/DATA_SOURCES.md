@@ -72,6 +72,23 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Verwendet für | Bevölkerung, Wirtschaft, Umwelt und Infrastruktur auf Länderseiten, im Vergleich und auf der Karte. Beschäftigte, Strom, Energie, Handel und Tourismus auf der Seite Wirtschaft und Verkehr |
 | Einschränkungen | Viele Werte sind Schätzungen oder stammen aus Modellen. Länder melden unterschiedlich oft, daher weichen die Bezugsjahre voneinander ab. Für Taiwan führt die Weltbank keine eigenen Werte. Ein Teil der Reihen stammt von anderen Stellen: Beschäftigte von der Internationalen Arbeitsorganisation, Strom und Energie von der Internationalen Energieagentur, Gäste von UN Tourism. Die Anteile der Stromquellen sind nur bis 2021 vollständig, die Gästezahlen nur bis 2019 brauchbar. |
 
+## Entwicklungsprogramm der Vereinten Nationen (UNDP): Human Development Report 2026, Zeitreihen des Index der menschlichen Entwicklung
+
+| | |
+|---|---|
+| Anbieter | Entwicklungsprogramm der Vereinten Nationen (UNDP) |
+| Datensatz | Human Development Report 2026, Zeitreihen des Index der menschlichen Entwicklung |
+| Adresse | <https://hdr.undp.org/data-center/documentation-and-downloads> |
+| Art der Daten | Schätzungen |
+| Lizenz | [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, das UNDP ist zu nennen. |
+| Nennung | UNDP, Human Development Report 2026 |
+| Datenstand | Bericht 2026, Werte von 1990 bis 2025 |
+| Aktualisierung | jährlich |
+| Räumliche Auflösung | je Staat und Jahr |
+| Verwendet für | HDI auf Länderseiten, im Vergleich und auf der Karte |
+| Einschränkungen | Der Index fasst drei Bereiche zu einer Zahl zusammen und verdeckt Unterschiede innerhalb eines Landes. Jeder Bericht rechnet auch frühere Jahre neu, Werte aus älteren Berichten sind deshalb nicht direkt vergleichbar. Für einige Staaten, zum Beispiel Nordkorea, und für Kosovo und Taiwan gibt es keinen Wert. |
+
 ## Central Intelligence Agency (USA): The World Factbook, maschinenlesbare Fassung des Projekts factbook.json
 
 | | |

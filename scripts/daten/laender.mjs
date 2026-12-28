@@ -38,8 +38,15 @@ for (const [k, code] of Object.entries(INDIKATOREN)) for (const z of liesJson(`w
   if (iso === 'WLD') { (welt[k] ??= []).push([jahr, runde(z.value, 5)]); continue; }
   (reihen[iso] ??= {})[k] ??= []; reihen[iso][k].push([jahr, runde(z.value, k === 'bev' ? 7 : 4)]);
 }
+// --- Index der menschlichen Entwicklung (UNDP), ein Wert je Staat und Jahr. Die Datei enthält keine Kommas in Anführungszeichen vor den HDI-Spalten außer im Namen.
+{
+  const zeile = (t) => [...t.matchAll(/("(?:[^"]|"")*"|[^,]*)(?:,|$)/g)].map((m) => m[1].replace(/^"|"$/g, '')), [kopf, ...zeilen] = readFileSync(roh('hdi.csv'), 'latin1').replace(/^\uFEFF|^ï»¿/, '').trim().split(/\r?\n/).map(zeile);
+  const jahre = kopf.flatMap((s, i) => { const m = /^hdi_(\d{4})$/.exec(s); return m ? [[Number(m[1]), i]] : []; });
+  if (jahre.length < 30) throw new Error('In hdi.csv fehlen die Spalten mit dem HDI');
+  for (const z of zeilen) { const l = jahre.flatMap(([j, i]) => (z[i] ? [[j, Number(z[i])]] : [])); if (!l.length) continue; if (z[0] === 'ZZK.WORLD') welt.hdi = l; else if (/^[A-Z]{3}$/.test(z[0])) (reihen[z[0]] ??= {}).hdi = l; }
+}
 for (const r of [...Object.values(reihen), welt]) for (const k in r) r[k].sort((a, b) => a[0] - b[0]);
-for (const [iso, r] of Object.entries(reihen)) werte[iso] = Object.fromEntries(Object.entries(r).map(([k, l]) => [k, l.at(-1)]).filter(([, w]) => w[0] >= AB)); // Ältere Werte bleiben in der Zeitreihe, stehen aber nicht mehr als aktueller Stand da.
+for (const [iso, r] of Object.entries(reihen)) werte[iso] = Object.fromEntries(Object.entries(r).map(([k, l]) => [k, k === 'hdi' ? [...l.at(-1), 'u'] : l.at(-1)]).filter(([, w]) => w[0] >= AB)); // Ältere Werte bleiben in der Zeitreihe, stehen aber nicht mehr als aktueller Stand da.
 
 // --- Gebiete auf das Klimaraster (0,1 Grad) legen
 const KB = 3600, KH = 1800, features = ne('admin_0_countries_deu').filter((f) => isoVon(f.properties)), ids = features.map((f) => isoVon(f.properties));
@@ -74,7 +81,7 @@ const fehlt = [], laender = features.map((f, i) => {
   const p = f.properties, id = ids[i], w = wd[id] ?? {}, iso2 = id === 'XKX' ? 'XK' : (p.ISO_A2_EH !== '-99' ? p.ISO_A2_EH : w.iso2), b = fb[iso2], s = stat[i];
   const st = C.status[id], art = st?.art ?? (w.unseit !== undefined && UN.has(id) ? 'un' : 'gebiet');
   const v = { ...werte[id] };
-  // Wo die Weltbank nichts führt, springt das World Factbook ein. Das dritte Feld nennt die Quelle.
+  // Wo die Weltbank nichts führt, springt das World Factbook ein. Das dritte Feld nennt die Quelle, „u“ steht für das UNDP.
   if (b && !v.bev) { const t = b['People and Society']?.Population?.total?.text ?? b['People and Society']?.Population?.text, j = /\((\d{4})/.exec(t ?? ''); if (t && j && zahl(t)) v.bev = [Number(j[1]), zahl(t), 'f']; }
   if (b && !v.flaeche) { const t = b.Geography?.Area?.['total ']?.text ?? b.Geography?.Area?.total?.text; if (zahl(t)) v.flaeche = [0, zahl(t), 'f']; }
   const hs = (C.hauptstadt[id] ?? (w.hauptstadt ?? '').split('|')).filter(Boolean), orte = hauptorte[id] ?? [];

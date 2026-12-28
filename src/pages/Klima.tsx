@@ -69,7 +69,7 @@ export default function Klima() {
 
       <section className="abschnitt">
         <Stufenwahl titel="Klima verstehen" />
-        <Koerper teile={klimathemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: (
+        <Koerper teile={klimathemen.map((t) => ({ id: t.id, titel: t.titel, abschnitt: t.abschnitt, inhalt: (
           <Themenseite thema={t}>
             {t.reihe && <Messreihe art={t.reihe} />}
             {t.id === 'klimawandel' && <Verschiebung />}

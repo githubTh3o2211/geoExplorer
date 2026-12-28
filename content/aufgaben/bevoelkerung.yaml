@@ -172,3 +172,90 @@ aufgaben:
       - { text: Bei Sturm am späten Nachmittag, warum: 'Wind mischt die Luft von Stadt und Umland.' }
       - { text: Mittags bei Sonnenschein, warum: 'Dann heizt sich auch das Umland stark auf. Der Unterschied ist kleiner als nachts.' }
     erklaerung: 'Wiesen kühlen nach Sonnenuntergang schnell aus. Mauern und Asphalt geben die Wärme des Tages langsam ab. Der Unterschied kann 10 Grad erreichen.'
+  - id: malthus-irrtum
+    stufe: 3
+    thema: tragfaehigkeit
+    art: wahl
+    frage: Warum lag Malthus 1798 mit seiner Grenze für die Weltbevölkerung falsch?
+    antworten:
+      - { text: 'Er rechnete nicht mit so viel besseren Ernten', richtig: true }
+      - { text: 'Er glaubte, die Bevölkerung würde bald von selbst schrumpfen', warum: 'Er nahm im Gegenteil an, dass sie schneller wächst als die Nahrung.' }
+      - { text: 'Er überschätzte die damalige Weltbevölkerung um ein Vielfaches', warum: 'Knapp eine Milliarde war eine brauchbare Größenordnung.' }
+    erklaerung: 'Dünger, Maschinen, Züchtung und neue Flächen vervielfachten die Ernten. Das heißt nicht, dass es keine Grenzen gibt: Boden und Wasser bleiben begrenzt.'
+  - id: push-pull-ordnen
+    stufe: 1
+    thema: push-pull
+    art: zuordnung
+    frage: 'Push, Pull oder Hindernis? Ordne zu.'
+    paare: [[Im Heimatort zerstört eine Dürre die Ernte, Push-Faktor], [Am Ziel wohnt schon die Schwester, Pull-Faktor], [Das Visum kostet mehrere Monatslöhne, Hindernis auf dem Weg]]
+    erklaerung: 'Lee ergänzte das einfache Schema um Hindernisse und um die persönliche Bewertung. Dieselbe Lage führt deshalb nicht bei allen zur selben Entscheidung.'
+  - id: push-pull-kritik
+    stufe: 3
+    thema: push-pull
+    art: wahl
+    frage: Was kann das Modell von Push und Pull am schlechtesten erklären?
+    antworten:
+      - { text: 'Warum aus demselben Ort nur manche gehen', richtig: true }
+      - { text: 'Dass Lohnunterschiede eine Rolle spielen können', warum: 'Genau das bildet das Modell gut ab: niedriger Lohn hier, hoher Lohn dort.' }
+      - { text: 'Dass Krieg viele Menschen vertreibt', warum: 'Krieg ist ein klarer Push-Faktor.' }
+      - { text: 'Dass Städte für junge Leute anziehend sind', warum: 'Ausbildung und Arbeit in der Stadt sind klassische Pull-Faktoren.' }
+    erklaerung: 'Netzwerke, Geld, Alter und persönliche Pläne entscheiden mit. Das Schema behandelt alle Menschen eines Ortes, als wären sie gleich.'
+  - id: braindrain
+    stufe: 2
+    thema: migrationsfolgen
+    art: wahl
+    frage: Viele Ärztinnen und Ärzte verlassen ein ärmeres Land. Wie heißt diese Folge?
+    antworten:
+      - { text: Brain Drain, richtig: true }
+      - { text: Rücküberweisung, warum: 'So nennt man Geld, das Ausgewanderte nach Hause schicken.' }
+      - { text: Binnenwanderung, warum: 'Die findet innerhalb eines Landes statt.' }
+      - { text: Sickerrate, warum: 'Der Begriff stammt aus dem Tourismus und meint abfließende Einnahmen.' }
+    erklaerung: 'Das Land hat die Ausbildung bezahlt und verliert die Fachkraft. Geldsendungen und zurückgebrachtes Wissen können das teilweise ausgleichen.'
+  - id: primacy-lima
+    stufe: 2
+    thema: global-city
+    art: zahl
+    frage: Lima hat rund 10,6 Millionen Einwohner, die zweitgrößte Stadt Perus rund 1 Million. Wie groß ist der Primacy-Index?
+    loesung: 10.6
+    toleranz: 0.3
+    einheit: mal so groß
+    erklaerung: '10,6 geteilt durch 1 ergibt 10,6. Ab etwa 2 spricht man von einer Primatstadt. Deutschland kommt nur auf 1,3, weil es mehrere große Zentren hat.'
+  - id: global-city-kern
+    stufe: 3
+    thema: global-city
+    art: wahl
+    frage: Was macht eine Stadt nach Saskia Sassen zur Global City?
+    antworten:
+      - { text: 'Dienstleistungen, die weltweite Geschäfte steuern', richtig: true }
+      - { text: 'Mindestens zehn Millionen Einwohner in der Agglomeration', warum: 'Das ist die Grenze für eine Megastadt.' }
+      - { text: 'Der Sitz der Regierung und aller Ministerien des Landes', warum: 'New York ist keine Hauptstadt und trotzdem das Paradebeispiel.' }
+      - { text: 'Ein besonders großer Anteil an Industriearbeitsplätzen', warum: 'Die Produktion ist oft längst abgewandert. Geblieben ist die Steuerung.' }
+    erklaerung: 'Banken, Kanzleien, Werbung und Beratung ballen sich dort, weil sie aufeinander angewiesen sind. Einfluss zählt mehr als Größe.'
+  - id: segregation-begriff
+    stufe: 2
+    thema: sao-paulo
+    art: wahl
+    frage: Reiche wohnen hinter Mauern, Arme in Favelas nebenan. Welcher Begriff beschreibt diese räumliche Trennung?
+    antworten:
+      - { text: Segregation, richtig: true }
+      - { text: Suburbanisierung, warum: 'Das ist der Umzug aus der Stadt in ihr Umland.' }
+      - { text: Metropolisierung, warum: 'So heißt die Ballung von Macht und Menschen in wenigen Städten.' }
+      - { text: Gentrifizierung, warum: 'Dabei verdrängen Wohlhabendere die Bewohner eines aufgewerteten Viertels.' }
+    erklaerung: 'Segregation gibt es nach Einkommen, Herkunft oder Alter. Räumliche Nähe allein bringt Gruppen noch nicht zusammen.'
+  - id: risiko-bausteine
+    stufe: 3
+    thema: vulnerabilitaet
+    art: zuordnung
+    frage: Welcher Baustein des Risikos ist gemeint?
+    paare: [[Ein Taifun zieht heran, Gefahr], [Die Siedlung liegt in der Flussaue, Exposition], [Die Häuser sind aus Blech und niemand hat Ersparnisse, Anfälligkeit], [Es gibt weder Warnsystem noch Rettungsdienst, fehlende Bewältigung]]
+    erklaerung: 'Gefahr und Lage lassen sich nur begrenzt ändern. An den anderen Bausteinen setzen Bauvorschriften, Warnungen, Versicherung und Bildung an.'
+  - id: indien-schwung
+    stufe: 3
+    thema: indien-bevoelkerung
+    art: wahl
+    frage: 'In Indien bekommt eine Frau im Schnitt 2,0 Kinder. Warum wächst die Bevölkerung trotzdem weiter?'
+    antworten:
+      - { text: 'Sehr viele junge Menschen werden erst noch Eltern', richtig: true }
+      - { text: 'Weil bei genau zwei Kindern je Frau jede Bevölkerung wächst', warum: 'Unter etwa 2,1 schrumpft eine Bevölkerung ohne Zuwanderung auf lange Sicht.' }
+      - { text: 'Weil jedes Jahr Millionen Menschen nach Indien einwandern', warum: 'Der Saldo ist negativ, es wandern mehr Menschen aus als ein.' }
+    erklaerung: 'Das nennt man Schwung der Altersstruktur. Auf große Jahrgänge folgen viele Geburten, auch wenn jede Familie klein bleibt.'

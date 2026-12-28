@@ -168,7 +168,7 @@ function FundZeile({ f: { art, eig } }: { f: Fund }) {
 const grenzText = (g: number[], i: number) => (i === 0 ? `unter ${kurzZahl(g[0])}` : i === g.length ? `ab ${kurzZahl(g.at(-1)!)}` : `${kurzZahl(g[i - 1])} bis unter ${kurzZahl(g[i])}`);
 function Klassen({ k, laender }: { k: Kennzahl; laender: Land[] }) {
   const i = KENNZAHLEN[k], g = i.klassen!, farben = klassenfarben(k), jahre = laender.flatMap((l) => (l.werte[k]?.[0] ? [l.werte[k][0]] : [])).sort((a, b) => a - b), h = [...new Set(jahre)].sort((a, b) => jahre.filter((x) => x === b).length - jahre.filter((x) => x === a).length)[0];
-  return <><Legende titel={i.einheit} zeilen={[...farben.map((farbe, n) => ({ farbe, name: grenzText(g, n) })), { farbe: OHNE_WERT, name: 'kein Wert' }]} /><p className="leise">{i.erklaerung}{h ? ` Die meisten Werte gelten für ${h}, einzelne sind älter (ab ${jahre[0]}).` : ''}</p></>;
+  return <><Legende titel={i.einheit} zeilen={[...farben.map((farbe, n) => ({ farbe, name: grenzText(g, n) })), { farbe: OHNE_WERT, name: 'kein Wert' }]} /><p className="leise">{i.erklaerung}{h ? (jahre[0] === jahre.at(-1) ? ` Alle Werte gelten für ${h}.` : ` Die meisten Werte gelten für ${h}, einzelne sind älter (ab ${jahre[0]}).`) : ''}</p></>;
 }
 /** Setzt Legende und Quellen unter das Kartenbild. Ohne sie wäre eine weitergegebene Karte nicht zu verstehen. */
 function beschriftet(karte: HTMLCanvasElement, k: Kennzahl | null): HTMLCanvasElement {
@@ -176,7 +176,7 @@ function beschriftet(karte: HTMLCanvasElement, k: Kennzahl | null): HTMLCanvasEl
   const felder: { x: number; z: number; i: number }[] = []; let x = 16, z = 0; namen.forEach((n, i) => { const w = 24 + mass.measureText(n).width + 18; if (x + w > b - 10) { x = 16; z++; } felder.push({ x, z, i }); x += w; });
   const kopf = k ? 34 + (z + 1) * 22 : 6, fuss = b < 700 ? 50 : 32, c = document.createElement('canvas'); c.width = karte.width; c.height = karte.height + (kopf + fuss) * f; const t = c.getContext('2d')!; t.fillStyle = '#07161c'; t.fillRect(0, 0, c.width, c.height); t.drawImage(karte, 0, 0); t.setTransform(f, 0, 0, f, 0, karte.height); t.textBaseline = 'middle';
   if (k) { t.font = '600 14px "Archivo Variable", sans-serif'; t.fillStyle = '#ecf1ec'; t.fillText(`${KENNZAHLEN[k].name}, ${KENNZAHLEN[k].einheit}`, 16, 20, b - 32); t.font = '13px "Archivo Variable", sans-serif'; for (const { x: fx, z: fz, i } of felder) { const y = 44 + fz * 22; t.fillStyle = farben[i]; t.fillRect(fx, y - 7, 14, 14); t.fillStyle = '#ecf1ec'; t.fillText(namen[i], fx + 21, y); } }
-  t.font = '12px "Archivo Variable", sans-serif'; t.fillStyle = '#a9c0c2'; const zeilen = ['Geography Explorer. Karte: Natural Earth, Relief: NOAA ETOPO 2022', `${k ? 'Werte: Weltbank (CC BY 4.0), World Factbook. ' : ''}Weitere Ebenen siehe Quellen der Anwendung`];
+  t.font = '12px "Archivo Variable", sans-serif'; t.fillStyle = '#a9c0c2'; const zeilen = ['Geography Explorer. Karte: Natural Earth, Relief: NOAA ETOPO 2022', `${k ? (k === 'hdi' ? 'Werte: UNDP (CC BY 3.0 IGO). ' : 'Werte: Weltbank (CC BY 4.0), World Factbook. ') : ''}Weitere Ebenen siehe Quellen der Anwendung`];
   if (b < 700) zeilen.forEach((s, i) => t.fillText(s, 16, kopf + 14 + i * 18, b - 32)); else t.fillText(`${zeilen[0]}. ${zeilen[1]}`, 16, kopf + 14, b - 32);
   return c;
 }

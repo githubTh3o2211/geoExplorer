@@ -101,6 +101,15 @@
   text: 'Etwa 30 Prozent des ausgestoßenen Kohlendioxids nimmt das Meer auf. Im Wasser entsteht daraus Kohlensäure, der pH-Wert sinkt. Meerwasser bleibt dabei leicht basisch. Entscheidend ist, dass weniger Karbonat gelöst ist, das Korallen, Muscheln und viele Planktonarten für ihren Kalk brauchen. Das trifft auch Nahrungsketten und Fischerei.'
   quellen:
     - { titel: 'NOAA: What is ocean acidification?', url: https://oceanservice.noaa.gov/facts/acidification.html }
+- id: fischerei
+  titel: Fischerei und Aquakultur
+  begriffe: [Überfischung, Fischbestand, Aquakultur, Fangquote, Fischzucht, Beifang, nachhaltige Fischerei]
+  einfach: 'Wer mehr Fische fängt, als nachwachsen, leert das Meer. Gut ein Drittel der Bestände ist überfischt. Inzwischen kommen mehr Fische und Muscheln aus der Zucht als aus freiem Fang.'
+  text: 'Ein Bestand ist überfischt, wenn er kleiner ist als die Menge, bei der auf Dauer der höchste Ertrag nachwächst. Nach der Welternährungsorganisation wurden 2023 noch 62,4 Prozent der untersuchten Bestände im Meer nachhaltig genutzt, 2021 waren es 64,5. Ein Teil des Unterschieds kommt aus neuen Methoden. Der freie Fang stockt seit den späten 1980er-Jahren bei 86 bis 94 Millionen Tonnen im Jahr, obwohl die Nachfrage steigt. Das Wachstum kommt aus der Aquakultur, die 2024 erstmals über 100 Millionen Tonnen Tiere lieferte. Sie entlastet das Meer nicht automatisch: Viele Zuchtfische fressen Futter aus wild gefangenem Fisch. Dass Quoten und Schutz wirken, zeigen Bestände, die sich erholt haben.'
+  quellen:
+    - { titel: 'FAO: Weltbericht Fischerei und Aquakultur 2026, Mitteilung', url: https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/en }
+    - { titel: 'FAO: Weltbericht Fischerei und Aquakultur 2026, Zusammenfassung', url: https://www.fao.org/3/cd8357en/online/sofia-2026/executive-summary.html }
+    - { titel: 'NOAA: Was fressen Zuchtfische?', url: https://www.fisheries.noaa.gov/insight/feeds-aquaculture }
 - id: plastik
   titel: Plastik im Meer
   einfach: In den großen Meereswirbeln sammelt sich Müll. Eine feste Insel ist das nicht. Das meiste sind kleine Plastikteile im Wasser.

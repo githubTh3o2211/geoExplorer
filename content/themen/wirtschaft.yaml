@@ -1,5 +1,6 @@
 # Themen der Seite Wirtschaft und Verkehr. `zeige` stellt Karte, Jahr, Land und Verkehrsnetz ein.
 - id: sektoren
+  abschnitt: 'Grundlagen'
   titel: Vom Acker ins Büro
   einfach: 'Früher arbeiteten fast alle Menschen auf dem Feld. Heute bauen Maschinen vieles an und stellen vieles her. In reichen Ländern arbeiten die meisten in Läden, Büros, Krankenhäusern oder Schulen.'
   text: 'Man teilt die Wirtschaft in drei Bereiche: Landwirtschaft und Rohstoffe, Industrie und Bau, Dienstleistungen. Weltweit sank der Anteil der Beschäftigten in der Landwirtschaft seit 1991 von 43 auf 26 Prozent. Maschinen, Dünger und bessere Sorten machen Arbeitskräfte frei, Fabriken und Dienste nehmen sie auf. Nicht jedes Land geht diesen Weg über die Industrie: In vielen Ländern Afrikas wechseln Menschen vom Feld direkt in Handel und einfache Dienste. In Statistiken fehlt oft ein Teil der unbezahlten Arbeit, etwa in Haushalt, Pflege und auf dem eigenen Feld.'
@@ -29,6 +30,16 @@
   verweis: { text: Länder nach vielen Kennzahlen vergleichen, pfad: '/vergleich?laender=DEU,IRL,NGA' }
   quellen:
     - { titel: 'Weltbank: BIP je Kopf nach Kaufkraft', url: https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD }
+- id: hdi-gini
+  abschnitt: 'Entwicklung und Ungleichheit'
+  titel: HDI und Gini-Index
+  begriffe: [HDI, Index der menschlichen Entwicklung, Human Development Index, Gini-Koeffizient, Ungleichheit, Entwicklungsindikator]
+  einfach: 'Der HDI fasst drei Dinge zusammen: wie lange Menschen leben, wie lange sie lernen und wie viel Einkommen es je Kopf gibt. Der Gini-Index zeigt, wie ungleich das Geld verteilt ist.'
+  text: 'Der HDI reicht von 0 bis 1. Deutschland steht für 2025 bei 0,963, der Südsudan bei 0,410. Geld allein entscheidet nicht: Kuwait hat je Kopf deutlich mehr Kaufkraft als Chile, aber den niedrigeren HDI. Der Gini-Index misst dagegen Verteilung. Bei 0 hätten alle gleich viel, bei 100 besäße eine Person alles. Südafrika liegt bei 54, Deutschland bei 34. Vorsicht bei Indien mit 23: Dort fragt man nach Ausgaben statt nach Einkommen, und Ausgaben sind fast immer gleichmäßiger verteilt. Beide Zahlen sind Mittelwerte für ein ganzes Land und verdecken Unterschiede zwischen Stadt und Land oder Frauen und Männern.'
+  verweis: { text: Weltkarte des HDI, pfad: '/karte?wert=hdi' }
+  quellen:
+    - { titel: 'UNDP: So wird der HDI berechnet', url: https://hdr.undp.org/data-center/human-development-index }
+    - { titel: 'Weltbank: Gini-Index', url: https://data.worldbank.org/indicator/SI.POV.GINI }
 - id: armut
   titel: Armut und Ungleichheit
   einfach: 'Jeder zehnte Mensch lebt in extremer Armut. Das sind weniger als drei Dollar am Tag für alles zusammen. Seit 1990 ist die Zahl stark gesunken, zuletzt kaum noch.'
@@ -37,7 +48,27 @@
   quellen:
     - { titel: 'Weltbank: Überblick Armut', url: https://www.worldbank.org/en/topic/poverty }
     - { titel: 'Weltbank: Neue Armutsgrenze, Juni 2025', url: https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines }
+- id: agenda-2030
+  titel: Die 17 Nachhaltigkeitsziele
+  begriffe: [SDG, Agenda 2030, Sustainable Development Goals, nachhaltige Entwicklung, Vereinte Nationen]
+  einfach: 'Im Jahr 2015 haben sich alle Staaten der Vereinten Nationen auf 17 Ziele geeinigt. Bis 2030 soll zum Beispiel niemand mehr hungern. Das meiste davon wird wohl nicht rechtzeitig geschafft.'
+  text: 'Die Agenda 2030 verbindet Armut, Bildung, Klima und Wirtschaft in 17 Zielen mit 169 Unterzielen. Neu war, dass sie für alle Länder gelten, nicht nur für arme. Der Bericht von 2026 zieht Bilanz: Fast eine Milliarde Menschen bekam seit 2015 sicheres Trinkwasser, 92 Prozent haben Strom. Doch von 139 Unterzielen mit ausreichenden Daten sind nur 36 Prozent auf Kurs oder kommen mäßig voran, 49 Prozent gehen zu langsam und 15 Prozent sind hinter den Stand von 2015 zurückgefallen. Ziele können sich auch widersprechen, etwa wenn neue Fabriken Arbeit schaffen und das Klima belasten. Rechtlich bindend ist die Agenda nicht.'
+  verweis: { text: Zugang zu Trinkwasser weltweit, pfad: '/karte?wert=wasser' }
+  quellen:
+    - { titel: 'Vereinte Nationen: Pressemitteilung zum SDG-Bericht 2026', url: https://www.un.org/sustainabledevelopment/blog/2026/07/press-release-sdgs-report-2026/ }
+    - { titel: 'Vereinte Nationen: Die 17 Ziele', url: https://sdgs.un.org/goals }
+- id: entwicklungstheorien
+  titel: Warum sind Länder unterschiedlich reich?
+  begriffe: [Modernisierungstheorie, Dependenztheorie, fragmentierende Entwicklung, Fred Scholz, globale Orte, globalisierte Orte, neue Peripherie, Unterentwicklung]
+  einfach: 'Eine Erklärung sucht die Gründe im Land selbst, eine zweite bei den früheren Kolonialmächten. Eine dritte schaut nicht auf ganze Länder: Überall gibt es Orte, die gewinnen, und solche, die abgehängt sind.'
+  text: 'Die Modernisierungstheorie sieht die Ursachen im Land selbst und empfiehlt, dem Weg der Industrieländer zu folgen. Die Dependenztheorie sucht sie außen: Kolonialherrschaft und ungleicher Handel hätten Abhängigkeit geschaffen. Fred Scholz schaut nicht mehr auf ganze Länder. Nach seiner Theorie der fragmentierenden Entwicklung ist nachholende Entwicklung für alle im Zeitalter der Globalisierung nicht mehr möglich. Entscheidungen fallen an globalen Orten, produziert wird an globalisierten Orten wie Bengaluru, der große Rest bleibt als neue Peripherie außen vor. Kritisch ist an jedem Modell, dass es Vielfalt vereinfacht. Dass Länder wie Südkorea aufgestiegen sind, passt zum Beispiel schlecht zu einer strengen Dependenztheorie.'
+  verweis: { text: 'Südkorea, Ghana und Bolivien vergleichen', pfad: '/vergleich?laender=KOR,GHA,BOL' }
+  quellen:
+    - { titel: 'Klett: Demografische und entwicklungspolitische Begriffe (PDF)', url: https://www2.klett.de/sixcms/media.php/229/DOC_3-12-006928_u8cy64.pdf }
+    - { titel: 'Scholz und Sutermeister: Theorie der fragmentierenden Entwicklung (GEOUSP, portugiesisch)', url: https://revistas.usp.br/geousp/article/view/74159 }
+    - { titel: 'Auflösung der Nord-Süd-Zweiteilung (Mercator, portugiesisch, PDF)', url: https://www.redalyc.org/pdf/2736/273620611002.pdf }
 - id: landwirtschaft
+  abschnitt: 'Landwirtschaft und Ernährung'
   titel: Landwirtschaft und Hunger
   einfach: 'Manche Bauern ernähren mit großen Maschinen viele Menschen. Andere bauen auf kleinen Feldern gerade genug für die eigene Familie an. Obwohl es genug Essen gibt, hungern Hunderte Millionen Menschen.'
   text: 'Klima, Boden, Kapital und Markt bestimmen, was wo wächst. Bewässerte Reisfelder in Asien brauchen viel Arbeit auf wenig Fläche, Getreidefarmen in Nordamerika viel Fläche und wenige Menschen, wandernde Hirten nutzen Trockengebiete, die für Äcker nicht taugen. 2025 hungerten nach Schätzung der Vereinten Nationen rund 645 Millionen Menschen, 7,8 Prozent der Menschheit. In Afrika waren es rund 309 Millionen, in Asien 292 Millionen. Ursachen sind meist Armut, Krieg, Dürren und hohe Preise, nicht ein weltweiter Mangel an Nahrung.'
@@ -45,7 +76,56 @@
   verweis: { text: Karte der Äcker seit dem Jahr 850, pfad: '/leben?feld=acker' }
   quellen:
     - { titel: 'FAO: Bericht zur Ernährungslage 2026', url: https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en }
+- id: versteckter-hunger
+  titel: Versteckter Hunger
+  begriffe: [Mangelernährung, Mikronährstoffe, Unterernährung, Welthunger-Index, Vitamin A, Eisenmangel, Jod]
+  einfach: 'Wer jeden Tag nur Reis isst, wird vielleicht satt. Trotzdem fehlen dem Körper Vitamine, Eisen oder Jod. Diesen Mangel sieht man oft nicht, darum heißt er versteckter Hunger.'
+  text: 'Unterernährt ist, wer zu wenig Energie aufnimmt. Beim versteckten Hunger reichen die Kalorien, aber es fehlen Vitamine und Mineralstoffe wie Eisen, Zink, Jod und Vitamin A. Der Welthunger-Index 2014 schätzte die Zahl der Betroffenen auf über zwei Milliarden, auch in reichen Ländern. Folgen sind Krankheiten, Entwicklungsstörungen bei Kindern und weniger Kraft zum Arbeiten, was wiederum arm macht. Ursache ist meist eine einseitige Kost aus Getreide oder Knollen, weil Obst, Gemüse und tierische Produkte teuer sind. Helfen können vielfältiger Anbau, angereicherte Lebensmittel wie Jodsalz und Zusätze für Kinder und Schwangere.'
+  quellen:
+    - { titel: 'Welthunger-Index 2014: Verborgener Hunger (PDF)', url: https://www.globalhungerindex.org/pdf/de/2014/synopse.pdf }
+- id: agrarregionen
+  titel: Agrarregionen der Erde
+  begriffe: [Agrarregion, Agrarzone, Whittlesey, Ranching, Nomadismus, Plantage, Subsistenzwirtschaft, Marktwirtschaft, extensiv, intensiv]
+  einfach: 'Auf der Erde gibt es wenige große Arten von Landwirtschaft: Hirten ziehen mit Tieren umher, Reisbauern arbeiten auf kleinen Feldern, Farmen in Amerika bauen riesige Flächen mit Weizen an.'
+  text: 'Der Geograph Derwent Whittlesey teilte die Landwirtschaft 1936 weltweit ein, viele spätere Gliederungen bauen darauf auf. Zwei Fragen helfen beim Ordnen. Erstens: Für wen wird produziert? Wanderfeldbau, Hirtennomadismus und viele Reisfelder in Asien versorgen vor allem die eigene Familie. Plantagen, Ranches und Getreidefarmen arbeiten für den Markt. Zweitens: Wie viel Arbeit und Kapital steckt in einem Hektar? Ranches in Trockengebieten nutzen das Land extensiv, Gartenbau und Nassreis intensiv. Das Klima setzt den Rahmen, bestimmt aber nicht allein. Kapital, Geschichte und Absatzwege entscheiden mit. Die Grenzen sind fließend, und viele Betriebe mischen beides.'
+  verweis: { text: Karte der Weiden seit dem Jahr 850, pfad: '/leben?feld=weide' }
+  quellen:
+    - { titel: 'Universität für Bodenkultur Wien: Agrarsysteme im Vergleich (PDF)', url: https://boku.ac.at/fileadmin/data/H03000/H73000/H73700/Publikationen/Working_Papers/working-paper-78-web.pdf }
+- id: oekolandbau
+  titel: Ökologisch oder konventionell?
+  begriffe: [Ökolandbau, biologische Landwirtschaft, Bio, Mineraldünger, Pflanzenschutzmittel, Kreislaufwirtschaft, Ertragslücke]
+  einfach: 'Biobetriebe verzichten auf künstlichen Stickstoffdünger und auf chemische Spritzmittel. Das schützt Wasser, Boden und Tiere. Dafür wächst auf der gleichen Fläche weniger.'
+  text: 'Ökobetriebe düngen mit Mist, Kompost und Klee, der Stickstoff aus der Luft bindet, und wechseln die Früchte häufiger. Je Hektar bringt das Vorteile für Artenvielfalt und Gewässer. Der Preis ist ein geringerer Ertrag: Auf den in Deutschland untersuchten Äckern lag er im Mittel 31 Prozent niedriger, internationale Studien nennen 18 bis 25 Prozent. Für die gleiche Menge braucht man also mehr Land. Ob Öko je Kilogramm besser abschneidet, hängt deshalb vom Produkt ab. 2025 wurden 11,4 Prozent der deutschen Agrarfläche ökologisch bewirtschaftet, das Ziel sind 30 Prozent bis 2030. Weniger Fleisch und weniger Abfall würden den Flächenbedarf beider Formen senken.'
+  quellen:
+    - { titel: 'Umweltbundesamt: Fläche des Ökolandbaus', url: https://www.umweltbundesamt.de/daten/land-forstwirtschaft/oekologischer-landbau }
+    - { titel: 'Umweltbundesamt: Umweltwirkung des Ökolandbaus', url: https://www.umweltbundesamt.de/themen/boden-landwirtschaft/landwirtschaft-umweltfreundlich-gestalten/oekolandbau }
+    - { titel: 'Thünen-Report 125: Ökolandbau und Bodenkohlenstoff (PDF)', url: https://literatur.thuenen.de/digbib_extern/dn070468.pdf }
+- id: gruene-revolution
+  titel: Grüne Revolution in Indien
+  begriffe: [Hochertragssorten, Punjab, Zwergweizen, Kunstdünger, Bewässerung, Grundwasser, Kleinbauern]
+  einfach: 'In den 1960er-Jahren bekam Indien neue Weizensorten, Dünger und Pumpen. Die Ernten wuchsen stark. Heute sinkt dafür das Grundwasser, und viele kleine Bauern können kaum davon leben.'
+  text: 'Grüne Revolution heißt das Paket aus Hochertragssorten, Kunstdünger, Pflanzenschutz und Bewässerung. Indien kaufte 1966 rund 18.000 Tonnen Saatgut von Zwergweizen und setzte auf den Bundesstaat Punjab. Aus einem Land mit schweren Hungersnöten wurde ein Exporteur von Getreide. Die Kehrseite: Billiger Strom und garantierte Preise für Reis und Weizen verleiten zum Pumpen, in mehreren Bezirken fällt das Grundwasser um fast einen Meter im Jahr. Böden verarmen, die Vielfalt der Sorten sinkt. Saatgut und Dünger kosten jedes Jahr Geld, das größeren Betrieben leichter fällt. Und volle Speicher bedeuten nicht, dass alle satt werden: Es fehlt vielen am Einkommen.'
+  verweis: { text: Klima im Punjab ansehen, pfad: '/klima?feld=p&monat=7&a=75.86,30.9,Ludhiana' }
+  quellen:
+    - { titel: 'bpb: Landwirtschaft in der Krise', url: https://www.bpb.de/themen/asien/indien/189174/landwirtschaft-in-der-krise/ }
+    - { titel: 'India Water Portal: Grundwasser im Punjab', url: https://www.indiawaterportal.org/groundwater/from-grain-to-groundwater-what-will-shape-the-future-of-farming-in-punjab }
+    - { titel: 'Virginia Tech: Rückblick auf die Grüne Revolution', url: https://ipg.vt.edu/DirectorsCorner/re--reflections-and-explorations/Reflections101520.html }
+- id: gentechnik
+  titel: Gentechnik auf dem Acker
+  begriffe: [GVO, Grüne Gentechnik, transgen, Herbizidresistenz, Bt-Mais, Patent, Saatgut]
+  einfach: 'Manche Pflanzen wurden im Labor verändert, damit Insekten sie nicht fressen oder damit Spritzmittel ihnen nicht schaden. Vor allem Soja, Mais und Baumwolle sind so verändert.'
+  text: '2024 wuchsen gentechnisch veränderte Pflanzen auf rund 210 Millionen Hektar, über 60 Prozent davon in den USA und Brasilien. Zwei Eigenschaften überwiegen: Die Pflanze übersteht ein Mittel gegen Unkraut, oder sie bildet selbst einen Stoff gegen Insekten. Befürworter nennen einfachere Arbeit und sichere Ernten. Ob die Erträge steigen, ist in der Forschung umstritten und hängt von Ort und Frucht ab. Dagegen steht, dass das Saatgut patentiert und teuer ist, dass wenige Konzerne den Markt beherrschen und dass Monokulturen zunehmen. Die Folgen für Umwelt und Betriebe werden weiter untersucht. In der Europäischen Union spielt der Anbau kaum eine Rolle.'
+  quellen:
+    - { titel: 'Wissenschaftliche Dienste des Bundestags: Gentechnisch veränderte Pflanzen (PDF)', url: https://www.bundestag.de/resource/blob/1170596/WD-8-013-26.pdf }
+- id: landgrabbing
+  titel: Landgrabbing
+  begriffe: [Landnahme, Agrarinvestition, Pachtvertrag, Agrarkraftstoff, Landrechte, Land Matrix]
+  einfach: 'Große Firmen und fremde Staaten kaufen oder pachten riesige Ackerflächen in ärmeren Ländern. Die Menschen dort verlieren manchmal das Land, von dem sie leben.'
+  text: 'Seit der Ernährungskrise von 2008 sichern sich Investoren verstärkt Ackerland, vor allem in Afrika, Südostasien, Südamerika und Osteuropa. Die Datenbank Land Matrix zählte 2017 über 1.700 Abschlüsse mit rund 41 Millionen Hektar, mehr als die Fläche Deutschlands. Nur acht Prozent dienten der Erzeugung von Nahrung, viel größer war der Anteil für Agrarkraftstoffe. Gezählt sind nur bekannt gewordene Verträge, die wahre Summe ist unsicher. Befürworter erhoffen Kapital, Straßen und Arbeitsplätze. Oft haben Familien ihr Land aber seit Generationen ohne Urkunde genutzt und können sich kaum wehren. Entscheidend sind klare Landrechte und die Beteiligung der Betroffenen.'
+  quellen:
+    - { titel: 'bpb: Landgrabbing und Welternährung', url: https://www.bpb.de/themen/migration-integration/kurzdossiers/migration-und-entwicklung/261341/landgrabbing-wie-der-hunger-nach-boden-die-welternaehrung-bedroht }
 - id: standortfaktoren
+  abschnitt: 'Industrie und Standorte'
   titel: Harte und weiche Standortfaktoren
   begriffe: [Standortfaktor, harte Standortfaktoren, weiche Standortfaktoren, Standortwahl, Bestandspflege]
   einfach: 'Eine Firma prüft genau, wo sie baut. Manches kann sie messen, etwa Miete, Steuern und den Weg zur Autobahn. Anderes ist Gefühlssache, etwa ob man dort gern lebt.'
@@ -159,6 +239,7 @@
     - { titel: 'GTAI: Wirtschaftsstruktur im Wandel, Finnland', url: https://www.gtai.de/de/trade/finnland/wirtschaftsumfeld/wirtschaftsstruktur-1073730 }
     - { titel: 'Yle: Finland warmed by 1.4C in first quarter of century', url: https://yle.fi/a/74-20140967 }
 - id: energie
+  abschnitt: 'Energie und Rohstoffe'
   titel: Wer verbraucht wie viel Energie?
   einfach: 'Energie steckt in Strom, Heizung, Benzin und in allem, was Fabriken herstellen. Ein Mensch in Island verbraucht im Schnitt hundertmal so viel wie einer im Jemen.'
   text: 'Der Verbrauch hängt von Wohlstand, Klima, Verkehr und Industrie ab. Weltweit sind es rund 60 Kilowattstunden je Kopf und Tag, in Deutschland rund 90. Island, Katar und Trinidad und Tobago liegen weit vorn, weil dort Aluminiumhütten, Gasverflüssigung und Chemiewerke mitzählen, die für die ganze Welt produzieren. Am unteren Ende fehlt vielen Menschen Energie zum Kochen und Kühlen. Wer mit Holz oder Dung kocht, atmet gefährlichen Rauch ein. Gezählt ist Primärenergie, also auch die Wärme, die in Kraftwerken und Motoren verloren geht.'
@@ -166,6 +247,34 @@
   verweis: { text: Zugang zu Strom auf der Weltkarte, pfad: '/karte?wert=strom' }
   quellen:
     - { titel: 'Weltbank: Energieverbrauch je Kopf (Daten der IEA)', url: https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE }
+- id: reserven-reichweite
+  titel: Wie lange reicht das Öl?
+  begriffe: [Reserven, Ressourcen, statische Reichweite, Erdöl, Erdgas, Kohle, Fördermaximum]
+  einfach: 'Reserven sind Vorräte, die man kennt und die sich lohnen. Teilt man sie durch das, was man im Jahr fördert, erhält man die Reichweite. Sie ist keine Vorhersage, denn beide Zahlen ändern sich.'
+  text: 'Reserven sind nachgewiesen und mit heutiger Technik zu heutigen Preisen gewinnbar. Ressourcen sind dagegen bekannt, aber noch zu teuer, oder nur vermutet. Steigt der Preis oder verbessert sich die Technik, werden aus Ressourcen Reserven. Die statische Reichweite teilt die Reserven durch die Jahresförderung. Beim Erdöl liegt sie seit 1945 zwischen 20 und 50 Jahren, obwohl immer mehr gefördert wird, weil stets neue Reserven dazukamen. Sie zeigt also einen Zustand und kein Enddatum. Fürs Klima ist die Frage ohnehin umgekehrt: Für eine Fünfzig-Prozent-Chance auf höchstens 1,5 Grad Erwärmung müssten nach einer Studie bis 2050 fast 60 Prozent der Ölreserven und 90 Prozent der Kohle im Boden bleiben.'
+  quellen:
+    - { titel: 'Wissenschaftliche Dienste des Bundestags: Statische Reichweite von Erdöl (PDF)', url: https://www.bundestag.de/resource/blob/671962/d3d7f7920f891f056625bb642559ae41/WD-5-102-19-pdf.pdf }
+    - { titel: 'University College London: Welche Vorräte im Boden bleiben müssten', url: https://www.ucl.ac.uk/bartlett/sustainable/news/2021/sep/limiting-fossil-fuel-extraction-meet-15degc }
+- id: oelmacht
+  titel: Öl, OPEC und Fracking
+  begriffe: [OPEC, Erdölförderung, Schieferöl, Tight Oil, Abhängigkeit, Energieimport, Förderquote]
+  einfach: 'Das meiste bekannte Erdöl liegt in wenigen Ländern. Viele von ihnen sprechen ab, wie viel sie fördern. Durch Fracking wurden die USA selbst zum großen Förderland.'
+  text: 'Ende 2025 lagen nach Angaben der OPEC 1,24 von 1,57 Billionen Barrel Ölreserven in ihren Mitgliedstaaten, also fast vier Fünftel. Solche Zahlen melden die Staaten selbst, unabhängig geprüft sind sie nicht. Mit Förderquoten versucht die Gruppe, den Preis zu lenken. Ihre Macht schwankt: Beim Fracking presst man Wasser, Sand und Chemikalien in dichtes Gestein, damit Öl oder Gas herausfließt. So stammten 2023 rund 64 Prozent des in den USA geförderten Rohöls aus dichtem Gestein. Umstritten ist das wegen des Wasserverbrauchs und wegen Erdbeben, die vor allem beim Verpressen des Abwassers entstehen. Wer viel einführt, bleibt verwundbar, wie Europa 2022 beim russischen Erdgas erlebte.'
+  verweis: { text: Mitgliedstaaten der OPEC zeigen, pfad: '/politik?bund=opec' }
+  quellen:
+    - { titel: 'Anadolu: Reserven und Förderung der OPEC 2025', url: https://www.aa.com.tr/en/energy/oil/opecs-share-of-global-crude-output-ticks-higher-in-2025/56696 }
+    - { titel: 'US-Energiebehörde EIA: Anteil von Tight Oil', url: https://www.eia.gov/tools/faqs/faq.php?id=847&t=6 }
+    - { titel: 'US-Geologiebehörde USGS: Fracking und Erdbeben', url: https://www.usgs.gov/faqs/does-fracking-cause-earthquakes }
+- id: golfstaaten
+  titel: Golfstaaten nach dem Öl
+  begriffe: [Golf-Kooperationsrat, Vision 2030, Diversifizierung, Rentenstaat, Kafala, Dubai, Saudi-Arabien]
+  einfach: 'Die Länder am Persischen Golf wurden durch Öl und Gas reich. Sie wissen, dass das nicht ewig so bleibt. Darum bauen sie Flughäfen, Häfen, Hotels und neue Städte.'
+  text: 'Sechs Staaten bilden den Golf-Kooperationsrat: Saudi-Arabien, die Vereinigten Arabischen Emirate, Katar, Kuwait, Oman und Bahrain. Einnahmen aus Öl und Gas bezahlten lange fast alles, Steuern waren kaum nötig. Programme wie die saudische Vision 2030 sollen Tourismus, Logistik, Finanzen und Industrie aufbauen. Wie weit das trägt, ist offen: 2021 machten Rohstofferträge in Saudi-Arabien noch rund 26 Prozent der Wirtschaftsleistung aus. Getragen wird der Umbau von Zugewanderten, 2022 von 40 Prozent der Bevölkerung in Oman bis 88 Prozent in Katar. Das Kafala-System band sie eng an ihren Arbeitgeber, Reformen nützen bisher vor allem gut Ausgebildeten. Dazu kommt Wassermangel: Saudi-Arabien entnimmt fast das Zehnfache dessen, was an Süßwasser nachkommt.'
+  verweis: { text: Wasserstress auf der Weltkarte, pfad: '/karte?wert=stress' }
+  quellen:
+    - { titel: 'Migration Policy Institute: Arbeitsmigration und Reformen am Golf', url: https://www.migrationpolicy.org/article/gulf-region-gcc-migration-kafala-reforms }
+    - { titel: 'Weltbank: Rohstofferträge in Prozent des BIP', url: https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS }
+    - { titel: 'Weltbank: Wasserstress', url: https://data.worldbank.org/indicator/ER.H2O.FWST.ZS }
 - id: strom
   titel: Woher der Strom kommt
   einfach: 'Strom entsteht aus Kohle, Gas, Kernkraft, Wasser, Wind und Sonne. Jedes Land mischt anders, je nachdem, was es hat. 2025 kam weltweit zum ersten Mal mehr Strom aus erneuerbaren Quellen als aus Kohle.'
@@ -214,12 +323,31 @@
     - { titel: 'USGS: Mineral Commodity Summaries 2026, Seltene Erden', url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf }
     - { titel: 'USGS: Mineral Commodity Summaries 2026, Lithium', url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf }
 - id: globalisierung
+  abschnitt: 'Handel und Verkehr'
   titel: Eine vernetzte Weltwirtschaft
   einfach: 'Ein T-Shirt kann aus Baumwolle eines Landes sein, in einem zweiten genäht und in einem dritten verkauft werden. So sind Länder miteinander verbunden. Das macht vieles billiger, aber auch anfällig.'
   text: 'Billiger Transport, Container, Internet und niedrigere Zölle haben die Produktion auf viele Länder verteilt. Kleine Länder wie Singapur oder Luxemburg handeln mit mehr, als sie selbst erwirtschaften, weil Waren und Dienste durchlaufen. Große Länder wie die USA haben einen riesigen Binnenmarkt und deshalb einen kleineren Anteil. Vom Handel haben viele profitiert, andere verloren ihre Arbeit oder schuften unter schlechten Bedingungen. Pandemie, Kriege und Zölle haben gezeigt, wie schnell Lieferketten reißen. Viele Firmen verteilen ihre Zulieferer seitdem breiter.'
   zeige: { text: Außenhandel gemessen an der Wirtschaft, feld: handel, land: SGP, mit: USA }
   quellen:
     - { titel: 'Weltbank: Handel in Prozent des BIP', url: https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS }
+- id: freihandel
+  titel: Freihandel oder Schutzzölle?
+  begriffe: [Protektionismus, Zoll, komparativer Kostenvorteil, David Ricardo, Handelsblock, Subvention, Welthandelsorganisation]
+  einfach: 'Freihandel heißt: Waren kommen ohne Zoll über die Grenze. Das macht vieles billiger. Schutzzölle verteuern fremde Waren, damit eigene Firmen bestehen können.'
+  text: 'David Ricardo zeigte 1817, dass sich Handel selbst dann lohnt, wenn ein Land alles günstiger herstellt: Jedes sollte sich auf das spezialisieren, worin sein Vorteil am größten ist. Freihandel bringt Auswahl, niedrige Preise und größere Märkte. Gewinne und Verluste verteilen sich aber ungleich, und wer arbeitslos wird, findet nicht sofort eine neue Stelle. Zölle, Einfuhrmengen und Subventionen sollen junge oder wichtige Branchen schützen. Auch die USA verlangten im 19. Jahrhundert Zölle von 35 bis 50 Prozent, während ihre Industrie entstand. Der Preis dafür sind teurere Waren und Gegenzölle. Handelsblöcke wie die Europäische Union oder Mercosur gehen einen Mittelweg: frei nach innen, gemeinsame Zölle nach außen.'
+  verweis: { text: Mitglieder von Mercosur zeigen, pfad: '/politik?bund=mercosur' }
+  quellen:
+    - { titel: 'bpb: Geschichte und Theorie des Freihandels', url: https://www.bpb.de/themen/wirtschaft/freihandel/233690/geschichte-und-theoretische-grundlagen-des-internationalen-freihandels/ }
+    - { titel: 'bpb: Theorie des internationalen Handels', url: https://www.bpb.de/shop/zeitschriften/izpb/internationale-wirtschaftsbeziehungen-299/8194/theoretische-grundlagen-des-internationalen-handels/ }
+- id: terms-of-trade
+  titel: Terms of Trade
+  begriffe: [Austauschverhältnis, Prebisch-Singer-These, Rohstoffpreise, Ausfuhr, Einfuhr, Welthandel]
+  einfach: 'Wie viele Säcke Kaffee muss ein Land verkaufen, um einen Lastwagen zu kaufen? Werden es mit der Zeit mehr, verschlechtern sich die Terms of Trade, und das Land wird beim Handel ärmer.'
+  text: 'Die Terms of Trade setzen die Preise der Ausfuhren ins Verhältnis zu den Preisen der Einfuhren, meist als Index mit einem Basisjahr gleich 100. Steigt der Wert, bekommt ein Land für dieselbe Menge Ausfuhr mehr Waren. Raúl Prebisch und Hans Singer vertraten die These, dass Rohstoffe gegenüber Industriewaren auf lange Sicht billiger werden, was Rohstoffländer benachteilige. Bis etwa 2002 passte vieles dazu: Nahrungsrohstoffe kosteten real nur noch ein Drittel des Werts der 1960er-Jahre. Danach stiegen viele Preise wieder. Die ärmsten Länder Afrikas verbesserten sich von rund 92 im Jahr 2001 auf 182 im Jahr 2021. Größer als der Trend ist oft das Schwanken: Wer nur ein Gut ausführt, kann kaum planen.'
+  verweis: { text: Einnahmen aus Rohstoffen auf der Weltkarte, pfad: '/karte?wert=renten' }
+  quellen:
+    - { titel: 'bpb: Reale Austauschverhältnisse', url: https://www.bpb.de/kurz-knapp/zahlen-und-fakten/globalisierung/52667/reale-austauschverhaeltnisse-terms-of-trade/ }
+    - { titel: 'CEPAL: Prebisch und die Terms of Trade', url: https://biblioguias.cepal.org/prebisch_en/XXIcentury/terms-trade }
 - id: seehandel
   titel: Die Welt auf dem Wasser
   einfach: 'Die meisten Waren reisen mit dem Schiff. Einige Meerengen und Kanäle sind besonders wichtig. Ist einer davon gesperrt, müssen Schiffe lange Umwege fahren.'
@@ -239,6 +367,7 @@
     - { titel: 'Natural Earth: Straßen', url: https://www.naturalearthdata.com/downloads/10m-cultural-vectors/roads/ }
     - { titel: 'Natural Earth: Bahnstrecken', url: https://www.naturalearthdata.com/downloads/10m-cultural-vectors/railroads/ }
 - id: tourismus
+  abschnitt: 'Tourismus und Dienstleistungen'
   titel: Tourismus
   einfach: 'Im Jahr 2025 gab es rund anderthalb Milliarden Reisen ins Ausland mit Übernachtung. Reisen schafft Arbeit. Kommen zu viele Menschen auf einmal, leiden Natur und Anwohner.'
   text: 'Rund 1,52 Milliarden Ankünfte aus dem Ausland zählte die Weltorganisation für Tourismus im Jahr 2025, gut die Hälfte davon in Europa. In kleinen Inselstaaten und in Orten wie Andorra kommen im Jahr weit mehr Gäste als Menschen dort wohnen. Das bringt Einkommen, macht aber abhängig: In der Pandemie brach es fast völlig weg. Mieten, Wasserverbrauch, Müll und Flugverkehr sorgen für Streit. Manche Städte begrenzen deshalb Kreuzfahrtschiffe oder Ferienwohnungen. Die Karte endet 2019, weil die Quelle danach kaum noch Länder enthält, und zählt je nach Land auch Tagesgäste mit.'
@@ -246,3 +375,22 @@
   quellen:
     - { titel: 'UN Tourism: Ankünfte 2025', url: https://www.untourism.int/news/international-tourist-arrivals-up-4-in-2025-reflecting-strong-travel-demand-around-the-world }
     - { titel: 'Weltbank: Ankünfte aus dem Ausland', url: https://data.worldbank.org/indicator/ST.INT.ARVL }
+- id: tourismusformen
+  titel: Was bleibt vom Tourismus? Beispiel Bali
+  begriffe: [Massentourismus, sanfter Tourismus, nachhaltiger Tourismus, Sickerrate, Leakage, Devisen, Bali]
+  einfach: 'Ein Teil des Geldes, das Gäste ausgeben, fließt wieder ins Ausland. In kleinen Pensionen bleibt mehr im Ort als in großen Hotelketten. Sanfter Tourismus will Natur und Menschen vor Ort schonen.'
+  text: 'Sickerrate heißt der Anteil der Einnahmen, der das Land wieder verlässt, etwa für eingeführtes Essen, fremde Leitungskräfte oder Gewinne von Konzernen. Eine Befragung von 79 Unterkünften auf Bali ergab 2014 im Mittel 18,8 Prozent. Bei Vier- und Fünf-Sterne-Häusern von Ketten waren es 51 Prozent, bei einfachen Unterkünften ohne Sterne 8,8. Für die Region zählt also, wem ein Hotel gehört und wo es einkauft. Massentourismus schafft viele Stellen, verbraucht aber Wasser und Reisland und ballt sich im Süden der Insel. Sanfter Tourismus setzt auf kleine Betriebe, Beteiligung und Rücksicht. Er bleibt ein Leitbild ohne feste Grenze, und auch wer sanft reist, fliegt meist erst einmal hin.'
+  quellen:
+    - { titel: 'ASEAN Journal on Hospitality and Tourism: Sickerrate auf Bali', url: https://journals.itb.ac.id/index.php/ajht/article/view/3477 }
+    - { titel: 'Erdkunde: Tourismus und Wandel auf Bali (PDF)', url: https://www.erdkunde.uni-bonn.de/article/download/2406/2395/2409 }
+    - { titel: 'bpb: Tourismus und Nachhaltigkeit', url: https://www.bpb.de/shop/zeitschriften/apuz/25895/tourismus-und-nachhaltigkeit/ }
+- id: indien-dienste
+  titel: 'Bengaluru und Indiens Dienstleistungen'
+  begriffe: [Bangalore, Informationstechnik, Outsourcing, Offshoring, Global Capability Center, Karnataka, Silicon Valley Indiens]
+  einfach: 'In der indischen Stadt Bengaluru arbeiten sehr viele Menschen am Computer für Firmen in aller Welt. Die Stadt ist dadurch schnell gewachsen, und Wasser wird knapp.'
+  text: 'Indien sprang ein Stück weit von der Landwirtschaft zu den Diensten, ohne dass die Industrie je so groß wurde wie in Europa. Software und ausgelagerte Büroarbeit brachten im Haushaltsjahr 2025/26 rund 315 Milliarden Dollar Umsatz, gut drei Viertel davon aus dem Ausland. Bengaluru liefert je nach Schätzung 34 bis 40 Prozent dieser Ausfuhr. Gründe sind gut Ausgebildete mit Englischkenntnissen, niedrigere Löhne und staatliche Forschungs- und Elektronikbetriebe, die es dort schon früh gab. Doch die Branche beschäftigt nur wenige Millionen, während über 40 Prozent der Arbeitenden Indiens in der Landwirtschaft tätig sind. Neue Rechenzentren am Stadtrand entstehen, wo mehr Grundwasser gepumpt wird, als nachkommt. In der Theorie der fragmentierenden Entwicklung ist Bengaluru das Musterbeispiel eines globalisierten Orts.'
+  verweis: { text: Steckbrief von Indien öffnen, pfad: '/land/IND' }
+  quellen:
+    - { titel: 'IBEF: Informationstechnik in Indien', url: https://www.ibef.org/industry/information-technology-india.aspx }
+    - { titel: 'India Briefing: Stadtprofil Bengaluru', url: https://www.india-briefing.com/news/city-spotlight-bangalore-6371.html/ }
+    - { titel: 'Down To Earth: Bengalurus Wasserkrise', url: https://www.downtoearth.org.in/science-technology/indias-digital-thirst-how-bengalurus-tech-dreams-are-colliding-with-a-worsening-water-crisis }

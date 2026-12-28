@@ -109,3 +109,24 @@ aufgaben:
     toleranz: 1
     einheit: Prozent
     erklaerung: 'Der pH-Wert ist ein negativer Zehnerlogarithmus. Ein Zehntel weniger bedeutet den Faktor 10 hoch 0,1, also 1,26. Das Meerwasser bleibt dabei leicht basisch, kalkbildende Tiere finden aber weniger Karbonat.'
+  - id: fang-stagniert
+    stufe: 2
+    thema: fischerei
+    art: wahl
+    frage: Seit den späten 1980er-Jahren wächst der freie Fischfang kaum noch. Woher kommt der zusätzliche Fisch?
+    antworten:
+      - { text: Aus der Zucht in Aquakultur, richtig: true }
+      - { text: Aus neu entdeckten Fischgründen der Tiefsee, warum: 'Die Tiefsee ist arm an Nahrung, ihre Fische wachsen langsam.' }
+      - { text: Aus der Arktis nach dem Schmelzen des Eises, warum: 'Dort wird bisher nur wenig gefangen, der zentrale Teil ist geschützt.' }
+      - { text: Aus alten Vorräten in Kühlhäusern, warum: 'Kühlhäuser überbrücken Monate, keine Jahrzehnte.' }
+    erklaerung: '2024 lieferte die Aquakultur mehr als 100 Millionen Tonnen Tiere, der freie Fang rund 92 Millionen.'
+  - id: ueberfischt-begriff
+    stufe: 3
+    thema: fischerei
+    art: wahl
+    frage: Wann gilt ein Fischbestand als überfischt?
+    antworten:
+      - { text: 'Wenn er zu klein ist, um auf Dauer den höchsten Ertrag zu liefern', richtig: true }
+      - { text: 'Wenn überhaupt gewerblich gefischt wird, auch in kleinen Mengen', warum: 'Fischen kann nachhaltig sein, solange genug nachwächst.' }
+      - { text: 'Erst wenn die Fischart in allen Weltmeeren vollständig ausgestorben ist', warum: 'Überfischte Bestände leben noch und können sich erholen.' }
+    erklaerung: 'Man vergleicht den Bestand mit der Größe, bei der er am stärksten nachwächst. Fischt man eine Zeit lang weniger, kann er wieder zunehmen.'

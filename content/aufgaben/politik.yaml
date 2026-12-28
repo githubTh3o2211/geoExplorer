@@ -150,3 +150,10 @@ aufgaben:
       - { text: 'Beides war so selten geworden, dass man es in ganz Europa rationieren musste', warum: 'Kohle und Stahl waren wichtig für den Wiederaufbau, der Kern war aber der Frieden.' }
       - { text: 'Nur bei diesen Waren gab es damals in Europa Zölle an den Grenzen', warum: 'Zölle gab es auf sehr viele Waren. Sie fielen später mit der Wirtschaftsgemeinschaft.' }
     erklaerung: 'Nach zwei Weltkriegen sollten Deutschland und Frankreich so eng verbunden sein, dass Krieg zwischen ihnen unmöglich wird.'
+  - id: raumkonzepte-fragen
+    stufe: 3
+    thema: raumkonzepte
+    art: zuordnung
+    frage: Zu welchem Raumkonzept passt die Frage?
+    paare: [['Welche Böden, Flüsse und Gebäude gibt es hier?', Container], [Wie lange braucht man bis zum nächsten Flughafen?, Beziehungsraum], [Wo fühlen sich Jugendliche in der Stadt unsicher?, Wahrnehmungsraum], [Wer nennt das Viertel einen Problembezirk und warum?, konstruierter Raum]]
+    erklaerung: 'Alle vier Fragen gelten demselben Ort. In einer Raumanalyse stellt man sie nacheinander und vergleicht die Antworten.'

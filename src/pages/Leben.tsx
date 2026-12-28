@@ -92,7 +92,7 @@ export default function Leben() {
 
       <section className="abschnitt">
         <Stufenwahl titel="Lebensräume verstehen" />
-        <Koerper teile={lebensthemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{t.zusatz && daten && <Landnutzung l={daten} />}{(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} />
+        <Koerper teile={lebensthemen.map((t) => ({ id: t.id, titel: t.titel, abschnitt: t.abschnitt, inhalt: <Themenseite thema={t}>{t.zusatz && daten && <Landnutzung l={daten} />}{(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} />
       </section>
     </div>
   );

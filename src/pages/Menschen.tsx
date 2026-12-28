@@ -72,7 +72,7 @@ export default function Menschen() {
 
       <section className="abschnitt">
         <Stufenwahl titel="Bevölkerung verstehen" />
-        <Koerper teile={bevoelkerungsthemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>{t.zusatz === 'welt' && <Welt />}{t.zusatz === 'uebergang' && land && <Uebergang land={land} />}{t.zusatz === 'verteilung' && <Verteilung />}{(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} />
+        <Koerper teile={bevoelkerungsthemen.map((t) => ({ id: t.id, titel: t.titel, abschnitt: t.abschnitt, inhalt: <Themenseite thema={t}>{t.zusatz === 'welt' && <Welt />}{t.zusatz === 'uebergang' && land && <Uebergang land={land} />}{t.zusatz === 'verteilung' && <Verteilung />}{(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}</Themenseite> }))} />
       </section>
     </div>
   );

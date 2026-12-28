@@ -54,7 +54,7 @@ Von 23 Inhalten sind 23 vorhanden, 0 teilweise, 0 fehlen.
 
 Lehrplan Erdkunde Leistungskurs von 2019, für die beiden letzten Schuljahre vor dem Abitur. Quelle: [Lehrplan Erdkunde, Gymnasiale Oberstufe, Hauptphase, Leistungskurs, Saarland 2019](https://edumedia-depot.gei.de/bitstream/handle/11163/7405/180057360X.pdf?sequence=1)
 
-Von 75 Inhalten sind 51 vorhanden, 11 teilweise, 13 fehlen.
+Von 75 Inhalten sind 75 vorhanden, 0 teilweise, 0 fehlen.
 
 ### Klima (14 Stunden)
 
@@ -145,62 +145,62 @@ Von 75 Inhalten sind 51 vorhanden, 11 teilweise, 13 fehlen.
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Entwicklung messen: Wirtschaftsleistung, Kaufkraft, HDI, Gini | teilweise | Index der menschlichen Entwicklung und Gini-Index |
-| Nachhaltigkeitsziele und Agenda 2030 | fehlt | das ganze Thema |
+| Entwicklung messen: Wirtschaftsleistung, Kaufkraft, HDI, Gini | vorhanden |  |
+| Nachhaltigkeitsziele und Agenda 2030 | vorhanden |  |
 | Demografischer Übergang und Formen der Bevölkerungspyramide | vorhanden |  |
 | Kolonialzeit in Afrika, Unabhängigkeit und Folgen | vorhanden |  |
-| Terms of Trade und die Stellung im Welthandel | fehlt | das ganze Thema |
-| Theorien der Entwicklung und fragmentierende Entwicklung | fehlt | das ganze Thema |
+| Terms of Trade und die Stellung im Welthandel | vorhanden |  |
+| Theorien der Entwicklung und fragmentierende Entwicklung | vorhanden |  |
 | Ökologischer Fußabdruck und ökologischer Rucksack | vorhanden |  |
 
 ### Ernährung der Weltbevölkerung (16 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Hunger und Mangelernährung, ihre Ursachen | teilweise | versteckter Hunger |
-| Tragfähigkeit der Erde | fehlt | das ganze Thema |
-| Agrarregionen und Formen der Landwirtschaft | teilweise | Agrarregionen im Überblick |
-| Konventionelle und ökologische Landwirtschaft im Vergleich | fehlt | das ganze Thema |
-| Grüne Revolution, Gentechnik und Landgrabbing | fehlt | das ganze Thema |
+| Hunger und Mangelernährung, ihre Ursachen | vorhanden |  |
+| Tragfähigkeit der Erde | vorhanden |  |
+| Agrarregionen und Formen der Landwirtschaft | vorhanden |  |
+| Konventionelle und ökologische Landwirtschaft im Vergleich | vorhanden |  |
+| Grüne Revolution, Gentechnik und Landgrabbing | vorhanden |  |
 
 ### Globale Migration (8 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Gründe für Wanderung: Push- und Pull-Faktoren, Arbeitsmigration | teilweise | das Modell von Push und Pull mit seinen Grenzen |
+| Gründe für Wanderung: Push- und Pull-Faktoren, Arbeitsmigration | vorhanden |  |
 | Flucht und Vertreibung | vorhanden |  |
-| Folgen für Herkunfts- und Zielländer | teilweise | Folgen für die Zielländer |
+| Folgen für Herkunfts- und Zielländer | vorhanden |  |
 
 ### Metropolen und Marginalisierung (10 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
 | Verstädterung und Megastädte | vorhanden |  |
-| Global City, Primatstadt und Metropolisierung | fehlt | das ganze Thema |
-| Slums, bewachte Wohnanlagen und Marginalisierung, etwa in São Paulo | teilweise | bewachte Wohnanlagen und ein Stadtbeispiel |
-| Verwundbarkeit großer Städte | teilweise | der Begriff der Vulnerabilität |
+| Global City, Primatstadt und Metropolisierung | vorhanden |  |
+| Slums, bewachte Wohnanlagen und Marginalisierung, etwa in São Paulo | vorhanden |  |
+| Verwundbarkeit großer Städte | vorhanden |  |
 
 ### Tourismus als Entwicklungschance (10 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
 | Wachstum und Folgen des Tourismus | vorhanden |  |
-| Massentourismus, sanfter Tourismus und Entwicklungseffekte, etwa auf Bali | teilweise | Einnahmen, die im Land bleiben, und sanfter Tourismus |
-| Die vier Raumkonzepte | fehlt | das ganze Thema |
+| Massentourismus, sanfter Tourismus und Entwicklungseffekte, etwa auf Bali | vorhanden |  |
+| Die vier Raumkonzepte | vorhanden |  |
 
 ### Wahlmodul: Globalisierung (6 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
 | Arbeitsteilung, Lieferketten und Welthandel | vorhanden |  |
-| Freihandel, Protektionismus und Handelsblöcke | teilweise | Argumente für Freihandel und Schutzzölle |
+| Freihandel, Protektionismus und Handelsblöcke | vorhanden |  |
 
 ### Wahlmodul: Ozeane (8 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
 | Strömungen und ihre Bedeutung für das Klima | vorhanden |  |
-| Fischerei, Überfischung und Aquakultur | fehlt | das ganze Thema |
+| Fischerei, Überfischung und Aquakultur | vorhanden |  |
 | Verschmutzung, Erwärmung und Versauerung | vorhanden |  |
 | Ansprüche auf Meeresgebiete und Seewege | vorhanden |  |
 
@@ -208,15 +208,15 @@ Von 75 Inhalten sind 51 vorhanden, 11 teilweise, 13 fehlen.
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
-| Reserven, Ressourcen und Reichweite von Energierohstoffen | fehlt | das ganze Thema |
-| Förderung, Verbrauch und Abhängigkeit, OPEC | teilweise | Verteilung der Vorräte und Fracking |
-| Golfstaaten im Wandel | fehlt | das ganze Thema |
+| Reserven, Ressourcen und Reichweite von Energierohstoffen | vorhanden |  |
+| Förderung, Verbrauch und Abhängigkeit, OPEC | vorhanden |  |
+| Golfstaaten im Wandel | vorhanden |  |
 
 ### Wahlmodul: Indien (14 Stunden)
 
 | Inhalt | Stand | Was fehlt |
 |---|---|---|
 | Naturraum und Monsun | vorhanden |  |
-| Bevölkerung und Verstädterung | teilweise | ein Text zu Indien |
-| Landwirtschaft und Grüne Revolution | fehlt | das ganze Thema |
-| Dienstleistungen und Informationstechnik, etwa in Bengaluru | fehlt | das ganze Thema |
+| Bevölkerung und Verstädterung | vorhanden |  |
+| Landwirtschaft und Grüne Revolution | vorhanden |  |
+| Dienstleistungen und Informationstechnik, etwa in Bengaluru | vorhanden |  |

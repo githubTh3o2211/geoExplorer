@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { Fragment, useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
 import { aendere, useNutzer } from '../app/store';
 import { MODULE, aufgabensaetze, klima, quelle } from '../content';
@@ -26,11 +26,14 @@ export const Lade = ({ fehler, was }: { fehler: boolean; was: string }) => (fehl
 export function Teil({ id, titel, zu = false, children }: { id: string; titel: string; zu?: boolean; children: ReactNode }) {
   return <details className="teil" id={id} open={!zu}><summary><h2>{titel}</h2></summary>{children}</details>;
 }
-export function Koerper({ teile, name = 'Auf dieser Seite' }: { name?: string; teile: ({ id: string; titel: string; zu?: boolean; inhalt: ReactNode } | false)[] }) {
-  const da = teile.filter((t) => !!t);
+export function Koerper({ teile, name = 'Auf dieser Seite' }: { name?: string; teile: ({ id: string; titel: string; abschnitt?: string; zu?: boolean; inhalt: ReactNode } | false)[] }) {
+  const da = teile.filter((t) => !!t), [auf, setAuf] = useState(false);
   return (
     <div className="thema-koerper">
-      <nav className="inhalt" aria-label={name}>{da.map((t) => <a key={t.id} href={`#${t.id}`} onClick={() => { const d = document.getElementById(t.id); if (d instanceof HTMLDetailsElement) d.open = true; }}>{t.titel}</a>)}</nav>
+      <nav className={auf ? 'inhalt auf' : 'inhalt'} aria-label={name}>
+        <button type="button" className="knopf" aria-expanded={auf} onClick={() => setAuf(!auf)}>{name}</button>
+        {da.map((t) => <Fragment key={t.id}>{t.abschnitt && <strong>{t.abschnitt}</strong>}<a href={`#${t.id}`} onClick={() => { const d = document.getElementById(t.id); if (d instanceof HTMLDetailsElement) d.open = true; setAuf(false); }}>{t.titel}</a></Fragment>)}
+      </nav>
       <div>{da.map((t) => <Teil key={t.id} id={t.id} titel={t.titel} zu={t.zu}>{t.inhalt}</Teil>)}</div>
     </div>
   );
@@ -49,8 +52,8 @@ export function Themenseite({ thema, children }: { thema: Thema; children?: Reac
 
 export const Flagge = ({ land, gross = false }: { land: Pick<Land, 'id' | 'name' | 'ohneFlagge'>; gross?: boolean }) => (land.ohneFlagge ? null : <img className={gross ? 'flagge gross' : 'flagge'} src={`/geo/flaggen/${land.id}.svg`} alt={gross ? `Flagge: ${land.name}` : ''} loading={gross ? 'eager' : 'lazy'} />);
 
-export const QUELLENKURZ: Record<string, string> = { weltbank: 'Weltbank', factbook: 'World Factbook' };
-export const quelleVon = (w: Wert) => (w[2] === 'f' ? 'factbook' : 'weltbank');
+export const QUELLENKURZ: Record<string, string> = { weltbank: 'Weltbank', factbook: 'World Factbook', undp: 'UNDP' };
+export const quelleVon = (w: Wert) => (w[2] ? { f: 'factbook', u: 'undp' }[w[2]] : 'weltbank');
 export const QuellenLink = ({ id, kurz }: { id: string; kurz?: string }) => <Link to={`/quellen#${id}`}>{kurz ?? QUELLENKURZ[id] ?? quelle.get(id)?.anbieter}</Link>;
 export const jahrText = (j: number) => (j ? String(j) : 'ohne Jahresangabe');
 /** Ab so vielen Jahren Abstand zum jüngsten Wert des Landes gilt eine Angabe als alt und wird gekennzeichnet. */

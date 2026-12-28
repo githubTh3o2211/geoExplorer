@@ -221,3 +221,180 @@ aufgaben:
     bis: Heute
     reihe: [Holz und Papier tragen das Land, Handys und Elektronik überholen den Wald, Die Handysparte von Nokia wird verkauft, Aus Holz entstehen neue Stoffe und Kraftstoffe]
     erklaerung: 'Die Forstindustrie blieb dabei immer wichtig. 2024 kamen noch 17 Prozent der Warenausfuhr von ihr.'
+  - id: hdi-bestandteile
+    stufe: 1
+    thema: hdi-gini
+    art: wahl
+    frage: Welche drei Bereiche fasst der HDI zusammen?
+    antworten:
+      - { text: 'Lebenserwartung, Bildung und Einkommen', richtig: true }
+      - { text: 'Einkommen, Umweltschutz und innere Sicherheit', warum: 'Umwelt und Sicherheit fehlen im HDI. Das ist einer der häufigsten Kritikpunkte.' }
+      - { text: 'Bevölkerungszahl, Fläche und Wirtschaftsleistung', warum: 'Größe sagt nichts über Entwicklung. Der HDI rechnet je Kopf.' }
+      - { text: 'Lebenserwartung, Glück und politische Freiheit', warum: 'Glück und Freiheit werden in anderen Indizes gemessen.' }
+    erklaerung: 'Lebenserwartung bei der Geburt, tatsächliche und erwartete Schuljahre und das Nationaleinkommen je Kopf ergeben zusammen einen Wert zwischen 0 und 1.'
+  - id: gini-lesen
+    stufe: 2
+    thema: hdi-gini
+    art: wahl
+    frage: Land A hat einen Gini-Index von 25, Land B von 54. Was folgt daraus sicher?
+    antworten:
+      - { text: 'In B sind die Einkommen ungleicher verteilt als in A', richtig: true }
+      - { text: 'Die Menschen in B sind im Durchschnitt ärmer als die in A', warum: 'Der Index misst nur die Verteilung. Auch reiche Länder können sehr ungleich sein.' }
+      - { text: 'In B leben mehr als doppelt so viele Arme wie in A', warum: 'Eine Zahl von Menschen steckt nicht im Index.' }
+    erklaerung: 'Der Gini-Index beschreibt, wie weit die Verteilung von völliger Gleichheit entfernt ist. Bei echten Ländern prüft man zusätzlich, ob beide das Einkommen oder die Ausgaben erhoben haben.'
+  - id: sdg-neu
+    stufe: 2
+    thema: agenda-2030
+    art: wahl
+    frage: Was unterscheidet die Nachhaltigkeitsziele von älteren Entwicklungszielen?
+    antworten:
+      - { text: Sie gelten auch für reiche Länder, richtig: true }
+      - { text: 'Sie sind einklagbar, und Verstöße werden bestraft', warum: 'Die Agenda ist rechtlich nicht bindend. Staaten berichten freiwillig.' }
+      - { text: Sie befassen sich nur mit Klima und Artenschutz, warum: 'Armut, Bildung, Arbeit und Gleichstellung gehören ebenso dazu.' }
+      - { text: Sie wurden allein von Hilfsorganisationen beschlossen, warum: 'Beschlossen haben sie alle Staaten der Vereinten Nationen.' }
+    erklaerung: 'Auch Deutschland muss über seine Fortschritte berichten, etwa bei Verbrauch, Klima und Gleichstellung.'
+  - id: theorien-zuordnen
+    stufe: 3
+    thema: entwicklungstheorien
+    art: zuordnung
+    frage: Welche Aussage gehört zu welcher Theorie?
+    paare: [[Das Land muss Traditionen überwinden und dem Westen folgen, Modernisierungstheorie], [Kolonialmächte haben die Länder abhängig gemacht, Dependenztheorie], [Einzelne Orte gewinnen und der Rest bleibt außen vor, fragmentierende Entwicklung]]
+    erklaerung: 'Die erste sucht Ursachen im Land, die zweite außerhalb. Die dritte wechselt den Maßstab: Sie betrachtet Orte und Gruppen statt ganzer Staaten.'
+  - id: tot-index
+    stufe: 3
+    thema: terms-of-trade
+    art: zahl
+    frage: Seit dem Basisjahr stieg der Preisindex der Ausfuhren eines Landes von 100 auf 120, der seiner Einfuhren von 100 auf 150. Welchen Wert haben die Terms of Trade?
+    loesung: 80
+    toleranz: 0
+    einheit: Indexpunkte
+    erklaerung: '120 geteilt durch 150 mal 100 ergibt 80. Obwohl die Ausfuhren teurer wurden, bekommt das Land für dieselbe Menge ein Fünftel weniger Waren als früher.'
+  - id: hunger-versteckt
+    stufe: 1
+    thema: versteckter-hunger
+    art: wahl
+    frage: Woran fehlt es beim versteckten Hunger?
+    antworten:
+      - { text: An Vitaminen und Mineralstoffen, richtig: true }
+      - { text: An Kalorien, warum: 'Das wäre Unterernährung. Beim versteckten Hunger kann man satt sein.' }
+      - { text: An Trinkwasser, warum: 'Wassermangel ist ein eigenes Problem.' }
+      - { text: An Informationen über Hungernde, warum: 'Versteckt ist der Mangel im Körper, nicht in der Statistik.' }
+    erklaerung: 'Eisen, Jod, Zink und Vitamin A fehlen besonders oft, wenn fast nur ein Getreide oder eine Knolle auf den Tisch kommt.'
+  - id: agrarformen
+    stufe: 2
+    thema: agrarregionen
+    art: zuordnung
+    frage: Welche Form der Landwirtschaft ist gemeint?
+    paare: [['Herden ziehen zu Wasser und frischem Gras', Nomadismus], [Rinder weiden auf riesigen eingezäunten Flächen für den Markt, Ranching], [Ein Stück Wald wird gerodet und nach wenigen Ernten verlassen, Wanderfeldbau], [Ein Großbetrieb baut in den Tropen eine Dauerkultur für die Ausfuhr an, Plantage]]
+    erklaerung: 'Nomadismus und Wanderfeldbau dienen vor allem der Selbstversorgung, Ranching und Plantagen dem Markt.'
+  - id: oeko-flaeche
+    stufe: 4
+    thema: oekolandbau
+    art: zahl
+    frage: Ein Ökoacker bringt je Hektar 31 Prozent weniger Ertrag als ein konventioneller. Wie viel Prozent mehr Fläche braucht man für dieselbe Erntemenge?
+    loesung: 45
+    toleranz: 1
+    einheit: Prozent
+    erklaerung: 'Je Hektar kommen noch 69 Prozent heraus. 1 geteilt durch 0,69 ergibt 1,45. Die Antwort 31 wäre der typische Denkfehler, weil sich die Bezugsgröße ändert.'
+  - id: gruene-revolution-kehrseite
+    stufe: 2
+    thema: gruene-revolution
+    art: wahl
+    frage: Warum sinkt im Punjab das Grundwasser, obwohl dort so viel geerntet wird?
+    antworten:
+      - { text: 'Billiger Strom und feste Preise machen durstigen Reis lohnend', richtig: true }
+      - { text: 'Die neuen Weizensorten wurzeln so tief, dass sie das Wasser direkt aus dem Untergrund saugen', warum: 'Zwergweizen wurzelt nicht tief. Das Wasser holen Pumpen nach oben.' }
+      - { text: 'Kunstdünger verhindert, dass der Regen im Boden versickern kann', warum: 'Dünger belastet das Wasser, er sperrt es aber nicht ab.' }
+    erklaerung: 'Die Politik wollte Ernährung sichern und fördert dabei Kulturen, die für das Klima dort zu viel Wasser brauchen. Andere Früchte und sparsame Bewässerung könnten helfen.'
+  - id: gvo-streit
+    stufe: 3
+    thema: gentechnik
+    art: wahl
+    frage: Welche Aussage über gentechnisch veränderte Pflanzen ist durch die Forschung am wenigsten gesichert?
+    antworten:
+      - { text: Sie bringen überall höhere Erträge, richtig: true }
+      - { text: Der größte Teil wächst in Nord- und Südamerika, warum: 'Das ist gut belegt: Allein die USA und Brasilien haben über 60 Prozent der Fläche.' }
+      - { text: Ihr Saatgut ist häufig durch Patente geschützt, warum: 'Das ist unstrittig und ein wichtiger Kritikpunkt.' }
+      - { text: 'Viele Sorten überstehen ein Mittel, das Unkraut tötet', warum: 'Das ist neben dem Schutz vor Insekten die häufigste Eigenschaft.' }
+    erklaerung: 'Studien kommen je nach Ort, Frucht und Vergleich zu verschiedenen Ergebnissen. Wo Schädlinge stark sind, ist der Nutzen eher zu sehen.'
+  - id: landmatrix
+    stufe: 3
+    thema: landgrabbing
+    art: wahl
+    frage: Warum ist die genaue Fläche des Landgrabbings unbekannt?
+    antworten:
+      - { text: 'Viele Verträge werden nie öffentlich', richtig: true }
+      - { text: 'Ackerflächen lassen sich nicht vermessen', warum: 'Vermessen kann man sie gut, auch mit Satelliten.' }
+      - { text: 'Die Verträge gelten jeweils nur wenige Wochen', warum: 'Pachtverträge laufen oft über Jahrzehnte.' }
+      - { text: 'Es gibt weltweit keine Stelle, die sie sammelt', warum: 'Die Land Matrix sammelt bekannt gewordene Abschlüsse.' }
+    erklaerung: 'Datenbanken enthalten nur, was bekannt wurde. Zahlen dazu sind also eine Untergrenze und können zugleich geplatzte Vorhaben enthalten.'
+  - id: reichweite-rechnen
+    stufe: 2
+    thema: reserven-reichweite
+    art: zahl
+    frage: Ein Land hat 120 Millionen Tonnen Ölreserven und fördert 4 Millionen Tonnen im Jahr. Wie groß ist die statische Reichweite?
+    loesung: 30
+    toleranz: 0
+    einheit: Jahre
+    erklaerung: '120 geteilt durch 4 ergibt 30. Wird die Förderung größer, verkürzt sich die Reichweite. Werden neue Vorräte wirtschaftlich, verlängert sie sich.'
+  - id: reserve-werden
+    stufe: 3
+    thema: reserven-reichweite
+    art: wahl
+    frage: Der Ölpreis verdoppelt sich. Was geschieht mit den Reserven?
+    antworten:
+      - { text: 'Sie wachsen, weil sich die Förderung weiterer Vorkommen lohnt', richtig: true }
+      - { text: 'Sie schrumpfen sofort auf die Hälfte, weil das Öl doppelt so viel kostet', warum: 'Der Preis verändert keine Menge im Boden. Er verändert, was sich lohnt.' }
+      - { text: 'Sie bleiben gleich, weil Reserven alles Öl der Erde umfassen', warum: 'Alles bekannte und vermutete Öl wäre Reserven plus Ressourcen.' }
+    erklaerung: 'Ob ein Vorkommen als Reserve oder Ressource zählt, hängt von Preis und Technik ab. Darum ist die Reichweite kein Countdown.'
+  - id: opec-hebel
+    stufe: 2
+    thema: oelmacht
+    art: wahl
+    frage: Wie versucht die OPEC, den Ölpreis zu beeinflussen?
+    antworten:
+      - { text: Die Mitglieder sprechen Fördermengen ab, richtig: true }
+      - { text: Sie legt an jeder Tankstelle der Welt den Preis fest, warum: 'Tankstellenpreise hängen auch von Steuern, Raffinerien und Händlern ab.' }
+      - { text: Sie verbietet anderen Ländern das Fracking, warum: 'Darüber entscheidet jedes Land selbst.' }
+      - { text: Sie kauft alle Vorräte der Verbraucherländer auf, warum: 'Die OPEC ist eine Gruppe von Ausfuhrländern und kauft nicht auf.' }
+    erklaerung: 'Weniger Angebot treibt den Preis, mehr Angebot drückt ihn. Fördern andere mehr, wird der Hebel schwächer.'
+  - id: golf-diversifizierung
+    stufe: 2
+    thema: golfstaaten
+    art: wahl
+    frage: Was bedeutet Diversifizierung für einen Golfstaat?
+    antworten:
+      - { text: Einnahmen auf mehrere Branchen verteilen, richtig: true }
+      - { text: Öl an möglichst viele verschiedene Länder verkaufen, warum: 'Dann hängt der Haushalt noch immer am Öl.' }
+      - { text: Arbeitskräfte nur noch aus einem Land anwerben, warum: 'Das wäre das Gegenteil von Vielfalt und betrifft nicht die Einnahmen.' }
+    erklaerung: 'Tourismus, Luftfahrt, Finanzen und Industrie sollen tragen, wenn die Nachfrage nach Öl zurückgeht oder der Preis fällt.'
+  - id: ricardo-vorteil
+    stufe: 4
+    thema: freihandel
+    art: wahl
+    frage: 'Land A braucht für ein Fass Wein 80 und für einen Ballen Tuch 90 Arbeitsstunden, Land B 120 und 100. Worauf sollte sich Land B nach Ricardo spezialisieren?'
+    antworten:
+      - { text: 'Auf Tuch, dort ist sein Nachteil am kleinsten', richtig: true }
+      - { text: 'Auf Wein, weil darin mehr Arbeit steckt', warum: 'Beim Wein ist der Rückstand am größten: 120 statt 80 Stunden.' }
+      - { text: 'Auf nichts, weil A in beidem günstiger ist', warum: 'Genau das widerlegte Ricardo. Entscheidend ist das Verhältnis der Kosten im eigenen Land.' }
+      - { text: 'Auf beides gleich viel, um unabhängig zu bleiben', warum: 'Das kann politisch gewollt sein, nutzt aber den Vorteil des Tauschs nicht.' }
+    erklaerung: 'In B kostet ein Ballen Tuch so viel Arbeit wie 0,83 Fass Wein, in A 1,125 Fass. Tuch ist in B also vergleichsweise billig, und beide gewinnen durch Tausch. Kosten für Umstellung und Arbeitslosigkeit enthält das Modell nicht.'
+  - id: bali-sickerrate
+    stufe: 2
+    thema: tourismusformen
+    art: zahl
+    frage: Ein Kettenhotel nimmt 2 Millionen Euro ein, die Sickerrate beträgt 51 Prozent. Wie viel Geld bleibt im Land?
+    loesung: 980000
+    toleranz: 0
+    einheit: Euro
+    erklaerung: '49 Prozent von 2.000.000 sind 980.000 Euro. In einfachen Unterkünften ohne Sterne wären es bei 8,8 Prozent Sickerrate 1.824.000 Euro je 2 Millionen, sie nehmen je Gast allerdings weniger ein.'
+  - id: indien-luecke
+    stufe: 3
+    thema: indien-dienste
+    art: wahl
+    frage: 'In Indien arbeiten rund 42 Prozent der Beschäftigten in der Landwirtschaft, sie trägt aber nur etwa 17 Prozent zur Wirtschaftsleistung bei. Was sagt das aus?'
+    antworten:
+      - { text: 'Je Person entsteht dort viel weniger Wert als in anderen Branchen', richtig: true }
+      - { text: 'Die Landwirtschaft erzeugt zu wenig, um das Land zu ernähren', warum: 'Die Anteile messen Arbeit und Geldwert. Indien führt sogar Getreide aus.' }
+      - { text: 'Die Statistik enthält einen Fehler, denn beide Anteile müssten gleich sein', warum: 'Gleich wären sie nur, wenn jede Arbeit gleich viel Wert schaffen würde.' }
+    erklaerung: 'Viele kleine Felder, wenig Maschinen und versteckte Arbeitslosigkeit drücken die Leistung je Person. In der Informationstechnik ist es umgekehrt: wenige Menschen, viel Umsatz.'

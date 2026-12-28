@@ -121,3 +121,11 @@
   quellen:
     - { titel: 'Natural Earth: Umgang mit umstrittenen Grenzen', url: https://www.naturalearthdata.com/about/disputed-boundaries-policy/ }
     - { titel: 'CShapes 2.0, ETH Zürich', url: https://icr.ethz.ch/data/cshapes/ }
+- id: raumkonzepte
+  titel: Vier Blicke auf denselben Raum
+  begriffe: [Raumkonzepte, Containerraum, Beziehungsraum, Wahrnehmungsraum, konstruierter Raum, Wardenga, Raumanalyse]
+  einfach: 'Einen Ort kann man vierfach betrachten: Was gibt es dort? Womit ist er verbunden? Wie erleben ihn verschiedene Menschen? Und wer erzählt was über ihn, und warum?'
+  text: 'Die Geographin Ute Wardenga unterscheidet vier Raumbegriffe. Der Container fragt, was in einem Gebiet vorhanden ist, auf Bali etwa Vulkane, Reisterrassen und Hotels. Der Beziehungsraum fragt nach Lage und Entfernungen, also nach Flügen aus Australien und Geld aus Jakarta. Der Wahrnehmungsraum fragt, wie Einzelne ihn sehen: Für Gäste ist die Insel ein Paradies, für Hotelangestellte der Arbeitsplatz. Der konstruierte Raum fragt, wer mit welcher Absicht über ihn spricht, zum Beispiel die Werbung mit ihrer Trauminsel. Keiner der Blicke ist der richtige. Erst zusammen ergeben sie eine gute Raumanalyse, und sie verraten, welche Fragen man bisher ausgelassen hat.'
+  verweis: { text: Das Beispiel Bali im Kapitel Tourismus, pfad: '/wirtschaft#tourismusformen' }
+  quellen:
+    - { titel: 'Ute Wardenga: Räume der Geographie (PDF)', url: https://gwb.schule.at/pluginfile.php/18412/mod_resource/content/1/Wardenga_R%C3%A4ume%20der%20Geographie.pdf }

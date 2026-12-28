@@ -8,7 +8,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 
 - **Globus** mit Relief über und unter Wasser. Der Meeresspiegel lässt sich von −11 000 bis +80 m verschieben. Dazu kommen Klimazonen, Platten, Erdbeben, Vulkane und ein Höhenprofil entlang jedes Breitenkreises.
 - **Weltkarte** mit 20 Ebenen, drei Kartenbildern, Kugelansicht und räumlichem Gelände. Sie misst Strecken und Flächen auf dem Ellipsoid, zeigt Höhe und Koordinaten, färbt Länder nach Kennzahlen, speichert Punkte und Ansichten und exportiert PNG und GeoJSON.
-- **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und zwölf Themen vom Passat bis zum Klimawandel.
+- **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und 20 Themen vom Passat bis zum Klimawandel.
 - **Geologie** mit Plattengrenzen, Plattenbewegung, Erdbeben und Vulkanen, Schnitten durch Subduktionszonen und dem Aufbau der Erde bis zum Mittelpunkt.
 - **Erdgeschichte** mit Karten der letzten 540 Millionen Jahre. Zu jedem heutigen Ort zeigt sie, wo er damals lag.
 - **Ozeane** mit Wassertemperatur, Salzgehalt, Meeresboden und Strömungen aus Bojendaten. Jede Stelle im Meer zeigt, wie warm und salzig es dort bis in die Tiefe ist.
@@ -19,6 +19,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 - **Politische Geografie**: Bündnisse und Staatsformen, Grenzen für jedes Jahr von 1886 bis 2019, Meereszonen, Antarktis und umstrittene Gebiete mit den Sichten der Beteiligten.
 - **Simulationen** zu Erdbebenwellen, Treibhauseffekt, Gletschern und Bevölkerung: Werte einstellen, abspielen, Ergebnis verfolgen. Jedes Modell nennt seine Gleichungen und Grenzen.
 - **Lernen** in vier Stufen: Länder, Hauptstädte, Flaggen und Umrisse üben, Klimadiagramme deuten, Aufgaben zu jedem Modul lösen. Jede Antwort wird erklärt, Falsches kommt wieder.
+- **Lehrplan** Erdkunde Saarland: Einführungsphase und Leistungskurs Punkt für Punkt mit Themen, Karten und Übungsrunden verknüpft.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln, Themen und Koordinaten.
 
