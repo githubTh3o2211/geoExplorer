@@ -73,6 +73,23 @@ export const Politikthema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['bund', 'form', 'aufbau', 'grenzen', 'meer', 'antarktis']), bund: slug.optional(), jahr: z.number().int().optional(), land: Staat.optional(), nah: z.boolean().optional() }).optional(),
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
 });
+const Aufgabenkern = z.strictObject({ id: slug, stufe: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]), frage: text, erklaerung: text, /** Kennung eines Themas im selben Modul */ thema: slug.optional() });
+/** Geschriebene Aufgabe eines Moduls. Jede falsche Antwort sagt, warum sie falsch ist. */
+export const Aufgabentext = z.discriminatedUnion('art', [
+  Aufgabenkern.extend({ art: z.literal('wahl'), antworten: z.array(z.strictObject({ text, richtig: z.literal(true).optional(), warum: text.optional() })).min(3).max(5).refine((l) => l.filter((a) => a.richtig).length === 1, 'genau eine richtige Antwort').refine((l) => l.every((a) => a.richtig || a.warum), 'jede falsche Antwort braucht `warum`') }),
+  Aufgabenkern.extend({ art: z.literal('zuordnung'), paare: z.array(z.tuple([text, text])).min(3).max(6) }),
+  Aufgabenkern.extend({ art: z.literal('folge'), von: text, bis: text, reihe: z.array(text).min(3).max(6) }),
+  Aufgabenkern.extend({ art: z.literal('zahl'), loesung: z.number(), toleranz: z.number().min(0), einheit: text }),
+  Aufgabenkern.extend({ art: z.literal('karte'), bereich: z.enum(['welt', 'europa', 'asien', 'afrika', 'nordamerika', 'suedamerika', 'ozeanien']).optional(), ziel: z.union([z.strictObject({ land: z.string().regex(/^[A-Z]{3}$/) }), z.strictObject({ ort: z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]), km: z.number().positive() })]) }),
+]);
+/** Aufgabensatz. `themen` nennt das Modul, zu dessen Themen die Aufgaben gehören. */
+export const Aufgabensatz = z.strictObject({ id: slug, titel: text, satz: text, modul: z.string().startsWith('/').optional(), quellen: z.array(Beleg).optional(), aufgaben: z.array(Aufgabentext).min(6) });
+export const Lernpfad = z.strictObject({ id: slug, titel: text, stufe: z.number().int().min(1).max(4), satz: text, schritte: z.array(z.strictObject({ text, pfad: z.string().startsWith('/') })).min(3) });
+export type Aufgabentext = z.infer<typeof Aufgabentext>;
+export type Aufgabensatz = z.infer<typeof Aufgabensatz>;
+export type Lernpfad = z.infer<typeof Lernpfad>;
+export const Klimaort = z.strictObject({ id: slug, name: text, land: text, ort: z.tuple([z.number(), z.number()]) });
+export type Klimaort = z.infer<typeof Klimaort>;
 export type Organisation = z.infer<typeof Organisation>;
 export type Konflikt = z.infer<typeof Konflikt>;
 export type Politikthema = z.infer<typeof Politikthema>;

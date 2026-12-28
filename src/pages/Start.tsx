@@ -62,6 +62,11 @@ export default function Start() {
         <ul className="themenliste">{MODULE.map((m) => <li key={m.pfad}><Link to={m.pfad}><span><strong>{m.titel}</strong><small>{m.satz}</small></span></Link></li>)}</ul>
       </section>
       <section className="abschnitt">
+        <h2>Lernen und üben</h2>
+        <p className="vorspann">Aufgaben von der Grundschule bis zur Universität, mit Erklärung zu jeder Antwort.</p>
+        <div className="reihe"><Link className="knopf haupt" to="/lernen">Zur Lernübersicht</Link><Link className="knopf" to="/quiz/laender">Länder finden</Link><Link className="knopf" to="/quiz/hauptstaedte">Hauptstädte üben</Link></div>
+      </section>
+      <section className="abschnitt">
         <h2>Kontinente</h2>
         <ul className="themenliste">{kontinente.map((k) => <li key={k.id}><Link to={`/kontinent/${k.id}`}><span><strong>{k.name}</strong><small>{k.satz}</small></span></Link></li>)}</ul>
       </section>

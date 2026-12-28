@@ -1,0 +1,115 @@
+id: leben
+titel: Lebensräume und Artenvielfalt
+satz: Wo Pflanzen und Tiere leben, warum das so ist und was sie bedroht.
+modul: /leben
+aufgaben:
+  - id: bergstufen
+    stufe: 1
+    thema: hoehenstufen
+    art: folge
+    frage: Du steigst in den Alpen vom Gipfel ins Tal. Was siehst du nacheinander?
+    von: Gipfel
+    bis: Tal
+    reihe: [Fels und Schnee, Gras und Zwergsträucher, Nadelwald, Laubwald]
+    erklaerung: 'Je höher man kommt, desto kälter wird es. Bäume wachsen in den Alpen nur bis etwa 1.500 bis 2.000 Meter.'
+  - id: meiste-arten
+    stufe: 1
+    thema: artenvielfalt
+    art: wahl
+    frage: Wo leben an Land die meisten Arten von Pflanzen und Tieren?
+    antworten:
+      - { text: In den feuchten Tropen, richtig: true }
+      - { text: An den Polen, warum: 'Dort ist es sehr kalt. Nur wenige Arten kommen damit zurecht.' }
+      - { text: In Deutschland, warum: 'Hier gibt es viele Arten, in tropischen Regenwäldern aber weit mehr.' }
+    erklaerung: 'Vom Äquator zu den Polen nimmt die Zahl der Arten in fast allen Gruppen ab. Wärme und viele Regentage helfen, und in den Tropen blieb es auch in Eiszeiten bewohnbar.'
+  - id: lebensraeume
+    stufe: 2
+    thema: klima-und-pflanzen
+    art: zuordnung
+    frage: Welches Klima gehört zu diesem Lebensraum?
+    paare: [[Tropischer Regenwald, das ganze Jahr warm und nass], [Savanne, warm mit Regenzeit und Trockenzeit], [Borealer Nadelwald, lange kalte Winter und kurze Sommer], [Wüste, sehr wenig Niederschlag]]
+    erklaerung: 'Temperatur und Niederschlag bestimmen in großen Zügen, was wächst. Boden, Feuer, Weidetiere und Menschen entscheiden mit.'
+  - id: kakteen
+    stufe: 2
+    thema: klima-und-pflanzen
+    art: wahl
+    frage: Kakteen in Amerika und Wolfsmilchgewächse in Afrika sehen sich ähnlich. Warum?
+    antworten:
+      - { text: 'Beide haben sich an Trockenheit angepasst', richtig: true }
+      - { text: 'Sie sind eng miteinander verwandt', warum: 'Sie gehören zu verschiedenen Pflanzenfamilien. Die Ähnlichkeit ist unabhängig entstanden.' }
+      - { text: 'Menschen haben sie so gezüchtet', warum: 'Die Form entstand in der Natur, lange vor jeder Züchtung.' }
+      - { text: 'Samen sind über den Atlantik geschwommen', warum: 'Dann wären sie verwandt. Das sind sie nicht.' }
+    erklaerung: 'Beide speichern Wasser im Stamm. Unter ähnlichen Bedingungen entwickeln sich oft ähnliche Formen, auch ohne Verwandtschaft. Biologen nennen das Konvergenz.'
+  - id: inselarten
+    stufe: 2
+    thema: inseln
+    art: wahl
+    frage: Warum sind Tiere auf entlegenen Inseln besonders oft bedroht?
+    antworten:
+      - { text: 'Sie sind gegen eingeschleppte Räuber kaum geschützt', richtig: true }
+      - { text: 'Auf Inseln gibt es ohnehin nur wenige besondere Arten', warum: 'Im Gegenteil: Bezogen auf die Fläche leben dort besonders viele Arten, die es sonst nirgends gibt.' }
+      - { text: 'Inseln gehen alle bald unter', warum: 'Flache Inseln sind durch den steigenden Meeresspiegel gefährdet, viele andere ragen hoch auf.' }
+      - { text: 'Dort gibt es kein Süßwasser', warum: 'Viele Inseln haben Bäche und Quellen. Das ist nicht der Hauptgrund.' }
+    erklaerung: 'Viele Inselarten haben sich ohne Räuber entwickelt. Kommen Ratten oder Katzen mit Schiffen, können sie sich nicht wehren. Auf einigen Inseln hat man die Eindringlinge wieder ganz entfernt.'
+  - id: ursachen
+    stufe: 3
+    thema: artensterben
+    art: folge
+    frage: Der Weltbiodiversitätsrat ordnet die Ursachen des Artenschwunds nach ihrer Wirkung. Wie lautet die Reihenfolge?
+    von: Stärkste Wirkung
+    bis: Schwächste Wirkung
+    reihe: [Veränderte Nutzung von Land und Meer, Direkte Ausbeutung wie Jagd und Fischerei, Klimawandel, Verschmutzung, Invasive Arten]
+    erklaerung: 'Die Reihenfolge gilt weltweit und im Durchschnitt. In einzelnen Gebieten sieht sie anders aus, auf Inseln spielen invasive Arten oft die größte Rolle.'
+  - id: wallace
+    stufe: 3
+    thema: tierreiche
+    art: wahl
+    frage: Zwischen Borneo und Sulawesi ändert sich die Tierwelt auf kurzer Strecke. Was ist der Grund?
+    antworten:
+      - { text: 'Tiefes Wasser trennte die Inseln auch in der Eiszeit', richtig: true }
+      - { text: 'Dort ändert sich das Klima plötzlich', warum: 'Beide Inseln liegen am Äquator und sind warm und feucht.' }
+      - { text: 'Menschen haben die Tiere getrennt', warum: 'Der Unterschied ist viel älter als der Einfluss des Menschen.' }
+      - { text: 'Sulawesi ist erst vor Kurzem aus dem Meer aufgetaucht', warum: 'Entscheidend ist nicht das Alter der Insel, sondern dass sie nie mit dem Festland verbunden war.' }
+    erklaerung: 'Als der Meeresspiegel tief lag, war Borneo mit Asien verbunden. Sulawesi blieb getrennt. Alfred Russel Wallace beschrieb diese Grenze im 19. Jahrhundert, nach ihm ist sie benannt.'
+  - id: leere-karte
+    stufe: 3
+    thema: verbreitung
+    art: wahl
+    frage: Auf einer Karte mit Fundpunkten einer Vogelart ist ein großes Gebiet leer. Was weißt du sicher?
+    antworten:
+      - { text: 'Dort hat niemand einen Fund gemeldet', richtig: true }
+      - { text: 'Die Art kommt dort nicht vor', warum: 'Vielleicht hat nur niemand gesucht. Ein leerer Fleck belegt keine Abwesenheit.' }
+      - { text: 'Die Art ist dort ausgestorben', warum: 'Dafür bräuchte man ältere Nachweise und eine gezielte Suche ohne Fund.' }
+      - { text: 'Das Klima ist dort für die Art ungeeignet', warum: 'Das ist eine Vermutung. Die Karte allein sagt darüber nichts.' }
+    erklaerung: 'In reichen, dicht besiedelten Ländern wird viel gemeldet, anderswo wenig. Fachleute prüfen Funde und schätzen Lücken ab, bevor sie ein Verbreitungsgebiet zeichnen.'
+  - id: art-flaeche
+    stufe: 4
+    thema: artenvielfalt
+    art: zahl
+    frage: Zwischen Artenzahl S und Fläche A gilt oft näherungsweise S = c · A^z. Die Fläche eines Lebensraums schrumpft auf ein Sechzehntel, z ist 0,25. Welcher Anteil der Arten bleibt nach diesem Modell?
+    loesung: 50
+    toleranz: 0.5
+    einheit: Prozent
+    erklaerung: 'Ein Sechzehntel hoch 0,25 ist ein Halb. Die Artenzahl sinkt also viel langsamer als die Fläche. Das Modell sagt nichts darüber, welche Arten verschwinden und wie schnell.'
+  - id: regionen-vergleichen
+    stufe: 4
+    thema: artenvielfalt
+    art: wahl
+    frage: Region A hat 900 Baumarten, Region B nur 600. A ist zwanzigmal so groß. Was darfst du daraus schließen?
+    antworten:
+      - { text: 'Ohne Rücksicht auf Fläche und Erfassung wenig', richtig: true }
+      - { text: 'A ist artenreicher je Quadratkilometer', warum: 'Je Fläche liegt B sogar weit vorn: 600 Arten auf einem Zwanzigstel des Gebiets.' }
+      - { text: 'B ist zwanzigmal so artenreich wie A', warum: 'Die Artenzahl wächst nicht im gleichen Maß wie die Fläche. Einfaches Teilen überschätzt kleine Gebiete.' }
+      - { text: 'In A ist das Klima günstiger', warum: 'Der Unterschied kann allein von der Fläche oder von besserer Erfassung kommen.' }
+    erklaerung: 'Größere Gebiete enthalten schon wegen ihrer Fläche mehr Arten, und gut erforschte wirken reicher. Ein fairer Vergleich nutzt gleich große Probeflächen oder rechnet den Einfluss von Fläche und Suchaufwand heraus.'
+  - id: schutzflaeche
+    stufe: 4
+    thema: schutzgebiete
+    art: wahl
+    frage: Ein Staat stellt 30 Prozent seiner Fläche unter Schutz, vor allem Eis und Hochgebirge. Wie ist das zu bewerten?
+    antworten:
+      - { text: 'Die Fläche allein sagt wenig über die Wirkung', richtig: true }
+      - { text: 'Das Ziel von Kunming und Montreal ist sicher erfüllt', warum: 'Das Ziel verlangt wirksamen Schutz und nennt artenreiche Gebiete ausdrücklich. Die Prozentzahl genügt nicht.' }
+      - { text: 'Schutzgebiete sind grundsätzlich nutzlos', warum: 'Gut gewählte und betreute Gebiete bewahren Arten. Es kommt auf Lage und Betreuung an.' }
+      - { text: 'Hochgebirge brauchen keinen Schutz', warum: 'Auch dort leben besondere Arten. Es fehlen hier aber andere Lebensräume.' }
+    erklaerung: 'Oft wird geschützt, was ohnehin kaum genutzt wird. Wichtig ist, ob alle Lebensräume vertreten sind, ob die Gebiete verbunden sind und ob sie wirklich betreut werden.'

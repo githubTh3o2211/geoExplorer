@@ -1,0 +1,108 @@
+id: wirtschaft
+titel: Wirtschaft, Energie und Verkehr
+satz: Arbeit, Wohlstand, Rohstoffe, Handel und Transport.
+modul: /wirtschaft
+aufgaben:
+  - id: bereiche
+    stufe: 1
+    thema: sektoren
+    art: zuordnung
+    frage: Zu welchem Bereich der Wirtschaft gehört das?
+    paare: [[Bauernhof, Landwirtschaft und Rohstoffe], [Autofabrik, Industrie und Bau], [Krankenhaus, Dienstleistungen], [Schule, Dienstleistungen]]
+    erklaerung: 'Der erste Bereich gewinnt etwas aus der Natur, der zweite stellt Dinge her, der dritte tut etwas für andere Menschen.'
+  - id: schiffe
+    stufe: 1
+    thema: seehandel
+    art: wahl
+    frage: Warum fahren so viele Waren mit dem Schiff um die Welt?
+    antworten:
+      - { text: Es ist je Tonne sehr billig, richtig: true }
+      - { text: Schiffe sind schneller als Flugzeuge, warum: 'Schiffe sind langsam. Von Asien nach Europa brauchen sie Wochen.' }
+      - { text: Andere Fahrzeuge sind verboten, warum: 'Flugzeuge, Züge und Lastwagen befördern auch Waren, aber viel weniger Gewicht über weite Strecken.' }
+    erklaerung: 'Ein großes Schiff trägt Tausende Container auf einmal. Über 80 Prozent des Warenhandels, gemessen am Gewicht, gehen über See.'
+  - id: suezkanal
+    stufe: 2
+    thema: seehandel
+    art: karte
+    frage: Dieser Kanal erspart Schiffen zwischen Europa und Asien den Weg um Afrika. Wo liegt der Suezkanal?
+    bereich: welt
+    ziel: { ort: [32.35, 30.5], km: 600 }
+    erklaerung: 'Der Suezkanal liegt in Ägypten und verbindet das Mittelmeer mit dem Roten Meer. Ist die Durchfahrt gefährlich oder blockiert, fahren viele Schiffe um das Kap der Guten Hoffnung.'
+  - id: stromquellen
+    stufe: 2
+    thema: strom
+    art: zuordnung
+    frage: Woher kommt dort der meiste Strom?
+    paare: [[Norwegen, Wasserkraft], [Frankreich, Kernkraft], [Polen, Kohle], [Golfstaaten, Öl und Gas]]
+    erklaerung: 'Norwegen hat Gebirge und viel Regen. Frankreich hat früh viele Kernkraftwerke gebaut. In Polen liegt Kohle im Boden, am Golf Öl und Gas.'
+  - id: hunger
+    stufe: 2
+    thema: landwirtschaft
+    art: wahl
+    frage: Was ist meist der Grund, wenn Menschen hungern?
+    antworten:
+      - { text: 'Armut, Krieg, Dürre und hohe Preise', richtig: true }
+      - { text: 'Auf der Welt wächst nicht genug Nahrung', warum: 'Weltweit gibt es genug. Viele Menschen kommen nur nicht an das Essen oder können es nicht bezahlen.' }
+      - { text: 'Die Menschen kennen keine Landwirtschaft', warum: 'Viele Hungernde leben selbst von der Landwirtschaft.' }
+      - { text: 'Es wird zu viel gehandelt', warum: 'Handel kann Mangel ausgleichen. Er kann aber auch Preise nach oben treiben, er ist nicht die Hauptursache.' }
+    erklaerung: '2025 hungerten nach Schätzung der Vereinten Nationen rund 645 Millionen Menschen, 7,8 Prozent der Menschheit. Oft wirken mehrere Ursachen zusammen.'
+  - id: bip-je-kopf
+    stufe: 2
+    thema: wohlstand
+    art: zahl
+    frage: Ein Land erwirtschaftet im Jahr 600 Milliarden Dollar und hat 12 Millionen Einwohner. Wie hoch ist das Bruttoinlandsprodukt je Kopf?
+    loesung: 50000
+    toleranz: 0
+    einheit: Dollar
+    erklaerung: '600.000 Millionen geteilt durch 12 Millionen ergibt 50.000 Dollar. Der Wert ist ein Durchschnitt und sagt nicht, wie das Geld verteilt ist.'
+  - id: irland
+    stufe: 3
+    thema: wohlstand
+    art: wahl
+    frage: Irland hat ein sehr hohes Bruttoinlandsprodukt je Kopf. Warum lebt man dort nicht im selben Maß besser als in Nachbarländern?
+    antworten:
+      - { text: 'Gewinne großer Konzerne zählen mit', richtig: true }
+      - { text: 'Irland zählt Hausarbeit mit', warum: 'Unbezahlte Hausarbeit gehört in keinem Land zum Bruttoinlandsprodukt.' }
+      - { text: 'Die Einwohnerzahl ist unbekannt', warum: 'Sie ist gut bekannt. Das Problem liegt bei dem, was im Zähler steht.' }
+      - { text: 'Das Bruttoinlandsprodukt misst nur den Export', warum: 'Es umfasst alle Waren und Dienste, die im Land entstehen.' }
+    erklaerung: 'Viele Firmen aus dem Ausland verbuchen Gewinne in Irland, das Geld fließt aber zum großen Teil an Eigentümer anderswo. In Luxemburg zählt die Arbeit von Pendlern mit, die nicht im Land wohnen.'
+  - id: primaerenergie
+    stufe: 3
+    thema: energie
+    art: zahl
+    frage: Ein Kohlekraftwerk wandelt 40 Prozent der Energie in Strom um. Wie viel Primärenergie braucht es für 100 Kilowattstunden Strom?
+    loesung: 250
+    toleranz: 0
+    einheit: Kilowattstunden
+    erklaerung: '100 geteilt durch 0,4 ergibt 250. Die übrigen 150 Kilowattstunden gehen als Wärme verloren, wenn niemand sie nutzt. In der Primärenergie sind sie enthalten.'
+  - id: handelsquote
+    stufe: 3
+    thema: globalisierung
+    art: wahl
+    frage: In Singapur ist der Außenhandel größer als das Bruttoinlandsprodukt. Wie ist das möglich?
+    antworten:
+      - { text: 'Viele Waren werden eingeführt und wieder ausgeführt', richtig: true }
+      - { text: 'Singapur macht hohe Schulden', warum: 'Schulden erklären das nicht. Ausfuhren und Einfuhren werden beide mit ihrem vollen Wert gezählt.' }
+      - { text: 'Die Zahl ist falsch, mehr als 100 Prozent geht nicht', warum: 'Handel misst den vollen Warenwert, das Bruttoinlandsprodukt nur den Wert, der im Land dazukommt.' }
+      - { text: 'In Singapur kauft niemand im eigenen Land ein', warum: 'Es gibt einen Binnenmarkt, er ist nur klein im Verhältnis zum Hafen.' }
+    erklaerung: 'Eine Ware kann mit vollem Wert erst als Einfuhr und dann als Ausfuhr zählen, auch wenn im Land wenig dazukommt. Große Länder wie die USA handeln viel im Inneren und haben deshalb einen kleineren Anteil.'
+  - id: konzentration
+    stufe: 4
+    thema: rohstoffe
+    art: zahl
+    frage: Der Herfindahl-Hirschman-Index ist die Summe der quadrierten Marktanteile in Prozent. Drei Länder fördern 70, 20 und 10 Prozent eines Rohstoffs. Wie hoch ist er?
+    loesung: 5400
+    toleranz: 0
+    einheit: Punkte
+    erklaerung: '4.900 plus 400 plus 100 ergibt 5.400. Der höchste mögliche Wert ist 10.000, dann liefert ein einziges Land alles. Das Quadrat betont große Anteile und damit die Abhängigkeit.'
+  - id: rohstoffreichtum
+    stufe: 4
+    thema: rohstoffe
+    art: wahl
+    frage: Welche Aussage über Rohstoffreichtum und Wohlstand ist am besten belegt?
+    antworten:
+      - { text: 'Es kommt stark auf Institutionen an', richtig: true }
+      - { text: 'Rohstoffe machen ein Land immer reich', warum: 'Schwankende Preise, Korruption und Konflikte können die übrige Wirtschaft bremsen.' }
+      - { text: 'Rohstoffe machen ein Land immer arm', warum: 'Norwegen und Botsuana sprechen dagegen.' }
+      - { text: 'Rohstoffe haben keinen Einfluss auf die Wirtschaft', warum: 'Sie prägen Ausfuhr, Staatseinnahmen und Wechselkurs, nur eben nicht überall in dieselbe Richtung.' }
+    erklaerung: 'Man spricht vom Rohstofffluch, wenn reiche Lagerstätten der Entwicklung schaden. Zwangsläufig ist er nicht. Einzelne Beispiele beweisen allerdings noch keine Regel, dafür braucht es Vergleiche vieler Länder.'

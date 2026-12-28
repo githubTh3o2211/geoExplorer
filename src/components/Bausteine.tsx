@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
 import { aendere, useNutzer } from '../app/store';
-import { klima, quelle } from '../content';
+import { MODULE, aufgabensaetze, klima, quelle } from '../content';
 import { KENNZAHLEN, wertText } from '../content/kennzahlen';
 import type { Kennzahl, Land, Wert } from '../content/laender';
 import type { Thema } from '../content/schema';
@@ -43,8 +43,8 @@ export function Stufenwahl({ titel }: { titel: string }) {
 }
 /** Text eines Themas in der gewählten Stufe, dann Zusätze des Moduls, dann Quellen */
 export function Themenseite({ thema, children }: { thema: Thema; children?: ReactNode }) {
-  const { stufe } = useNutzer();
-  return <div className="block"><div className="lesetext"><p>{stufe === 'einfach' ? thema.einfach : thema.text}</p></div>{children}<ul className="quellen klein">{thema.quellen.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.titel}</a></li>)}</ul></div>;
+  const { stufe } = useNutzer(), modul = MODULE.find((m) => (m.themen as Thema[]).includes(thema))?.pfad, satz = aufgabensaetze.find((s) => s.modul === modul && s.aufgaben.some((a) => a.thema === thema.id)), n = satz?.aufgaben.filter((a) => a.thema === thema.id).length;
+  return <div className="block"><div className="lesetext"><p>{stufe === 'einfach' ? thema.einfach : thema.text}</p></div>{children}{satz && <p><Link to={`/quiz/${satz.id}?thema=${thema.id}`}>{n === 1 ? 'Eine Aufgabe' : `${n} Aufgaben`} zu diesem Thema</Link></p>}<ul className="quellen klein">{thema.quellen.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.titel}</a></li>)}</ul></div>;
 }
 
 export const Flagge = ({ land, gross = false }: { land: Pick<Land, 'id' | 'name' | 'ohneFlagge'>; gross?: boolean }) => (land.ohneFlagge ? null : <img className={gross ? 'flagge gross' : 'flagge'} src={`/geo/flaggen/${land.id}.svg`} alt={gross ? `Flagge: ${land.name}` : ''} loading={gross ? 'eager' : 'lazy'} />);

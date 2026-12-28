@@ -1,0 +1,109 @@
+id: geologie
+titel: Geologie und Landschaftsformen
+satz: Platten, Vulkane, Erdbeben, Gesteine und die Formung der Oberfläche.
+modul: /geologie
+aufgaben:
+  - id: lava
+    stufe: 1
+    thema: vulkanismus
+    art: wahl
+    frage: Wie heißt geschmolzenes Gestein, das aus einem Vulkan fließt?
+    antworten:
+      - { text: Lava, richtig: true }
+      - { text: Magma, warum: 'So heißt die Schmelze, solange sie noch unter der Erdoberfläche ist.' }
+      - { text: Moräne, warum: 'Eine Moräne ist Schutt, den ein Gletscher abgelagert hat.' }
+    erklaerung: 'Unter der Erde heißt die Schmelze Magma, an der Oberfläche Lava. Dünnflüssige Lava fließt weit und baut flache Vulkane, zähe Lava bricht oft heftig aus.'
+  - id: sandwueste
+    stufe: 1
+    thema: wuesten
+    art: wahl
+    frage: Bestehen Wüsten vor allem aus Sanddünen?
+    antworten:
+      - { text: 'Nein, Dünen bedecken nur einen kleineren Teil', richtig: true }
+      - { text: 'Ja, jede Wüste ist voller Dünen', warum: 'Fast die Hälfte der Wüstenflächen ist steinig.' }
+      - { text: 'Nein, in Wüsten gibt es nur Steine und gar keinen Sand', warum: 'Es gibt große Dünengebiete, sie sind nur nicht die Regel.' }
+    erklaerung: 'Wüste heißt ein Gebiet, weil es sehr trocken ist. Der Wind bläst das feine Material oft weg, zurück bleiben Steine.'
+  - id: plattengrenzen
+    stufe: 2
+    thema: plattentektonik
+    art: zuordnung
+    frage: Was geschieht hier an der Plattengrenze?
+    paare: [[Island, Platten entfernen sich], [Himalaya, Kontinente stoßen zusammen], [San-Andreas-Verwerfung, Platten gleiten seitlich vorbei], [Japan, eine Platte taucht ab]]
+    erklaerung: 'Auf Island ragt der Rücken des Atlantiks über das Meer. Am Himalaya trifft Indien auf Eurasien. In Kalifornien schieben sich zwei Platten aneinander vorbei, vor Japan sinkt Meeresboden in den Mantel.'
+  - id: hawaii
+    stufe: 2
+    thema: hotspots
+    art: karte
+    frage: Diese Inselkette mit Vulkanen liegt weit weg von jeder Plattengrenze. Wo liegt Hawaii?
+    bereich: welt
+    ziel: { ort: [-155.6, 19.6], km: 1000 }
+    erklaerung: 'Hawaii liegt mitten auf der Pazifischen Platte. Die Vulkane speist ein Hotspot, eine heiße Stelle im Mantel. Die Platte wandert darüber nach Nordwesten.'
+  - id: gesteine
+    stufe: 2
+    thema: gesteinskreislauf
+    art: zuordnung
+    frage: Zu welcher Gruppe gehört das Gestein?
+    paare: [[Granit, magmatisch], [Sandstein, Sedimentgestein], [Marmor, metamorph], [Basalt, magmatisch], [Gneis, metamorph]]
+    erklaerung: 'Granit und Basalt erstarren aus Schmelze. Sandstein ist verfestigter Sand. Marmor und Gneis entstehen unter Druck und Hitze, ohne zu schmelzen.'
+  - id: trogtal
+    stufe: 2
+    thema: gletscher
+    art: wahl
+    frage: Ein Tal im Gebirge hat einen Querschnitt wie ein U. Was hat es geformt?
+    antworten:
+      - { text: Ein Gletscher, richtig: true }
+      - { text: Ein junger Gebirgsbach, warum: 'Bäche mit starkem Gefälle schneiden enge Täler ein, die wie ein V aussehen.' }
+      - { text: Der Wind, warum: 'Wind trägt feines Material fort, formt aber keine großen Gebirgstäler.' }
+      - { text: Ein Erdbeben, warum: 'Beben können Bergstürze auslösen. Eine breite, runde Talform entsteht so nicht.' }
+    erklaerung: 'Eis füllt das ganze Tal aus und schleift mit den Steinen darin auch die Seiten ab. So entsteht ein Trogtal. Überflutet es das Meer, spricht man von einem Fjord.'
+  - id: korngroessen
+    stufe: 3
+    thema: erosion
+    art: folge
+    frage: Ein Fluss wird langsamer. In welcher Reihenfolge lagert er sein Material ab?
+    von: Zuerst
+    bis: Zuletzt
+    reihe: [Kies, Sand, Schluff, Ton]
+    erklaerung: 'Schnelles Wasser trägt auch grobes Material. Lässt die Kraft nach, bleibt das Gröbste zuerst liegen. Ton sinkt so langsam, dass er sich erst in fast stillem Wasser absetzt.'
+  - id: magnitude
+    stufe: 3
+    thema: erdbeben
+    art: wahl
+    frage: Wie viel mehr Energie setzt ein Beben der Magnitude 8 frei als eines der Magnitude 6?
+    antworten:
+      - { text: Rund das 1.000-Fache, richtig: true }
+      - { text: Rund das 64-Fache, warum: 'Hier wurde 32 mit 2 malgenommen. Jede Stufe multipliziert aber erneut mit 32.' }
+      - { text: Rund das 32-Fache, warum: 'Das gilt für eine Stufe, hier sind es zwei.' }
+      - { text: Rund das Doppelte, warum: 'Die Skala zählt nicht gleichmäßig. Eine Stufe mehr ist schon rund 32-mal so viel Energie.' }
+    erklaerung: 'Je Stufe steigt die Energie auf rund das 32-Fache. Zwei Stufen ergeben 32 mal 32, also rund 1.000.'
+  - id: plattentempo
+    stufe: 3
+    thema: hotspots
+    art: zahl
+    frage: Ein erloschener Vulkan ist 5 Millionen Jahre alt und liegt 450 Kilometer von dem Hotspot entfernt, über dem er entstand. Wie schnell wandert die Platte, wenn der Hotspot fest liegt?
+    loesung: 9
+    toleranz: 0.1
+    einheit: Zentimeter im Jahr
+    erklaerung: '450 Kilometer sind 45 Millionen Zentimeter. Geteilt durch 5 Millionen Jahre ergibt das 9 Zentimeter im Jahr. Die Zahlen sind ein Rechenbeispiel. Ob Hotspots wirklich fest liegen, wird erforscht.'
+  - id: magma-subduktion
+    stufe: 4
+    thema: subduktion
+    art: wahl
+    frage: Weshalb entsteht über einer abtauchenden Platte Magma?
+    antworten:
+      - { text: 'Wasser aus der Platte senkt den Schmelzpunkt', richtig: true }
+      - { text: 'Der steigende Druck bringt den Mantel zum Schmelzen', warum: 'Höherer Druck hebt den Schmelzpunkt von trockenem Mantelgestein an.' }
+      - { text: 'Die abtauchende Platte ist heißer als ihre Umgebung', warum: 'Sie ist alt und kühl. Gerade deshalb ist sie dicht genug, um zu sinken.' }
+      - { text: 'Unter jeder Subduktionszone liegt ein Hotspot', warum: 'Hotspots sind von Plattengrenzen unabhängig.' }
+    erklaerung: 'Minerale der ozeanischen Platte geben beim Abtauchen Wasser ab. Es steigt in den heißen Mantelkeil darüber, der dadurch bei niedrigerer Temperatur teilweise schmilzt. So entstehen Vulkanketten wie in Japan oder den Anden.'
+  - id: hebung-abtragung
+    stufe: 4
+    thema: gebirgsbildung
+    art: wahl
+    frage: Ein Gebirge hebt sich seit Langem um 5 Millimeter im Jahr, seine mittlere Höhe bleibt gleich. Was folgt daraus?
+    antworten:
+      - { text: 'Es wird im Mittel ebenso schnell abgetragen', richtig: true }
+      - { text: 'Die Hebung muss falsch gemessen sein, sonst wäre es höher', warum: 'Gesteinshebung und Höhenänderung sind zwei verschiedene Größen. Beide Angaben passen zusammen.' }
+      - { text: 'Das Gebirge ist alt und inaktiv', warum: 'Eine Hebung von 5 Millimetern im Jahr spricht für rege Bewegung.' }
+      - { text: 'Es gibt dort keine Erosion', warum: 'Ohne Abtragung würde das Gebirge in tausend Jahren im Mittel um 5 Meter höher.' }
+    erklaerung: 'Die Höhe ergibt sich aus Hebung minus Abtragung. Halten sich beide die Waage, bleibt sie gleich, obwohl ständig neues Gestein nach oben kommt. Fachleute sprechen von einem Fließgleichgewicht.'

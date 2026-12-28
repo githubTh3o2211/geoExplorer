@@ -1,0 +1,109 @@
+id: bevoelkerung
+titel: Bevölkerung und Siedlungen
+satz: Wo Menschen leben, wie viele es werden, warum sie umziehen.
+modul: /bevoelkerung
+aufgaben:
+  - id: aegypten
+    stufe: 1
+    thema: verteilung
+    art: wahl
+    frage: Wo wohnen in Ägypten fast alle Menschen?
+    antworten:
+      - { text: Am Nil, richtig: true }
+      - { text: Mitten in der Wüste, warum: 'Dort fehlt das Wasser zum Leben und für Felder.' }
+      - { text: Gleichmäßig im ganzen Land, warum: 'Der größte Teil des Landes ist fast unbewohnt.' }
+    erklaerung: 'Der Fluss bringt Wasser, und an seinen Ufern ist der Boden fruchtbar. Deshalb drängen sich die Menschen auf einem schmalen Streifen.'
+  - id: megastadt
+    stufe: 1
+    thema: megastaedte
+    art: wahl
+    frage: Was ist eine Megastadt?
+    antworten:
+      - { text: Eine Stadt mit mindestens 10 Millionen Menschen, richtig: true }
+      - { text: Die Hauptstadt eines Landes mit sehr viel Fläche, warum: 'Viele Hauptstädte sind viel kleiner. Es zählt nur die Zahl der Menschen.' }
+      - { text: Eine Stadt mit sehr hohen Häusern, warum: 'Hochhäuser gibt es auch in kleineren Städten.' }
+    erklaerung: 'Im Jahr 2025 gab es 33 Megastädte, 19 davon in Asien. In Deutschland gibt es keine.'
+  - id: jakarta
+    stufe: 2
+    thema: megastaedte
+    art: karte
+    frage: Jakarta ist nach der Zählung der Vereinten Nationen von 2025 die größte Stadt der Welt. Wo liegt sie?
+    bereich: asien
+    ziel: { ort: [106.85, -6.2], km: 600 }
+    erklaerung: 'Jakarta liegt auf der Insel Java in Indonesien, südlich des Äquators. In der Stadt und ihrem dicht bebauten Umland leben fast 42 Millionen Menschen.'
+  - id: altersaufbau
+    stufe: 2
+    thema: altern
+    art: zuordnung
+    frage: Was verrät die Form einer Bevölkerungspyramide?
+    paare: [[Breite Basis, viele Geburten], [Schmale Basis, wenige Geburten], [Ausbuchtung in der Mitte, geburtenstarke Jahrgänge], [Einschnitt, Krieg oder Krise]]
+    erklaerung: 'Jeder Balken steht für eine Altersgruppe. Weil alle älter werden, wandern Ausbuchtungen und Einschnitte mit den Jahren nach oben.'
+  - id: dichte
+    stufe: 2
+    thema: verteilung
+    art: zahl
+    frage: In einem Land leben 8 Millionen Menschen auf 40.000 Quadratkilometern. Wie hoch ist die Bevölkerungsdichte?
+    loesung: 200
+    toleranz: 0
+    einheit: Einwohner je km²
+    erklaerung: '8.000.000 geteilt durch 40.000 ergibt 200. Der Wert ist ein Durchschnitt. Ob die Menschen verteilt oder an einer Küste gedrängt leben, zeigt er nicht.'
+  - id: wachstum-ursache
+    stufe: 2
+    thema: weltbevoelkerung
+    art: wahl
+    frage: Warum hat sich die Weltbevölkerung seit 1950 mehr als verdreifacht?
+    antworten:
+      - { text: 'Viel weniger Menschen sterben früh', richtig: true }
+      - { text: 'Frauen bekommen heute mehr Kinder als früher', warum: 'Es sind weniger: Die Zahl sank von fast 5 auf etwa 2,2 Kinder je Frau.' }
+      - { text: 'Viele Menschen sind eingewandert', warum: 'Wanderung verteilt Menschen neu, die Zahl auf der ganzen Welt ändert sie nicht.' }
+      - { text: 'Früher wurde falsch gezählt', warum: 'Ältere Zahlen sind unsicherer, eine Verdreifachung erklärt das nicht.' }
+    erklaerung: 'Sauberes Wasser, bessere Ernährung und Medizin haben die Sterblichkeit gesenkt. Die Zahl der Geburten je Frau sinkt erst mit Verzögerung.'
+  - id: uebergang-phasen
+    stufe: 3
+    thema: uebergang
+    art: folge
+    frage: Ordne die Phasen im Modell des demografischen Übergangs.
+    von: Anfang
+    bis: Ende
+    reihe: [Geburten- und Sterbeziffer sind hoch, Die Sterbeziffer sinkt und die Geburtenziffer bleibt hoch, Auch die Geburtenziffer sinkt, Beide Ziffern sind niedrig]
+    erklaerung: 'Die Bevölkerung wächst am stärksten, solange die Schere zwischen beiden Ziffern weit offen ist. Das Modell beschreibt einen häufigen Verlauf, es ist kein Gesetz.'
+  - id: binnenvertriebene
+    stufe: 3
+    thema: flucht
+    art: zahl
+    frage: Ende 2025 waren rund 117,8 Millionen Menschen gewaltsam vertrieben, 68,7 Millionen davon innerhalb ihres Landes. Welcher Anteil ist das?
+    loesung: 58.3
+    toleranz: 0.6
+    einheit: Prozent
+    erklaerung: '68,7 geteilt durch 117,8 ergibt 0,583. Mehr als die Hälfte der Vertriebenen überquert also keine Staatsgrenze und gilt deshalb nicht als Flüchtling im Sinn der Genfer Konvention.'
+  - id: junge-bevoelkerung
+    stufe: 3
+    thema: weltbevoelkerung
+    art: wahl
+    frage: In einem Land sinkt die Kinderzahl auf 2,1 je Frau. Warum wächst die Bevölkerung trotzdem noch jahrzehntelang?
+    antworten:
+      - { text: 'Viele junge Menschen kommen erst ins Elternalter', richtig: true }
+      - { text: 'Bei 2,1 Kindern ist jede Generation viel größer als die vorige', warum: 'Rund 2,1 Kinder ersetzen eine Generation gerade. Das Wachstum kommt aus dem Altersaufbau.' }
+      - { text: 'Weil niemand mehr stirbt', warum: 'Es sterben weiterhin Menschen. In einer jungen Bevölkerung sind es im Verhältnis nur wenige.' }
+      - { text: 'Weil die Statistik immer hinterherhinkt', warum: 'Der Effekt ist wirklich und keine Verzögerung beim Zählen.' }
+    erklaerung: 'War die Kinderzahl früher hoch, gibt es viele junge Menschen. Auch wenn jedes Paar nur zwei Kinder bekommt, kommen eine Weile mehr zur Welt, als alte Menschen sterben.'
+  - id: verdopplung
+    stufe: 4
+    thema: weltbevoelkerung
+    art: zahl
+    frage: Eine Bevölkerung wächst gleichbleibend um 2 Prozent im Jahr. Nach wie vielen Jahren hat sie sich verdoppelt?
+    loesung: 35
+    toleranz: 1
+    einheit: Jahre
+    erklaerung: 'ln 2 geteilt durch ln 1,02 ergibt 35,0. Als Faustregel teilt man 70 durch die Wachstumsrate in Prozent. In der Wirklichkeit bleibt eine Rate selten so lange gleich.'
+  - id: staedtische-bevoelkerung
+    stufe: 4
+    thema: verstaedterung
+    art: wahl
+    frage: Eine Quelle nennt 45 Prozent Stadtbevölkerung für die Welt im Jahr 2025, eine andere 58 Prozent. Was ist die wahrscheinlichste Erklärung?
+    antworten:
+      - { text: 'Sie grenzen Städte verschieden ab', richtig: true }
+      - { text: 'Eine Quelle hat sich verrechnet', warum: 'Beide Zahlen lassen sich begründen. Sie messen nicht dasselbe.' }
+      - { text: 'In dem Jahr sind sehr viele Menschen umgezogen', warum: 'So große Verschiebungen brauchen Jahrzehnte.' }
+      - { text: 'Eine Quelle zählt nur Megastädte', warum: 'In Megastädten lebt nur ein kleiner Teil der Menschheit, das ergäbe viel weniger als 45 Prozent.' }
+    erklaerung: 'Die Vereinten Nationen nutzen seit 2025 eine einheitliche Abgrenzung nach Dichte und Größe, danach sind es 45 Prozent. Zählt man, was die Staaten selbst Stadt nennen, kommt man auf etwa 58 Prozent. Vergleiche nie Werte mit verschiedener Definition.'

@@ -1,0 +1,115 @@
+id: klima
+titel: Klima und Wetter
+satz: Jahreszeiten, Klimazonen, Wind, Niederschlag und Klimawandel.
+modul: /klima
+quellen:
+  - { titel: 'NASA Space Place: What Causes the Seasons?', url: https://spaceplace.nasa.gov/seasons/en/ }
+aufgaben:
+  - id: wetter-oder-klima
+    stufe: 1
+    thema: wetter-und-klima
+    art: wahl
+    frage: Welcher Satz beschreibt das Klima?
+    antworten:
+      - { text: 'In Rom sind die Sommer meist warm und trocken', richtig: true }
+      - { text: 'Heute Nachmittag zieht ein kräftiges Gewitter auf', warum: 'Das ist Wetter: ein Ort, ein Zeitpunkt.' }
+      - { text: 'Gestern lag Schnee auf der Straße', warum: 'Auch das ist Wetter. Ein einzelner Tag sagt wenig über das Klima.' }
+    erklaerung: 'Klima fasst das Wetter über lange Zeit zusammen, meist über 30 Jahre. Das Wort „meist“ ist ein guter Hinweis darauf.'
+  - id: jahreszeiten
+    stufe: 1
+    art: wahl
+    frage: Warum gibt es bei uns Sommer und Winter?
+    antworten:
+      - { text: Die Achse der Erde steht schräg, richtig: true }
+      - { text: Die Erde ist im Sommer näher an der Sonne, warum: 'Anfang Januar ist die Erde der Sonne am nächsten. Dann ist bei uns Winter.' }
+      - { text: Die Sonne scheint im Winter schwächer, warum: 'Die Sonne strahlt fast gleich stark. Im Winter steht sie bei uns aber tiefer, und die Tage sind kürzer.' }
+    erklaerung: 'Im Sommer ist unsere Hälfte der Erde der Sonne zugeneigt. Die Sonne steht höher und scheint länger. Auf der Südhalbkugel ist dann Winter.'
+  - id: berggipfel
+    stufe: 2
+    thema: temperatur
+    art: zahl
+    frage: Im Tal auf 500 Metern Höhe sind es 20 °C. Wie warm ist es auf dem Gipfel in 2.500 Metern, wenn es je Kilometer um 6,5 °C kälter wird?
+    loesung: 7
+    toleranz: 0.2
+    einheit: °C
+    erklaerung: 'Der Höhenunterschied beträgt 2 Kilometer. Zweimal 6,5 °C sind 13 °C, und 20 minus 13 ergibt 7. An einzelnen Tagen kann der Unterschied stark abweichen.'
+  - id: regenschatten
+    stufe: 2
+    thema: niederschlag
+    art: wahl
+    frage: Feuchte Luft weht vom Meer gegen ein Gebirge. Wo regnet es am meisten?
+    antworten:
+      - { text: 'Auf der Seite, die zum Wind zeigt', richtig: true }
+      - { text: 'Auf der windgeschützten Seite dahinter', warum: 'Dort sinkt die Luft ab, wird wärmer und trockener. Man spricht vom Regenschatten.' }
+      - { text: 'Auf beiden Seiten gleich viel', warum: 'Die Luft verliert ihr Wasser vor allem beim Aufsteigen, also vor dem Kamm.' }
+      - { text: 'Nur über dem Meer', warum: 'Über dem Meer nimmt die Luft Wasser auf. Das Gebirge zwingt sie zum Aufsteigen.' }
+    erklaerung: 'Beim Aufsteigen kühlt die Luft ab, Wasserdampf kondensiert und es regnet. Ein Beispiel sind die Westghats in Indien zur Zeit des Sommermonsuns.'
+  - id: koeppen-gruppen
+    stufe: 2
+    thema: klimazonen
+    art: zuordnung
+    frage: Was bedeutet der erste Buchstabe in der Einteilung nach Köppen und Geiger?
+    paare: [[A, tropisch], [B, trocken], [C, gemäßigt], [D, kontinental mit kaltem Winter], [E, polar]]
+    erklaerung: 'Von A bis E geht es ungefähr vom Äquator zu den Polen. Die Gruppe B fällt aus der Reihe, denn sie richtet sich nach der Trockenheit.'
+  - id: sommermonsun
+    stufe: 2
+    thema: monsun
+    art: wahl
+    frage: Warum weht der Monsun im Sommer vom Indischen Ozean nach Südasien?
+    antworten:
+      - { text: 'Das Land erwärmt sich stärker als das Meer', richtig: true }
+      - { text: 'Das Meer ist im Sommer wärmer als das Land', warum: 'Umgekehrt: Wasser erwärmt sich langsamer als Land.' }
+      - { text: 'Die Erde dreht sich im Sommer schneller', warum: 'Die Drehung bleibt praktisch gleich. Sie lenkt den Wind nur ab.' }
+      - { text: 'Der Himalaya bläst kalte Luft zum Meer', warum: 'Trockene Luft vom Land gibt es im Winter, dann weht der Monsun in die andere Richtung.' }
+    erklaerung: 'Über dem erhitzten Land steigt Luft auf, die tropische Regenzone verlagert sich nach Norden und feuchte Luft strömt vom Meer nach. Im Winter kehrt sich die Strömung um.'
+  - id: treibhaus-differenz
+    stufe: 3
+    thema: treibhauseffekt
+    art: zahl
+    frage: Ohne Treibhausgase läge die mittlere Temperatur der Erde rechnerisch bei −18 °C, tatsächlich sind es etwa 15 °C. Wie groß ist der natürliche Treibhauseffekt?
+    loesung: 33
+    toleranz: 0
+    einheit: °C
+    erklaerung: 'Von −18 bis 15 sind es 33 °C. Dieser natürliche Effekt macht die Erde bewohnbar. Der Mensch verstärkt ihn, vor allem durch das Verbrennen von Kohle, Öl und Gas.'
+  - id: la-nina
+    stufe: 3
+    thema: el-nino
+    art: wahl
+    frage: Der Index der NOAA steht mehrere Monate bei −1,2 °C. Was ist im Pazifik los?
+    antworten:
+      - { text: 'La Niña, der Ostpazifik ist besonders kühl', richtig: true }
+      - { text: 'El Niño, der Ostpazifik ist besonders warm', warum: 'El Niño beginnt bei +0,5 °C. Das Vorzeichen ist hier negativ.' }
+      - { text: 'Ein neutraler Zustand', warum: 'Neutral ist der Bereich zwischen −0,5 und +0,5 °C.' }
+      - { text: 'Das Meer ist dort −1,2 °C kalt', warum: 'Der Index gibt die Abweichung vom üblichen Wert an, nicht die Temperatur selbst.' }
+    erklaerung: 'Bei La Niña sind die Passate kräftig, vor Südamerika steigt viel kaltes Tiefenwasser auf. Bei El Niño schwächen sie sich ab und warmes Wasser breitet sich nach Osten aus.'
+  - id: wasserdampf
+    stufe: 3
+    thema: luftfeuchtigkeit
+    art: zahl
+    frage: Je Grad Erwärmung kann Luft rund 7 Prozent mehr Wasserdampf enthalten. Um wie viel Prozent steigt die Höchstmenge bei 3 Grad?
+    loesung: 22.5
+    toleranz: 1.6
+    einheit: Prozent
+    erklaerung: 'Die Zunahme baut aufeinander auf: 1,07 mal 1,07 mal 1,07 ergibt 1,225. Einfaches Zusammenzählen führt auf 21 Prozent und ist hier noch gut genug. Bei größeren Unterschieden wächst der Fehler.'
+  - id: suedostpassat
+    stufe: 4
+    thema: luftdruck-und-wind
+    art: wahl
+    frage: Aus welcher Richtung kommt der Passat auf der Südhalbkugel?
+    antworten:
+      - { text: Aus Südosten, richtig: true }
+      - { text: Aus Nordosten, warum: 'Das gilt auf der Nordhalbkugel, dort lenkt die Corioliskraft nach rechts ab.' }
+      - { text: Aus Südwesten, warum: 'Dafür müsste die Luft nach rechts abgelenkt werden. Auf der Südhalbkugel geht es nach links.' }
+      - { text: Aus Nordwesten, warum: 'Der Passat weht vom Hochdruckgürtel bei 30° Süd zum Äquator, also mit einem Anteil von Süden nach Norden.' }
+    erklaerung: 'Die Luft strömt vom Hochdruckgürtel nach Norden zum Äquator und wird nach links abgelenkt, also nach Westen. Winde benennt man nach der Richtung, aus der sie kommen.'
+  - id: hitzeextreme
+    stufe: 4
+    thema: extremwetter
+    art: wahl
+    frage: Ein heißes Extrem trat ohne Einfluss des Menschen etwa einmal in zehn Jahren auf, bei 1 °C Erwärmung etwa 2,8-mal. Wie ändert sich die Wahrscheinlichkeit für ein einzelnes Jahr ungefähr?
+    antworten:
+      - { text: Von 10 auf 28 Prozent, richtig: true }
+      - { text: 'Von 10 auf 12,8 Prozent', warum: '2,8 ist hier ein Faktor und wird nicht dazugezählt.' }
+      - { text: 'Von 1 auf 2,8 Prozent', warum: 'Einmal in zehn Jahren entspricht 10 Prozent im Jahr, nicht 1 Prozent.' }
+      - { text: Sie bleibt gleich und nur die Hitze wird stärker, warum: 'Beides ändert sich. Dieselbe Hitze kommt häufiger vor, und die seltenen Ereignisse werden heißer.' }
+    erklaerung: 'Einmal in zehn Jahren sind im Mittel 10 Prozent je Jahr, 2,8-mal in zehn Jahren sind 28 Prozent. Ob ein bestimmtes Ereignis auf die Erwärmung zurückgeht, prüft man mit Klimamodellen.'

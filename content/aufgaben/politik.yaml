@@ -1,0 +1,133 @@
+id: politik
+titel: Politische Geografie
+satz: Staaten, Grenzen, Bündnisse und die Frage, wem ein Gebiet gehört.
+modul: /politik
+aufgaben:
+  - id: bundeslaender
+    stufe: 1
+    thema: gliederung
+    art: wahl
+    frage: Aus wie vielen Ländern besteht die Bundesrepublik Deutschland?
+    antworten:
+      - { text: '16', richtig: true }
+      - { text: '9', warum: 'So viele Länder hat Österreich.' }
+      - { text: '26', warum: 'So viele Kantone hat die Schweiz.' }
+    erklaerung: 'Es sind 16, von Schleswig-Holstein im Norden bis Bayern im Süden. Berlin, Hamburg und Bremen sind Städte und Länder zugleich.'
+  - id: eu
+    stufe: 1
+    thema: europa
+    art: wahl
+    frage: Was ist die Europäische Union?
+    antworten:
+      - { text: 'Eine Gruppe von Staaten, die vieles gemeinsam regeln', richtig: true }
+      - { text: 'Ein anderes Wort für Europa', warum: 'Einige Länder Europas gehören nicht dazu, zum Beispiel Norwegen und die Schweiz.' }
+      - { text: 'Ein einziger großer Staat', warum: 'Die Mitglieder bleiben eigene Staaten mit eigenen Regierungen.' }
+    erklaerung: 'Die Mitglieder haben zum Beispiel gemeinsame Regeln für den Handel. Viele, aber nicht alle, bezahlen mit dem Euro.'
+  - id: staatsmerkmale
+    stufe: 2
+    thema: staat
+    art: wahl
+    frage: Welche drei Merkmale nennt man meist für einen Staat?
+    antworten:
+      - { text: 'Gebiet, Volk und Staatsgewalt', richtig: true }
+      - { text: 'Sprache, Religion und Hauptstadt', warum: 'Viele Staaten haben mehrere Sprachen und Religionen.' }
+      - { text: 'Armee, Währung und Flagge', warum: 'Costa Rica hat keine Armee, und viele Staaten teilen sich den Euro.' }
+      - { text: 'Verfassung, Wahlen und Sitz in den Vereinten Nationen', warum: 'Es gibt Staaten ohne freie Wahlen, und der Vatikan ist nur Beobachter bei den Vereinten Nationen.' }
+    erklaerung: 'Die Konvention von Montevideo von 1933 nennt außerdem die Fähigkeit, Beziehungen zu anderen Staaten aufzunehmen.'
+  - id: brexit
+    stufe: 2
+    thema: europa
+    art: karte
+    frage: Welcher Staat hat 2020 die Europäische Union verlassen?
+    bereich: europa
+    ziel: { land: GBR }
+    erklaerung: 'Das Vereinigte Königreich trat 2020 aus. Es war der erste Austritt eines Mitgliedstaats.'
+  - id: zwecke
+    stufe: 2
+    thema: buendnisse
+    art: zuordnung
+    frage: Wozu dient der Zusammenschluss vor allem?
+    paare: [[NATO, gemeinsame Verteidigung], [OPEC, Fördermengen von Erdöl], [Mercosur, Handel in Südamerika], [G20, Gespräche ohne festen Vertrag]]
+    erklaerung: 'Bündnisse unterscheiden sich nach Zweck und Bindung. Ein Staat kann mehreren angehören: Brasilien ist im Mercosur und in der G20.'
+  - id: veto
+    stufe: 2
+    thema: vereinte-nationen
+    art: wahl
+    frage: Im Sicherheitsrat stimmt ein ständiges Mitglied mit Nein, alle anderen mit Ja. Was passiert?
+    antworten:
+      - { text: 'Der Beschluss kommt nicht zustande', richtig: true }
+      - { text: 'Die Mehrheit entscheidet', warum: 'Bei Beschlüssen in der Sache genügt die Mehrheit nicht, wenn ein ständiges Mitglied dagegen ist.' }
+      - { text: 'Die Generalversammlung hebt das Nein auf', warum: 'Sie kann Empfehlungen aussprechen, ein Veto aber nicht aufheben.' }
+      - { text: 'Das Mitglied verliert seinen Sitz', warum: 'Die fünf ständigen Sitze stehen in der Charta.' }
+    erklaerung: 'China, Frankreich, Russland, das Vereinigte Königreich und die USA haben dieses Vetorecht. Sind sie an einem Konflikt selbst beteiligt, ist der Rat oft gelähmt.'
+  - id: seemeilen
+    stufe: 3
+    thema: seerecht
+    art: zahl
+    frage: Die ausschließliche Wirtschaftszone reicht 200 Seemeilen weit. Wie viele Kilometer sind das, wenn eine Seemeile 1,852 Kilometer misst?
+    loesung: 370.4
+    toleranz: 1
+    einheit: Kilometer
+    erklaerung: '200 mal 1,852 ergibt 370,4. In dieser Zone hat der Küstenstaat Rechte an Fischen, Bodenschätzen und Energie. Die volle Hoheit gilt nur im Küstenmeer bis 12 Seemeilen.'
+  - id: koloniale-grenzen
+    stufe: 3
+    thema: grenzen
+    art: wahl
+    frage: Warum haben fast alle Staaten Afrikas die Grenzen der Kolonialzeit übernommen?
+    antworten:
+      - { text: 'Sie wollten neue Kriege um Land vermeiden', richtig: true }
+      - { text: 'Die Grenzen folgten den Siedlungsgebieten der Völker', warum: 'Viele Linien wurden gerade ohne Rücksicht auf Bewohner und Sprachen gezogen.' }
+      - { text: 'Die Kolonialmächte bewachen sie bis heute', warum: 'Die Staaten sind unabhängig und verwalten ihre Grenzen selbst.' }
+      - { text: 'Alle Grenzen folgen Flüssen und Gebirgen', warum: 'Viele verlaufen als gerade Linien. Auch eine Flussgrenze ist eine politische Entscheidung.' }
+    erklaerung: 'Jede Änderung hätte weitere Forderungen ausgelöst. Der Preis dafür ist, dass viele Grenzen Sprachgebiete und Weidewege durchschneiden.'
+  - id: saarstatut
+    stufe: 3
+    thema: deutschland
+    art: folge
+    frage: Ordne die Geschichte der Saar.
+    von: Früher
+    bis: Später
+    reihe: [Das Saargebiet kommt unter den Völkerbund, Eine enge Bindung an Frankreich beginnt nach dem Zweiten Weltkrieg, Die Mehrheit lehnt das Saarstatut ab, Das Saarland gehört zur Bundesrepublik]
+    erklaerung: 'Der Völkerbund war von 1920 bis 1935 zuständig. 1955 stimmten 67,7 Prozent gegen das Statut, seit dem 1. Januar 1957 ist das Saarland ein Land der Bundesrepublik.'
+  - id: antarktisvertrag
+    stufe: 3
+    thema: antarktis
+    art: wahl
+    frage: Was regelt der Antarktisvertrag zu den Ansprüchen der sieben Staaten?
+    antworten:
+      - { text: 'Er lässt sie offen und schließt neue aus', richtig: true }
+      - { text: 'Er erkennt sie an', warum: 'Der Vertrag nimmt dazu keine Stellung. Drei der Ansprüche überlappen sich sogar.' }
+      - { text: 'Er erklärt sie für ungültig', warum: 'Auch das tut er nicht. Er weist sie weder zurück noch bestätigt er sie.' }
+      - { text: 'Er teilt den Kontinent unter ihnen gleichmäßig auf', warum: 'Eine Aufteilung gibt es nicht, ein Sektor ist sogar ohne Anspruch.' }
+    erklaerung: 'Der Vertrag von 1959 friert den Streit ein. Er verbietet militärische Nutzung und Atomversuche, ein Zusatzprotokoll untersagt den Abbau von Bodenschätzen.'
+  - id: inselzone
+    stufe: 4
+    thema: seerecht
+    art: zahl
+    frage: Eine winzige bewohnte Insel liegt allein im Ozean. Wie groß wird ihre Wirtschaftszone ungefähr? Rechne mit einem Kreis von 370 Kilometern Radius auf einer Ebene.
+    loesung: 430000
+    toleranz: 5000
+    einheit: km²
+    erklaerung: 'π mal 370² ergibt rund 430.000 Quadratkilometer. Das ist mehr als die Fläche Deutschlands. Deshalb können kleine Inseln großen Streit auslösen.'
+  - id: anerkennung
+    stufe: 4
+    thema: staat
+    art: wahl
+    frage: Ein Gebiet hat Volk, Grenzen und eine eigene Regierung, aber kaum ein Staat erkennt es an. Was folgt nach der Lehre, dass Anerkennung einen Staat nur bestätigt?
+    antworten:
+      - { text: 'Es kann trotzdem ein Staat sein', richtig: true }
+      - { text: 'Es ist sicher kein Staat', warum: 'Das folgt aus der Gegenmeinung, nach der erst die Anerkennung einen Staat schafft.' }
+      - { text: 'Die Vereinten Nationen müssen es aufnehmen', warum: 'Über die Aufnahme entscheiden Sicherheitsrat und Generalversammlung. Eine Pflicht gibt es nicht.' }
+      - { text: 'Es gehört automatisch zum Nachbarstaat', warum: 'Die Frage der Zugehörigkeit klärt diese Lehre nicht.' }
+    erklaerung: 'Nach der deklaratorischen Lehre zählen die Merkmale, nach der konstitutiven die Anerkennung. Beide Sichtweisen werden vertreten. War bei der Entstehung verbotene Gewalt im Spiel, sollen andere Staaten nicht anerkennen.'
+  - id: kaschmir-karten
+    stufe: 4
+    thema: karten
+    art: wahl
+    frage: Karten aus Indien, Pakistan und China zeigen Kaschmir verschieden. Wie gehst du mit einer solchen Karte am besten um?
+    antworten:
+      - { text: 'Ich prüfe, wessen Sicht sie zeigt', richtig: true }
+      - { text: 'Ich nehme die Karte mit den meisten Einzelheiten', warum: 'Viele Einzelheiten machen eine Karte nicht unparteiisch.' }
+      - { text: 'Ich nehme die neueste Karte', warum: 'Auch eine neue Karte vertritt eine Sicht. Der Streit ist nicht durch das Datum gelöst.' }
+      - { text: 'Ich zeichne die Mitte zwischen allen Linien', warum: 'So entsteht eine Grenze, die niemand beansprucht und niemand kontrolliert.' }
+    erklaerung: 'Eine Karte kann zeigen, wer ein Gebiet kontrolliert, wer es beansprucht oder was das Völkerrecht sagt. Eine gute Karte nennt ihre Grundlage und macht den Streit sichtbar, etwa durch gestrichelte Linien.'

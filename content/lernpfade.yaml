@@ -1,0 +1,79 @@
+- id: erste-weltreise
+  titel: Deine erste Weltreise
+  stufe: 1
+  satz: Lerne die Kontinente, Ozeane und ein paar Länder kennen.
+  schritte:
+    - { text: Drehe den Globus und finde Europa, pfad: /globus }
+    - { text: Sieh dir die Kontinente an, pfad: /kontinente }
+    - { text: 'Übe Kontinente und Ozeane', pfad: /quiz/kontinente }
+    - { text: 'Lies, was Deutschland ausmacht', pfad: /land/DEU }
+    - { text: Übe die Länder Europas, pfad: '/quiz/laender?bereich=europa' }
+- id: wetter-und-berge
+  titel: Wetter, Wasser und Berge
+  stufe: 1
+  satz: Warum es regnet, wohin das Wasser fließt und was ein Vulkan ist.
+  schritte:
+    - { text: Was ist Wetter und was ist Klima?, pfad: /klima#wetter-und-klima }
+    - { text: Wie das Wasser im Kreis wandert, pfad: /wasser#wasserkreislauf-verstehen }
+    - { text: Was in einem Vulkan passiert, pfad: /geologie#vulkanismus }
+    - { text: Löse Aufgaben zum Wasser, pfad: /quiz/wasser }
+- id: unruhige-erde
+  titel: Die unruhige Erde
+  stufe: 2
+  satz: Von den Platten zu Erdbeben, Vulkanen und Gebirgen.
+  schritte:
+    - { text: Wie Platten sich bewegen, pfad: /geologie#plattentektonik }
+    - { text: 'Was beim Abtauchen einer Platte geschieht', pfad: /geologie#subduktion }
+    - { text: Warum Hawaii Vulkane hat, pfad: /geologie#hotspots }
+    - { text: Wie Pangäa zerbrach, pfad: /erdgeschichte#superkontinente }
+    - { text: Löse Aufgaben zur Geologie, pfad: /quiz/geologie }
+- id: klima-lesen
+  titel: Klimadiagramme lesen
+  stufe: 2
+  satz: Verstehe, was Temperatur und Niederschlag über einen Ort verraten.
+  schritte:
+    - { text: Was die Temperatur bestimmt, pfad: /klima#temperatur }
+    - { text: Wo Regen entsteht, pfad: /klima#niederschlag }
+    - { text: Wie man Klimazonen einteilt, pfad: /klima#klimazonen }
+    - { text: Ordne Klimadiagramme zu, pfad: /quiz/klimadiagramme }
+- id: bevoelkerung-im-wandel
+  titel: Bevölkerung im Wandel
+  stufe: 3
+  satz: Geburten, Alterung, Wanderung und das Wachstum der Städte.
+  schritte:
+    - { text: Der demografische Übergang, pfad: /bevoelkerung#uebergang }
+    - { text: Was der Altersaufbau erzählt, pfad: /bevoelkerung#altern }
+    - { text: Warum Menschen wandern, pfad: /bevoelkerung#migration }
+    - { text: Was als Stadt zählt, pfad: /bevoelkerung#verstaedterung }
+    - { text: Löse Aufgaben zur Bevölkerung, pfad: /quiz/bevoelkerung }
+- id: globale-verflechtung
+  titel: Handel, Rohstoffe und Macht
+  stufe: 3
+  satz: Wie Lieferketten, Engstellen und Grenzen zusammenhängen.
+  schritte:
+    - { text: Wie die Welt arbeitsteilig wurde, pfad: /wirtschaft#globalisierung }
+    - { text: Wo sich der Seehandel drängt, pfad: /wirtschaft#seehandel }
+    - { text: Woher wichtige Rohstoffe kommen, pfad: /wirtschaft#rohstoffe }
+    - { text: Wem das Meer gehört, pfad: /politik#seerecht }
+    - { text: Löse Aufgaben zur Wirtschaft, pfad: /quiz/wirtschaft }
+- id: klimasystem
+  titel: Das Klimasystem
+  stufe: 4
+  satz: 'Atmosphäre, Ozean und Eis als gekoppeltes System.'
+  schritte:
+    - { text: Luftdruck und Corioliskraft, pfad: /klima#luftdruck-und-wind }
+    - { text: El Niño als Kopplung von Meer und Luft, pfad: /klima#el-nino }
+    - { text: Umwälzung der Ozeane, pfad: /ozeane#umwaelzzirkulation }
+    - { text: Eiszeiten und die Erdbahn, pfad: /erdgeschichte#eiszeiten }
+    - { text: Löse Aufgaben zum Klima, pfad: /quiz/klima }
+    - { text: Löse Aufgaben zu den Ozeanen, pfad: /quiz/ozeane }
+- id: raeumliche-daten
+  titel: Räumliche Daten kritisch lesen
+  stufe: 4
+  satz: Was Karten zeigen, was sie verzerren und wo Daten fehlen.
+  schritte:
+    - { text: Karten und ihre Sicht auf Grenzen, pfad: /politik#karten }
+    - { text: Warum Fundkarten Lücken haben, pfad: /leben#verbreitung }
+    - { text: Einzugsgebiete als räumliche Einheit, pfad: /wasser#einzugsgebiete }
+    - { text: Prüfe die Quellen der Anwendung, pfad: /quellen }
+    - { text: 'Löse Aufgaben zu Karten, Koordinaten und GIS', pfad: /quiz/kartenkunde }

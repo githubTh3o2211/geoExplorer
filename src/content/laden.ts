@@ -1,8 +1,8 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { z } from 'zod';
-import { Bevoelkerungsthema, Wirtschaftsthema, Politikthema, Organisation, Konflikt, Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Kreislauf, Lebensraum, Lebensthema, Meeresstroemung, Meeresthema, Quelle, Tierart, Wasserthema, Zeitabschnitt, Zeitthema } from './schema.ts';
+import { Bevoelkerungsthema, Wirtschaftsthema, Politikthema, Organisation, Konflikt, Aufgabensatz, Klimaort, Lernpfad, Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Kreislauf, Lebensraum, Lebensthema, Meeresstroemung, Meeresthema, Quelle, Tierart, Wasserthema, Zeitabschnitt, Zeitthema } from './schema.ts';
 
 function lies<T extends z.ZodType>(ordner: string, datei: string, schema: T): z.infer<T> {
   const r = schema.safeParse(parse(readFileSync(join(ordner, datei), 'utf8')));
@@ -17,6 +17,7 @@ export function ladeInhalte(ordner: string) {
     meeresthemen: lies(ordner, 'themen/ozeane.yaml', z.array(Meeresthema)), stroemungen: lies(ordner, 'stroemungen.yaml', z.array(Meeresstroemung)),
     wasserthemen: lies(ordner, 'themen/wasser.yaml', z.array(Wasserthema)),
     politikthemen: lies(ordner, 'themen/politik.yaml', z.array(Politikthema)), organisationen: lies(ordner, 'organisationen.yaml', z.array(Organisation)), konflikte: lies(ordner, 'konflikte.yaml', z.array(Konflikt)),
+    klimaorte: lies(ordner, 'klimaorte.yaml', z.array(Klimaort).min(8)), lernpfade: lies(ordner, 'lernpfade.yaml', z.array(Lernpfad)), aufgabensaetze: readdirSync(join(ordner, 'aufgaben')).filter((f) => f.endsWith('.yaml')).sort().map((f) => lies(ordner, `aufgaben/${f}`, Aufgabensatz)),
     wirtschaftsthemen: lies(ordner, 'themen/wirtschaft.yaml', z.array(Wirtschaftsthema)), bevoelkerungsthemen: lies(ordner, 'themen/bevoelkerung.yaml', z.array(Bevoelkerungsthema)), lebensthemen: lies(ordner, 'themen/leben.yaml', z.array(Lebensthema)), lebensraeume: lies(ordner, 'lebensraeume.yaml', z.array(Lebensraum).length(15)), arten: lies(ordner, 'arten.yaml', z.array(Tierart)),
     zeitabschnitte: lies(ordner, 'zeiten.yaml', z.array(Zeitabschnitt)), ereignisse: lies(ordner, 'ereignisse.yaml', z.array(Ereignis)),
   };
@@ -25,5 +26,6 @@ export function ladeInhalte(ordner: string) {
   const kreislauf = lies(ordner, 'wasserkreislauf.yaml', Kreislauf);
   const unbekannt = inhalte.lebensthemen.find((t) => t.zeige?.art && !inhalte.arten.some((a) => a.id === t.zeige!.art)); if (unbekannt) throw new Error(`Thema „${unbekannt.id}“ nennt eine unbekannte Art`);
   const fremd = inhalte.politikthemen.find((t) => t.zeige?.feld === 'bund' && !inhalte.organisationen.some((o) => o.id === t.zeige!.bund)); if (fremd) throw new Error(`Thema „${fremd.id}“ nennt eine unbekannte Organisation`);
+  for (const s of inhalte.aufgabensaetze) { const ids = s.aufgaben.map((a) => a.id), doppelt = ids.find((x, i) => ids.indexOf(x) !== i); if (doppelt) throw new Error(`Aufgaben „${s.id}“: Kennung „${doppelt}“ kommt doppelt vor`); }
   return { ...inhalte, kreislauf };
 }

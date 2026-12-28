@@ -1,0 +1,114 @@
+id: wasser
+titel: Wasser an Land
+satz: Kreislauf, Flüsse, Seen, Grundwasser, Gletscher und Hochwasser.
+modul: /wasser
+aufgaben:
+  - id: tropfen
+    stufe: 1
+    thema: wasserkreislauf-verstehen
+    art: folge
+    frage: Ein Wassertropfen startet im Meer. Welchen Weg nimmt er?
+    von: Zuerst
+    bis: Zuletzt
+    reihe: [Er verdunstet, Er wird Teil einer Wolke, Er fällt als Regen auf das Land, Er fließt mit einem Fluss zum Meer]
+    erklaerung: 'Die Sonne lässt Wasser verdunsten, die Schwerkraft bringt es zurück. So bleibt das Wasser der Erde in Bewegung.'
+  - id: groesstes-eis
+    stufe: 1
+    thema: gletscher
+    art: wahl
+    frage: Wo liegt das meiste Eis der Erde?
+    antworten:
+      - { text: In der Antarktis, richtig: true }
+      - { text: In den Alpen, warum: 'Die Gletscher der Alpen sind im Vergleich winzig.' }
+      - { text: Auf Grönland, warum: 'Dort liegt der zweite große Eisschild. Der in der Antarktis ist viel größer.' }
+    erklaerung: 'Eisschilde mit mehr als 50.000 Quadratkilometern gibt es nur in der Antarktis und auf Grönland. Zusammen enthalten sie über 99 Prozent des Süßwassereises.'
+  - id: wasserscheide
+    stufe: 2
+    thema: einzugsgebiete
+    art: wahl
+    frage: Was ist eine Wasserscheide?
+    antworten:
+      - { text: 'Die Grenze zwischen zwei Einzugsgebieten', richtig: true }
+      - { text: 'Die Stelle, an der ein Fluss sich teilt', warum: 'Eine Teilung heißt Gabelung. Sie kommt oft in Deltas vor.' }
+      - { text: 'Ein Damm, der Wasser staut', warum: 'Ein Damm oder eine Mauer schafft einen Stausee.' }
+      - { text: 'Die Grenze zwischen Salz- und Süßwasser', warum: 'Eine solche Zone gibt es an Flussmündungen, sie heißt aber nicht Wasserscheide.' }
+    erklaerung: 'Regen, der auf beiden Seiten eines Kamms fällt, fließt zu verschiedenen Flüssen und oft sogar in verschiedene Meere.'
+  - id: amazonas
+    stufe: 2
+    thema: fluesse
+    art: karte
+    frage: Der Amazonas führt mit Abstand am meisten Wasser. Wo mündet er ins Meer?
+    bereich: suedamerika
+    ziel: { ort: [-50, 0], km: 600 }
+    erklaerung: 'Der Amazonas mündet im Norden Brasiliens in den Atlantik, fast genau am Äquator.'
+  - id: salzsee
+    stufe: 2
+    thema: binnenbecken
+    art: wahl
+    frage: Warum ist das Tote Meer so salzig?
+    antworten:
+      - { text: 'Es hat keinen Abfluss, das Wasser verdunstet', richtig: true }
+      - { text: 'Es ist unterirdisch mit dem Mittelmeer verbunden', warum: 'Es gibt keine Verbindung. Es liegt sogar weit unter dem Meeresspiegel.' }
+      - { text: 'Der Jordan bringt Meerwasser', warum: 'Der Jordan führt Süßwasser mit wenig gelöstem Salz. Dieses Salz bleibt im See zurück.' }
+      - { text: 'Es regnet dort besonders viel', warum: 'Viel Regen würde das Salz verdünnen. Das Gebiet ist sehr trocken.' }
+    erklaerung: 'In ein Binnenbecken fließt Wasser hinein, aber nicht hinaus. Es verdunstet, gelöste Salze bleiben zurück und reichern sich an.'
+  - id: aralsee-ursache
+    stufe: 2
+    thema: aralsee
+    art: wahl
+    frage: Warum ist der Aralsee seit den 1960er-Jahren so stark geschrumpft?
+    antworten:
+      - { text: 'Seine Zuflüsse bewässern Felder', richtig: true }
+      - { text: 'Ein Erdbeben hat den Seeboden aufgerissen', warum: 'Dafür gibt es keinen Beleg. Dem See fehlt der Zufluss.' }
+      - { text: 'Er wurde für Trinkwasser leer gepumpt', warum: 'Sein Wasser ist salzig. Entnommen wurde es vorher, aus den Flüssen Amudarja und Syrdarja.' }
+      - { text: 'Das Wasser fließt durch einen Kanal ins Kaspische Meer', warum: 'Der Aralsee hat keinen Abfluss. Das Wasser kommt gar nicht erst an.' }
+    erklaerung: 'Amudarja und Syrdarja wurden vor allem für Baumwolle abgeleitet. Ein Damm hält seit 2005 das Wasser im kleineren Nordteil, dort hat sich die Fischerei erholt.'
+  - id: abfluss-messen
+    stufe: 3
+    thema: fluesse
+    art: zahl
+    frage: Ein Fluss ist 80 Meter breit und im Mittel 2,5 Meter tief. Das Wasser fließt mit 1,5 Metern in der Sekunde. Wie groß ist der Abfluss?
+    loesung: 300
+    toleranz: 0
+    einheit: Kubikmeter je Sekunde
+    erklaerung: 'Der Querschnitt misst 80 mal 2,5, also 200 Quadratmeter. Mal 1,5 Meter in der Sekunde ergibt 300 Kubikmeter je Sekunde.'
+  - id: jahrhunderthochwasser
+    stufe: 3
+    thema: hochwasser
+    art: wahl
+    frage: Letztes Jahr gab es an einem Fluss ein hundertjährliches Hochwasser. Wie wahrscheinlich ist es dieses Jahr?
+    antworten:
+      - { text: 'Wieder rund 1 Prozent', richtig: true }
+      - { text: 'Fast null, das nächste kommt in 99 Jahren', warum: 'Der Name beschreibt eine Wahrscheinlichkeit, keinen Fahrplan.' }
+      - { text: 'Rund 2 Prozent, weil jetzt zwei möglich sind', warum: 'Das Hochwasser vom letzten Jahr ändert die Wahrscheinlichkeit für dieses Jahr in diesem Modell nicht.' }
+      - { text: 'Rund 50 Prozent, es kommt oder es kommt nicht', warum: 'Zwei mögliche Ausgänge sind nicht automatisch gleich wahrscheinlich.' }
+    erklaerung: 'Hundertjährlich heißt: in jedem Jahr eine Wahrscheinlichkeit von einem Prozent. Ändern sich Klima oder Flusslauf, ändert sich allerdings auch dieser Wert.'
+  - id: wasserstress
+    stufe: 3
+    thema: wasserknappheit
+    art: wahl
+    frage: Ein Land hat einen Wasserstress von über 100 Prozent. Wie kann das sein?
+    antworten:
+      - { text: 'Es pumpt altes Grundwasser oder entsalzt Meerwasser', richtig: true }
+      - { text: 'Die Zahl muss ein Messfehler sein', warum: 'Der Wert vergleicht Entnahme und erneuerbaren Vorrat. Über 100 Prozent sind möglich und kommen vor.' }
+      - { text: 'Dort regnet es mehr, als gebraucht wird', warum: 'Dann läge der Wert niedrig.' }
+      - { text: 'Alle Einwohner leiden Durst', warum: 'Der Wert sagt nichts über die Versorgung einzelner Menschen. Reiche Länder mit Entsalzung haben Trinkwasser.' }
+    erklaerung: 'Der Wasserstress setzt die Entnahme ins Verhältnis zu den erneuerbaren Vorräten. Wer mehr nutzt, als nachkommt, zehrt von Reserven, nutzt Wasser mehrfach oder gewinnt es aus dem Meer.'
+  - id: wasserbilanz
+    stufe: 4
+    thema: einzugsgebiete
+    art: zahl
+    frage: Auf ein Einzugsgebiet von 10.000 Quadratkilometern fallen im Jahr 800 Millimeter Niederschlag, 500 davon verdunsten. Wie groß ist der mittlere Abfluss, wenn sich der Speicher nicht ändert?
+    loesung: 95
+    toleranz: 2
+    einheit: Kubikmeter je Sekunde
+    erklaerung: 'Es bleiben 300 Millimeter. Auf 10 Milliarden Quadratmetern sind das 3 Milliarden Kubikmeter im Jahr. Geteilt durch 31,5 Millionen Sekunden ergibt das rund 95 Kubikmeter je Sekunde.'
+  - id: hochwasser-30-jahre
+    stufe: 4
+    thema: hochwasser
+    art: zahl
+    frage: Wie wahrscheinlich ist es, dass ein hundertjährliches Hochwasser in 30 Jahren mindestens einmal auftritt? Nimm an, dass die Jahre voneinander unabhängig sind.
+    loesung: 26
+    toleranz: 1
+    einheit: Prozent
+    erklaerung: 'Die Wahrscheinlichkeit, dass es 30-mal ausbleibt, ist 0,99 hoch 30, also 74 Prozent. Es bleiben 26 Prozent. Wer in einem solchen Gebiet ein Haus baut, sollte damit rechnen.'

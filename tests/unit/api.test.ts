@@ -31,7 +31,7 @@ describe('Nutzerdaten speichern', () => {
     expect((await put('{}', {})).status).toBe(403);
     expect((await put('{kaputt')).status).toBe(400);
     expect((await put('[]')).status).toBe(400);
-    expect((await put(JSON.stringify({ x: 'a'.repeat(210_000) })).then((r) => r.status, () => 413))).toBe(413);
+    expect((await put(JSON.stringify({ x: 'a'.repeat(410_000) })).then((r) => r.status, () => 413))).toBe(413);
   });
   it('lehnt fremde Hostnamen ab', async () => {
     const status = await new Promise((r) => request(url, { headers: { Host: 'boese.example' } }, (a) => { a.resume(); r(a.statusCode); }).end());

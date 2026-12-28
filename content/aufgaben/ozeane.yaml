@@ -1,0 +1,111 @@
+id: ozeane
+titel: Ozeane
+satz: Meeresboden, Salz, Strömungen, Gezeiten und das Meer im Klimawandel.
+modul: /ozeane
+aufgaben:
+  - id: anteil-meer
+    stufe: 1
+    thema: weltmeer
+    art: wahl
+    frage: Wie viel von der Erde ist mit Meer bedeckt?
+    antworten:
+      - { text: Mehr als zwei Drittel, richtig: true }
+      - { text: Etwa die Hälfte, warum: 'Es ist deutlich mehr. Dreht man den Globus zum Pazifik, sieht man fast nur Wasser.' }
+      - { text: Etwa ein Drittel, warum: 'Das ist ungefähr der Anteil des Landes, nicht der des Meeres.' }
+    erklaerung: 'Das Meer bedeckt rund 71 Prozent der Erde. Alle Ozeane hängen zusammen.'
+  - id: salz
+    stufe: 1
+    thema: salzgehalt
+    art: wahl
+    frage: Warum bleibt das Salz im Meer?
+    antworten:
+      - { text: Nur das Wasser verdunstet, richtig: true }
+      - { text: Fische geben Salz ab, warum: 'Fische erzeugen kein Salz. Es stammt vor allem aus Gesteinen an Land.' }
+      - { text: Regen ist salzig, warum: 'Regen ist Süßwasser. Er verdünnt das Meer sogar.' }
+    erklaerung: 'Flüsse tragen gelöste Minerale aus Gesteinen ins Meer. Das Wasser verdunstet wieder, das Salz bleibt zurück und hat sich über lange Zeit angereichert.'
+  - id: vom-strand-in-die-tiefe
+    stufe: 2
+    thema: meeresboden
+    art: folge
+    frage: Wie heißen die Zonen des Meeresbodens von flach nach tief?
+    von: Flach
+    bis: Tief
+    reihe: [Schelf, Kontinentalhang, Tiefseeebene, Tiefseegraben]
+    erklaerung: 'Vor der Küste liegt der flache Schelf. Am Kontinentalhang geht es steil hinab zu den Ebenen. Noch tiefer sind die Gräben, wo Platten abtauchen.'
+  - id: challengertief
+    stufe: 2
+    thema: meeresboden
+    art: karte
+    frage: Wo liegt der Marianengraben mit der tiefsten bekannten Stelle des Meeres?
+    bereich: welt
+    ziel: { ort: [142.6, 11.35], km: 1200 }
+    erklaerung: 'Das Challengertief liegt im westlichen Pazifik, südlich von Japan und östlich der Philippinen. Es misst rund 10.935 Meter.'
+  - id: springtide
+    stufe: 2
+    thema: gezeiten
+    art: wahl
+    frage: Wann ist der Unterschied zwischen Ebbe und Flut besonders groß?
+    antworten:
+      - { text: Bei Neumond und Vollmond, richtig: true }
+      - { text: Nur bei Vollmond, warum: 'Bei Neumond stehen Sonne und Mond ebenfalls in einer Linie mit der Erde.' }
+      - { text: Bei Halbmond, warum: 'Dann wirken Sonne und Mond im rechten Winkel. Das ergibt die schwächere Nipptide.' }
+      - { text: Bei starkem Wind, warum: 'Wind kann das Wasser an der Küste stauen. Die Gezeiten selbst entstehen durch Mond und Sonne.' }
+    erklaerung: 'Bei Neu- und Vollmond verstärken sich die Wirkungen von Mond und Sonne zur Springtide. Etwa sieben Tage später folgt die Nipptide.'
+  - id: naechstes-hochwasser
+    stufe: 2
+    thema: gezeiten
+    art: wahl
+    frage: Am Hafen ist um 8.00 Uhr Hochwasser. Wann kommt ungefähr das nächste?
+    antworten:
+      - { text: Um 20.25 Uhr, richtig: true }
+      - { text: Um 20.00 Uhr, warum: 'Der Mond ist inzwischen weitergewandert. Die Erde braucht etwas länger, bis sie ihn wieder einholt.' }
+      - { text: Um 14.10 Uhr, warum: 'Dann ist ungefähr Niedrigwasser.' }
+      - { text: Um 8.50 Uhr am nächsten Tag, warum: 'Das ist schon das übernächste Hochwasser.' }
+    erklaerung: 'Zwischen zwei Hochwassern liegen etwa 12 Stunden und 25 Minuten. Genaue Zeiten stehen im Gezeitenkalender, denn Küstenform und Wind verschieben sie.'
+  - id: stroemungen-lage
+    stufe: 3
+    thema: oberflaechenstroemungen
+    art: zuordnung
+    frage: An welchem Rand welches Ozeans fließt der Strom?
+    paare: [[Golfstrom, Nordatlantik im Westen], [Kanarenstrom, Nordatlantik im Osten], [Kuroshio, Nordpazifik im Westen], [Kalifornienstrom, Nordpazifik im Osten]]
+    erklaerung: 'Die großen Wirbel der Nordhalbkugel drehen sich im Uhrzeigersinn. An der Westseite sind die Ströme schmal, schnell und warm, an der Ostseite breit, langsam und kühl.'
+  - id: meereis
+    stufe: 3
+    thema: meeresspiegel
+    art: wahl
+    frage: Welcher Vorgang lässt den Meeresspiegel kaum steigen?
+    antworten:
+      - { text: Schwimmendes Meereis schmilzt, richtig: true }
+      - { text: Gletscher an Land schmelzen, warum: 'Ihr Wasser kommt neu ins Meer. Das ist eine der wichtigsten Ursachen.' }
+      - { text: Das Meerwasser wird wärmer, warum: 'Warmes Wasser dehnt sich aus und braucht mehr Platz.' }
+      - { text: Der Eisschild Grönlands verliert Masse, warum: 'Dieses Eis liegt auf dem Land. Schmilzt es oder bricht es ab, steigt das Meer.' }
+    erklaerung: 'Schwimmendes Eis verdrängt schon fast so viel Wasser, wie beim Schmelzen entsteht. Seit 1880 ist der Meeresspiegel durch Landeis und Erwärmung um 21 bis 24 Zentimeter gestiegen.'
+  - id: fisch-vor-peru
+    stufe: 3
+    thema: auftrieb
+    art: wahl
+    frage: Warum leben im kalten Wasser vor Peru besonders viele Fische?
+    antworten:
+      - { text: 'Tiefenwasser bringt Nährstoffe ins Licht', richtig: true }
+      - { text: 'Warmes Wasser vom Äquator bringt Futter', warum: 'Dringt warmes Wasser vor, wie bei El Niño, lässt der Auftrieb nach und die Bestände gehen zurück.' }
+      - { text: 'Kaltes Wasser enthält kein Salz', warum: 'Auch kaltes Meerwasser ist salzig. Entscheidend sind die Nährstoffe.' }
+      - { text: 'Flüsse aus den Anden düngen das Meer', warum: 'An der trockenen Küste münden nur kleine Flüsse. Der Nachschub kommt aus der Tiefe.' }
+    erklaerung: 'Der Wind treibt das Oberflächenwasser zusammen mit der Erddrehung von der Küste weg. Kaltes, nährstoffreiches Wasser rückt nach, Algen gedeihen und ernähren die ganze Nahrungskette.'
+  - id: tsunami-tempo
+    stufe: 4
+    thema: wellen
+    art: zahl
+    frage: Ein Tsunami läuft mit der Geschwindigkeit v = √(g · h). Wie schnell ist er über 4.000 Meter tiefem Wasser? Rechne mit g = 9,81 m/s².
+    loesung: 713
+    toleranz: 12
+    einheit: km/h
+    erklaerung: 'Die Wurzel aus 9,81 mal 4.000 ist rund 198 Meter in der Sekunde, das sind etwa 713 km/h. In 10 Meter tiefem Wasser sind es nur noch rund 36 km/h, dort türmt sich die Welle auf.'
+  - id: ph-wert
+    stufe: 4
+    thema: versauerung
+    art: zahl
+    frage: Der pH-Wert des Meerwassers sinkt um 0,1. Um wie viel Prozent steigt die Konzentration der Wasserstoffionen?
+    loesung: 25.9
+    toleranz: 1
+    einheit: Prozent
+    erklaerung: 'Der pH-Wert ist ein negativer Zehnerlogarithmus. Ein Zehntel weniger bedeutet den Faktor 10 hoch 0,1, also 1,26. Das Meerwasser bleibt dabei leicht basisch, kalkbildende Tiere finden aber weniger Karbonat.'

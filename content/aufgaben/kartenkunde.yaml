@@ -1,0 +1,129 @@
+id: kartenkunde
+titel: Karten, Koordinaten und GIS
+satz: Himmelsrichtungen, Maßstab, Gradnetz, Kartenentwürfe und räumliche Daten.
+quellen:
+  - { titel: 'USGS: How are different map projections used?', url: https://www.usgs.gov/faqs/how-are-different-map-projections-used }
+  - { titel: 'USGS: How much distance does a degree, minute, and second cover on your maps?', url: https://www.usgs.gov/faqs/how-much-distance-does-a-degree-minute-and-second-cover-your-maps }
+  - { titel: 'USGS: What is a topographic map?', url: https://www.usgs.gov/faqs/what-a-topographic-map }
+  - { titel: 'NOAA: What is longitude?', url: https://oceanservice.noaa.gov/facts/longitude.html }
+  - { titel: 'NOAA: What is a great circle?', url: https://oceanservice.noaa.gov/facts/great-circle.html }
+  - { titel: 'QGIS: Sanfte Einführung in GIS, Vektordaten', url: https://docs.qgis.org/3.40/de/docs/gentle_gis_introduction/vector_data.html }
+  - { titel: 'QGIS: Sanfte Einführung in GIS, Rasterdaten', url: https://docs.qgis.org/3.40/de/docs/gentle_gis_introduction/raster_data.html }
+  - { titel: 'NASA: Measuring Vegetation (NDVI & EVI)', url: https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/ }
+aufgaben:
+  - id: himmelsrichtungen
+    stufe: 1
+    art: zuordnung
+    frage: Norden ist auf der Karte oben. Wo liegen die anderen Richtungen?
+    paare: [[Osten, rechts], [Süden, unten], [Westen, links]]
+    erklaerung: 'Von Norden aus geht es im Uhrzeigersinn weiter: Osten, Süden, Westen. Norden oben ist eine Gewohnheit, manche Karten sind anders gedreht. Dann zeigt ein Pfeil, wo Norden ist.'
+  - id: vom-kleinen-zum-grossen
+    stufe: 1
+    art: folge
+    frage: Was liegt worin? Ordne nach der Größe.
+    von: Klein
+    bis: Groß
+    reihe: [Saarbrücken, Saarland, Deutschland, Europa]
+    erklaerung: 'Saarbrücken ist eine Stadt im Saarland. Das Saarland ist ein Land der Bundesrepublik Deutschland, und Deutschland liegt in Europa.'
+  - id: legende
+    stufe: 1
+    art: wahl
+    frage: Wozu braucht eine Karte eine Legende?
+    antworten:
+      - { text: 'Sie erklärt Farben und Zeichen', richtig: true }
+      - { text: 'Sie erzählt eine alte Geschichte', warum: 'Eine Sage nennt man auch Legende. Auf Karten bedeutet das Wort etwas anderes.' }
+      - { text: 'Sie zeigt, wo Norden ist', warum: 'Dafür gibt es den Nordpfeil oder das Gradnetz.' }
+    erklaerung: 'In der Legende steht, was jede Farbe und jedes Zeichen bedeutet. Ohne sie bleibt offen, ob Grün auf der Karte Wald oder Tiefland meint.'
+  - id: massstab
+    stufe: 2
+    art: zahl
+    frage: Auf einer Karte im Maßstab 1:50.000 sind zwei Orte 4 Zentimeter voneinander entfernt. Wie weit ist das in der Natur?
+    loesung: 2
+    toleranz: 0
+    einheit: Kilometer
+    erklaerung: 'Ein Zentimeter auf der Karte steht für 50.000 Zentimeter, also 500 Meter. Vier Zentimeter sind dann 2.000 Meter.'
+  - id: hoehenlinien
+    stufe: 2
+    art: wahl
+    frage: Auf einer Wanderkarte liegen die Höhenlinien an einer Stelle sehr eng. Was heißt das?
+    antworten:
+      - { text: 'Dort ist der Hang steil', richtig: true }
+      - { text: 'Dort liegt das Gelände besonders hoch', warum: 'Die Höhe steht als Zahl an den Linien. Auch eine Hochebene kann flach sein.' }
+      - { text: 'Dort verlaufen viele Wege', warum: 'Wege haben ein eigenes Zeichen. Höhenlinien verbinden Punkte gleicher Höhe.' }
+      - { text: 'Dort ist es eben', warum: 'Umgekehrt: In der Ebene liegen die Linien weit auseinander.' }
+    erklaerung: 'Eine Höhenlinie verbindet Punkte gleicher Höhe. Liegen viele Linien dicht beieinander, ändert sich die Höhe auf kurzer Strecke stark.'
+  - id: nullpunkt
+    stufe: 2
+    art: karte
+    frage: Wo schneiden sich Äquator und Nullmeridian?
+    bereich: welt
+    ziel: { ort: [0, 0], km: 700 }
+    erklaerung: 'Der Punkt mit 0° Breite und 0° Länge liegt im Golf von Guinea, vor der Küste Westafrikas.'
+  - id: ortszeit
+    stufe: 2
+    art: zahl
+    frage: Die Erde dreht sich in 24 Stunden einmal um 360 Grad. Um wie viele Stunden unterscheidet sich die Sonnenzeit zweier Orte, die 45 Längengrade auseinanderliegen?
+    loesung: 3
+    toleranz: 0
+    einheit: Stunden
+    erklaerung: '360 Grad geteilt durch 24 Stunden sind 15 Grad je Stunde. 45 Grad entsprechen also 3 Stunden. Die gesetzlichen Zeitzonen weichen davon ab, weil sie Staatsgrenzen folgen.'
+  - id: mercator
+    stufe: 3
+    art: wahl
+    frage: Warum erscheint Grönland auf einer Mercatorkarte fast so groß wie Afrika?
+    antworten:
+      - { text: 'Der Entwurf vergrößert Flächen zu den Polen hin', richtig: true }
+      - { text: 'Grönland ist fast so groß wie Afrika', warum: 'Afrika hat etwa die vierzehnfache Fläche.' }
+      - { text: 'Das Eis lässt die Insel größer erscheinen', warum: 'Die Küstenlinie wird ohne Meereis gezeichnet.' }
+      - { text: 'Die Karte benutzt für jeden Kontinent einen eigenen Maßstab', warum: 'Der Maßstab hängt in diesem Entwurf nur von der geografischen Breite ab.' }
+    erklaerung: 'Die Mercatorprojektion erhält Winkel. Eine gerade Linie zeigt immer dieselbe Kompassrichtung, das half der Seefahrt. Dafür werden Flächen verzerrt, bei 60 Grad Breite schon auf das Vierfache.'
+  - id: grosskreis
+    stufe: 3
+    art: wahl
+    frage: Warum führt der kürzeste Flugweg von Frankfurt nach Los Angeles über die Nähe Grönlands?
+    antworten:
+      - { text: 'Auf der Kugel folgt der kürzeste Weg einem Großkreis', richtig: true }
+      - { text: 'Die Erde dreht sich im Norden dem Flugzeug schneller entgegen', warum: 'Die Luft dreht sich mit der Erde. Der kürzeste Weg hängt davon nicht ab.' }
+      - { text: 'Im Norden ist die Luft dünner', warum: 'In einer bestimmten Höhe ist der Unterschied gering und ändert den kürzesten Weg nicht.' }
+      - { text: 'Dort ist die Erde flacher', warum: 'Die Erde ist an den Polen nur um rund 0,3 Prozent abgeplattet. Das reicht als Grund nicht.' }
+    erklaerung: 'Ein Großkreis teilt die Kugel in zwei gleiche Hälften. Auf vielen Karten sieht er gekrümmt aus, auf dem Globus ist er die gerade Verbindung. Die tatsächliche Flugroute richtet sich auch nach Wind und Luftraum.'
+  - id: breitengrade
+    stufe: 3
+    art: zahl
+    frage: Zwei Orte liegen auf demselben Längengrad, aber 10 Breitengrade auseinander. Wie groß ist die Entfernung? Rechne mit einem Erdumfang von 40.000 Kilometern.
+    loesung: 1111
+    toleranz: 12
+    einheit: Kilometer
+    erklaerung: '40.000 Kilometer geteilt durch 360 ergibt rund 111 Kilometer je Breitengrad. Zehn Grad sind rund 1.111 Kilometer.'
+  - id: laengengrad-60
+    stufe: 4
+    art: zahl
+    frage: Am Äquator ist ein Längengrad rund 111,3 Kilometer breit. Wie breit ist er auf 60 Grad Breite, wenn man die Erde als Kugel rechnet?
+    loesung: 55.65
+    toleranz: 0.6
+    einheit: Kilometer
+    erklaerung: 'Die Breite schrumpft mit dem Kosinus der geografischen Breite. Der Kosinus von 60 Grad ist 0,5, also bleibt die Hälfte. An den Polen laufen alle Längengrade zusammen.'
+  - id: vektor-raster
+    stufe: 4
+    art: zuordnung
+    frage: Welches Datenmodell passt im GIS am besten?
+    paare: [[Satellitenbild, Raster], [Flurstücksgrenzen, Vektor], [Temperaturfeld eines Klimamodells, Raster], [Standorte von Messstationen, Vektor]]
+    erklaerung: 'Raster teilen den Raum in gleich große Zellen und passen zu Bildern und zu Werten, die sich überall allmählich ändern. Vektoren beschreiben abgegrenzte Objekte als Punkte, Linien und Flächen.'
+  - id: ndvi
+    stufe: 4
+    art: zahl
+    frage: 'Ein Satellit misst über einer Fläche im nahen Infrarot einen Reflexionsgrad von 0,50 und im roten Licht 0,10. Wie groß ist der Vegetationsindex NDVI = (NIR − Rot) / (NIR + Rot)?'
+    loesung: 0.6667
+    toleranz: 0.01
+    einheit: NDVI
+    erklaerung: '0,40 geteilt durch 0,60 ergibt 0,67. Gesunde Blätter nehmen rotes Licht auf und werfen nahes Infrarot zurück. Hohe Werte sprechen deshalb für dichtes Grün, nackter Boden liegt nahe null.'
+  - id: absolute-werte
+    stufe: 4
+    art: wahl
+    frage: Eine Flächenkarte färbt Landkreise nach der Zahl der Erkrankten. Was ist das größte Problem?
+    antworten:
+      - { text: 'Große Einwohnerzahlen sehen wie hohes Risiko aus', richtig: true }
+      - { text: 'Krankheiten darf man grundsätzlich nicht auf Karten zeigen', warum: 'Karten sind ein wichtiges Mittel der Epidemiologie. Einzelne Personen dürfen aber nicht erkennbar sein.' }
+      - { text: 'Landkreise sind zu klein für eine Karte', warum: 'Kleinere Gebiete zeigen oft mehr. Bei sehr wenigen Fällen schwanken Raten allerdings stark.' }
+      - { text: 'Flächenkarten können keine Zahlen darstellen', warum: 'Doch, aber sie eignen sich für Anteile und Dichten besser als für absolute Zahlen.' }
+    erklaerung: 'Wo mehr Menschen leben, gibt es mehr Fälle. Vergleichbar werden die Kreise erst mit einer Rate, etwa Fällen je 100.000 Einwohner. Absolute Zahlen zeigt man besser mit Symbolen verschiedener Größe.'

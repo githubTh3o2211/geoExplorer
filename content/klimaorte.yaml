@@ -1,0 +1,22 @@
+# Orte für das Quiz mit Klimadiagrammen. Die Werte kommen aus dem Klimaraster CHELSA, nicht von einer Wetterstation.
+- { id: berlin, name: Berlin, land: Deutschland, ort: [13.4, 52.5] }
+- { id: athen, name: Athen, land: Griechenland, ort: [23.73, 38.0] }
+- { id: moskau, name: Moskau, land: Russland, ort: [37.6, 55.75] }
+- { id: jakutsk, name: Jakutsk, land: Russland, ort: [129.7, 62.0] }
+- { id: kairo, name: Kairo, land: Ägypten, ort: [31.25, 30.0] }
+- { id: singapur, name: Singapur, land: Singapur, ort: [103.8, 1.37] }
+- { id: mumbai, name: Mumbai, land: Indien, ort: [72.88, 19.08] }
+- { id: tokio, name: Tokio, land: Japan, ort: [139.7, 35.7] }
+- { id: riad, name: Riad, land: Saudi-Arabien, ort: [46.7, 24.65] }
+- { id: ulaanbaatar, name: Ulan-Bator, land: Mongolei, ort: [106.9, 47.9] }
+- { id: kinshasa, name: Kinshasa, land: Demokratische Republik Kongo, ort: [15.3, -4.33] }
+- { id: niamey, name: Niamey, land: Niger, ort: [2.1, 13.5] }
+- { id: kapstadt, name: Kapstadt, land: Südafrika, ort: [18.6, -33.9] }
+- { id: manaus, name: Manaus, land: Brasilien, ort: [-60.0, -3.1] }
+- { id: buenos-aires, name: Buenos Aires, land: Argentinien, ort: [-58.5, -34.6] }
+- { id: la-paz, name: La Paz, land: Bolivien, ort: [-68.15, -16.5] }
+- { id: alice-springs, name: Alice Springs, land: Australien, ort: [133.88, -23.7] }
+- { id: perth, name: Perth, land: Australien, ort: [115.9, -31.95] }
+- { id: edmonton, name: Edmonton, land: Kanada, ort: [-113.5, 53.55] }
+- { id: phoenix, name: Phoenix, land: USA, ort: [-112.07, 33.45] }
+- { id: longyearbyen, name: Longyearbyen, land: Spitzbergen, ort: [15.6, 78.2] }

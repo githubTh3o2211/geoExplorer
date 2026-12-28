@@ -56,6 +56,19 @@ Für die Politische Geografie lädt `scripts/daten/politikquellen.mjs` die Grenz
 
 **Von Hand zu pflegen** sind `content/organisationen.yaml` und `content/konflikte.yaml`. Bei einem Beitritt oder Austritt das Land unter dem Jahr eintragen und die erwartete Zahl in `tests/unit/politik.test.ts` anpassen. Mit einem neuen Kalenderjahr `HEUTE` in `src/politik/daten.ts` erhöhen. Der Stand der umstrittenen Gebiete steht als Datum auf der Seite und gehört bei jeder Durchsicht erneuert.
 
+## Aufgaben und Lernpfade schreiben
+
+Aufgaben stehen in `content/aufgaben/<satz>.yaml`, ein Satz je Modul. Arten sind `wahl`, `zuordnung`, `folge`, `zahl` und `karte`, die Felder beschreibt `Aufgabentext` in `src/content/schema.ts`.
+
+- `stufe` reicht von 1 (Grundschule) bis 4 (Universität). Jeder Satz braucht je Stufe mindestens zwei Aufgaben.
+- Nur Aussagen verwenden, die im Text des Themas stehen, und das Thema unter `thema` nennen. Für alles andere eine Quelle unter `quellen` angeben.
+- Jede falsche Antwort braucht `warum`: Was wäre daran richtig, und warum passt es hier nicht?
+- Die richtige Antwort soll nicht an ihrer Länge zu erkennen sein.
+- Rechenaufgaben in `tests/unit/lernen.test.ts` ein zweites Mal unabhängig rechnen.
+- Die `id` nie ändern. An ihr hängt der Lernstand.
+
+Lernpfade stehen in `content/lernpfade.yaml`. Neue Schritte ans Ende setzen, denn die Häkchen merken sich die Stelle. Ein Test prüft, ob jeder Link zu einer Seite und einem Thema führt.
+
 Der Bau braucht rund 8 GB freien Arbeitsspeicher.
 
 ## Docker

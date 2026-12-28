@@ -1,0 +1,113 @@
+id: erdgeschichte
+titel: Erdgeschichte
+satz: Vom Alter der Erde über Pangäa bis zu den Eiszeiten.
+modul: /erdgeschichte
+aufgaben:
+  - id: zeitfolge
+    stufe: 1
+    thema: entstehung-der-erde
+    art: folge
+    frage: Was geschah zuerst?
+    von: Früher
+    bis: Später
+    reihe: [Die Erde entsteht, Alle Kontinente bilden Pangäa, Die großen Dinosaurier sterben aus, Gletscher bedecken Norddeutschland]
+    erklaerung: 'Die Erde ist rund 4,54 Milliarden Jahre alt. Pangäa entstand im Karbon und Perm. Die großen Dinosaurier verschwanden am Ende der Kreide, die Gletscher kamen erst im Quartär.'
+  - id: dinosaurier
+    stufe: 1
+    thema: massenaussterben
+    art: wahl
+    frage: Welche Tiere von heute stammen von Dinosauriern ab?
+    antworten:
+      - { text: Vögel, richtig: true }
+      - { text: Krokodile, warum: 'Krokodile sind mit Dinosauriern verwandt, stammen aber nicht von ihnen ab.' }
+      - { text: Eidechsen, warum: 'Eidechsen gehören zu einem anderen Zweig der Reptilien.' }
+    erklaerung: 'Als am Ende der Kreide ein Asteroid einschlug, überlebten Vögel als einzige Nachfahren der Dinosaurier.'
+  - id: schichten
+    stufe: 2
+    thema: altersbestimmung
+    art: wahl
+    frage: In einem Steinbruch liegen drei ungestörte Gesteinsschichten übereinander. Welche ist die älteste?
+    antworten:
+      - { text: Die unterste, richtig: true }
+      - { text: Die oberste, warum: 'Sie wurde zuletzt abgelagert und ist die jüngste.' }
+      - { text: Die dickste, warum: 'Die Dicke sagt etwas über Menge und Dauer der Ablagerung, nicht über das Alter.' }
+      - { text: Das lässt sich nie sagen, warum: 'Bei ungestörter Lagerung schon. Schwierig wird es, wenn Schichten gefaltet oder überkippt sind.' }
+    erklaerung: 'Neues Material lagert sich auf dem alten ab. Ungestört liegt deshalb das Jüngere über dem Älteren.'
+  - id: saarkohle
+    stufe: 2
+    thema: steinkohle
+    art: wahl
+    frage: Wie kam die Steinkohle unter das Saarland?
+    antworten:
+      - { text: 'Sumpfwälder wurden verschüttet', richtig: true }
+      - { text: 'Vulkane haben Asche und Ruß abgelagert', warum: 'Kohle besteht aus Resten von Pflanzen, nicht aus Vulkanasche.' }
+      - { text: 'Dinosaurier wurden zu Kohle', warum: 'Die Kohle stammt aus dem Karbon, lange vor den ersten Dinosauriern.' }
+      - { text: 'Gletscher haben sie aus Skandinavien gebracht', warum: 'Gletscher brachten Sand und Steine nach Norddeutschland. Die Kohle entstand an Ort und Stelle.' }
+    erklaerung: 'Im jüngeren Karbon lag Mitteleuropa nahe am Äquator. Pflanzen versanken im sauerstoffarmen Sumpf, wurden zu Torf und unter kilometerdicken Ablagerungen zu Steinkohle.'
+  - id: gebirgsphasen
+    stufe: 2
+    thema: gebirgsbildungsphasen
+    art: zuordnung
+    frage: Bei welcher Gebirgsbildung entstand das?
+    paare: [[Gebirge in Schottland und Norwegen, kaledonisch], [Grundgebirge von Harz und Schwarzwald, variszisch], [Alpen, alpidisch], [Himalaya, alpidisch]]
+    erklaerung: 'Die kaledonische Phase liegt im älteren Paläozoikum, die variszische in Devon und Karbon. Die alpidische begann im Erdmittelalter und dauert an.'
+  - id: aussterben-folge
+    stufe: 3
+    thema: massenaussterben
+    art: folge
+    frage: Fünf Massenaussterben gelten als belegt. Bringe die Zeiten, an deren Ende sie liegen, in die richtige Reihenfolge.
+    von: Früher
+    bis: Später
+    reihe: [Ordovizium, Devon, Perm, Trias, Kreide]
+    erklaerung: 'Das schwerste beendete das Perm. Schätzungen nennen rund 95 Prozent der Arten, als Auslöser gelten Vulkanausbrüche in Sibirien.'
+  - id: halbwertszeit
+    stufe: 3
+    thema: altersbestimmung
+    art: zahl
+    frage: Uran-238 zerfällt mit einer Halbwertszeit von 4,5 Milliarden Jahren zu Blei-206. In einem Zirkon findet man gleich viele Atome von beiden, das Blei stammt ganz aus dem Zerfall. Wie alt ist er?
+    loesung: 4.5
+    toleranz: 0.05
+    einheit: Milliarden Jahre
+    erklaerung: 'Gleich viele Atome heißt: Die Hälfte des Urans ist zerfallen. Dafür braucht es genau eine Halbwertszeit. Die ältesten bekannten Zirkone der Erde sind bis zu 4,4 Milliarden Jahre alt.'
+  - id: meeresspiegel-kaltzeit
+    stufe: 3
+    thema: eiszeiten
+    art: wahl
+    frage: Vor rund 20.000 Jahren lag der Meeresspiegel etwa 125 Meter tiefer. Wo war das Wasser?
+    antworten:
+      - { text: Als Eis auf dem Land, richtig: true }
+      - { text: Als Meereis auf dem Ozean, warum: 'Schwimmendes Eis verdrängt fast so viel Wasser, wie es enthält. Der Meeresspiegel sinkt dadurch kaum.' }
+      - { text: Als Wasserdampf in der Luft, warum: 'Die Atmosphäre fasst umgerechnet nur wenige Zentimeter Wasser, und kalte Luft noch weniger.' }
+      - { text: In der Tiefsee, warum: 'Auch das Wasser der Tiefsee gehört zum Meer und zählt beim Meeresspiegel mit.' }
+    erklaerung: 'Riesige Eisschilde lagen auf Nordamerika und Nordeuropa. Ihr Wasser fehlte dem Meer. Deshalb waren viele flache Schelfmeere trockenes Land.'
+  - id: alter-aus-meteoriten
+    stufe: 4
+    thema: entstehung-der-erde
+    art: wahl
+    frage: Warum stützt sich das Alter der Erde vor allem auf Meteoriten?
+    antworten:
+      - { text: 'Das älteste Gestein der Erde ist nicht erhalten', richtig: true }
+      - { text: 'Irdisches Gestein enthält kein Uran', warum: 'Es enthält Uran, sonst ließen sich Zirkone nicht datieren.' }
+      - { text: 'Meteoriten sind viel jünger und genauer messbar', warum: 'Sie sind älter als jedes bekannte Gestein der Erde. Genau das macht sie wertvoll.' }
+      - { text: 'Meteoriten stammen aus dem Erdkern', warum: 'Eisenmeteorite kommen aus Kernen anderer Himmelskörper, nicht aus dem der Erde.' }
+    erklaerung: 'Die Kruste der jungen Erde wurde eingeschmolzen und umgewandelt. Viele Meteoriten blieben seit der Entstehung des Sonnensystems fast unverändert. Man nimmt an, dass die Erde zur selben Zeit entstand.'
+  - id: zerfall-rechnen
+    stufe: 4
+    thema: altersbestimmung
+    art: zahl
+    frage: In einem anderen Zirkon sind noch drei Viertel des ursprünglichen Uran-238 vorhanden. Die Halbwertszeit beträgt 4,5 Milliarden Jahre. Wie alt ist er?
+    loesung: 1.87
+    toleranz: 0.04
+    einheit: Milliarden Jahre
+    erklaerung: 'Aus N = N₀ · 0,5^(t/T) folgt t = T · log₂(4/3). Das sind 4,5 mal 0,415, also rund 1,87 Milliarden Jahre. Wer gleichmäßig rechnet und auf 2,25 kommt, übersieht, dass der Zerfall anfangs schneller verläuft.'
+  - id: alte-plattenkarten
+    stufe: 4
+    thema: superkontinente
+    art: wahl
+    frage: Warum sind Karten der Kontinente für die Zeit vor mehr als 200 Millionen Jahren deutlich unsicherer?
+    antworten:
+      - { text: 'Meeresboden aus dieser Zeit ist kaum erhalten', richtig: true }
+      - { text: 'Damals bewegten sich die Platten noch nicht über den Mantel', warum: 'Pangäa entstand und zerbrach durch Plattenbewegung. Auch Rodinia ist ein Beleg dafür.' }
+      - { text: 'Es gibt keine Gesteine aus dieser Zeit', warum: 'Auf den Kontinenten gibt es sehr viele, manche sind Milliarden Jahre alt.' }
+      - { text: 'Das Magnetfeld der Erde ist jünger', warum: 'Magnetische Spuren in alten Gesteinen an Land helfen gerade bei solchen Karten.' }
+    erklaerung: 'Magnetstreifen am Meeresboden zeichnen auf, wie sich Platten voneinander entfernt haben. Älterer Boden ist fast ganz abgetaucht. Dann bleiben nur Gesteine, Fossilien und Magnetisierung auf den Kontinenten.'

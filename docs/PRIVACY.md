@@ -10,6 +10,7 @@ Nur `data/nutzer.json` im Projektordner, mit diesen Angaben:
 - eigene Punkte mit Namen und Koordinaten
 - gespeicherte Kartenansichten
 - Länder im Vergleich
+- Lernstand: Bildungsstufe, zu jeder geübten Aufgabe Zahl der richtigen und falschen Antworten und Tag der nächsten Wiederholung, beste Ergebnisse, abgehakte Lernschritte. Auf der Seite Lernen lässt er sich löschen, die Bildungsstufe bleibt dabei
 
 Die Datei ist nicht verschlüsselt. Wer sie löscht, setzt alles zurück. Im Browser legt die Anwendung nichts ab, weder Cookies noch lokalen Speicher. Der Browserverlauf enthält wie bei jeder Seite die aufgerufenen Adressen, darin auch gewählte Länder und in der Suche gefundene Orte.
 

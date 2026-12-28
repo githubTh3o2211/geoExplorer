@@ -12,8 +12,8 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
-| 9 Lernsystem und Quiz | offen, Kontinente haben schon zwei Schwierigkeitsstufen |
-| 10 Qualitätssicherung | für Phase 1 bis 5 erledigt, läuft mit jeder Phase weiter |
+| 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
+| 10 Qualitätssicherung | für Phase 1 bis 5 und 9 erledigt, läuft mit jeder Phase weiter |
 
 ## Lücken in Phase 4
 
@@ -83,9 +83,16 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Wahlen, Parteien und Kennzahlen zu Demokratie oder Pressefreiheit fehlen.
 - Der Datensatz der historischen Grenzen erlaubt nur nichtkommerzielle Nutzung, siehe [DATA_LICENSES.md](DATA_LICENSES.md).
 
+## Lücken im Lernsystem
+
+- Zu jedem Modul gibt es elf bis dreizehn geschriebene Aufgaben, zwei bis fünf je Stufe. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
+- Die Aufgaben sind keinem Lehrplan eines Bundeslandes zugeordnet und nicht von Lehrkräften geprüft.
+- Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
+- Gebirge und Flüsse kommen in Aufgaben vor, haben aber kein eigenes Kartenquiz.
+- Es gibt einen Lernstand je Installation, keine Konten für mehrere Personen.
+
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
-2. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
-3. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
-4. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
+1. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
+2. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
+3. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.

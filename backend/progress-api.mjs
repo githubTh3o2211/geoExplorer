@@ -1,7 +1,7 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
-const MAX_BYTES = 200_000;
+const MAX_BYTES = 400_000;
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/;
 let queue = Promise.resolve();
 /** Lesen und Schreiben laufen streng nacheinander. */

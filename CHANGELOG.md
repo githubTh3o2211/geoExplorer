@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+- Lernen: zehn Quizarten aus den Daten der Anwendung (Länder, Hauptstädte, Flaggen, Umrisse, Nachbarn, Städte, Kontinente und Ozeane, Koordinaten, Klimadiagramme, Ordnen), 115 geschriebene Aufgaben zu allen Modulen und zu Karten und GIS, vier Bildungsstufen, Erklärung zu jeder Antwort, Wiederholung nach dem Karteikasten, acht Lernpfade
+- Themenseiten verweisen auf passende Aufgaben
 - Politische Geografie: Mitglieder von zwölf Organisationen für jedes Jahr, Staatsformen, Bundesstaaten, Grenzen und abhängige Gebiete von 1886 bis 2019 mit allen Veränderungen je Jahr, Meereszonen, Ansprüche in der Antarktis, Steckbrief je Staat, 14 umstrittene Gebiete mit den Sichten der Beteiligten, 13 Themen in zwei Stufen
 - Behoben: Auf langsamen Rechnern meldete ein Klick auf die Weltkarte manchmal nichts, weil die Ebenen noch luden
 - Nauru heißt seit 2026 amtlich Naoero, beide Namen stehen da

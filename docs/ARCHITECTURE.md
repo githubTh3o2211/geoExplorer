@@ -24,10 +24,11 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/mensch` | Bevölkerungskarte, Altersaufbau, Städte und Wanderung |
 | `src/wirtschaft` | Wirtschaftskarte mit Verkehrsnetz, Anteile je Jahr als gestapelte Säulen |
 | `src/politik` | Mitgliedschaften, Staatsformen, historische Grenzen, Meereszonen, Antarktis |
+| `src/lernen` | Aufgabenarten, Quiz aus den Daten, Karteikasten, stumme Karte |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |
-| `content` | Texte, Klimazonen und Quellen als YAML |
+| `content` | Texte, Aufgaben, Lernpfade, Klimazonen und Quellen als YAML |
 | `config` | Redaktionelle Korrekturen an Quelldaten |
 | `scripts/daten` | Datenkette |
 | `backend` | Server und Speicher-Schnittstelle |
@@ -56,6 +57,10 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
 
 **Strömungen gestaucht gezeichnet.** Der Golfstrom ist rund zwanzigmal so schnell wie das offene Meer. Die Teilchen auf der Karte bewegen sich deshalb mit der Wurzel des Tempos, die Richtung bleibt unverändert. Zahlen in Texten und Tabellen sind immer die wahren Werte, die Seite weist darauf hin. `Stroemung` in `src/karte` zeichnet Wind und Meer mit demselben Verfahren.
+
+**Quizfragen aus den Daten, Aufgaben von Hand.** Länder, Flaggen, Städte und Klimadiagramme fragt die Anwendung aus ihren eigenen Daten ab. Unit-Tests bauen jede mögliche Frage in jeder Stufe und prüfen, ob es genau eine richtige Antwort gibt. Aufgaben mit fachlichen Zusammenhängen sind geschrieben und stützen sich auf die belegten Thementexte. Zu jeder falschen Antwort steht, was daran falsch ist, das Schema verlangt es.
+
+**Karteikasten mit festen Abständen.** Eine richtig gelöste Aufgabe kommt nach 1, 3, 7, 21 und 60 Tagen wieder, eine falsche noch am selben Tag. Mehrfaches Üben an einem Tag verlängert den Abstand nicht. Gespeichert wird nur die Kennung der Aufgabe, daraus baut die Anwendung sie neu.
 
 **Weg des Wassers aus Teilgebieten.** HydroATLAS nennt zu jedem Teilgebiet das nächste flussabwärts. Die Anwendung folgt dieser Kette bis zum Meer oder zum Binnenbecken. Als Oberlauf eines Flusses gilt der längste Weg, nicht der wasserreichste: Beim Nil führt das zum Viktoriasee und nicht zum Blauen Nil. Flussnamen kommen aus Natural Earth und werden den Läufen nach Lage zugeordnet. An Mündungen entscheidet, welcher Name flussauf und flussab weitergeht. Das Raster `gebiete.dat` beantwortet, in welchem Teilgebiet ein Punkt liegt, ohne die Umrisse zu durchsuchen.
 
