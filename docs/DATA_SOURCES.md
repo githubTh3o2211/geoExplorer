@@ -18,8 +18,42 @@ Die Kontinentseiten enthalten redaktionelle Texte. Ihre Belege stehen je Kontine
 | Datenstand | Version 5.1.2 |
 | Aktualisierung | unregelmäßig |
 | Räumliche Auflösung | Maßstab 1:10 000 000, für die Anwendung zusätzlich vereinfacht |
-| Verwendet für | Staaten, Verwaltungsgebiete, umstrittene Gebiete, Städte, Flüsse, Seen, Landschaften, Gipfel, Straßen, Bahnstrecken, Häfen, Flughäfen |
+| Verwendet für | Staaten, Verwaltungsgebiete, umstrittene Gebiete, Städte, Flüsse, Seen, Landschaften, Gipfel, Straßen, Bahnstrecken, Häfen, Flughäfen, Ansprüche in der Antarktis |
 | Einschränkungen | Für den Überblick gedacht, nicht für Grundstücke oder Rechtsfragen. Die Einwohnerzahlen der Städte haben unterschiedliche Bezugsjahre. Verwaltungsgebiete können veraltet sein. Straßen und Bahnen sind eine Auswahl großer Strecken und nicht in jeder Region gleich vollständig, neue Strecken können fehlen. |
+
+## International Conflict Research, ETH Zürich: CShapes 2.0, Grenzen unabhängiger Staaten und abhängiger Gebiete von 1886 bis 2019, Einteilung nach Gleditsch und Ward
+
+| | |
+|---|---|
+| Anbieter | International Conflict Research, ETH Zürich |
+| Datensatz | CShapes 2.0, Grenzen unabhängiger Staaten und abhängiger Gebiete von 1886 bis 2019, Einteilung nach Gleditsch und Ward |
+| Adresse | <https://icr.ethz.ch/data/cshapes/> |
+| Art der Daten | Historische Angaben |
+| Lizenz | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Nutzungsbedingungen | Nur für nichtkommerzielle Zwecke. Bearbeitungen stehen unter derselben Lizenz, das betrifft die Datei politik/grenzen.json. Dieselben Daten liegen im R-Paket cshapes, das unter der GPL steht. |
+| Nennung | Schvitz, G., Girardin, L., Rüegger, S., Weidmann, N. B., Cederman, L.-E. und Gleditsch, K. S. (2022): Mapping the International System, 1886–2019: The CShapes 2.0 Dataset. Journal of Conflict Resolution 66(1), 144–161 |
+| Datenstand | Version 2.0 von 2021, Grenzen bis Ende 2019 |
+| Aktualisierung | unregelmäßig |
+| Räumliche Auflösung | Weltmaßstab, für die Anwendung zusätzlich vereinfacht |
+| Verwendet für | Karte der Grenzen und Zahl der Staaten auf der Seite Politische Geografie. Deutsche Namen sind eigene Arbeit |
+| Einschränkungen | Erfasst Veränderungen ab etwa 10.000 km², kleine Staaten und Gebiete fehlen. Kriegsbesetzungen, die nach Kriegsende endeten, sind nicht eingezeichnet. Viele koloniale Grenzen waren nicht festgelegt. Umstrittene Gebiete sind einem Staat zugeordnet, die Krim ab 2014 Russland. Das ist keine Aussage zum Völkerrecht. |
+
+## Flanders Marine Institute (VLIZ): Maritime Boundaries Geodatabase: Maritime Boundaries and Exclusive Economic Zones (200NM), Version 12
+
+| | |
+|---|---|
+| Anbieter | Flanders Marine Institute (VLIZ) |
+| Datensatz | Maritime Boundaries Geodatabase: Maritime Boundaries and Exclusive Economic Zones (200NM), Version 12 |
+| Adresse | <https://www.marineregions.org/> |
+| Art der Daten | Kartendaten |
+| Lizenz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Nutzungsbedingungen | Nutzung und Bearbeitung frei, die Quelle ist zu nennen. Die Umrisse sind stark vereinfacht. |
+| Nennung | Flanders Marine Institute (2023): Maritime Boundaries Geodatabase: Maritime Boundaries and Exclusive Economic Zones (200NM), version 12, doi:10.14284/632 |
+| Datenstand | Version 12 vom Oktober 2023, Abruf Dezember 2026 |
+| Aktualisierung | alle paar Jahre |
+| Räumliche Auflösung | auf 0,01 Grad gerundet und zusätzlich vereinfacht |
+| Verwendet für | Meereszonen und ihre Flächen auf der Seite Politische Geografie |
+| Einschränkungen | Ohne rechtliche Verbindlichkeit. Viele Grenzen im Meer sind nicht vertraglich geregelt, dort nimmt der Datensatz die Mittellinie an. Ansprüche können fehlen oder sich geändert haben. Festlandsockel jenseits von 200 Seemeilen sind nicht enthalten. |
 
 ## Weltbank: World Development Indicators
 

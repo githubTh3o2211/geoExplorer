@@ -58,6 +58,9 @@ Anforderungen an jeden Import:
 | `karten/haefen.json`, `karten/flughaefen.json` | Name, Länge, Breite, Rang (klein heißt bedeutend), bei Flughäfen dazu das Kürzel der IATA |
 | `wirtschaft/karte.json` | Sechs Kennzahlen je Land, ein Wert für jedes Jahr ab 1990, `null` ohne Angabe |
 | `wirtschaft/profile.json` | Stromquellen und Beschäftigte je Land und für die Welt (`WLD`) als Zeilen aus Jahr und Anteilen in %. Jahre mit unvollständigen Anteilen fehlen |
+| `politik/grenzen.json` | `namen`: je Gebietscode Namen mit dem Tag, ab dem sie gelten. `karte`: TopoJSON `gebiete`, je Zeitraum mit `von` und `bis` als JJJJMMTT, Status, Code des herrschenden Staats und Fläche |
+| `politik/meer.json` | TopoJSON `zonen` mit Art, Staaten, Gebieten und Fläche, große Zonen zuerst |
+| `politik/antarktis.json` | GeoJSON mit den Sektoren der sieben Staaten |
 | `laender.json`, `reihen/*.json` | Kennzahlen je Staat und Zeitreihen, Typen in `src/content/laender.ts` |
 
 `.dat`-Dateien sind mit Deflate ohne Kopf gepackt. Bei 16 Bit stehen je Zeile Differenzen zum Nachbarwert, zuerst alle hohen, dann alle niedrigen Bytes. Lesen: `src/geo/raster.ts`, Schreiben: `scripts/daten/werkzeug.mjs`.

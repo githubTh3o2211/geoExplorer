@@ -1,0 +1,107 @@
+# Themen der Seite Politische Geografie. `zeige` stellt die Karte ein.
+- id: staat
+  titel: Was ist ein Staat?
+  einfach: 'Ein Staat hat ein Gebiet, Menschen, die dort leben, und eine Regierung, die Regeln macht und durchsetzt. Außerdem muss er mit anderen Staaten umgehen können.'
+  text: 'Meist nennt man drei Merkmale: Staatsgebiet, Staatsvolk und Staatsgewalt. Die Konvention von Montevideo von 1933 fügt die Fähigkeit hinzu, Beziehungen zu anderen Staaten aufzunehmen. Ob Anerkennung durch andere einen Staat erst schafft oder nur bestätigt, ist unter Fachleuten umstritten. Deshalb gibt es keine einzig richtige Zahl der Staaten. Die Vereinten Nationen haben 193 Mitglieder und zwei Beobachterstaaten, den Vatikan und Palästina.'
+  zeige: { text: Staatsformen der Erde, feld: form }
+  verweis: { text: Alle Staaten in einer Liste, pfad: /laender }
+  quellen:
+    - { titel: 'bpb: Drei-Elemente-Lehre', url: https://www.bpb.de/kurz-knapp/lexika/politiklexikon/296308/drei-elemente-lehre/ }
+    - { titel: 'Konvention von Montevideo, Artikel 1', url: https://avalon.law.yale.edu/20th_century/intam03.asp }
+    - { titel: 'UN: Wie wird ein Land Mitglied?', url: https://www.un.org/en/about-us/about-un-membership }
+- id: grenzen
+  titel: Woher kommen Grenzen?
+  einfach: 'Manche Grenzen folgen Flüssen oder Bergen. Andere sind gerade Linien auf einer Karte. Alle Grenzen haben Menschen festgelegt, oft nach Kriegen oder in Verträgen.'
+  text: 'Auch eine „natürliche“ Grenze ist eine politische Entscheidung, denn der Fluss trennt nicht von selbst. Flussgrenzen haben Tücken, weil sich der Lauf verlagert. Gerade Linien wie am 49. Breitengrad zwischen den USA und Kanada entstanden auf dem Papier. In Afrika zogen Kolonialmächte viele Linien, ohne auf Bewohner, Sprachen und Weidewege zu achten. Fast alle afrikanischen Staaten haben sie nach der Unabhängigkeit übernommen, um neue Kriege zu vermeiden.'
+  zeige: { text: Grenzen im Jahr 1914, feld: grenzen, jahr: 1914 }
+  quellen:
+    - { titel: 'bpb: Staatsgebiet und Grenzen', url: https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202131/staatsgebiet-grenzen/ }
+    - { titel: 'bpb: Ausbreitung des Kolonialismus', url: https://www.bpb.de/themen/afrika/dossier-afrika/58868/ausbreitung-des-kolonialismus/ }
+- id: gliederung
+  titel: Vom Bund bis zur Gemeinde
+  einfach: 'Staaten sind in kleinere Gebiete geteilt. In Deutschland sind das Länder, Kreise und Gemeinden. Jede Ebene hat eigene Aufgaben: Die Gemeinde kümmert sich etwa um Kindergärten, das Land um Schulen.'
+  text: 'In einem Bundesstaat haben die Gliedstaaten eigene Parlamente, eigenes Recht und eigene Einnahmen. In einem Einheitsstaat entscheidet die Zentrale, sie kann Aufgaben aber an Regionen übertragen. Deutschland hat 16 Länder, 400 Kreise und kreisfreie Städte und mehr als 10.000 Gemeinden. Das Saarland besteht aus fünf Landkreisen, dem Regionalverband Saarbrücken und 52 Gemeinden. Zwischen beiden Formen gibt es Übergänge: Spanien nennt sich Einheitsstaat, seine Regionen haben dennoch viel Macht.'
+  zeige: { text: Bundesstaaten und Einheitsstaaten, feld: aufbau, land: DEU }
+  verweis: { text: Deutsche Länder auf der Weltkarte, pfad: '/karte?ebenen=grenzen,namen,regionen&land=DEU' }
+  quellen:
+    - { titel: 'bpb: Föderalismus', url: https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17497/foederalismus/ }
+    - { titel: 'Statistisches Bundesamt: Gemeindeverzeichnis', url: https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html }
+- id: vereinte-nationen
+  titel: Die Vereinten Nationen
+  einfach: 'Nach dem Zweiten Weltkrieg gründeten 51 Staaten die Vereinten Nationen. Sie sollen Kriege verhindern. Heute gehören 193 Staaten dazu.'
+  text: 'Die Charta verbietet, die Grenzen anderer Staaten mit Gewalt zu ändern. Sie nennt zugleich das Selbstbestimmungsrecht der Völker. Verbindliche Beschlüsse zu Krieg und Frieden fasst der Sicherheitsrat. Ein Nein eines der fünf ständigen Mitglieder verhindert sie. Deshalb ist der Rat oft gelähmt, wenn eines davon selbst beteiligt ist. Afrika und Lateinamerika haben keinen ständigen Sitz, über eine Reform wird seit Langem verhandelt.'
+  zeige: { text: UN-Mitglieder im Jahr 1955, feld: bund, bund: un, jahr: 1955 }
+  quellen:
+    - { titel: 'UN: Charta, Kapitel I', url: https://www.un.org/en/about-us/un-charter/chapter-1 }
+    - { titel: 'UN: Abstimmungen im Sicherheitsrat', url: https://main.un.org/securitycouncil/en/content/voting-system }
+    - { titel: 'UN: Wachstum der Mitgliedschaft', url: https://www.un.org/en/about-us/growth-in-un-membership }
+- id: europa
+  titel: Die Europäische Union
+  einfach: 'Sechs Länder begannen in den 1950er-Jahren, ihre Wirtschaft zu verbinden, damit es zwischen ihnen keinen Krieg mehr gibt. Heute sind es 27. Zwischen vielen von ihnen fährt man ohne Kontrolle über die Grenze.'
+  text: 'Die EU ist mehr als ein Staatenbund und kein Bundesstaat: Die Mitglieder bleiben souverän, geben aber in Bereichen wie Handel, Wettbewerb oder Landwirtschaft Entscheidungen ab. Nicht jedes Mitglied macht überall mit. 21 nutzen den Euro, und zum Schengen-Raum ohne Grenzkontrollen gehören auch Länder außerhalb der EU wie die Schweiz. Mit dem Vereinigten Königreich verließ 2020 erstmals ein Mitgliedstaat die Union.'
+  zeige: { text: EU-Mitglieder heute, feld: bund, bund: eu, land: DEU, nah: true }
+  quellen:
+    - { titel: 'EU: Mitgliedsländer', url: https://european-union.europa.eu/principles-countries-history/eu-countries_en }
+    - { titel: 'EU: Länder mit Euro', url: https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_en }
+- id: buendnisse
+  titel: Bündnisse und Gruppen
+  einfach: 'Länder schließen sich zusammen, weil sie gemeinsam mehr erreichen. Manche helfen einander beim Schutz, andere beim Handel. Ein Land kann zu vielen Gruppen gehören.'
+  text: 'Es hilft, nach Zweck und Bindung zu unterscheiden. Die NATO ist ein Verteidigungsbündnis mit Beistandspflicht. Mercosur und ASEAN regeln vor allem Handel. Die OPEC spricht Fördermengen ab. G20 und BRICS sind Gesprächskreise ohne Vertrag. Mitgliedschaften überschneiden sich: Die Türkei gehört zur NATO und zur G20, Brasilien zu Mercosur, G20 und BRICS. Eine Karte mit zwei klaren Lagern würde das verdecken.'
+  zeige: { text: NATO-Mitglieder 1955, feld: bund, bund: nato, jahr: 1955 }
+  quellen:
+    - { titel: 'NATO: Kollektive Verteidigung', url: https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5 }
+    - { titel: 'Indischer BRICS-Vorsitz 2026', url: https://brics2026.gov.in/ }
+- id: regionen
+  titel: Geopolitische Regionen
+  einfach: 'Wörter wie „Naher Osten“ oder „Globaler Süden“ klingen wie Orte. Sie sind aber ausgedacht. Wer sie benutzt, schaut von einem bestimmten Punkt aus auf die Welt.'
+  text: 'Der Nahe Osten ist nur von Europa aus nah und östlich. Im Kalten Krieg teilte man die Welt in Westen, Ostblock und blockfreie Staaten. „Globaler Süden“ meint ärmere und früher kolonisierte Länder, umfasst aber auch Indien und China nördlich des Äquators, während Australien nicht dazu zählt. Solche Begriffe bündeln Interessen und können Unterschiede verdecken. Geografie bestimmt Politik nicht: Lage, Meerengen und Rohstoffe schaffen Möglichkeiten, was daraus wird, entscheiden Menschen.'
+  zeige: { text: Die Arabische Liga, feld: bund, bund: liga, land: EGY, nah: true }
+  verweis: { text: Meerengen und Seewege, pfad: '/wirtschaft#seehandel' }
+  quellen:
+    - { titel: 'bpb: Was die Begriffe Globaler Süden und Globaler Norden meinen', url: https://www.bpb.de/themen/migration-integration/kurzdossiers/576442/gehen-muessen-oder-bleiben-koennen/ }
+- id: entkolonialisierung
+  titel: Das Ende der Kolonialreiche
+  einfach: 'Vor hundert Jahren beherrschten wenige Länder große Teile der Welt. Nach dem Zweiten Weltkrieg wurden die meisten Kolonien unabhängig. Allein 1960 entstanden in Afrika 17 neue Staaten.'
+  text: 'Als die Vereinten Nationen 1945 entstanden, lebten rund 750 Millionen Menschen in abhängigen Gebieten, fast ein Drittel der Menschheit. Seither wurden 80 frühere Kolonien unabhängig, manche friedlich, andere wie Algerien, Angola oder Vietnam nach langen Kriegen. Die Folgen wirken nach, in Grenzen, Amtssprachen und Handelswegen. 17 Gebiete führen die Vereinten Nationen noch als nicht selbstregiert, darunter die Westsahara und Neukaledonien.'
+  zeige: { text: Kolonien und Staaten 1959, feld: grenzen, jahr: 1959 }
+  quellen:
+    - { titel: 'UN: Entkolonialisierung', url: https://www.un.org/en/global-issues/decolonization }
+    - { titel: 'bpb: Kolonialismus und Dekolonisation', url: https://www.bpb.de/system/files/dokument_pdf/IzpB_338_Kolonialismus_Dekolonisation_barrierefrei.pdf }
+- id: deutschland
+  titel: Deutschlands Grenzen im Wandel
+  einfach: 'Deutschland war nicht immer so groß wie heute. Nach beiden Weltkriegen verlor es Gebiete. Von 1949 bis 1990 gab es zwei deutsche Staaten. Auch das Saarland gehörte zeitweise nicht zu Deutschland.'
+  text: 'Nach dem Ersten Weltkrieg fielen unter anderem Elsass-Lothringen an Frankreich und große Gebiete im Osten an Polen. Nach dem Zweiten Weltkrieg wurden Oder und Neiße zur Ostgrenze, Millionen Menschen wurden vertrieben. Die Grenze zu Polen ist seit 1990 vertraglich bestätigt. Das Saargebiet stand von 1920 bis 1935 unter dem Völkerbund. Nach 1945 war das Saarland ein teilautonomer Staat in enger Bindung an Frankreich. 1955 lehnten 67,7 Prozent der Abstimmenden das Saarstatut ab, seit dem 1. Januar 1957 gehört das Land zur Bundesrepublik. Die Karte zeigt das nicht, weil ihre Quelle Veränderungen erst ab etwa 10.000 Quadratkilometern erfasst.'
+  zeige: { text: Mitteleuropa im Jahr 1921, feld: grenzen, jahr: 1921, land: DEU, nah: true }
+  quellen:
+    - { titel: 'bpb: 1945, das Saarland wird französisch', url: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/211320/1945-das-saarland-wird-franzoesisch/ }
+    - { titel: 'DHM: Saarabstimmung 1935', url: https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/saarabstimmung-1935 }
+- id: seerecht
+  titel: Wem gehört das Meer?
+  einfach: 'Direkt an der Küste gehört das Meer zum Staat. Weiter draußen darf er allein fischen und nach Öl suchen, aber Schiffe aller Länder dürfen durchfahren. Die Hohe See gehört niemandem.'
+  text: 'Nach dem Seerechtsübereinkommen reicht das Küstenmeer bis 12 Seemeilen, die ausschließliche Wirtschaftszone bis 200 Seemeilen von der Küste, rund 370 Kilometer. In der Zone hat der Küstenstaat Rechte an Fischen, Bodenschätzen und Energie, aber keine volle Hoheit. Schon eine kleine Insel kann deshalb ein riesiges Meeresgebiet bringen. Frankreich verdankt seine Zone vor allem Überseegebieten. Liegen Küsten näher als 400 Seemeilen beieinander, müssen Staaten sich einigen. Wo das nicht gelingt, überlappen sich Ansprüche.'
+  zeige: { text: Frankreichs Meereszonen, feld: meer, land: FRA }
+  quellen:
+    - { titel: 'Seerechtsübereinkommen, Teil II: Küstenmeer', url: https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm }
+    - { titel: 'Seerechtsübereinkommen, Teil V: Wirtschaftszone', url: https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm }
+- id: antarktis
+  titel: Antarktis, ein Kontinent ohne Staat
+  einfach: 'Sieben Länder sagen, ein Stück der Antarktis gehöre ihnen. Ein Vertrag legt diesen Streit auf Eis. Dort darf geforscht, aber nicht gekämpft werden.'
+  text: 'Argentinien, Australien, Chile, Frankreich, Neuseeland, Norwegen und das Vereinigte Königreich erheben Ansprüche. Drei davon überlappen sich auf der Antarktischen Halbinsel, ein Sektor im Westen ist unbeansprucht. Der Antarktisvertrag von 1959 erkennt die Ansprüche weder an noch weist er sie zurück, neue sind ausgeschlossen. Er verbietet militärische Nutzung und Atomversuche. Ein Zusatzprotokoll untersagt den Abbau von Bodenschätzen.'
+  zeige: { text: Ansprüche in der Antarktis, feld: antarktis }
+  quellen:
+    - { titel: 'Sekretariat des Antarktisvertrags', url: https://www.ats.aq/e/antarctictreaty.html }
+- id: selbstbestimmung
+  titel: Warum Gebiete umstritten sind
+  einfach: 'Oft wollen zwei Seiten dasselbe Land. Die eine sagt: Es war schon immer unseres. Die andere sagt: Die Menschen dort wollen es anders. Beide Seiten zu verstehen heißt nicht, beiden recht zu geben.'
+  text: 'Zwei Grundsätze stoßen aufeinander: die Unverletzlichkeit bestehender Staatsgebiete und das Selbstbestimmungsrecht der Völker. Dazu kommen Rohstoffe, Sicherheit, Glaube und Geschichte. Hilfreich sind vier Fragen: Wer kontrolliert das Gebiet? Wer beansprucht es und womit? Was sagen Vereinte Nationen und Gerichte? Was wollen die Bewohner? Das Völkerrecht gibt oft eine Antwort, es fehlt aber eine Polizei, die sie überall durchsetzt.'
+  verweis: { text: Umstrittene Gebiete auf der Weltkarte, pfad: '/karte?ebenen=grenzen,namen,umstritten' }
+  quellen:
+    - { titel: 'UN: Charta, Kapitel I', url: https://www.un.org/en/about-us/un-charter/chapter-1 }
+- id: karten
+  titel: Karten sind nie neutral
+  einfach: 'Auf Karten aus verschiedenen Ländern sehen manche Grenzen anders aus. Wer eine Karte zeichnet, muss sich entscheiden. Darum lohnt der Blick, wer sie gemacht hat.'
+  text: 'Karten in Indien, Pakistan und China zeigen Kaschmir jeweils anders. Schon die Wahl zwischen durchgezogener und gestrichelter Linie ist eine Aussage, ebenso Name und Farbe eines Gebiets. Die Weltkarte dieser Anwendung folgt der Sicht der Bundesregierung und schraffiert umstrittene Gebiete. Die historische Karte auf dieser Seite folgt dagegen einem Forschungsdatensatz und rechnet die Krim ab 2014 zu Russland, obwohl sie völkerrechtlich zur Ukraine gehört.'
+  verweis: { text: Wie diese Anwendung mit Grenzen umgeht, pfad: '/quellen#umstritten' }
+  quellen:
+    - { titel: 'Natural Earth: Umgang mit umstrittenen Grenzen', url: https://www.naturalearthdata.com/about/disputed-boundaries-policy/ }
+    - { titel: 'CShapes 2.0, ETH Zürich', url: https://icr.ethz.ch/data/cshapes/ }

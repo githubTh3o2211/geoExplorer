@@ -126,8 +126,14 @@ export class Kartenwerk {
 
   /** Wahr, sobald alle gewählten Ebenen geladen und eingefügt sind */
   vollstaendig = false; private lauf = 0;
-  /** Wartet, bis alles gezeichnet ist, höchstens aber vier Sekunden. Vorher liefe eine Abfrage ins Leere. */
-  async ruhe() { await new Promise<void>((r) => { this.karte.once('render', () => r()); this.karte.triggerRepaint(); }); await new Promise<void>((r) => { if (this.karte.loaded()) return r(); const t = setTimeout(r, 4000); this.karte.once('idle', () => { clearTimeout(t); r(); }); }); }
+  /** Wartet, bis alle gewählten Ebenen da und gezeichnet sind. Vorher liefe eine Abfrage ins Leere. Nach 20 Sekunden geht es mit dem weiter, was da ist. */
+  async ruhe() {
+    await new Promise<void>((r) => { this.karte.once('render', () => r()); this.karte.triggerRepaint(); });
+    await new Promise<void>((r) => {
+      const fertig = () => { clearTimeout(t); this.karte.off('idle', pruefe); r(); }, pruefe = () => { if (this.zu || (this.vollstaendig && this.karte.loaded())) fertig(); }, t = setTimeout(fertig, 20_000);
+      this.karte.on('idle', pruefe); pruefe();
+    });
+  }
   /** Schaltet genau diese Ebenen ein. Gibt zurück, wenn alle da sind. */
   async setzeEbenen(neu: Set<Ebene>) {
     this.an = new Set(neu); const lauf = ++this.lauf; this.vollstaendig = false;

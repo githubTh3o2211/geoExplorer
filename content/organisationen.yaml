@@ -1,0 +1,121 @@
+# Mitglieder nach Beitrittsjahr, `ausgetreten` nach Austrittsjahr. Es zählt der Stand am Jahresende.
+# `ausLaendern` nimmt die Beitrittsjahre aus den Länderdaten.
+- id: un
+  kurz: UN
+  name: Vereinte Nationen
+  seit: 1945
+  sitz: New York
+  einfach: Fast alle Staaten der Erde. Sie sollen Streit friedlich lösen und zusammenarbeiten.
+  text: 'In der Vollversammlung hat jeder Staat eine Stimme. Bindend entscheiden kann der Sicherheitsrat mit 15 Mitgliedern. China, Frankreich, Russland, das Vereinigte Königreich und die USA sitzen dort ständig und können Beschlüsse mit einem Veto verhindern.'
+  hinweis: 'Staaten, die aus Gründungsmitgliedern wie der Sowjetunion oder Jugoslawien hervorgingen, erscheinen mit ihrem eigenen Beitrittsjahr, Russland mit 1945.'
+  ausLaendern: true
+  url: https://www.un.org/en/about-us/growth-in-un-membership
+- id: eu
+  kurz: EU
+  name: Europäische Union
+  seit: 1958
+  sitz: Brüssel
+  einfach: 27 Staaten in Europa mit gemeinsamen Regeln, freiem Handel und offenen Grenzen für ihre Bürger.
+  text: 'Die Mitglieder übertragen einen Teil ihrer Entscheidungen auf gemeinsame Einrichtungen. EU-Recht geht nationalem Recht vor. Zum Binnenmarkt gehört, dass Menschen, Waren, Dienste und Kapital sich frei bewegen können. 21 Mitglieder zahlen mit dem Euro.'
+  hinweis: 'Bis 1993 Europäische Gemeinschaften. Die DDR kam 1990 mit der deutschen Einheit hinzu.'
+  mitglieder: { 1958: [BEL, DEU, FRA, ITA, LUX, NLD], 1973: [DNK, GBR, IRL], 1981: [GRC], 1986: [ESP, PRT], 1995: [AUT, FIN, SWE], 2004: [CYP, CZE, EST, HUN, LTU, LVA, MLT, POL, SVK, SVN], 2007: [BGR, ROU], 2013: [HRV] }
+  ausgetreten: { 2020: [GBR] }
+  url: https://european-union.europa.eu/principles-countries-history/eu-countries_en
+- id: nato
+  kurz: NATO
+  name: Nordatlantikpakt
+  seit: 1949
+  sitz: Brüssel
+  einfach: Ein Militärbündnis aus Staaten in Europa und Nordamerika. Wird ein Mitglied angegriffen, gilt das als Angriff auf alle.
+  text: 'Artikel 5 des Vertrags verpflichtet jedes Mitglied zum Beistand, die Art der Hilfe bestimmt es selbst. Beschlüsse fallen einstimmig. Nach dem Ende des Kalten Kriegs traten viele Staaten Ostmitteleuropas bei, nach dem russischen Angriff auf die Ukraine auch Finnland und Schweden.'
+  mitglieder: { 1949: [BEL, CAN, DNK, FRA, GBR, ISL, ITA, LUX, NLD, NOR, PRT, USA], 1952: [GRC, TUR], 1955: [DEU], 1982: [ESP], 1999: [CZE, HUN, POL], 2004: [BGR, EST, LTU, LVA, ROU, SVK, SVN], 2009: [ALB, HRV], 2017: [MNE], 2020: [MKD], 2023: [FIN], 2024: [SWE] }
+  url: https://www.nato.int/en/about-us/organization/nato-member-countries
+- id: europarat
+  kurz: Europarat
+  name: Europarat
+  seit: 1949
+  sitz: Straßburg
+  einfach: 46 Staaten in Europa, die gemeinsam auf die Menschenrechte achten. Er gehört nicht zur EU.
+  text: 'Sein wichtigstes Werk ist die Europäische Menschenrechtskonvention. Bürger können Staaten vor dem Gerichtshof für Menschenrechte in Straßburg verklagen. Russland wurde 2022 nach dem Angriff auf die Ukraine ausgeschlossen.'
+  hinweis: 'Griechenland war von 1969 bis 1974, zur Zeit der Militärdiktatur, kein Mitglied. Das Saarland gehörte ihm von 1950 bis 1956 als eigenes assoziiertes Mitglied an.'
+  mitglieder: { 1949: [BEL, DNK, FRA, GBR, GRC, IRL, ITA, LUX, NLD, NOR, SWE], 1950: [DEU, ISL, TUR], 1956: [AUT], 1961: [CYP], 1963: [CHE], 1965: [MLT], 1974: [GRC], 1976: [PRT], 1977: [ESP], 1978: [LIE], 1988: [SMR], 1989: [FIN], 1990: [HUN], 1991: [POL], 1992: [BGR], 1993: [CZE, EST, LTU, ROU, SVK, SVN], 1994: [AND], 1995: [ALB, LVA, MDA, MKD, UKR], 1996: [HRV, RUS], 1999: [GEO], 2001: [ARM, AZE], 2002: [BIH], 2003: [SRB], 2004: [MCO], 2007: [MNE] }
+  ausgetreten: { 1969: [GRC], 2022: [RUS] }
+  url: https://www.coe.int/en/web/portal/46-members-states
+- id: au
+  kurz: AU
+  name: Afrikanische Union
+  seit: 1963
+  sitz: Addis Abeba
+  einfach: Alle Staaten Afrikas. Sie wollen Frieden, Handel und Zusammenarbeit auf dem Kontinent stärken.
+  text: 'Sie entstand 2002 aus der Organisation für Afrikanische Einheit von 1963. Deren Mitglieder beschlossen 1964, die Grenzen aus der Kolonialzeit anzuerkennen, um Kriege zu vermeiden. Nach einem Putsch kann die Union die Mitarbeit eines Landes aussetzen.'
+  hinweis: 'Mitglied ist auch die Demokratische Arabische Republik Sahara, hier als Westsahara gezeigt. Marokko trat deshalb 1984 aus und kehrte 2017 zurück. Ausgesetzte Mitgliedschaften sind nicht markiert.'
+  mitglieder: { 1963: [BDI, BEN, BFA, CAF, CIV, CMR, COD, COG, DZA, EGY, ETH, GAB, GHA, GIN, KEN, LBR, LBY, MAR, MDG, MLI, MRT, NER, NGA, RWA, SDN, SEN, SLE, SOM, TCD, TGO, TUN, TZA, UGA], 1964: [MWI, ZMB], 1965: [GMB], 1966: [BWA, LSO], 1968: [GNQ, MUS, SWZ], 1973: [GNB], 1975: [AGO, COM, CPV, MOZ, STP], 1976: [SYC], 1977: [DJI], 1980: [ZWE], 1982: [ESH], 1990: [NAM], 1993: [ERI], 1994: [ZAF], 2011: [SSD], 2017: [MAR] }
+  ausgetreten: { 1984: [MAR] }
+  url: https://au.int/en/member_states/countryprofiles2
+- id: liga
+  kurz: Arabische Liga
+  name: Arabische Liga
+  seit: 1945
+  sitz: Kairo
+  einfach: 22 arabische Staaten in Nordafrika und Westasien.
+  text: 'Sie stimmt Politik, Wirtschaft und Kultur ab. Beschlüsse binden nur die Staaten, die zugestimmt haben. Bei Konflikten zwischen Mitgliedern ist sie deshalb oft wenig wirksam.'
+  hinweis: 'Ägyptens Mitgliedschaft ruhte von 1979 bis 1989, die Syriens von 2011 bis 2023. Beides ist nicht markiert. Der frühere Südjemen gehörte ab 1967 dazu.'
+  mitglieder: { 1945: [EGY, IRQ, JOR, LBN, SAU, SYR, YEM], 1953: [LBY], 1956: [SDN], 1958: [MAR, TUN], 1961: [KWT], 1962: [DZA], 1971: [ARE, BHR, OMN, QAT], 1973: [MRT], 1974: [SOM], 1976: [PSE], 1977: [DJI], 1993: [COM] }
+  url: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/306803/75-jahre-arabische-liga/
+- id: asean
+  kurz: ASEAN
+  name: Verband Südostasiatischer Nationen
+  seit: 1967
+  sitz: Jakarta
+  einfach: Elf Staaten in Südostasien, die vor allem beim Handel zusammenarbeiten.
+  text: 'Die Mitglieder entscheiden gemeinsam und mischen sich möglichst nicht in innere Angelegenheiten ein. Zölle untereinander sind weitgehend abgebaut. Jüngstes Mitglied ist seit 2025 Osttimor.'
+  mitglieder: { 1967: [IDN, MYS, PHL, SGP, THA], 1984: [BRN], 1995: [VNM], 1997: [LAO, MMR], 1999: [KHM], 2025: [TLS] }
+  url: https://asean.org/member-states/
+- id: mercosur
+  kurz: Mercosur
+  name: Gemeinsamer Markt des Südens
+  seit: 1991
+  sitz: Montevideo
+  einfach: Ein Handelsbündnis in Südamerika mit gemeinsamen Zöllen.
+  text: 'Die Mitglieder handeln untereinander weitgehend zollfrei und erheben nach außen gemeinsame Zölle. Von beiden Regeln gibt es viele Ausnahmen.'
+  hinweis: 'Venezuelas Mitgliedschaft ruht seit 2016. Bolivien passt seine Gesetze nach dem Beitritt noch an.'
+  mitglieder: { 1991: [ARG, BRA, PRY, URY], 2012: [VEN], 2024: [BOL] }
+  url: https://www.mercosur.int/en/about-mercosur/mercosur-countries/
+- id: opec
+  kurz: OPEC
+  name: Organisation erdölexportierender Länder
+  seit: 1960
+  sitz: Wien
+  einfach: Elf Länder, die viel Erdöl verkaufen und absprechen, wie viel sie fördern.
+  text: 'Fördern die Mitglieder weniger, steigt meist der Ölpreis. Seit 2016 stimmen sie sich im Kreis „OPEC+“ auch mit Russland und anderen Ländern ab. Die Vereinigten Arabischen Emirate verließen die OPEC zum 1. Mai 2026.'
+  hinweis: Indonesien war 2016 nur einige Monate lang wieder Mitglied. Auf der Karte zählt der Stand am Jahresende.
+  mitglieder: { 1960: [IRN, IRQ, KWT, SAU, VEN], 1961: [QAT], 1962: [IDN, LBY], 1967: [ARE], 1969: [DZA], 1971: [NGA], 1973: [ECU], 1975: [GAB], 2007: [AGO, ECU], 2016: [GAB, IDN], 2017: [GNQ], 2018: [COG] }
+  ausgetreten: { 1992: [ECU], 1995: [GAB], 2008: [IDN], 2016: [IDN], 2019: [QAT], 2020: [ECU], 2024: [AGO], 2026: [ARE] }
+  url: https://www.opec.org/member-countries.html
+- id: oecd
+  kurz: OECD
+  name: Organisation für wirtschaftliche Zusammenarbeit und Entwicklung
+  seit: 1961
+  sitz: Paris
+  einfach: 38 meist wohlhabende Länder. Sie vergleichen zum Beispiel Schulen und Wirtschaft und geben Ratschläge.
+  text: 'Die OECD sammelt vergleichbare Daten und erarbeitet Empfehlungen, etwa zu Steuern, Umwelt und Bildung. Aus ihr stammt die PISA-Studie. Zwingen kann sie ihre Mitglieder nicht.'
+  mitglieder: { 1961: [AUT, BEL, CAN, CHE, DEU, DNK, ESP, FRA, GBR, GRC, IRL, ISL, LUX, NLD, NOR, PRT, SWE, TUR, USA], 1962: [ITA], 1964: [JPN], 1969: [FIN], 1971: [AUS], 1973: [NZL], 1994: [MEX], 1995: [CZE], 1996: [HUN, KOR, POL], 2000: [SVK], 2010: [CHL, EST, ISR, SVN], 2016: [LVA], 2018: [LTU], 2020: [COL], 2021: [CRI] }
+  url: https://www.oecd.org/en/about/members-partners.html
+- id: g20
+  kurz: G20
+  name: Gruppe der Zwanzig
+  seit: 1999
+  einfach: 19 große Länder, die EU und die Afrikanische Union. Ihre Chefs treffen sich einmal im Jahr.
+  text: 'Die G20 ist keine Organisation mit Vertrag und Sitz, sondern ein Gesprächskreis. Den Vorsitz hat jedes Jahr ein anderes Land. Beschlüsse sind nicht bindend. Auch die EU und seit 2023 die Afrikanische Union sind Mitglieder.'
+  hinweis: 'EU und Afrikanische Union sind nicht eingefärbt. Die Teilnehmerliste des Vorsitzes 2026, der USA, führt Südafrika nicht auf.'
+  mitglieder: { 1999: [ARG, AUS, BRA, CAN, CHN, DEU, FRA, GBR, IDN, IND, ITA, JPN, KOR, MEX, RUS, SAU, TUR, USA, ZAF] }
+  url: https://www.g20.org/
+- id: brics
+  kurz: BRICS
+  name: BRICS
+  seit: 2009
+  einfach: Große Schwellenländer, die mehr Einfluss in der Welt wollen.
+  text: 'Der Name kommt von den Anfangsbuchstaben von Brasilien, Russland, Indien, China und Südafrika. Die Gruppe hat weder Vertrag noch festen Sitz. Sie gründete eine eigene Entwicklungsbank. Ihre Mitglieder verfolgen oft unterschiedliche Ziele.'
+  hinweis: 'Saudi-Arabien steht auf der Liste des indischen Vorsitzes 2026, hat den Beitritt nach Medienberichten aber nicht vollzogen. Es ist hier nicht mitgezählt.'
+  mitglieder: { 2009: [BRA, CHN, IND, RUS], 2010: [ZAF], 2024: [ARE, EGY, ETH, IRN], 2025: [IDN] }
+  url: https://brics2026.gov.in/

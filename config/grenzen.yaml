@@ -1,0 +1,256 @@
+# Deutsche Namen zu den Gebieten in CShapes 2.0. Schlüssel ist der Gebietscode des Datensatzes.
+# Mehrere Namen: Jeder gilt ab dem genannten Tag. Bei einer Zeichenkette gilt der Name durchgehend.
+# 1 steht nur als Verwalter, für Westneuguinea 1962/63.
+1: Vereinte Nationen
+2: USA
+3: Alaska
+4: Hawaii
+6: Puerto Rico
+20: Kanada
+21: Neufundland
+31: Bahamas
+40: Kuba
+41: Haiti
+42: Dominikanische Republik
+51: Jamaika
+52: Trinidad und Tobago
+53: Barbados
+65: Guadeloupe
+66: Martinique
+70: Mexiko
+80: { 1886-01-01: Britisch-Honduras, 1973-06-01: Belize }
+90: Guatemala
+91: Honduras
+92: El Salvador
+93: Nicaragua
+94: Costa Rica
+95: Panama
+100: Kolumbien
+101: Venezuela
+110: { 1886-01-01: Britisch-Guayana, 1966-05-26: Guyana }
+115: { 1886-01-01: Niederländisch-Guayana, 1975-11-25: Suriname }
+120: Französisch-Guayana
+130: Ecuador
+135: Peru
+140: Brasilien
+145: Bolivien
+150: Paraguay
+155: Chile
+160: Argentinien
+165: Uruguay
+200: Vereinigtes Königreich
+205: Irland
+210: Niederlande
+211: Belgien
+212: Luxemburg
+220: Frankreich
+225: Schweiz
+230: Spanien
+235: Portugal
+255: Deutsches Reich
+260: { 1945-05-08: Westliche Besatzungszonen, 1949-05-23: Bundesrepublik Deutschland, 1990-10-03: Deutschland }
+265: { 1945-05-08: Sowjetische Besatzungszone, 1949-10-05: DDR }
+290: Polen
+291: Danzig
+300: Österreich-Ungarn
+305: Österreich
+310: Ungarn
+315: Tschechoslowakei
+316: Tschechien
+317: Slowakei
+325: Italien
+338: Malta
+339: Albanien
+340: Serbien
+341: Montenegro
+343: { 1991-01-01: Mazedonien, 2019-02-12: Nordmazedonien }
+344: Kroatien
+345: { 1918-01-01: 'Königreich der Serben, Kroaten und Slowenen', 1929-10-03: Jugoslawien, 2003-02-04: Serbien und Montenegro }
+346: Bosnien und Herzegowina
+347: Kosovo
+349: Slowenien
+350: Griechenland
+352: Zypern
+355: Bulgarien
+359: Moldau
+360: Rumänien
+365: { 1886-01-01: Russisches Reich, 1917-11-07: Sowjetrussland, 1922-12-30: Sowjetunion, 1991-12-26: Russland }
+366: Estland
+367: Lettland
+368: Litauen
+369: Ukraine
+370: Belarus
+371: Armenien
+372: Georgien
+373: Aserbaidschan
+375: Finnland
+380: Schweden
+385: Norwegen
+390: Dänemark
+395: Island
+402: Kap Verde
+404: { 1886-01-01: Portugiesisch-Guinea, 1974-09-10: Guinea-Bissau }
+411: { 1886-01-01: Spanisch-Guinea, 1968-10-12: Äquatorialguinea }
+420: Gambia
+430: Französisch-Westafrika
+432: { 1886-01-01: Französisch-Sudan, 1960-06-20: Mali }
+433: Senegal
+434: { 1886-01-01: Dahomey, 1975-11-30: Benin }
+435: Mauretanien
+436: Niger
+437: Elfenbeinküste
+438: { 1886-01-01: Französisch-Guinea, 1958-10-02: Guinea }
+439: { 1886-01-01: Obervolta, 1984-08-04: Burkina Faso }
+450: Liberia
+451: Sierra Leone
+452: { 1886-01-01: Goldküste, 1957-03-06: Ghana }
+460: Togoland (deutsch)
+461: { 1886-01-01: Französisch-Togo, 1960-04-27: Togo }
+462: Britisch-Togoland
+470: Kamerun (deutsch)
+471: { 1886-01-01: Französisch-Kamerun, 1960-01-01: Kamerun }
+472: Britisch-Kamerun
+475: Nigeria
+481: Gabun
+482: { 1886-01-01: Ubangi-Schari, 1958-12-01: Zentralafrikanische Republik }
+483: Tschad
+484: { 1886-01-01: Französisch-Kongo, 1960-08-15: Republik Kongo }
+490: { 1886-01-01: Kongo-Freistaat, 1908-11-15: Belgisch-Kongo, 1960-06-30: Demokratische Republik Kongo, 1971-10-27: Zaire, 1997-05-17: Demokratische Republik Kongo }
+500: Uganda
+501: { 1886-01-01: Britisch-Ostafrika, 1920-07-23: Kenia }
+510: { 1886-01-01: Deutsch-Ostafrika, 1919-06-28: Tanganjika, 1964-04-26: Tansania }
+511: Sansibar
+515: Ruanda-Urundi
+516: Burundi
+517: Ruanda
+520: Somalia
+521: Britisch-Somaliland
+522: { 1886-01-01: Französisch-Somaliland, 1967-07-05: Afar- und Issa-Territorium, 1977-06-27: Dschibuti }
+530: Äthiopien
+531: Eritrea
+540: Angola
+541: Mosambik
+550: Föderation von Rhodesien und Njassaland
+551: { 1886-01-01: Nordrhodesien, 1964-10-24: Sambia }
+552: { 1886-01-01: Südrhodesien, 1965-11-11: Rhodesien, 1980-04-18: Simbabwe }
+553: { 1886-01-01: Njassaland, 1964-07-06: Malawi }
+560: Südafrika
+561: Kapkolonie
+562: Natal
+563: Transvaal
+564: Oranje-Freistaat
+565: { 1886-01-01: Deutsch-Südwestafrika, 1915-07-09: Südwestafrika, 1968-06-12: Namibia }
+570: { 1886-01-01: Basutoland, 1966-10-04: Lesotho }
+571: { 1886-01-01: Betschuanaland, 1966-09-30: Botsuana }
+572: { 1886-01-01: Swasiland, 2018-04-19: Eswatini }
+580: Madagaskar
+581: Komoren
+585: Réunion
+590: Mauritius
+600: Marokko
+602: Spanisch-Marokko
+609: { 1886-01-01: Spanisch-Sahara, 1976-02-27: Westsahara }
+610: Spanisch-Westafrika
+615: Algerien
+616: Tunesien
+620: Libyen
+625: Sudan
+626: Südsudan
+630: { 1886-01-01: Persien, 1935-03-21: Iran }
+640: { 1886-01-01: Osmanisches Reich, 1923-10-29: Türkei }
+645: Irak
+651: Ägypten
+652: Syrien
+660: Libanon
+663: { 1886-01-01: Transjordanien, 1949-04-26: Jordanien }
+665: Palästina (Mandatsgebiet)
+666: Israel
+670: { 1886-01-01: Gebiete auf der Arabischen Halbinsel, 1932-09-23: Saudi-Arabien }
+678: Jemen
+680: Volksrepublik Jemen
+681: Aden
+690: Kuwait
+692: Bahrain
+694: Katar
+696: { 1886-01-01: Vertragsküste, 1971-12-02: Vereinigte Arabische Emirate }
+698: Oman
+700: Afghanistan
+701: Turkmenistan
+702: Tadschikistan
+703: Kirgisistan
+704: Usbekistan
+705: Kasachstan
+710: China
+711: Tibet
+712: Mongolei
+713: Taiwan
+730: Korea
+731: Nordkorea
+732: Südkorea
+740: Japan
+750: { 1886-01-01: Britisch-Indien, 1947-08-15: Indien }
+760: Bhutan
+770: Pakistan
+771: Bangladesch
+775: { 1886-01-01: Birma, 1989-06-18: Myanmar }
+780: { 1886-01-01: Ceylon, 1972-05-22: Sri Lanka }
+781: Malediven
+790: Nepal
+800: { 1886-01-01: Siam, 1939-06-24: Thailand }
+811: Kambodscha
+812: Laos
+815: Vietnam
+816: Nordvietnam
+817: Südvietnam
+820: { 1886-01-01: Malaya, 1963-09-16: Malaysia }
+821: Föderierte Malaiische Staaten
+822: Nicht föderierte Malaiische Staaten
+823: Nordborneo
+824: Sarawak
+827: Straits Settlements
+830: Singapur
+835: Brunei
+840: Philippinen
+850: { 1886-01-01: Niederländisch-Indien, 1945-08-17: Indonesien }
+851: Niederländisch-Neuguinea
+860: { 1886-01-01: Portugiesisch-Timor, 1976-07-17: Osttimor }
+900: Australien
+901: Neusüdwales
+902: Westaustralien
+903: Südaustralien
+904: Victoria
+905: Queensland
+906: Tasmanien
+910: Papua-Neuguinea
+911: Papua
+912: { 1886-01-01: Deutsch-Neuguinea, 1914-09-17: Territorium Neuguinea }
+920: Neuseeland
+930: Neukaledonien
+940: Salomonen
+950: Fidschi
+960: Französisch-Polynesien
+1201: Inini
+3461: Bosnien
+3462: Herzegowina
+4781: Lagos
+4782: Ölflüsse-Protektorat
+4783: Südnigeria
+4784: Nordnigeria
+5200: Italienisch-Somaliland
+5518: Nordostrhodesien
+5519: Nordwestrhodesien
+5612: Britisch-Betschuanaland
+6021: Südzone von Spanisch-Marokko
+6511: Gazastreifen
+6631: Westjordanland
+6801: Südarabische Föderation
+6812: Protektorat Ostaden
+7020: Buchara
+7030: Chiwa
+7351: Südsachalin
+7506: Jammu und Kaschmir
+7708: Asad Kaschmir und Gilgit-Baltistan
+8201: Perak
+8202: Selangor
+8203: Pahang
+9401: Deutsche Salomonen

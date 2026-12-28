@@ -2,7 +2,7 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung sowie Wirtschaft und Verkehr sind fertig. Weitere Fachmodule, Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
+Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung, Wirtschaft und Verkehr sowie Politische Geografie sind fertig. Simulationen, GIS-Labor, regionale Module und das Lernsystem fehlen noch, siehe [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 
@@ -16,6 +16,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 - **Lebensräume** vom Regenwald bis zur Tundra: was an jedem Ort von Natur aus wächst, bei welchem Klima, wo 14 Arten vorkommen und wie sich Äcker und Weiden seit dem Jahr 850 verändert haben.
 - **Bevölkerung** von 1950 bis zur Projektion für 2100: wo Menschen leben, wie alt sie sind, woher sie kamen, wohin sie gingen und wie 898 Städte wachsen.
 - **Wirtschaft und Verkehr** seit 1990: wovon Menschen leben, woraus Strom entsteht, wie viel Energie und Handel auf jedes Land entfallen, dazu Straßen, Bahnen, Häfen und Flughäfen.
+- **Politische Geografie**: Bündnisse und Staatsformen, Grenzen für jedes Jahr von 1886 bis 2019, Meereszonen, Antarktis und umstrittene Gebiete mit den Sichten der Beteiligten.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, Gipfeln, Themen und Koordinaten.
 

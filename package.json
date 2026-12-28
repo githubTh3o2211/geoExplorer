@@ -55,6 +55,7 @@
     "topojson-simplify": "^3.0.3",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "xz-decompress": "^0.2.3"
   }
 }

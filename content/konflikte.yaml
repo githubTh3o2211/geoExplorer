@@ -1,0 +1,181 @@
+# Umstrittene Gebiete, Stand Dezember 2026. Jede Seite steht mit ihrer eigenen Sicht, danach folgt, was Vereinte Nationen oder Gerichte dazu sagen.
+- id: ukraine
+  name: Besetzte Gebiete der Ukraine
+  ort: [35.5, 47, 4.6]
+  laender: [UKR, RUS]
+  einfach: 'Russland hat 2014 die Krim besetzt und 2022 das ganze Land angegriffen. Es hält rund ein Fünftel der Ukraine. Fast alle Staaten sehen diese Gebiete weiter als Teil der Ukraine an.'
+  text: 'Russland erklärte 2014 die Krim und 2022 vier weitere Regionen für angeschlossen, ohne sie vollständig zu kontrollieren. Die Frontlinie verändert sich. Verhandlungen haben bis Dezember 2026 weder zu einem Waffenstillstand noch zu einer Einigung über Gebiete geführt.'
+  sichten:
+    - { wer: Ukraine, sicht: 'Alle besetzten Gebiete einschließlich der Krim gehören zur Ukraine. Eine Abtretung lehnt sie ab.' }
+    - { wer: Russland, sicht: 'Betrachtet die Krim und vier Regionen nach eigenen Abstimmungen als russisches Staatsgebiet.' }
+    - { wer: Vereinte Nationen, sicht: 'Die Vollversammlung erklärte die Abstimmungen und die Annexionen für ungültig (Resolutionen 68/262 und ES-11/4).' }
+  quellen:
+    - { titel: 'UN: Resolution zu den Annexionen 2022', url: https://press.un.org/en/2022/ga12458.doc.htm }
+    - { titel: 'UN: Resolution zur Krim 2014', url: https://press.un.org/en/2014/ga11493.doc.htm }
+    - { titel: 'Al Jazeera: Karten der besetzten Gebiete, Februar 2026', url: https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine }
+- id: palaestina
+  name: Westjordanland, Ostjerusalem und Gazastreifen
+  ort: [35, 31.8, 7]
+  laender: [ISR, PSE]
+  einfach: 'Israel hat diese Gebiete 1967 besetzt. Dort leben vor allem Palästinenser, die einen eigenen Staat wollen. Über Grenzen, Jerusalem und Siedlungen wird seit Jahrzehnten gestritten und gekämpft.'
+  text: 'Das Westjordanland ist in Zonen aufgeteilt, die teils von der Palästinensischen Autonomiebehörde, teils von Israel verwaltet werden. Israel hat dort und in Ostjerusalem Siedlungen gebaut. Im Gazastreifen begann nach dem Angriff der Hamas auf Israel am 7. Oktober 2023 ein Krieg. Seit der Waffenruhe vom Oktober 2025 kontrollieren israelische Truppen weiter einen großen Teil des Gebiets, eine internationale Truppe ist geplant.'
+  sichten:
+    - { wer: Israel, sicht: 'Beansprucht ganz Jerusalem als Hauptstadt. Das Westjordanland hält es für umstritten, nicht für besetzt, und verweist auf seine Sicherheit.' }
+    - { wer: Palästina, sicht: 'Beansprucht Westjordanland, Gazastreifen und Ostjerusalem als Staatsgebiet. Mehr als 150 Staaten erkennen Palästina an, darunter nicht Deutschland.' }
+    - { wer: Internationaler Gerichtshof, sicht: 'Kam 2024 in einem Gutachten zu dem Schluss, dass Israels fortdauernde Anwesenheit in den besetzten Gebieten rechtswidrig ist. Gutachten sind nicht bindend.' }
+  quellen:
+    - { titel: 'Internationaler Gerichtshof: Gutachten vom 19. Juli 2024', url: https://www.icj-cij.org/case/186 }
+    - { titel: 'Britisches Unterhaus: Gaza nach Resolution 2803', url: https://commonslibrary.parliament.uk/research-briefings/cbp-10492/ }
+    - { titel: 'CFR: Palästinensische Staatlichkeit', url: https://www.cfr.org/articles/quest-palestinian-statehood-what-know }
+- id: golan
+  name: Golanhöhen
+  ort: [35.8, 33, 8]
+  laender: [ISR, SYR]
+  einfach: 'Israel hat das Hochland 1967 von Syrien erobert und verwaltet es. Die meisten Staaten sehen es als syrisches Gebiet.'
+  text: 'Israel dehnte 1981 sein Recht auf die Golanhöhen aus. Seit 1974 überwacht eine Truppe der Vereinten Nationen eine Pufferzone. Seit dem Sturz der syrischen Regierung im Dezember 2024 stehen israelische Soldaten auch in dieser Zone und jenseits davon.'
+  sichten:
+    - { wer: Israel, sicht: 'Betrachtet das Gebiet als eigenes und begründet das mit seiner Sicherheit. Die USA erkennen das seit 2019 an.' }
+    - { wer: Syrien, sicht: Verlangt die Rückgabe des gesamten Gebiets. }
+    - { wer: Vereinte Nationen, sicht: 'Der Sicherheitsrat erklärte die Ausdehnung des israelischen Rechts 1981 für nichtig (Resolution 497).' }
+  quellen:
+    - { titel: 'UN-Truppe auf den Golanhöhen (UNDOF)', url: https://undof.unmissions.org/en }
+    - { titel: 'Al Jazeera: Israelische Truppen in Syrien, Dezember 2026', url: https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria }
+- id: zypern
+  name: Zypern
+  ort: [33.3, 35.1, 7.6]
+  laender: [CYP, TUR]
+  einfach: 'Die Insel ist seit 1974 geteilt. Im Süden regiert die Republik Zypern, im Norden eine eigene Verwaltung, die nur die Türkei anerkennt.'
+  text: 'Nach einem von Griechenland gestützten Putsch besetzten türkische Truppen 1974 den Norden. 1983 rief er sich zur Türkischen Republik Nordzypern aus. Blauhelme überwachen eine Pufferzone quer durch die Hauptstadt Nikosia. Im Dezember 2026 einigten sich beide Volksgruppen mit dem UN-Generalsekretär auf einen Fahrplan, um neue Verhandlungen vorzubereiten.'
+  sichten:
+    - { wer: Republik Zypern, sicht: 'Beansprucht die ganze Insel und strebt einen Bundesstaat aus zwei Landesteilen an. Sie ist Mitglied der EU, deren Recht im Norden nicht angewandt wird.' }
+    - { wer: Türkische Zyprer und Türkei, sicht: 'Verlangen politische Gleichstellung beider Volksgruppen. Zeitweise forderten sie zwei getrennte Staaten.' }
+    - { wer: Vereinte Nationen, sicht: 'Der Sicherheitsrat erklärte die Ausrufung des Nordens für ungültig (Resolution 541 von 1983).' }
+  quellen:
+    - { titel: 'UN-Friedenstruppe in Zypern (UNFICYP)', url: https://unficyp.unmissions.org/en }
+    - { titel: 'The National Herald: Fahrplan für neue Gespräche, Dezember 2026', url: https://www.thenationalherald.com/three-month-roadmap-set-for-resumption-of-cyprus-talks/ }
+- id: kosovo
+  name: Kosovo
+  ort: [20.9, 42.6, 7.2]
+  laender: [XKX, SRB]
+  einfach: 'Kosovo hat sich 2008 für unabhängig erklärt. Mehr als die Hälfte der Staaten erkennt das an, auch Deutschland. Serbien sieht Kosovo als eigenes Gebiet.'
+  text: 'Die Mehrheit der Bevölkerung ist albanisch, im Norden leben viele Serben. Nach dem Krieg von 1999 stand das Gebiet unter Verwaltung der Vereinten Nationen. Kosovo gehört diesen bis heute nicht an. Wie viele Staaten es anerkennen, ist selbst umstritten, weil Serbien mehrere Anerkennungen für zurückgezogen hält.'
+  sichten:
+    - { wer: Kosovo, sicht: 'Versteht sich als souveräner Staat und will in EU und Vereinte Nationen.' }
+    - { wer: Serbien, sicht: 'Betrachtet Kosovo als autonome Provinz im eigenen Staatsgebiet. Russland und China unterstützen das.' }
+    - { wer: Internationaler Gerichtshof, sicht: 'Stellte 2010 fest, dass die Unabhängigkeitserklärung das Völkerrecht nicht verletzte. Ob Kosovo ein Staat ist, beantwortete er nicht.' }
+  quellen:
+    - { titel: 'Internationaler Gerichtshof: Gutachten von 2010', url: https://www.icj-cij.org/case/141 }
+- id: georgien
+  name: Abchasien und Südossetien
+  ort: [42.5, 42.7, 6]
+  laender: [GEO, RUS]
+  einfach: 'Beide Gebiete haben sich von Georgien losgesagt. Russische Truppen stehen dort. Nur vier Staaten der Vereinten Nationen erkennen sie an.'
+  text: 'Nach Kriegen Anfang der 1990er-Jahre verlor Georgien die Kontrolle. Nach dem Krieg von 2008 erkannte Russland beide Gebiete als Staaten an, später folgten einige weitere Länder. Naoero, früher Nauru, zog seine Anerkennung im Juli 2026 zurück. Es bleiben Russland, Nicaragua, Venezuela und Syrien.'
+  sichten:
+    - { wer: Georgien, sicht: Betrachtet beide als georgisches Gebiet unter russischer Besatzung. }
+    - { wer: Abchasien und Südossetien, sicht: Verstehen sich als unabhängige Staaten mit engen Bindungen an Russland. }
+    - { wer: Die meisten Staaten, sicht: 'Sehen beide Gebiete als Teil Georgiens, auch Deutschland und die EU.' }
+  quellen:
+    - { titel: 'Meduza: Naoero zieht Anerkennung zurück, Juli 2026', url: https://meduza.io/en/news/2026/07/30/a-nation-of-10-000-people-just-shrank-the-list-of-countries-recognizing-abkhazia-and-south-ossetia-to-four }
+- id: bergkarabach
+  name: Bergkarabach
+  ort: [46.6, 39.9, 7]
+  laender: [AZE, ARM]
+  einfach: 'Armenien und Aserbaidschan haben mehrere Kriege um dieses Gebiet geführt. Seit 2023 kontrolliert Aserbaidschan es ganz. Fast alle armenischen Bewohner sind geflohen.'
+  text: 'Das Gebiet gehört völkerrechtlich zu Aserbaidschan, war aber lange überwiegend von Armeniern bewohnt und bildete eine nicht anerkannte Republik. Nach einem Angriff im September 2023 löste sie sich auf. Beide Länder haben im August 2025 in Washington den Text eines Friedensvertrags vorläufig bestätigt. Unterzeichnet ist er bis Dezember 2026 nicht.'
+  sichten:
+    - { wer: Aserbaidschan, sicht: 'Sieht seine territoriale Einheit wiederhergestellt. Es verlangt, dass Armenien vor der Unterschrift seine Verfassung ändert.' }
+    - { wer: Armenien, sicht: 'Erkennt das Gebiet als Teil Aserbaidschans an und will den Vertrag bald unterzeichnen. Offen sind das Schicksal von Gefangenen und Rechte der Vertriebenen.' }
+  quellen:
+    - { titel: 'JURIST: Stand des Friedensvertrags, Dezember 2026', url: https://www.jurist.org/commentary/2026/12/armenia-azerbaijan-peace-deal-would-shut-down-icj-cases-before-any-ruling/ }
+    - { titel: 'Armenpress: Armenien ist bereit zu unterzeichnen', url: https://armenpress.am/en/article/1267732 }
+- id: westsahara
+  name: Westsahara
+  ort: [-13, 24.5, 4.8]
+  laender: [ESH, MAR]
+  einfach: 'Früher war das Gebiet eine spanische Kolonie. Heute kontrolliert Marokko den größten Teil. Die Bewegung Frente Polisario will einen eigenen Staat.'
+  text: 'Ein Sandwall trennt den marokkanisch kontrollierten Westen vom Osten. Eine 1991 geplante Volksabstimmung fand nie statt. Im Oktober 2025 nannte der Sicherheitsrat Marokkos Autonomieplan als Grundlage für Gespräche. Ein Jahr später scheiterten zwei Entwürfe zur Verlängerung der UN-Mission. Ihr Mandat endete am 31. Oktober 2026.'
+  sichten:
+    - { wer: Marokko, sicht: 'Betrachtet das Gebiet als eigenes und bietet Selbstverwaltung an. Die USA erkennen den Anspruch seit 2020 an, weitere Staaten unterstützen den Plan.' }
+    - { wer: Frente Polisario, sicht: 'Verlangt eine Abstimmung, bei der auch Unabhängigkeit zur Wahl steht. Die von ihr ausgerufene Republik ist Mitglied der Afrikanischen Union.' }
+    - { wer: Vereinte Nationen, sicht: 'Führen das Gebiet als noch nicht entkolonialisiert. Der Generalsekretär nennt das Recht der Bevölkerung auf Selbstbestimmung unveräußerlich.' }
+  quellen:
+    - { titel: 'UN News: Ende der Mission MINURSO, November 2026', url: https://news.un.org/en/story/2026/11/1168717 }
+    - { titel: 'UN: Gebiete ohne Selbstregierung', url: https://www.un.org/dppa/decolonization/en/nsgt/western-sahara }
+- id: somaliland
+  name: Somaliland
+  ort: [46, 9.5, 5.8]
+  laender: [SOM]
+  einfach: 'Der Norden Somalias hat sich 1991 für unabhängig erklärt. Er hat eine eigene Regierung und eigenes Geld. Bisher erkennt ihn nur Israel als Staat an.'
+  text: 'Das Gebiet entspricht weitgehend der früheren Kolonie Britisch-Somaliland. Es verwaltet sich seit Jahrzehnten selbst, einen Teil im Osten kontrolliert es nicht mehr. Israel erkannte Somaliland am 26. Dezember 2025 als erster Mitgliedstaat der Vereinten Nationen an, bis Dezember 2026 folgte kein weiterer.'
+  sichten:
+    - { wer: Somaliland, sicht: 'Beruft sich auf die Grenzen von 1960, als es wenige Tage unabhängig war, und auf seine eigene Verwaltung.' }
+    - { wer: Somalia, sicht: Betrachtet das Gebiet als Teil des eigenen Staates und die Anerkennung als Verletzung seiner Souveränität. }
+    - { wer: Afrikanische Union, sicht: 'Lehnt die Anerkennung ab und besteht auf der Einheit Somalias.' }
+  quellen:
+    - { titel: 'Al Jazeera: Israels Anerkennung, Januar 2026', url: https://www.aljazeera.com/news/2026/1/9/somaliland-recognition-israels-foothold-in-the-horn-of-africa }
+    - { titel: 'Dawan Africa: Ein Jahr Anerkennung, Dezember 2026', url: https://www.dawan.africa/news/somaliland-marks-first-anniversary-of-recognition-by-israel }
+- id: kaschmir
+  name: Kaschmir
+  ort: [76, 34.6, 5.4]
+  laender: [IND, PAK, CHN]
+  einfach: 'Indien, Pakistan und China kontrollieren je einen Teil des Gebirgslands. Indien und Pakistan beanspruchen viel mehr, als sie kontrollieren, und haben mehrmals Krieg darum geführt.'
+  text: 'Nach dem Ende der britischen Herrschaft 1947 schloss sich der Fürst Indien an, Pakistan bestritt das. Seit 1972 trennt eine Kontrolllinie beide Seiten, sie ist keine anerkannte Grenze. China kontrolliert Aksai Chin im Osten. Nach Kämpfen im Mai 2025 gilt eine Waffenruhe. Den Vertrag über das Wasser des Indus hat Indien ausgesetzt.'
+  sichten:
+    - { wer: Indien, sicht: 'Beansprucht das gesamte frühere Fürstentum, auch die Teile unter pakistanischer und chinesischer Kontrolle.' }
+    - { wer: Pakistan, sicht: Verlangt eine Volksabstimmung über die Zugehörigkeit. }
+    - { wer: Vereinte Nationen, sicht: Beobachten die Kontrolllinie seit 1949. Den endgültigen Status sehen sie als ungeklärt an. }
+  quellen:
+    - { titel: 'UN-Beobachter in Indien und Pakistan (UNMOGIP)', url: https://unmogip.unmissions.org/en }
+    - { titel: 'ASIL: Schiedsspruch zum Induswasservertrag 2026', url: https://asil.org/ilib/court-of-arbitration-finds-that-the-indus-water-treaty-remains-in-force/ }
+- id: taiwan
+  name: Taiwan
+  ort: [121, 23.8, 6]
+  laender: [TWN, CHN]
+  einfach: 'Taiwan regiert sich selbst und hat eigene Wahlen und ein eigenes Militär. China sieht die Insel als Teil seines Landes.'
+  text: 'Nach dem Bürgerkrieg zog sich die Regierung der Republik China 1949 auf die Insel zurück. Seit 1971 vertritt die Volksrepublik China das Land in den Vereinten Nationen. Zwölf Staaten unterhalten volle diplomatische Beziehungen zu Taiwan. Viele andere, auch Deutschland, pflegen enge Kontakte ohne Botschaft.'
+  sichten:
+    - { wer: Volksrepublik China, sicht: 'Betrachtet Taiwan als eigene Provinz und schließt Gewalt zur Vereinigung nicht aus.' }
+    - { wer: Taiwan, sicht: 'Die Regierung sieht die Insel als bereits souverän an. Über die Zukunft dürften nur ihre Bewohner entscheiden.' }
+    - { wer: Viele andere Staaten, sicht: 'Erkennen nur die Regierung in Peking an, lehnen aber eine gewaltsame Änderung ab.' }
+  quellen:
+    - { titel: 'CommonWealth Magazine: Taiwans Partnerstaaten', url: https://english.cw.com.tw/article/article.action?id=3407 }
+    - { titel: 'CSIS: Taiwans diplomatische Partner', url: https://www.csis.org/analysis/prc-influence-and-status-taiwans-diplomatic-allies-western-hemisphere }
+- id: suedchina
+  name: Südchinesisches Meer
+  ort: [114, 12, 4]
+  laender: [CHN, VNM, PHL, MYS, BRN, TWN]
+  einfach: 'Mehrere Länder streiten um winzige Inseln und Riffe. Wer sie besitzt, hofft auf Fische, Öl und Gas und auf Einfluss an einem wichtigen Schifffahrtsweg.'
+  text: 'China beansprucht mit einer gestrichelten Linie den größten Teil des Meeres und hat Riffe zu Stützpunkten ausgebaut. Auch Vietnam, die Philippinen, Malaysia, Brunei und Taiwan erheben Ansprüche. Ein Verhaltenskodex zwischen China und ASEAN sollte 2026 fertig sein, wurde es aber nicht.'
+  sichten:
+    - { wer: China, sicht: 'Beruft sich auf historische Rechte und erkennt den Schiedsspruch von 2016 nicht an.' }
+    - { wer: Philippinen, sicht: 'Berufen sich auf den Schiedsspruch und ihre Zone von 200 Seemeilen.' }
+    - { wer: Schiedsgericht in Den Haag, sicht: 'Fand 2016 keine rechtliche Grundlage für historische Rechte Chinas innerhalb der gestrichelten Linie. Wem die Inseln gehören, entschied es nicht.' }
+  quellen:
+    - { titel: 'Ständiger Schiedshof: Philippinen gegen China', url: https://pca-cpa.org/en/cases/7/ }
+    - { titel: 'Al Jazeera: Kein Verhaltenskodex, November 2026', url: https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code }
+- id: essequibo
+  name: Essequibo
+  ort: [-59.3, 5.8, 5.2]
+  laender: [GUY, VEN]
+  einfach: 'Venezuela beansprucht mehr als zwei Drittel seines Nachbarlands Guyana. Ein Gericht der Vereinten Nationen soll über die Grenze entscheiden.'
+  text: 'Ein Schiedsgericht sprach das Gebiet 1899 der Kolonie Britisch-Guayana zu. Venezuela hält das Urteil für nichtig. Seit vor der Küste viel Erdöl gefunden wurde, hat der Streit an Schärfe gewonnen. Die mündlichen Verhandlungen vor dem Internationalen Gerichtshof endeten im Mai 2026, ein Urteil steht im Dezember 2026 noch aus.'
+  sichten:
+    - { wer: Guyana, sicht: Hält die Grenze von 1899 für endgültig und verwaltet das Gebiet. }
+    - { wer: Venezuela, sicht: 'Verlangt eine Verhandlungslösung nach dem Genfer Abkommen von 1966 und bestreitet die Zuständigkeit des Gerichts.' }
+  quellen:
+    - { titel: 'Internationaler Gerichtshof: Guyana gegen Venezuela', url: https://www.icj-cij.org/case/171 }
+    - { titel: 'France 24: Guyana vor den Vereinten Nationen, September 2026', url: https://www.france24.com/en/live-news/20260924-guyana-urges-venezuela-at-un-to-respect-icj-s-ruling-on-essequibo-region }
+- id: chagos
+  name: Chagos-Inseln
+  ort: [72, -6.5, 5.4]
+  laender: [GBR, MUS]
+  einfach: 'Die Inseln im Indischen Ozean verwaltet das Vereinigte Königreich. Mauritius will sie zurück. Auf der größten Insel liegt ein Militärstützpunkt der USA.'
+  text: 'Vor der Unabhängigkeit von Mauritius trennte London die Inseln 1965 ab und siedelte die Bewohner um. 2025 unterzeichneten beide Länder einen Vertrag: Mauritius soll die Inseln erhalten, der Stützpunkt Diego Garcia verpachtet bleiben. Im Dezember 2026 ist der Vertrag nicht in Kraft, weil über den Stützpunkt mit den USA keine Einigung besteht.'
+  sichten:
+    - { wer: Mauritius, sicht: Verlangt die Übergabe und droht mit einer Klage. }
+    - { wer: Vereinigtes Königreich, sicht: Hat der Übergabe zugestimmt und die Ratifizierung angehalten. }
+    - { wer: Internationaler Gerichtshof, sicht: 'Befand 2019 in einem Gutachten, die Entkolonialisierung von Mauritius sei nicht rechtmäßig abgeschlossen worden.' }
+  quellen:
+    - { titel: 'Internationaler Gerichtshof: Gutachten von 2019', url: https://www.icj-cij.org/case/169 }
+    - { titel: 'Britisches Unterhaus: Völkerrecht und Chagos-Inseln', url: https://commonslibrary.parliament.uk/research-briefings/CBP-10512/ }

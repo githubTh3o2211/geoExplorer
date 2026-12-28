@@ -16,6 +16,7 @@ const FRAGEN: [string, string][] = [
   ['Wohin fließt ein Regentropfen, der am Bostalsee fällt?', '/wasser?ort=7.09,49.56,Bostalsee&nah=1'],
   ['Was würde am Bostalsee ohne Menschen wachsen?', '/leben?ort=7.09,49.56,Bostalsee&nur=1'],
   ['Wie alt wird Deutschland, und wie jung ist Nigeria?', '/bevoelkerung?land=DEU&mit=NGA#alter-titel'],
+  ['Wie sahen die Grenzen im Jahr 1914 aus?', '/politik?feld=grenzen&jahr=1914'],
   ['Woraus machen Norwegen und Polen ihren Strom?', '/wirtschaft?feld=fossil&land=NOR&mit=POL#strom-titel'],
   ['Wohin fließt der Golfstrom, und wie warm ist das Meer in der Tiefe?', '/ozeane'],
   ['Wo leben die meisten Menschen auf engem Raum?', '/karte?wert=dichte'],

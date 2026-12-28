@@ -8,12 +8,12 @@ Stand: 28. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 2 Architektur und Konzept | fertig |
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
-| 5 Wissenschaftliche Module | 6 von 7: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume und Humangeografie. Politische Geografie ist offen |
+| 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
 | 6 Simulationen | offen, der Meeresspiegel auf dem Globus ist eine Vorstufe |
 | 7 GIS-Labor | offen, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | offen |
 | 9 Lernsystem und Quiz | offen, Kontinente haben schon zwei Schwierigkeitsstufen |
-| 10 Qualitätssicherung | für Phase 1 bis 4 erledigt, läuft mit jeder Phase weiter |
+| 10 Qualitätssicherung | für Phase 1 bis 5 erledigt, läuft mit jeder Phase weiter |
 
 ## Lücken in Phase 4
 
@@ -74,10 +74,18 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 - Wanderung zeigt den Bestand 1990 und 2024, keine jährlichen Bewegungen. Flucht hat einen Text, aber keine eigene Karte.
 - Stadtstruktur und ländliche Räume sind Texte. Karten einzelner Städte gehören zu Phase 8.
 
+## Lücken in der Politischen Geografie
+
+- Historische Grenzen reichen von 1886 bis 2019. Kleine Staaten und Veränderungen unter etwa 10.000 km² fehlen, auch das Saarland mit seinem Sonderstatus. Dieser Teil gehört zu Phase 8.
+- Organisationen stehen auf heutigen Grenzen. Frühere Mitglieder wie die Sowjetunion oder die DDR sind nur im Text erwähnt.
+- Verwaltungsgebiete zeigt die Weltkarte je Land in einer einzigen Ebene. Kreise und Gemeinden fehlen.
+- Umstrittene Gebiete sind eine Auswahl von 14 Fällen mit Stand Dezember 2026. Sie veralten und brauchen regelmäßige Durchsicht.
+- Wahlen, Parteien und Kennzahlen zu Demokratie oder Pressefreiheit fehlen.
+- Der Datensatz der historischen Grenzen erlaubt nur nichtkommerzielle Nutzung, siehe [DATA_LICENSES.md](DATA_LICENSES.md).
+
 ## Vorgeschlagene Reihenfolge
 
-1. **Phase 5, Politische Geografie.** Staaten und Grenzen, Verwaltungsgliederung, internationale Organisationen, Grenzveränderungen und umstrittene Gebiete, sachlich und mit Quellen. Danach ist Phase 5 abgeschlossen.
-2. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
-3. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
-4. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
-5. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.
+1. **Phase 9, Grundstock.** Aufgabenformat, Fortschritt und ein Länder- und Hauptstadtquiz. Danach bekommt jedes Fachmodul gleich Aufgaben.
+2. **Phase 6 in drei Gruppen.** Zuerst Modelle mit klarer Mathematik (Jahreszeiten, Bevölkerung, Erdbebenwellen), dann Klima und Wasser, zuletzt Fluss-, Gletscher- und Küstenformen. Jede Simulation nennt Annahmen und Grenzen und wird gegen bekannte Werte getestet.
+3. **Phase 7.** Import von GeoJSON und CSV, danach KML, GPX und GeoTIFF, dazu Puffer, Verschneiden und Höhenprofil.
+4. **Phase 8.** Deutschland, Saarland, Landkreis St. Wendel und Bostalsee mit amtlichen offenen Daten. Vorher sind Lizenz und Verfügbarkeit je Datensatz zu klären.

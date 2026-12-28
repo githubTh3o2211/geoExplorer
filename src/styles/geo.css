@@ -150,3 +150,7 @@
 :root[data-darstellung='hell'] { --mix-1: #f47230; --mix-2: #6a4ce2; --mix-3: #ee7fac; --mix-4: #f2a600; --mix-5: #257de0; --mix-6: #008a17; }
 .stapel { margin: 0; display: grid; gap: 0.6rem; min-width: 0; } .stapel svg { width: 100%; display: block; touch-action: pan-y; } .stapel text { font: 13px var(--schrift); fill: var(--leise); font-variant-numeric: tabular-nums; } .stapel .gitter { stroke: var(--linie); stroke-width: 1; opacity: 0.6; }
 .stapelwerte { width: auto; min-width: min(100%, 20rem); } .stapelwerte th i { display: inline-block; width: 0.85rem; height: 0.85rem; border-radius: 3px; margin-right: 0.55rem; vertical-align: -0.08rem; }
+/* Politische Geografie */
+.textknopf { background: none; border: 0; padding: 0; font: inherit; color: var(--akzent); text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; text-align: left; } .fakten .textknopf { min-height: 1.5rem; }
+.wandel { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; max-height: 21rem; overflow: auto; } .wandel li { max-width: 68ch; } .wandel .textknopf { font-weight: 600; }
+.sicht { display: contents; } abbr[title] { text-decoration: none; }

@@ -23,6 +23,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/leben` | Lebensräume, Klimaraum, Landnutzung, Artenfunde |
 | `src/mensch` | Bevölkerungskarte, Altersaufbau, Städte und Wanderung |
 | `src/wirtschaft` | Wirtschaftskarte mit Verkehrsnetz, Anteile je Jahr als gestapelte Säulen |
+| `src/politik` | Mitgliedschaften, Staatsformen, historische Grenzen, Meereszonen, Antarktis |
 | `src/pages`, `src/components` | Seiten und Bausteine |
 | `src/content` | Schemas, Kennzahlen und Zugriff auf Texte |
 | `src/app` | Rahmen der Anwendung und Nutzerdaten |

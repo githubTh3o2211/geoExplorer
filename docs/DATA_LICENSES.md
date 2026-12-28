@@ -30,6 +30,8 @@
 | University of Maryland, Landnutzung LUH3 v1.2 | CC BY 4.0, siehe unten | Nennung, Hinweis auf Änderungen |
 | Europäische Kommission (JRC), GHS-POP R2023A | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
 | Vereinte Nationen, Bevölkerung (WPP 2024), Städte (WUP 2025) und Wanderung (2024) | CC BY 3.0 IGO | Nennung, Hinweis auf Änderungen |
+| ETH Zürich, CShapes 2.0 | CC BY-NC-SA 4.0, siehe unten | Nennung, **nicht kommerziell**, gleiche Lizenz |
+| Flanders Marine Institute, Maritime Boundaries v12 | CC BY 4.0 | Nennung, Hinweis auf Änderungen |
 | GBIF, nur Datensätze unter CC0 | CC0 1.0 | keine, Nennung erbeten |
 | Dziewonski und Anderson, PREM | Zahlenwerte aus einer Fachveröffentlichung | Nennung der Veröffentlichung |
 | flag-icons | MIT | Lizenztext beilegen |
@@ -44,13 +46,17 @@ Wer `geodaten/` weitergibt, muss die Nennungen mitgeben. Karten im PNG-Export en
 
 **LUH3** steht auf Zenodo unter CC BY 4.0. In der Datei selbst heißt es dagegen „Attribution ‚Share Alike‘ 4.0“, der Verweis führt aber auf CC BY 4.0. Bis das geklärt ist, gelten die abgeleiteten Dateien `geodaten/leben/nutzung-*.dat` und die Zahlen zur Landnutzung in `regionen.json` vorsorglich als CC BY-SA 4.0. Für Quelltext und Texte hat das keine Folgen.
 
+**CShapes 2.0** ist die einzige Quelle mit einem Verbot kommerzieller Nutzung. Es betrifft `geodaten/politik/grenzen.json` und Bilder der historischen Karte, nicht den Quelltext. Die Datei liegt nicht im Repository, jeder erzeugt sie selbst. Wer die Anwendung kommerziell einsetzen will, muss sie weglassen oder die Erlaubnis der Urheber einholen. Dieselben Daten stehen im R-Paket `cshapes` unter der GPL. Dieses Projekt richtet sich nach der strengeren Angabe auf der Projektseite.
+
+**Marine Regions** bittet darum, die Rohdaten nicht an anderer Stelle zum Herunterladen anzubieten. Die Anwendung nutzt nur eine stark vereinfachte Fassung.
+
 **GBIF** vermittelt Daten vieler Anbieter unter verschiedenen Lizenzen. Die Abfrage lässt nur Datensätze unter CC0 zu.
 
 ## Programme und Schriften
 
 Die ausgelieferten Bibliotheken stehen unter MIT, ISC, BSD oder Apache 2.0, die Schriften Archivo und STIX Two Text unter der SIL Open Font License 1.1. Alle Lizenztexte stehen in `public/drittlizenzen.txt`, erzeugt mit `npm run doku`, und sind in der Anwendung über „Quellen“ erreichbar. Zwei Pakete (`murmurhash-js`, `commander`) liefern keinen Lizenztext mit, beide geben MIT an.
 
-Nur zum Entwickeln dienen TypeScript und Playwright (Apache 2.0), axe-core (MPL 2.0), Vite, Vitest, geotiff (MIT), pbf und vector-tile (BSD) sowie topojson-server und topojson-simplify (ISC).
+Nur zum Entwickeln dienen TypeScript und Playwright (Apache 2.0), axe-core (MPL 2.0), Vite, Vitest, geotiff (MIT), pbf und vector-tile (BSD), topojson-server und topojson-simplify (ISC) sowie xz-decompress (MIT).
 
 ## Eigene Arbeit
 

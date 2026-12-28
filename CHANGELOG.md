@@ -2,6 +2,9 @@
 
 ## Unveröffentlicht
 
+- Politische Geografie: Mitglieder von zwölf Organisationen für jedes Jahr, Staatsformen, Bundesstaaten, Grenzen und abhängige Gebiete von 1886 bis 2019 mit allen Veränderungen je Jahr, Meereszonen, Ansprüche in der Antarktis, Steckbrief je Staat, 14 umstrittene Gebiete mit den Sichten der Beteiligten, 13 Themen in zwei Stufen
+- Behoben: Auf langsamen Rechnern meldete ein Klick auf die Weltkarte manchmal nichts, weil die Ebenen noch luden
+- Nauru heißt seit 2026 amtlich Naoero, beide Namen stehen da
 - Wirtschaft und Verkehr: Karten zu Wirtschaftsleistung, Arbeit in der Landwirtschaft, Energieverbrauch, Strom aus Kohle, Öl und Gas, Außenhandel und Gästen aus dem Ausland für jedes Jahr ab 1990, zwei Länder im Vergleich mit Beschäftigten und Stromquellen, Verkehrsnetz über der Karte, zwölf Themen in zwei Stufen
 - Weltkarte: neue Ebenen Straßen, Bahnstrecken, Häfen und Flughäfen
 - Behoben: Die Legende zeigt gedämpfte Farben, wenn Funde, Wanderung oder Verkehr über der Karte liegen

@@ -1,4 +1,4 @@
-// Prüft, ob die Adressen in content/ erreichbar sind. Braucht Internet. Manche Anbieter weisen Skripte ab (401, 403, 429, 503),
+// Prüft, ob die Adressen in content/ erreichbar sind. Braucht Internet. Manche Anbieter weisen Skripte ab (401, 403, 429, 503, oder 307 ohne Ziel),
 // das zählt als „von Hand prüfen“ und nicht als Fehler.
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -8,7 +8,7 @@ for (const f of readdirSync(ordner, { recursive: true }).map((x) => x.replaceAll
 const pruefe = async (u) => {
   try {
     const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (GeographyExplorer Linkpruefung)', Accept: 'text/html,*/*' }, signal: AbortSignal.timeout(20_000) });
-    await r.body?.cancel(); return r.ok ? 'ok' : [401, 403, 429, 503].includes(r.status) ? `von Hand (${r.status})` : `FEHLER ${r.status}`;
+    await r.body?.cancel(); return r.ok ? 'ok' : [307, 401, 403, 429, 503].includes(r.status) ? `von Hand (${r.status})` : `FEHLER ${r.status}`;
   } catch (e) { return `FEHLER ${e.cause?.code ?? e.name}`; }
 };
 const warte = [...adressen], ergebnis = [];

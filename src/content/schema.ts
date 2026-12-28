@@ -64,6 +64,18 @@ export const Wirtschaftsthema = Grundthema.extend({
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
 });
 export type Wirtschaftsthema = z.infer<typeof Wirtschaftsthema>;
+const Staat = z.string().regex(/^[A-Z]{3}$/), JeJahr = z.record(z.string().regex(/^(19|20)\d\d$/), z.array(Staat).min(1));
+/** Mitglieder nach Beitrittsjahr. Es gilt der Stand am Jahresende: erst Beitritte, dann Austritte. */
+export const Organisation = z.strictObject({ id: slug, kurz: text, name: text, seit: z.number().int(), sitz: text.optional(), einfach: text, text, hinweis: text.optional(), ausLaendern: z.literal(true).optional(), mitglieder: JeJahr.optional(), ausgetreten: JeJahr.optional(), url: z.url({ protocol: /^https$/ }) }).refine((o) => !!o.ausLaendern !== !!o.mitglieder, 'Entweder `mitglieder` oder `ausLaendern`');
+/** Umstrittenes Gebiet. Jede beteiligte Seite steht mit ihrer eigenen Sicht. */
+export const Konflikt = z.strictObject({ id: slug, name: text, ort: z.tuple([z.number(), z.number(), z.number()]).describe('Länge, Breite, Zoomstufe der Weltkarte'), laender: z.array(Staat).min(1), einfach: text, text, sichten: z.array(z.strictObject({ wer: text, sicht: text })).min(2), quellen: z.array(Beleg).min(1) });
+export const Politikthema = Grundthema.extend({
+  zeige: z.strictObject({ text, feld: z.enum(['bund', 'form', 'aufbau', 'grenzen', 'meer', 'antarktis']), bund: slug.optional(), jahr: z.number().int().optional(), land: Staat.optional(), nah: z.boolean().optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
+});
+export type Organisation = z.infer<typeof Organisation>;
+export type Konflikt = z.infer<typeof Konflikt>;
+export type Politikthema = z.infer<typeof Politikthema>;
 export const Bevoelkerungsthema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['dichte', 'median', 'kinder', 'netto']), jahr: z.number().int().optional(), land: z.string().length(3).optional(), mit: z.string().length(3).optional(), staedte: z.boolean().optional(), wege: z.enum(['her', 'hin']).optional(), nah: z.boolean().optional() }).optional(),
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(), zusatz: z.enum(['welt', 'uebergang', 'verteilung']).optional(),
