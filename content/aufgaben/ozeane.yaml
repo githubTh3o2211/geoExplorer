@@ -130,3 +130,29 @@ aufgaben:
       - { text: 'Wenn überhaupt gewerblich gefischt wird, auch in kleinen Mengen', warum: 'Fischen kann nachhaltig sein, solange genug nachwächst.' }
       - { text: 'Erst wenn die Fischart in allen Weltmeeren vollständig ausgestorben ist', warum: 'Überfischte Bestände leben noch und können sich erholen.' }
     erklaerung: 'Man vergleicht den Bestand mit der Größe, bei der er am stärksten nachwächst. Fischt man eine Zeit lang weniger, kann er wieder zunehmen.'
+  - id: anstieg-nach-stopp
+    stufe: 3
+    thema: meeresspiegel
+    art: wahl
+    frage: Die Erde wird ab 2050 nicht mehr wärmer. Was macht der Meeresspiegel?
+    antworten:
+      - { text: 'Er steigt noch Jahrhunderte weiter, aber langsamer als bei stärkerer Erwärmung', richtig: true }
+      - { text: 'Er bleibt sofort stehen, weil Temperatur und Meeresspiegel zusammengehören', warum: 'Sie hängen zusammen, aber verzögert. Tiefsee und Eis brauchen sehr lange, bis sie sich angepasst haben.' }
+      - { text: 'Er sinkt wieder auf den Stand von 1900, sobald das Klima stabil ist', warum: 'Dafür müsste sich das Meer abkühlen und an Land neues Eis wachsen.' }
+    erklaerung: 'Die Wärme dringt langsam in die Tiefsee vor, und das Eis schmilzt weiter, solange es wärmer ist als früher. Weniger Erwärmung bedeutet trotzdem einen viel kleineren Anstieg.'
+  - id: relativer-anstieg
+    stufe: 3
+    thema: kuestenschutz
+    art: zahl
+    frage: Das Meer steigt um 4 Millimeter im Jahr. In einer Küstenstadt sinkt der Boden um 11 Millimeter im Jahr. Um wie viele Zentimeter steigt das Wasser dort in 20 Jahren gegenüber dem Land?
+    loesung: 30
+    toleranz: 0.5
+    einheit: Zentimeter
+    erklaerung: '4 plus 11 sind 15 Millimeter im Jahr, in 20 Jahren also 300 Millimeter oder 30 Zentimeter. Fast drei Viertel davon kommen vom sinkenden Boden. Weniger Grundwasser zu fördern hilft dort schneller als alles andere.'
+  - id: schutz-zuordnen
+    stufe: 2
+    thema: kuestenschutz
+    art: zuordnung
+    frage: Zu welchem Weg gehört die Maßnahme?
+    paare: [[Ein Sperrwerk schließt bei Sturmflut die Flussmündung, Schutz], [Neue Häuser stehen auf Pfählen, Anpassung], [Ein Dorf wird ins höhere Hinterland verlegt, Rückzug]]
+    erklaerung: 'Schutz hält das Wasser fern, Anpassung verringert den Schaden, Rückzug räumt die gefährdete Fläche. Oft werden alle drei an derselben Küste verbunden.'

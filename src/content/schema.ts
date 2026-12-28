@@ -41,7 +41,7 @@ export const Zeitabschnitt = z.strictObject({ id: z.string().regex(/^[A-Za-z0-9]
 export const Ereignis = z.strictObject({ ma: z.number().min(0).max(4567), bis: z.number().min(0).optional(), art: z.enum(['erde', 'leben', 'klima', 'sterben']), titel: text, text, quelle: Beleg });
 export const Meeresthema = Grundthema.extend({
   zeige: z.strictObject({ text, feld: z.enum(['temperatur', 'salz', 'tiefe']), monat: z.number().int().min(0).max(12), strom: z.boolean(), orte: z.array(Ort).length(2).optional() }).optional(),
-  zusatz: z.enum(['spiegel', 'boden']).optional(),
+  zusatz: z.enum(['spiegel', 'boden']).optional(), verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
 });
 export const RICHTUNGEN = ['Norden', 'Nordosten', 'Osten', 'Südosten', 'Süden', 'Südwesten', 'Westen', 'Nordwesten'] as const;
 export const Meeresstroemung = z.strictObject({ id: slug, name: text, art: z.enum(['warm', 'kalt', 'aequator']), ort: z.tuple([z.number(), z.number()]), nach: z.enum(RICHTUNGEN), satz: text });

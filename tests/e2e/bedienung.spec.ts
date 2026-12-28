@@ -304,9 +304,11 @@ test('Simulation: Versuch, Land wechseln, Suche und Verweis auf die Grenzen', as
   await page.getByRole('button', { name: 'Fünf Grad wärmer' }).click(); await page.getByLabel(/^Zeitpunkt/).fill('150'); await expect(page.locator('.ergebnisse')).toContainText('Der Gletscher ist verschwunden.'); expect(fehler).toEqual([]);
 });
 test('Speichern: nie zwei Anfragen zugleich, der letzte Stand kommt an', async ({ page }) => {
-  await mitStand(page, { ruhig: false }); let offen = 0, meist = 0; const staende: boolean[] = [];
-  await page.route('**/api/nutzer', async (r) => { if (r.request().method() !== 'PUT') return r.fallback(); offen++; meist = Math.max(meist, offen); staende.push((r.request().postDataJSON() as { ruhig: boolean }).ruhig); await new Promise((w) => setTimeout(w, 1500)); offen--; await r.fulfill({ json: { ok: true } }); });
+  await mitStand(page, { ruhig: false }); let offen = 0, meist = 0, weiter = () => {}; const staende: boolean[] = [], geklickt = new Promise<void>((w) => { weiter = w; });
+  await page.route('**/api/nutzer', async (r) => { if (r.request().method() !== 'PUT') return r.fallback(); offen++; meist = Math.max(meist, offen); staende.push((r.request().postDataJSON() as { ruhig: boolean }).ruhig); await geklickt; offen--; await r.fulfill({ json: { ok: true } }); });
   await page.goto('/quellen'); const schalter = page.getByLabel('Weniger Bewegung'); for (let i = 0; i < 3; i++) { await schalter.click(); await page.waitForTimeout(600); }
+  // Die erste Anfrage bleibt offen, bis alle Klicks da sind. So hängt das Ergebnis nicht vom Tempo des Rechners ab.
+  await expect.poll(() => staende.length).toBe(1); weiter();
   await expect(schalter).toBeChecked(); await expect.poll(() => [staende.length, staende.at(-1), offen], { timeout: 10_000 }).toEqual([2, true, 0]); expect(meist).toBe(1);
 });
 

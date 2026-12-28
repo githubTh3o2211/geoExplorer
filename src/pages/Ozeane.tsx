@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { useLocation, useSearchParams } from 'react-router';
+import { Link, useLocation, useSearchParams } from 'react-router';
 import { wenigBewegung } from '../app/store';
 import { Koerper, Lade, QuellenLink, Stufenwahl, Themenseite, useDaten, useTitel } from '../components/Bausteine';
 import { Linien, type Laengsachse } from '../components/Linien';
@@ -89,7 +89,7 @@ export default function Ozeane() {
         <Koerper teile={meeresthemen.map((t) => ({ id: t.id, titel: t.titel, inhalt: <Themenseite thema={t}>
           {t.zusatz === 'spiegel' && daten && <><Linien titel="Mittlerer Meeresspiegel seit 1993" einheit="in Millimetern gegenüber 1993" abNull reihen={[{ name: 'Meeresspiegel', punkte: daten.infos.spiegel }]} zeige={(v) => `${eins(v)}${NBSP}mm`} /><p className="leise">Jahresmittel aus Satellitenmessungen zwischen 66° Süd und 66° Nord, ohne Korrektur für die Hebung nach der Eiszeit. Quelle: <QuellenLink id="meeresspiegel" /></p></>}
           {t.zusatz === 'boden' && daten && <Boden g={daten} />}
-          {t.zeige && <div className="reihe"><button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button></div>}
+          {(t.zeige || t.verweis) && <div className="reihe">{t.zeige && <button type="button" className="knopf klein" onClick={() => zeige(t.zeige!)}>Auf der Karte zeigen: {t.zeige.text}</button>}{t.verweis && <Link className="knopf klein" to={t.verweis.pfad}>{t.verweis.text}</Link>}</div>}
         </Themenseite> }))} />
       </section>
     </div>

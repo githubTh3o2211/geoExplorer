@@ -8,6 +8,7 @@ import { ankunft, stelle, wellenbild } from '../../src/simulation/beben.ts';
 import { AUSWAHL, annahmen, anteilAlt, rechneVolk, ueberleben } from '../../src/simulation/bevoelkerung.ts';
 import * as fluss from '../../src/simulation/fluss.ts';
 import { DX, GLEICHGEWICHT, NX, fliesse, gleichgewicht, rechneGletscher } from '../../src/simulation/gletscher.ts';
+import { START, pfad, rechneAnstieg, rechneMeeresspiegel } from '../../src/simulation/meeresspiegel.ts';
 import { liesWerte, raste } from '../../src/simulation/modell.ts';
 import { C_OBEN, C_TIEF, bodenstrahlung, rechneTreibhaus } from '../../src/simulation/treibhaus.ts';
 import { ORTE, OHNE_AENDERUNG, abfluss, rechneJahr, summe as jahr, tageslaenge, verdunstungsbedarf, type Monat, type Ort } from '../../src/simulation/wasserhaushalt.ts';
@@ -69,6 +70,17 @@ describe('Wasserkreislauf', () => {
   it('in der versiegelten Innenstadt von Berlin wie im Umweltatlas: rund 150 mm Verdunstung, 350 bis 450 mm Abfluss', () => { const j = lauf('berlin', { versiegelt: 80 }); expect(et(j)).toBeGreaterThan(110); expect(et(j)).toBeLessThan(190); expect(q(j)).toBeGreaterThan(350); expect(q(j)).toBeLessThan(450); expect(q(lauf('saarbruecken', { versiegelt: 80 })) / q(lauf('saarbruecken'))).toBeGreaterThan(2); });
   it('der Jahresgang passt: Saarbrücken niedrig im Spätsommer, Moskau hoch nach der Schmelze, Mumbai im Monsun', () => { const monat = (id: string, f: (...x: number[]) => number) => { const l = lauf(id).map(abfluss); return l.indexOf(f(...l)); }; expect([7, 8, 9]).toContain(monat('saarbruecken', Math.min)); expect([2, 3, 4]).toContain(monat('moskau', Math.max)); expect([6, 7]).toContain(monat('mumbai', Math.max)); });
   it('mehr Wärme senkt den Abfluss, mehr Regen und weniger Speicher heben ihn', () => { const n = q(lauf('saarbruecken')); expect(q(lauf('saarbruecken', { waerme: 3 }))).toBeLessThan(n * 0.9); expect(q(lauf('saarbruecken', { regen: 20 }))).toBeGreaterThan(n * 1.2); expect(q(lauf('saarbruecken', { boden: 60 }))).toBeGreaterThan(n); });
+});
+
+describe('Meeresspiegelanstieg', () => {
+  // Mittlere Erwärmung der Szenarien und Tabelle 9.9 im Weltklimabericht 2021: mittlerer Wert und wahrscheinliche Spanne in m
+  const szenarien: [name: string, temp: [number, number][], s2050: number, s2100: [number, number, number], s2150: [number, number, number]][] = [
+    ['SSP1-2.6', [[2050, 1.7], [2090, 1.8], [2150, 1.8]], 0.19, [0.44, 0.32, 0.62], [0.68, 0.46, 0.99]], ['SSP2-4.5', [[2050, 2], [2090, 2.7], [2150, 3]], 0.2, [0.56, 0.44, 0.76], [0.92, 0.66, 1.33]],
+    ['SSP3-7.0', [[2050, 2.1], [2090, 3.6], [2150, 5]], 0.22, [0.68, 0.55, 0.9], [1.19, 0.89, 1.65]], ['SSP5-8.5', [[2050, 2.4], [2090, 4.4], [2150, 6.3]], 0.23, [0.77, 0.63, 1.01], [1.32, 0.98, 1.88]]];
+  it.each(szenarien)('trifft den Weltklimabericht für %s auf wenige Zentimeter', (_n, temp, s50, s100, s150) => { const v = rechneAnstieg(pfad(temp), 0.11), bei = (j: number) => v.find((z) => z.jahr === j)!; expect(Math.abs(bei(2050).summe - s50)).toBeLessThan(0.03); expect(Math.abs(bei(2100).summe - s100[0])).toBeLessThan(0.06); expect(Math.abs(bei(2150).summe - s150[0])).toBeLessThan(0.06); expect(bei(2100).summe).toBeGreaterThan(s100[1]); expect(bei(2100).summe).toBeLessThan(s100[2]); });
+  it('ergibt die beobachtete Ausdehnung seit 1901, 63 mm, und liegt bei Gletschern in der Spanne', () => { const v = rechneAnstieg(pfad([]), 0.11), d = (a: number, b: number, k: 'ausdehnung' | 'gletscher') => (v.find((z) => z.jahr === b)![k] - v.find((z) => z.jahr === a)![k]) * 1000; expect(Math.abs(d(1901, 2018, 'ausdehnung') - 63.2)).toBeLessThan(3); expect(d(1971, 2018, 'ausdehnung')).toBeGreaterThan(34); expect(d(1901, 2018, 'gletscher')).toBeGreaterThan(41.8); expect(d(1901, 2018, 'gletscher')).toBeLessThan(92.6); });
+  it('steigt nach dem Ende der Erwärmung weiter, aber langsamer', () => { const v = rechneMeeresspiegel({ ziel: 1.5, jahr: 2050, antarktis: 11, land: 0 }), bei = (j: number) => v.find((z) => z.jahr === j)!; for (let i = 1; i < v.length; i++) expect(v[i].summe).toBeGreaterThan(v[i - 1].summe); expect(bei(2150).ausdehnung - bei(2100).ausdehnung).toBeLessThan(bei(2100).ausdehnung - bei(2050).ausdehnung); expect(bei(2100).summe).toBeLessThan(rechneMeeresspiegel({ ziel: 4, jahr: 2100, antarktis: 11, land: 0 }).find((z) => z.jahr === 2100)!.summe * 0.75); });
+  it('zählt alle Beiträge zusammen und rechnet das Land dagegen', () => { for (const land of [-10, 9]) for (const z of rechneMeeresspiegel({ ziel: 3, jahr: 2100, antarktis: 20, land })) { expect(z.ausdehnung + z.gletscher + z.groenland + z.antarktis + z.landwasser).toBeCloseTo(z.summe, 9); expect(z.vorOrt).toBeCloseTo(z.summe - (land * (z.jahr - START)) / 1000, 9); expect(z.gletscher).toBeLessThan(0.4); } expect(rechneMeeresspiegel({ ziel: 3, jahr: 2100, antarktis: 34, land: 0 }).find((z) => z.jahr === 2100)!.antarktis).toBeCloseTo(0.34, 6); });
 });
 
 describe('Bevölkerungswachstum', () => {

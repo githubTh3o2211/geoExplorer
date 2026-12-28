@@ -95,6 +95,20 @@
   quellen:
     - { titel: 'NOAA Climate.gov: Global sea level', url: https://www.climate.gov/news-features/understanding-climate/climate-change-global-sea-level }
     - { titel: 'NOAA: Is sea level rising?', url: https://oceanservice.noaa.gov/facts/sealevel.html }
+- id: kuestenschutz
+  titel: Küsten schützen, anpassen oder aufgeben
+  einfach: Steigt das Meer, werden Sturmfluten gefährlicher. Menschen können Deiche bauen, ihre Häuser anpassen oder wegziehen. Nicht jedes Land kann sich das leisten.
+  text: >-
+    Steigt der mittlere Wasserstand, laufen Sturmfluten höher auf. Besonders gefährdet sind Deltas, flache Inseln und Städte, deren
+    Boden zusätzlich sinkt. Es gibt drei Wege. Schutz: Deiche, Sperrwerke und Sand, der vor Stränden aufgespült wird. Anpassung: höher
+    gelegte Häuser, Warnsysteme und Flächen, die überflutet werden dürfen. Rückzug: Siedlungen werden verlegt und Deiche
+    zurückgebaut. Salzwiesen und Mangroven bremsen Wellen und können mit dem Meer in die Höhe wachsen, wenn genug Schlick nachkommt.
+    Deiche halten das Wasser fern, erhöhen aber den Schaden, wenn sie brechen, weil sich dahinter mehr Menschen sicher fühlen. An den
+    deutschen Küsten wird bis 2100 ungefähr der weltweite Anstieg erwartet, wahrscheinlich 0,3 bis 1 Meter.
+  verweis: { text: 'Simulation: wie stark das Meer steigt', pfad: /simulation/meeresspiegel }
+  quellen:
+    - { titel: 'Umweltbundesamt: Meeresspiegel an deutschen Küsten', url: https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/kuesten-meeresschutz/km-i-2/indikator }
+    - { titel: 'IPCC 2019: Sea Level Rise and Implications for Low-Lying Islands, Coasts and Communities', url: https://www.ipcc.ch/srocc/chapter/chapter-4-sea-level-rise-and-implications-for-low-lying-islands-coasts-and-communities/ }
 - id: versauerung
   titel: Versauerung
   einfach: Das Meer nimmt einen Teil des Kohlendioxids aus der Luft auf. Dadurch wird das Wasser etwas saurer. Muscheln und Korallen können ihre Schalen dann schlechter aufbauen.

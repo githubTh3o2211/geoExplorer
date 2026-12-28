@@ -78,7 +78,7 @@
     - { text: Klimazonen bei hohem Ausstoß auf dem Globus, pfad: '/globus?ebenen=klima&klima=2071-585' }
   quellen:
     - { titel: 'Weltklimarat (IPCC) 2021: Sechster Bericht, Arbeitsgruppe I, Kapitel 7', url: 'https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter07.pdf' }
-    - { titel: 'Geoffroy und andere 2013: Transient Climate Response in a Two-Layer Energy-Balance Model', url: 'https://folk.uib.no/ngfhd/EarthClim/Publications/Papers/Geoffroy_etal_2012b.pdf' }
+    - { titel: 'Geoffroy und andere 2013: Transient Climate Response in a Two-Layer Energy-Balance Model, Teil I', url: 'https://doi.org/10.1175/JCLI-D-12-00195.1' }
 - id: gletscherschmelze
   titel: Gletscherschmelze
   satz: Erwärme das Klima über einem Talgletscher und beobachte, wie lange das Eis braucht, um darauf zu antworten.
@@ -206,6 +206,53 @@
     - { titel: 'McCabe und Markstrom 2007: A Monthly Water-Balance Model, USGS', url: 'https://pubs.usgs.gov/of/2007/1088/pdf/of07-1088_508.pdf' }
     - { titel: 'Umweltatlas Berlin: Wasserhaushalt 2022', url: 'https://www.berlin.de/umweltatlas/wasser/wasserhaushalt/2022/kartenbeschreibung/' }
     - { titel: 'CHELSA: Climatologies at high resolution', url: 'https://www.chelsa-climate.org/' }
+- id: meeresspiegel
+  titel: Meeresspiegelanstieg
+  satz: Lege fest, wie warm die Erde wird, und sieh, woher der Anstieg kommt und warum das Meer noch lange weiter steigt.
+  einfach: >-
+    Das Meer steigt aus zwei Gründen. Warmes Wasser braucht mehr Platz. Und Eis, das an Land schmilzt, fließt ins Meer. Beides
+    dauert sehr lange. Auch wenn die Erde nicht mehr wärmer wird, steigt das Meer noch Jahrhunderte weiter. Aber es steigt
+    langsamer und weniger hoch, wenn die Erwärmung klein bleibt. An manchen Küsten hebt sich das Land, an anderen sinkt es. Dort
+    merken die Menschen weniger oder mehr davon.
+  text: >-
+    Die Oberfläche des Meeres erwärmt sich in Jahrzehnten, die Tiefsee in Jahrhunderten. So lange dehnt sich das Wasser weiter aus.
+    Gletscher und Eisschilde schmelzen, solange es wärmer ist, als sie vertragen. Deshalb hängt der Anstieg bis 2050 kaum noch davon
+    ab, wie viel Kohlendioxid ab heute ausgestoßen wird. Danach laufen die Wege weit auseinander. Am unsichersten ist die
+    Antarktis: Ihr Eis kann durch warmes Wasser von unten instabil werden, und niemand weiß genau, wie schnell. An der Küste zählt der
+    Abstand zwischen Wasser und Land. Am Bottnischen Meerbusen hebt sich der Boden seit der Eiszeit um bis zu 9 mm im Jahr. In
+    mindestens 33 Küstenstädten sinken dagegen Teile um mehr als einen Zentimeter im Jahr, meist weil Grundwasser abgepumpt wird.
+  rechnung: >-
+    Das Modell folgt der Temperatur Jahr für Jahr ab 1850 und addiert fünf Beiträge. Die Wärmeausdehnung ergibt sich aus der Energie,
+    die ein Meer aus zwei Schichten aufnimmt. Für 1901 bis 2018 kommen 63 mm heraus, genau so viel nennt der Weltklimabericht. Mit den
+    Temperaturen seiner Szenarien ergeben sich für 2100 zwischen 44 und 72 cm, im Bericht stehen 44 bis 77 cm als mittlere Werte.
+  gleichungen:
+    - { formel: 'Ausdehnung = 0,113 m · Energie im Meer / 10²⁴ J', text: 'Mittelwert aus dem Weltklimabericht 2021. Das obere Meer folgt der Lufttemperatur, das tiefe nimmt 0,7 W/m² je Grad Unterschied auf.' }
+    - { formel: 'dS/dt = 0,00082 · (T + 0,15) · (1 − S/0,4)⁰·⁷⁸', text: 'Gletscher in Metern im Jahr nach Wigley und Raper. Mehr als 0,4 m steckt nicht in ihnen, darum lässt der Beitrag nach.' }
+    - { formel: 'dS/dt = 0,00067 · (T − 0,65)', text: 'Grönland in Metern im Jahr, an die Mittelwerte des Weltklimaberichts für 2100 angepasst.' }
+    - { formel: 'Küste = weltweiter Anstieg − Hebung des Landes', text: 'Der Beitrag der Antarktis ist eine Annahme, die du einstellst. Aus Grundwasser und Stauseen kommen 0,3 mm im Jahr dazu.' }
+  grenzen:
+    - Das Modell zeigt mittlere Werte, keine Vorhersage für eine bestimmte Küste. Der Weltklimabericht nennt für 2100 je nach Szenario Spannen von 0,28 bis 1,01 m.
+    - Die Antarktis ist keine Rechnung, sondern eine Annahme. Bricht ihr Eis viel schneller, hält der Weltklimabericht mit geringer Sicherheit bis 1,6 m im Jahr 2100 für möglich.
+    - Nach 2150 fehlen Vergleichswerte. Bis 2200 setzt das Modell die Entwicklung nur fort.
+    - Grönlands Verlust seit 1993 unterschätzt das Modell um mehr als die Hälfte, den der Gletscher überschätzt es. Die Summe passt trotzdem.
+    - Strömungen, Winde und die Anziehungskraft der Eisschilde fehlen. Dadurch steigt das Meer in Wirklichkeit nicht überall gleich.
+    - Strand und Haus sind ausgedacht. Sturmfluten kommen zum gezeigten Wasserstand noch hinzu.
+  versuche:
+    - { titel: 'Erwärmung bei 1,5 Grad stoppen', text: 'Ab 2050 wird es nicht mehr wärmer. Achte auf das Meer in den Jahren danach.', werte: { ziel: 1.5, jahr: 2050, antarktis: 11, land: 0 } }
+    - { titel: Vier Grad bis 2100, text: 'Vergleiche den Stand von 2050 und von 2200 mit dem ersten Versuch.', werte: { ziel: 4, jahr: 2100, antarktis: 11, land: 0 } }
+    - { titel: Die Antarktis verliert schneller Eis, text: 'Der obere Rand der wahrscheinlichen Spanne bei starker Erwärmung', werte: { ziel: 4, jahr: 2100, antarktis: 34, land: 0 } }
+    - { titel: Das Land hebt sich, text: 'Wie am Bottnischen Meerbusen. Dort fällt der Wasserstand an der Küste, doch starke Erwärmung zehrt die Hebung fast auf.', werte: { ziel: 4, jahr: 2100, antarktis: 11, land: 9 } }
+    - { titel: Eine sinkende Stadt, text: 'Der Boden gibt einen Zentimeter im Jahr nach, wie in Teilen vieler Küstenstädte.', werte: { ziel: 2.7, jahr: 2100, antarktis: 11, land: -10 } }
+  mehr:
+    - { text: Küsten schützen oder aufgeben, pfad: '/ozeane#kuestenschutz' }
+    - { text: Gemessener Meeresspiegel seit 1993, pfad: '/ozeane#meeresspiegel' }
+    - { text: Tiefland auf dem Globus überfluten, pfad: /globus }
+    - { text: 'Simulation: Treibhauseffekt', pfad: /simulation/treibhauseffekt }
+  quellen:
+    - { titel: 'IPCC 2021, Kapitel 9: Ocean, Cryosphere and Sea Level Change', url: 'https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter09.pdf' }
+    - { titel: 'Wong u. a. 2017: BRICK v0.2, Geoscientific Model Development', url: 'https://gmd.copernicus.org/articles/10/2741/2017/' }
+    - { titel: 'Wu, Wei und D’Hondt 2022: Subsidence in Coastal Cities, zusammengefasst vom World Economic Forum', url: 'https://www.weforum.org/stories/2022/04/coastal-cities-flooding-sinking-climate-change/' }
+    - { titel: 'NOAA Climate.gov: Global sea level', url: 'https://www.climate.gov/news-features/understanding-climate/climate-change-global-sea-level' }
 - id: bevoelkerungswachstum
   titel: Bevölkerungswachstum
   satz: Ändere Kinderzahl, Lebenserwartung und Wanderung eines Landes und sieh, wie sich sein Altersaufbau bis 2100 verschiebt.
