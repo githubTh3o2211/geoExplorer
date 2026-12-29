@@ -1,9 +1,10 @@
-import { arten, deutschlandthemen, saarlandthemen, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
+import { arten, kartenthemen, deutschlandthemen, saarlandthemen, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen } from 'virtual:inhalte';
 import type { Datenart } from './schema';
 
-export { arten, deutschlandthemen, saarlandthemen, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
+export { arten, kartenthemen, deutschlandthemen, saarlandthemen, bevoelkerungsthemen, wirtschaftsthemen, politikthemen, organisationen, konflikte, klimaorte, gelaende, lernpfade, lehrplaene, simulationen, aufgabensaetze, ereignisse, geologiethemen, klimathemen, klimazonen, kontinente, kreislauf, lebensraeume, lebensthemen, meeresthemen, quellen, stroemungen, wasserthemen, zeitabschnitte, zeitthemen };
 /** Fachmodule in der Reihenfolge des Menüs */
 export const MODULE = [
+  { pfad: '/karten', titel: 'Karte und Erde', satz: 'Baue aus echten Höhendaten eine Karte des Saarlands, miss Entfernungen und zeichne Höhenprofile. Dazu Gradnetz, Tag und Nacht, Maßstab und Kartenlesen.', themen: kartenthemen },
   { pfad: '/geologie', titel: 'Geologie', satz: 'Platten, Erdbeben und Vulkane auf einer Karte, dazu Schnitte durch Subduktionszonen und der Aufbau der Erde bis zum Kern.', themen: geologiethemen },
   { pfad: '/erdgeschichte', titel: 'Erdgeschichte', satz: 'Die Lage der Kontinente in den letzten 540 Millionen Jahren und der Weg jedes heutigen Ortes dorthin.', themen: zeitthemen },
   { pfad: '/klima', titel: 'Klima', satz: 'Temperatur, Regen, Luftdruck und Wind im Jahreslauf, mit Klimadiagrammen für jeden Ort.', themen: klimathemen },

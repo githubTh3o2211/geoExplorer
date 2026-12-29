@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { z } from 'zod';
-import { Heimatthema, Bevoelkerungsthema, Wirtschaftsthema, Politikthema, Organisation, Konflikt, Aufgabensatz, Klimaort, Gelaendetext, Lehrplan, Lernpfad, Simulation, Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Kreislauf, Lebensraum, Lebensthema, Meeresstroemung, Meeresthema, Quelle, Tierart, Wasserthema, Zeitabschnitt, Zeitthema } from './schema.ts';
+import { Heimatthema, Kartenthema, Bevoelkerungsthema, Wirtschaftsthema, Politikthema, Organisation, Konflikt, Aufgabensatz, Klimaort, Gelaendetext, Lehrplan, Lernpfad, Simulation, Ereignis, Geologiethema, Klimathema, Klimazone, Kontinent, Kreislauf, Lebensraum, Lebensthema, Meeresstroemung, Meeresthema, Quelle, Tierart, Wasserthema, Zeitabschnitt, Zeitthema } from './schema.ts';
 
 function lies<T extends z.ZodType>(ordner: string, datei: string, schema: T): z.infer<T> {
   const r = schema.safeParse(parse(readFileSync(join(ordner, datei), 'utf8')));
@@ -18,7 +18,7 @@ export function ladeInhalte(ordner: string) {
     wasserthemen: lies(ordner, 'themen/wasser.yaml', z.array(Wasserthema)),
     politikthemen: lies(ordner, 'themen/politik.yaml', z.array(Politikthema)), organisationen: lies(ordner, 'organisationen.yaml', z.array(Organisation)), konflikte: lies(ordner, 'konflikte.yaml', z.array(Konflikt)),
     klimaorte: lies(ordner, 'klimaorte.yaml', z.array(Klimaort).min(8)), gelaende: lies(ordner, 'gelaende.yaml', z.array(Gelaendetext)), lernpfade: lies(ordner, 'lernpfade.yaml', z.array(Lernpfad)), simulationen: lies(ordner, 'simulationen.yaml', z.array(Simulation)), lehrplaene: lies(ordner, 'lehrplan.yaml', z.array(Lehrplan)), aufgabensaetze: readdirSync(join(ordner, 'aufgaben')).filter((f) => f.endsWith('.yaml')).sort().map((f) => lies(ordner, `aufgaben/${f}`, Aufgabensatz)),
-    deutschlandthemen: lies(ordner, 'themen/deutschland.yaml', z.array(Heimatthema)), saarlandthemen: lies(ordner, 'themen/saarland.yaml', z.array(Heimatthema)),
+    kartenthemen: lies(ordner, 'themen/karten.yaml', z.array(Kartenthema)), deutschlandthemen: lies(ordner, 'themen/deutschland.yaml', z.array(Heimatthema)), saarlandthemen: lies(ordner, 'themen/saarland.yaml', z.array(Heimatthema)),
     wirtschaftsthemen: lies(ordner, 'themen/wirtschaft.yaml', z.array(Wirtschaftsthema)), bevoelkerungsthemen: lies(ordner, 'themen/bevoelkerung.yaml', z.array(Bevoelkerungsthema)), lebensthemen: lies(ordner, 'themen/leben.yaml', z.array(Lebensthema)), lebensraeume: lies(ordner, 'lebensraeume.yaml', z.array(Lebensraum).length(15)), arten: lies(ordner, 'arten.yaml', z.array(Tierart)),
     zeitabschnitte: lies(ordner, 'zeiten.yaml', z.array(Zeitabschnitt)), ereignisse: lies(ordner, 'ereignisse.yaml', z.array(Ereignis)),
   };

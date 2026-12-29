@@ -1,6 +1,7 @@
 id: kartenkunde
 titel: Karten, Koordinaten und GIS
 satz: Himmelsrichtungen, Maßstab, Gradnetz, Kartenentwürfe und räumliche Daten.
+modul: /karten
 quellen:
   - { titel: 'USGS: How are different map projections used?', url: https://www.usgs.gov/faqs/how-are-different-map-projections-used }
   - { titel: 'USGS: How much distance does a degree, minute, and second cover on your maps?', url: https://www.usgs.gov/faqs/how-much-distance-does-a-degree-minute-and-second-cover-your-maps }
@@ -13,6 +14,7 @@ quellen:
 aufgaben:
   - id: himmelsrichtungen
     stufe: 1
+    thema: himmelsrichtungen
     art: zuordnung
     frage: Norden ist auf der Karte oben. Wo liegen die anderen Richtungen?
     paare: [[Osten, rechts], [Süden, unten], [Westen, links]]
@@ -27,6 +29,7 @@ aufgaben:
     erklaerung: 'Saarbrücken ist eine Stadt im Saarland. Das Saarland ist ein Land der Bundesrepublik Deutschland, und Deutschland liegt in Europa.'
   - id: legende
     stufe: 1
+    thema: was-ist-eine-karte
     art: wahl
     frage: Wozu braucht eine Karte eine Legende?
     antworten:
@@ -36,6 +39,7 @@ aufgaben:
     erklaerung: 'In der Legende steht, was jede Farbe und jedes Zeichen bedeutet. Ohne sie bleibt offen, ob Grün auf der Karte Wald oder Tiefland meint.'
   - id: massstab
     stufe: 2
+    thema: massstab
     art: zahl
     frage: Auf einer Karte im Maßstab 1:50.000 sind zwei Orte 4 Zentimeter voneinander entfernt. Wie weit ist das in der Natur?
     loesung: 2
@@ -44,6 +48,7 @@ aufgaben:
     erklaerung: 'Ein Zentimeter auf der Karte steht für 50.000 Zentimeter, also 500 Meter. Vier Zentimeter sind dann 2.000 Meter.'
   - id: hoehenlinien
     stufe: 2
+    thema: hoehenlinien
     art: wahl
     frage: Auf einer Wanderkarte liegen die Höhenlinien an einer Stelle sehr eng. Was heißt das?
     antworten:
@@ -54,6 +59,7 @@ aufgaben:
     erklaerung: 'Eine Höhenlinie verbindet Punkte gleicher Höhe. Liegen viele Linien dicht beieinander, ändert sich die Höhe auf kurzer Strecke stark.'
   - id: nullpunkt
     stufe: 2
+    thema: gradnetz
     art: karte
     frage: Wo schneiden sich Äquator und Nullmeridian?
     bereich: welt
@@ -61,6 +67,7 @@ aufgaben:
     erklaerung: 'Der Punkt mit 0° Breite und 0° Länge liegt im Golf von Guinea, vor der Küste Westafrikas.'
   - id: ortszeit
     stufe: 2
+    thema: tag-und-nacht
     art: zahl
     frage: Die Erde dreht sich in 24 Stunden einmal um 360 Grad. Um wie viele Stunden unterscheidet sich die Sonnenzeit zweier Orte, die 45 Längengrade auseinanderliegen?
     loesung: 3
@@ -89,6 +96,7 @@ aufgaben:
     erklaerung: 'Ein Großkreis teilt die Kugel in zwei gleiche Hälften. Auf vielen Karten sieht er gekrümmt aus, auf dem Globus ist er die gerade Verbindung. Die tatsächliche Flugroute richtet sich auch nach Wind und Luftraum.'
   - id: breitengrade
     stufe: 3
+    thema: gradnetz
     art: zahl
     frage: Zwei Orte liegen auf demselben Längengrad, aber 10 Breitengrade auseinander. Wie groß ist die Entfernung? Rechne mit einem Erdumfang von 40.000 Kilometern.
     loesung: 1111
@@ -97,6 +105,7 @@ aufgaben:
     erklaerung: '40.000 Kilometer geteilt durch 360 ergibt rund 111 Kilometer je Breitengrad. Zehn Grad sind rund 1.111 Kilometer.'
   - id: laengengrad-60
     stufe: 4
+    thema: gradnetz
     art: zahl
     frage: Am Äquator ist ein Längengrad rund 111,3 Kilometer breit. Wie breit ist er auf 60 Grad Breite, wenn man die Erde als Kugel rechnet?
     loesung: 55.65
@@ -105,6 +114,7 @@ aufgaben:
     erklaerung: 'Die Breite schrumpft mit dem Kosinus der geografischen Breite. Der Kosinus von 60 Grad ist 0,5, also bleibt die Hälfte. An den Polen laufen alle Längengrade zusammen.'
   - id: vektor-raster
     stufe: 4
+    thema: digitale-karten
     art: zuordnung
     frage: Welches Datenmodell passt im GIS am besten?
     paare: [[Satellitenbild, Raster], [Flurstücksgrenzen, Vektor], [Temperaturfeld eines Klimamodells, Raster], [Standorte von Messstationen, Vektor]]
@@ -127,3 +137,98 @@ aufgaben:
       - { text: 'Landkreise sind zu klein für eine Karte', warum: 'Kleinere Gebiete zeigen oft mehr. Bei sehr wenigen Fällen schwanken Raten allerdings stark.' }
       - { text: 'Flächenkarten können keine Zahlen darstellen', warum: 'Doch, aber sie eignen sich für Anteile und Dichten besser als für absolute Zahlen.' }
     erklaerung: 'Wo mehr Menschen leben, gibt es mehr Fälle. Vergleichbar werden die Kreise erst mit einer Rate, etwa Fällen je 100.000 Einwohner. Absolute Zahlen zeigt man besser mit Symbolen verschiedener Größe.'
+  - id: tag-und-nacht
+    stufe: 1
+    thema: tag-und-nacht
+    art: wahl
+    frage: Warum wird es bei uns abends dunkel?
+    antworten:
+      - { text: 'Unsere Seite der Erde dreht sich von der Sonne weg', richtig: true }
+      - { text: 'Die Sonne geht aus und morgens wieder an', warum: 'Die Sonne leuchtet immer. Auf der anderen Seite der Erde ist gerade Tag.' }
+      - { text: 'Der Mond schiebt sich jeden Abend vor die Sonne', warum: 'Das passiert nur bei einer Sonnenfinsternis, und die ist selten und kurz.' }
+    erklaerung: 'Die Erde dreht sich in 24 Stunden einmal um sich selbst. Dabei liegt jeder Ort eine Zeit lang im Licht und eine Zeit lang im Schatten.'
+  - id: dritter-planet
+    stufe: 1
+    thema: erde-im-weltall
+    art: folge
+    frage: Ordne die Planeten danach, wie weit sie von der Sonne entfernt sind.
+    von: Nah an der Sonne
+    bis: Weit weg
+    reihe: [Merkur, Venus, Erde, Mars, Jupiter]
+    erklaerung: 'Die Erde ist der dritte Planet von der Sonne aus. Nach Jupiter folgen noch Saturn, Uranus und Neptun.'
+  - id: gruen-auf-der-karte
+    stufe: 2
+    thema: hoehenlinien
+    art: wahl
+    frage: Auf einer physischen Karte ist ein Teil der Sahara grün gefärbt. Was heißt das?
+    antworten:
+      - { text: 'Das Land liegt dort niedrig', richtig: true }
+      - { text: 'Dort wächst Regenwald', warum: 'Grün steht auf physischen Karten für eine Höhenstufe, nicht für Pflanzen.' }
+      - { text: 'Dort liegt eine große Oase', warum: 'Eine Oase hat ein eigenes Zeichen. Die Farbe zeigt nur die Höhe.' }
+      - { text: 'Dort regnet es besonders oft', warum: 'Niederschlag steht auf einer Klimakarte. Hier zeigt die Farbe die Höhe.' }
+    erklaerung: 'Physische Karten färben Höhenstufen ein, meist von Grün für tief bis Braun für hoch. Sicher weiß man es erst nach einem Blick in die Legende.'
+  - id: wanderkarte-messen
+    stufe: 2
+    thema: massstab
+    art: zahl
+    frage: Auf einer Wanderkarte im Maßstab 1:25.000 misst du 6 Zentimeter Luftlinie. Wie viele Meter sind das?
+    loesung: 1500
+    toleranz: 0
+    einheit: Meter
+    erklaerung: 'Ein Zentimeter steht für 25.000 Zentimeter, also 250 Meter. Sechsmal 250 Meter sind 1.500 Meter. Der Weg selbst ist länger, weil er Kurven macht.'
+  - id: karte-auswerten
+    stufe: 2
+    thema: kartenarten
+    art: folge
+    frage: In welcher Reihenfolge wertest du eine thematische Karte aus?
+    von: Zuerst
+    bis: Zuletzt
+    reihe: ['Titel und Raum nennen', 'Legende und Maßstab lesen', 'Verteilung beschreiben', 'Auffälligkeiten erklären']
+    erklaerung: 'Erst wenn klar ist, was die Farben bedeuten, lässt sich etwas beschreiben. Und erst was beschrieben ist, lässt sich erklären.'
+  - id: teilgebiete
+    stufe: 3
+    thema: geographie
+    art: zuordnung
+    frage: Ordne jeder Frage das Teilgebiet der Geographie zu, das sie untersucht.
+    paare: [['Warum liegt die Schneegrenze am Äquator so hoch?', Klimageographie], ['Wie hat ein Gletscher dieses Tal geformt?', Geomorphologie], ['Warum ziehen junge Menschen aus dem Dorf weg?', Bevölkerungsgeographie], ['Weshalb stehen Autowerke oft an Autobahnen?', Wirtschaftsgeographie]]
+    erklaerung: 'Klimageographie und Geomorphologie gehören zur Physischen Geographie, Bevölkerungs- und Wirtschaftsgeographie zur Humangeographie. Viele Fragen brauchen beide Seiten.'
+  - id: ueberhoehung
+    stufe: 3
+    thema: hoehenlinien
+    art: zahl
+    frage: In einem Höhenprofil steht ein Zentimeter nach rechts für 1 Kilometer, ein Zentimeter nach oben für 100 Meter. Wievielfach ist die Höhe überhöht?
+    loesung: 10
+    toleranz: 0
+    einheit: fach
+    erklaerung: '1.000 Meter geteilt durch 100 Meter sind 10. Jeder Hang wirkt im Profil also viel steiler, als er ist.'
+  - id: karikatur
+    stufe: 3
+    thema: material-auswerten
+    art: wahl
+    frage: Womit beginnt die Auswertung einer Karikatur?
+    antworten:
+      - { text: 'Mit einer genauen Beschreibung dessen, was zu sehen ist', richtig: true }
+      - { text: 'Mit dem eigenen Urteil darüber, ob die Zeichnung recht hat', warum: 'Das Urteil kommt zuletzt. Vorher muss klar sein, was gemeint ist.' }
+      - { text: 'Mit der Suche nach Zahlen, die in der Zeichnung vorkommen', warum: 'Eine Karikatur übertreibt absichtlich. Zahlen darin sind kein Beleg.' }
+      - { text: 'Mit der Deutung, für welches Problem die Figuren stehen', warum: 'Die Deutung ist der zweite Schritt. Ohne Beschreibung übersieht man leicht Einzelheiten.' }
+    erklaerung: 'Erst beschreiben, dann deuten, dann bewerten. So bleibt nachvollziehbar, worauf sich die Deutung stützt.'
+  - id: raumanalyse-schritte
+    stufe: 3
+    thema: raumanalyse
+    art: folge
+    frage: Bringe die Schritte einer Raumanalyse in die richtige Reihenfolge.
+    von: Zuerst
+    bis: Zuletzt
+    reihe: ['Lage beschreiben und einordnen', 'Leitfrage stellen', 'Material zur Frage auswerten', 'Zusammenhänge zwischen den Merkmalen zeigen', 'Leitfrage beantworten und bewerten']
+    erklaerung: 'Die Leitfrage bestimmt, welche Merkmale untersucht werden. Ohne sie entsteht nur eine Liste von Fakten.'
+  - id: missweisung
+    stufe: 4
+    thema: himmelsrichtungen
+    art: wahl
+    frage: Auf einer alten Wanderkarte steht am Rand ein Wert für die Missweisung. Warum genügt er heute nicht mehr?
+    antworten:
+      - { text: 'Das Magnetfeld der Erde verändert sich mit der Zeit', richtig: true }
+      - { text: 'Die Kontinente haben sich seither um viele Grad gedreht', warum: 'Platten bewegen sich nur einige Zentimeter im Jahr. In Jahrzehnten fällt das beim Kompass nicht auf.' }
+      - { text: 'Der geographische Nordpol wandert jedes Jahr weiter', warum: 'Die Drehachse verlagert sich nur um Meter. Entscheidend ist das Magnetfeld.' }
+      - { text: 'Papier dehnt sich aus und verschiebt den Nordpfeil', warum: 'Das beeinflusst Streckenmessungen ein wenig, aber nicht die Kompassnadel.' }
+    erklaerung: 'Die Kompassnadel folgt dem Magnetfeld, und das ändert sich laufend. Deshalb gilt der Wert nur für das angegebene Jahr und den Ort.'

@@ -71,6 +71,12 @@ export const Heimatthema = Grundthema.extend({
   verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
 });
 export type Heimatthema = z.infer<typeof Heimatthema>;
+/** Thema der Kartenwerkstatt. `zeige` stellt Blatt, Farben und Teile der Karte ein. */
+export const Kartenthema = Grundthema.extend({
+  zeige: z.strictObject({ text, blatt: z.enum(['saarland', 'saarschleife', 'schaumberg', 'bostalsee', 'saarbruecken']), art: z.enum(['hoehen', 'nutzung', 'ohne']), lagen: z.string().regex(/^(linien|schummer|gewaesser|orte|netz|legende|massstab|nord)(,(linien|schummer|gewaesser|orte|netz|legende|massstab|nord))*$/), abstand: z.union([z.literal(10), z.literal(20), z.literal(50), z.literal(100)]).optional() }).optional(),
+  verweis: z.strictObject({ text, pfad: z.string().startsWith('/') }).optional(),
+});
+export type Kartenthema = z.infer<typeof Kartenthema>;
 const Staat = z.string().regex(/^[A-Z]{3}$/), JeJahr = z.record(z.string().regex(/^(19|20)\d\d$/), z.array(Staat).min(1));
 /** Mitglieder nach Beitrittsjahr. Es gilt der Stand am Jahresende: erst Beitritte, dann Austritte. */
 export const Organisation = z.strictObject({ id: slug, kurz: text, name: text, seit: z.number().int(), sitz: text.optional(), einfach: text, text, hinweis: text.optional(), ausLaendern: z.literal(true).optional(), mitglieder: JeJahr.optional(), ausgetreten: JeJahr.optional(), url: z.url({ protocol: /^https$/ }) }).refine((o) => !!o.ausLaendern !== !!o.mitglieder, 'Entweder `mitglieder` oder `ausLaendern`');

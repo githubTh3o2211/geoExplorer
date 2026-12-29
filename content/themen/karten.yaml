@@ -1,0 +1,107 @@
+# Themen der Seite Karte und Erde. `zeige` stellt Blatt, Flächenfarben und Teile der Kartenwerkstatt ein.
+- id: geographie
+  abschnitt: Das Fach
+  titel: Womit sich Geographie beschäftigt
+  begriffe: [Erdkunde, Physische Geographie, Humangeographie, Geofaktoren]
+  einfach: Geographie heißt auch Erdkunde. Sie fragt, wie es an einem Ort aussieht und warum das so ist. Dabei geht es um die Natur und um die Menschen.
+  text: 'Die Physische Geographie untersucht die Natur: Oberflächenformen, Klima, Gewässer, Böden, Pflanzen und Tiere. Die Humangeographie untersucht, wie Menschen Räume nutzen und verändern, etwa mit Städten, Landwirtschaft, Industrie, Verkehr und Grenzen. Viele Fragen brauchen beide Seiten. Warum eine Stadt überschwemmt wird, erklären Regen und Gelände ebenso wie Bebauung und Deiche. Die Geographie gilt deshalb als Brückenfach zwischen Natur- und Gesellschaftswissenschaften. Sie betrachtet Räume auf mehreren Ebenen, vom eigenen Ort über Länder und Kontinente bis zur ganzen Erde. Ein wichtiger Maßstab ist, ob eine Entwicklung nachhaltig ist, also auch künftigen Generationen ihre Möglichkeiten lässt.'
+  verweis: { text: Die Ziele für nachhaltige Entwicklung, pfad: /wirtschaft#agenda-2030 }
+  quellen:
+    - { titel: 'Deutsche Gesellschaft für Geographie: Bildungsstandards im Fach Geographie, 10. Auflage 2020 (PDF)', url: 'https://fachportal.lernnetz.de/files/Inhalte%20der%20Unterrichtsf%C3%A4cher/Geographie/Download%20Center/Bildungsstandards%20SI%20Geographie%202020%20Web.pdf' }
+- id: raumanalyse
+  titel: Einen Raum untersuchen
+  begriffe: [Raumanalyse, Leitfrage, Hypothese, Lagebeschreibung]
+  einfach: Wer einen Ort untersucht, beginnt mit einer Frage. Dann sucht man Karten, Bilder und Zahlen dazu. Am Ende steht eine Antwort mit Gründen.
+  text: 'Eine Raumanalyse beginnt mit der Lage: Koordinaten, Staat, Klimazone, Großlandschaft. Dann folgt eine Leitfrage, etwa warum die Bevölkerung eines Landes so ungleich verteilt ist. Man überlegt mögliche Antworten und sucht Material, das sie stützt oder widerlegt. Untersucht werden nur die Merkmale, die zur Frage gehören, zum Beispiel Relief, Klima, Boden, Bodenschätze, Verkehr oder Politik. Entscheidend sind die Zusammenhänge zwischen ihnen, eine Aufzählung reicht nicht. Am Schluss wird die Leitfrage beantwortet und bewertet. Dazu gehört auch, offen zu sagen, was das Material nicht zeigt.'
+  verweis: { text: Zwei Länder vergleichen, pfad: '/vergleich?laender=EGY,NLD' }
+  quellen:
+    - { titel: 'Klett, TERRA: Eine Raumanalyse durchführen (PDF)', url: https://www2.klett.de/sixcms/media.php/82/nrw78gym_272.pdf }
+- id: material-auswerten
+  titel: Diagramme, Tabellen und Karikaturen auswerten
+  begriffe: [Diagramm auswerten, Tabelle auswerten, Karikatur, Statistik, Achsen]
+  einfach: Lies zuerst die Überschrift. Schau dann, was an den Achsen steht und in welcher Einheit. Danach beschreibst du, was sich ändert, und erst am Ende, warum.
+  text: 'Bei Diagrammen und Tabellen hilft eine feste Reihenfolge. Zuerst das Thema, der Raum, der Zeitraum und die Quelle. Dann Diagrammart, Achsen und Einheiten: Sind es absolute Zahlen oder Anteile? Beginnt die Achse bei null? Ist sie logarithmisch? Danach höchste und niedrigste Werte sowie Entwicklungen beschreiben, erst dann erklären und bewerten. Eine Karikatur beschreibt man ebenfalls zuerst genau, mit Personen, Gegenständen und Text. Dann deutet man, wofür sie stehen und welches Problem gemeint ist. Eine Karikatur übertreibt mit Absicht und vertritt eine Meinung. Sie ist kein Beleg für Tatsachen.'
+  verweis: { text: Klimadiagramme zuordnen, pfad: /quiz/klimadiagramme }
+  quellen:
+    - { titel: 'Bayern, Leseförderung: Tabellen und Diagramme auswerten (PDF)', url: https://www.lesen.bayern.de/fileadmin/user_upload/Lesen/Methoden/Textsorten/Tabellen_und_Diagramme_auswerten.pdf }
+    - { titel: 'bpb: Karikatur interpretieren', url: https://www.bpb.de/lernen/methoden/46832/12-karikatur-interpretieren/ }
+- id: erde-im-weltall
+  abschnitt: Die Erde als Planet
+  titel: Die Erde im Sonnensystem und ihre Gestalt
+  begriffe: [Sonnensystem, Erdumfang, Erdkugel, Abplattung, Umlaufbahn]
+  einfach: Die Erde ist der dritte von acht Planeten, die um die Sonne kreisen. Sie ist fast eine Kugel. Für eine Runde um die Sonne braucht sie ein Jahr.
+  text: 'Von der Sonne aus folgen Merkur, Venus, Erde und Mars, weiter draußen Jupiter, Saturn, Uranus und Neptun. Für einen Umlauf braucht die Erde 365,25 Tage. Den Vierteltag gleicht alle vier Jahre ein Schalttag aus. Am Äquator misst die Erde 12.756 Kilometer im Durchmesser und rund 40.000 Kilometer im Umfang. Eine vollkommene Kugel ist sie nicht. Weil sie sich dreht, ist sie am Äquator etwas dicker als von Pol zu Pol, der Unterschied beträgt etwa 43 Kilometer. Für einen Globus im Klassenzimmer fällt das nicht ins Gewicht, für genaue Vermessung und Satellitenortung schon.'
+  verweis: { text: Den Globus drehen, pfad: /globus }
+  quellen:
+    - { titel: 'NASA: Facts About Earth', url: https://science.nasa.gov/earth/facts/ }
+    - { titel: 'NASA: Solar System Facts', url: https://science.nasa.gov/solar-system/solar-system-facts/ }
+    - { titel: 'NASA: Earth Fact Sheet, Radius am Äquator und am Pol', url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html }
+- id: tag-und-nacht
+  titel: Wie Tag und Nacht entstehen
+  begriffe: [Erdrotation, Erdachse, Sonnenzeit, Zeitzonen]
+  einfach: Die Erde dreht sich in 24 Stunden einmal um sich selbst. Die Sonne beleuchtet immer nur eine Hälfte. Dort ist Tag, auf der anderen Hälfte ist Nacht.
+  text: 'Die Sonne scheint über den Himmel zu wandern. In Wirklichkeit dreht sich die Erde, und zwar von Westen nach Osten. Darum taucht die Sonne morgens im Osten auf und verschwindet abends im Westen. In 24 Stunden dreht sich die Erde einmal vor der Sonne vorbei, das sind 15 Längengrade in jeder Stunde. Wo die Sonne gerade am höchsten steht, ist Mittag, auf der Gegenseite Mitternacht. Deshalb gibt es Zeitzonen. Ein Ort am Äquator bewegt sich dabei mit rund 1.670 Kilometern pro Stunde. Wir merken nichts davon, weil sich Boden, Luft und wir selbst gleichmäßig mitdrehen. Die Jahreszeiten haben eine andere Ursache, nämlich die Neigung der Erdachse.'
+  verweis: { text: Wie die Jahreszeiten entstehen, pfad: /klima#jahreszeiten }
+  quellen:
+    - { titel: 'DLR_next: Die Rotation der Erde', url: https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/erde-sonne-und-mond/die-rotation-der-erde }
+    - { titel: 'NASA: Facts About Earth', url: https://science.nasa.gov/earth/facts/ }
+- id: gradnetz
+  titel: Das Gradnetz
+  begriffe: [Breitengrad, Längengrad, Äquator, Nullmeridian, Meridian, Breitenkreis, Koordinaten, Wendekreis, Polarkreis]
+  einfach: Über Globus und Karte liegt ein Netz aus gedachten Linien. Breitenkreise zeigen, wie weit es zum Äquator ist. Längenhalbkreise laufen vom Nordpol zum Südpol.
+  text: 'Die Breite misst den Abstand zum Äquator, von 0 Grad bis 90 Grad Nord oder Süd an den Polen. Breitenkreise verlaufen parallel, ihr Abstand beträgt etwa 111 Kilometer je Grad. Die Länge misst den Abstand zum Nullmeridian, von 0 bis 180 Grad Ost oder West. Der Nullmeridian durch Greenwich bei London ist eine Vereinbarung aus dem Jahr 1884, der Äquator dagegen ergibt sich aus der Drehung der Erde. Längenhalbkreise laufen an den Polen zusammen. Zwischen zwei Längengraden liegen am Äquator 111 Kilometer, im Saarland nur noch rund 73. Man nennt immer zuerst die Breite: Saarbrücken liegt bei 49° 14′ Nord, 7° 0′ Ost. Ein Grad hat 60 Minuten.'
+  zeige: { text: Gradnetz über dem Saarland, blatt: saarland, art: hoehen, lagen: 'schummer,gewaesser,orte,netz,legende,massstab' }
+  quellen:
+    - { titel: 'NOAA: What is latitude?', url: https://oceanservice.noaa.gov/facts/latitude.html }
+    - { titel: 'NOAA: What is longitude?', url: https://oceanservice.noaa.gov/facts/longitude.html }
+- id: himmelsrichtungen
+  titel: Himmelsrichtungen und Kompass
+  begriffe: [Norden, Süden, Osten, Westen, Kompass, Missweisung, Einnorden, Windrose]
+  einfach: Es gibt vier Haupthimmelsrichtungen, nämlich Norden, Osten, Süden und Westen. Auf den meisten Karten ist Norden oben. Mit einem Kompass findest du heraus, wo Norden ist.
+  text: 'Zwischen den vier Hauptrichtungen liegen Nordosten, Südosten, Südwesten und Nordwesten. Zwischen Nord und Ost liegen 90 Grad. Mittags steht die Sonne in Deutschland im Süden, auf der Südhalbkugel dagegen meist im Norden. Eine Kompassnadel richtet sich nach dem Magnetfeld der Erde. Sie zeigt fast überall etwas neben die geographische Nordrichtung. Diese Abweichung heißt Missweisung, sie hängt vom Ort ab und ändert sich mit der Zeit. Um eine Karte einzunorden, dreht man sie, bis ihr oberer Rand nach Norden zeigt. Dann liegen Wege und Berge auf der Karte in derselben Richtung wie draußen.'
+  quellen:
+    - { titel: 'USGS: What is declination?', url: https://www.usgs.gov/faqs/what-declination }
+- id: was-ist-eine-karte
+  abschnitt: Karten lesen
+  titel: Was eine Karte ausmacht
+  begriffe: [Kartendefinition, Legende, Signatur, Generalisierung, Grundriss, Luftbild]
+  einfach: Eine Karte zeigt ein Gebiet von oben, verkleinert und vereinfacht. Zeichen stehen für Dinge, zum Beispiel ein Kreis für eine Stadt. Was die Zeichen bedeuten, erklärt die Legende.
+  text: 'Eine Karte ist verkleinert, verebnet, vereinfacht und erläutert. Verebnet heißt, dass sie die gewölbte Erde als flachen Grundriss zeigt. Vereinfacht heißt, dass nur ein Teil gezeichnet wird: Kleine Bäche fehlen, Straßen sind breiter dargestellt, als sie sind. Ein Luftbild zeigt dagegen alles, was in diesem Moment zu sehen war, aber keine Namen, Grenzen oder Höhenangaben. Am Anfang jeder Karte stehen Messungen, etwa von Satelliten oder Flugzeugen aus. Dann wählt jemand aus, was gezeigt wird und mit welchen Zeichen. Zu einer vollständigen Karte gehören Titel, Legende, Maßstab und eine Angabe zur Nordrichtung. In der Werkstatt oben kannst du jeden Teil einzeln wegnehmen und sehen, was dann fehlt.'
+  zeige: { text: Karte ohne Legende, blatt: schaumberg, art: hoehen, lagen: 'linien,gewaesser,orte' }
+  quellen:
+    - { titel: 'Lernhelfer: Kartografie, geografische Karten', url: https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/kartografie-geografische-karten }
+- id: hoehenlinien
+  titel: Höhenlinien und Höhenstufen
+  begriffe: [Isohypsen, Höhenschichten, Äquidistanz, Zählkurve, Höhenprofil, Relief, Normalhöhennull]
+  einfach: Eine Höhenlinie verbindet Orte, die gleich hoch liegen. Liegen die Linien eng beieinander, ist der Hang steil. Grün heißt auf vielen Karten tief und Braun heißt hoch.
+  text: 'Höhen werden über dem Meeresspiegel angegeben. Auf jeder Höhenlinie bleibt die Höhe gleich, wer ihr folgt, geht weder bergauf noch bergab. Der Abstand zwischen zwei Linien ist auf einer Karte fest, zum Beispiel 20 Meter. Folgen die Linien dicht aufeinander, steigt das Gelände steil an. Geschlossene Ringe zeigen einen Berg oder eine Mulde, die Zahlen verraten, welches von beiden. Höhenstufen färben das Gelände zwischen zwei Linien ein. Grün bedeutet dabei nur tief gelegen, nicht bewachsen: Auch eine Wüste ist im Tiefland grün. Ein Höhenprofil zeigt das Gelände von der Seite. Seine Höhe wird meist überhöht gezeichnet, weil Berge sonst kaum auffielen.'
+  zeige: { text: Höhenlinien an der Saarschleife, blatt: saarschleife, art: hoehen, lagen: 'linien,gewaesser,orte,legende,massstab,nord', abstand: 20 }
+  quellen:
+    - { titel: 'USGS: What is a topographic map?', url: https://www.usgs.gov/faqs/what-a-topographic-map }
+- id: massstab
+  titel: Maßstab und Entfernung
+  begriffe: [Maßstabszahl, Maßstabsleiste, Luftlinie, großer Maßstab, kleiner Maßstab]
+  einfach: Der Maßstab sagt, wie stark eine Karte verkleinert ist. Bei 1 zu 50.000 ist ein Zentimeter auf der Karte in Wirklichkeit 500 Meter lang. Mit der Maßstabsleiste kannst du Entfernungen messen.
+  text: 'Der Maßstab 1 : 100.000 bedeutet, dass ein Zentimeter auf der Karte 100.000 Zentimetern in der Natur entspricht, also einem Kilometer. Je kleiner die Zahl hinter dem Doppelpunkt, desto größer ist der Maßstab und desto mehr Einzelheiten passen auf die Karte. Ein Stadtplan hat also einen großen Maßstab, eine Weltkarte einen kleinen. Die kürzeste Strecke zwischen zwei Orten ist die Luftlinie, der Weg auf der Straße ist länger. Auf dem Bildschirm und bei Kopien ändert sich die Größe der Karte. Dann stimmt die Zahl nicht mehr, die mitwachsende Maßstabsleiste schon.'
+  zeige: { text: Kleiner Ausschnitt in großem Maßstab, blatt: bostalsee, art: hoehen, lagen: 'linien,schummer,gewaesser,orte,legende,massstab,nord' }
+  quellen:
+    - { titel: 'USGS: Map Scales, Fact Sheet 015-02 (PDF)', url: https://pubs.usgs.gov/fs/2002/0015/report.pdf }
+- id: kartenarten
+  titel: Physische und thematische Karten
+  begriffe: [physische Karte, thematische Karte, topografische Karte, Kartenauswertung, Atlas, Register]
+  einfach: Eine physische Karte zeigt Berge, Flüsse und Städte. Eine thematische Karte zeigt ein bestimmtes Thema, zum Beispiel Wald oder Bevölkerung. Schau darum immer zuerst auf den Titel und die Legende.
+  text: 'Physische Karten zeigen Höhen, Gewässer, Grenzen und Orte und dienen der Übersicht. Thematische Karten stellen ein Thema dar, etwa Klima, Wirtschaft oder Bevölkerungsdichte, und lassen anderes weg. Beim Auswerten hilft diese Reihenfolge: Titel und Raum nennen, Legende und Maßstab lesen, die Verteilung beschreiben, Auffälligkeiten mit anderen Karten erklären, zuletzt die Karte prüfen. Wer hat sie gemacht, von wann sind die Daten, wie sind die Klassen gewählt? In einem Atlas findet man Orte über das Register. Es nennt zu jedem Namen die Seite und ein Suchfeld aus Buchstabe und Zahl.'
+  zeige: { text: Bodennutzung im Saarland, blatt: saarland, art: nutzung, lagen: 'gewaesser,orte,legende,massstab,nord' }
+  verweis: { text: Wie Karten Eindruck machen, pfad: /politik#karten }
+  quellen:
+    - { titel: 'Lernhelfer: Kartografie, geografische Karten', url: https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/kartografie-geografische-karten }
+- id: digitale-karten
+  titel: Digitale Karten
+  begriffe: [GIS, GPS, Navigation, OpenStreetMap, basemap.de, Ebenen, Layer]
+  einfach: Karten auf dem Handy bestehen aus Ebenen, die man ein- und ausschalten kann. Satelliten helfen dem Gerät, den eigenen Ort zu finden. Auch digitale Karten sind vereinfacht und können Fehler enthalten.
+  text: 'Eine digitale Karte ist keine fertige Zeichnung, sondern wird bei jedem Aufruf aus Daten zusammengesetzt. Jedes Thema liegt in einer eigenen Ebene: Straßen, Gebäude, Höhen, Namen. Programme, die solche Ebenen verknüpfen und auswerten, heißen Geographische Informationssysteme, kurz GIS. Den eigenen Standort berechnet ein Handy aus den Signalen mehrerer Satelliten. In Deutschland stellen Bund und Länder mit basemap.de eine amtliche Karte bereit. OpenStreetMap wird dagegen weltweit von Freiwilligen gepflegt. Beim Zoomen erscheint mehr, weil jede Stufe eine eigene Auswahl zeigt. Prüfe auch hier Herkunft und Alter der Daten. Und bedenke, dass viele Kartendienste mitlesen, wo du bist.'
+  verweis: { text: 'Weltkarte mit Ebenen, Messwerkzeug und eigenen Punkten', pfad: '/karte?wert=dichte' }
+  quellen:
+    - { titel: 'NOAA: What is GPS?', url: https://oceanservice.noaa.gov/facts/gps.html }
+    - { titel: 'basemap.de: Die amtliche Karte von Bund und Ländern', url: https://basemap.de/ }
+    - { titel: 'OpenStreetMap: Über das Projekt', url: https://www.openstreetmap.org/about }
