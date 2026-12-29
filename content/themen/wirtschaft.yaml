@@ -48,6 +48,16 @@
   quellen:
     - { titel: 'Weltbank: Überblick Armut', url: https://www.worldbank.org/en/topic/poverty }
     - { titel: 'Weltbank: Neue Armutsgrenze, Juni 2025', url: https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines }
+- id: laendergruppen
+  titel: 'Länder in Gruppen einteilen'
+  begriffe: ['Entwicklungsland', 'Schwellenland', 'Industrieland', 'Globaler Süden', 'LDC', 'Einkommensgruppen', 'BRICS', 'Triade']
+  einfach: 'Früher teilte man Länder in reiche und arme ein. Heute gibt es viele Länder dazwischen. Die Weltbank bildet vier Gruppen danach, wie viel Geld im Durchschnitt auf jeden Menschen kommt.'
+  text: 'Die Weltbank ordnet nach dem Bruttonationaleinkommen je Kopf. Für die Einteilung von Mitte 2026 gelten Länder bis 1.175 Dollar als arm, bis 4.635 als Länder mit niedrigem mittlerem, bis 14.375 mit höherem mittlerem und darüber mit hohem Einkommen. 1987 waren 30 Prozent der Länder in der untersten Gruppe, 2024 noch 12. Andere Listen nutzen andere Merkmale: Die Vereinten Nationen führen besonders arme und verletzliche Staaten als LDC, der HDI nimmt Bildung und Lebenserwartung hinzu. Die Wörter Entwicklungs-, Schwellen- und Industrieland sind verbreitet, klingen aber, als liefen alle denselben Weg. Globaler Süden meint die Stellung in der Welt, nicht die Himmelsrichtung. Zur Triade zählen Nordamerika, Westeuropa und Japan, BRICS ist dagegen ein politischer Zusammenschluss. Kein Durchschnitt zeigt, wie ungleich ein Land in sich ist.'
+  zeige: { text: Wirtschaftsleistung je Kopf, feld: bipp }
+  verweis: { text: 'HDI auf der Weltkarte', pfad: '/karte?wert=hdi' }
+  quellen:
+    - { titel: 'Weltbank: Ländergruppen', url: 'https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups' }
+    - { titel: 'Weltbank: Einkommensgruppen im Wandel', url: 'https://blogs.worldbank.org/en/opendata/understanding-country-income--world-bank-group-income-classifica/' }
 - id: agenda-2030
   titel: Die 17 Nachhaltigkeitsziele
   begriffe: [SDG, Agenda 2030, Sustainable Development Goals, nachhaltige Entwicklung, Vereinte Nationen]
@@ -67,6 +77,18 @@
     - { titel: 'Klett: Demografische und entwicklungspolitische Begriffe (PDF)', url: https://www2.klett.de/sixcms/media.php/229/DOC_3-12-006928_u8cy64.pdf }
     - { titel: 'Scholz und Sutermeister: Theorie der fragmentierenden Entwicklung (GEOUSP, portugiesisch)', url: https://revistas.usp.br/geousp/article/view/74159 }
     - { titel: 'Auflösung der Nord-Süd-Zweiteilung (Mercator, portugiesisch, PDF)', url: https://www.redalyc.org/pdf/2736/273620611002.pdf }
+- id: entwicklungszusammenarbeit
+  titel: 'Entwicklungszusammenarbeit'
+  begriffe: ['Entwicklungszusammenarbeit', 'Entwicklungshilfe', 'ODA', '0,7-Prozent-Ziel', 'GIZ', 'Benin', 'bilateral', 'multilateral', 'Hilfe zur Selbsthilfe']
+  einfach: 'Reichere Länder geben ärmeren Geld und Wissen, zum Beispiel für Schulen, Wasser oder Ausbildung. Auch das Saarland arbeitet mit einem Land zusammen, nämlich mit Benin in Westafrika.'
+  text: 'Staaten arbeiten direkt miteinander oder über Organisationen wie die Vereinten Nationen, dazu kommen Vereine und Kirchen. Die reichen Länder haben sich vorgenommen, 0,7 Prozent ihres Nationaleinkommens dafür auszugeben. Deutschland erreichte 2025 noch 0,56 Prozent, das waren 29,1 Milliarden Dollar und damit der höchste Betrag aller Geber. Kosten für Geflüchtete im eigenen Land zählen mit. Auch Bundesländer beteiligen sich. Das Saarland fördert in Benin die Lieferkette für Cashewkerne und die Ausbildung in der Augenoptik. Ob Hilfe wirkt, ist umstritten. Kritik gilt Projekten, die nach dem Ende der Zahlung verfallen, Geld, das bei Eliten landet, und Bedingungen, die den Gebern nützen. Erfolge gibt es vor allem dort, wo Menschen im Land selbst planen und mitentscheiden. Darum heißt es heute Zusammenarbeit und nicht mehr Hilfe.'
+  zeige: { text: Wirtschaftsleistung in Benin, feld: bipp, land: BEN, nah: true }
+  verweis: { text: 'Benin im Länderporträt', pfad: '/land/BEN' }
+  quellen:
+    - { titel: 'Statistisches Bundesamt: Öffentliche Entwicklungsleistungen 2025', url: 'https://www.destatis.de/DE/Themen/Laender-Regionen/Internationales/Thema/wirtschaft-finanzen/Entwicklungsleistungen.html' }
+    - { titel: 'BMZ: Geber im Vergleich (PDF)', url: 'https://www.bmz.de/resource/blob/316734/2-1-geber-im-vergleich-2026.pdf' }
+    - { titel: 'GIZ: Saarland und Benin (PDF)', url: 'https://giz.de/sites/default/files/media/pkb-document/2025-09/giz2024-de-saarland-benin.pdf' }
+    - { titel: 'Saarland: Selbstdarstellung zur Entwicklungszusammenarbeit (PDF)', url: 'https://ez-der-laender.de/sites/default/files/2026-09/Saarland_Selbstdarstellung_2026.pdf' }
 - id: landwirtschaft
   abschnitt: 'Landwirtschaft und Ernährung'
   titel: Landwirtschaft und Hunger
@@ -124,6 +146,17 @@
   text: 'Seit der Ernährungskrise von 2008 sichern sich Investoren verstärkt Ackerland, vor allem in Afrika, Südostasien, Südamerika und Osteuropa. Die Datenbank Land Matrix zählte 2017 über 1.700 Abschlüsse mit rund 41 Millionen Hektar, mehr als die Fläche Deutschlands. Nur acht Prozent dienten der Erzeugung von Nahrung, viel größer war der Anteil für Agrarkraftstoffe. Gezählt sind nur bekannt gewordene Verträge, die wahre Summe ist unsicher. Befürworter erhoffen Kapital, Straßen und Arbeitsplätze. Oft haben Familien ihr Land aber seit Generationen ohne Urkunde genutzt und können sich kaum wehren. Entscheidend sind klare Landrechte und die Beteiligung der Betroffenen.'
   quellen:
     - { titel: 'bpb: Landgrabbing und Welternährung', url: https://www.bpb.de/themen/migration-integration/kurzdossiers/migration-und-entwicklung/261341/landgrabbing-wie-der-hunger-nach-boden-die-welternaehrung-bedroht }
+- id: almeria
+  titel: 'Almería, das Plastikmeer'
+  begriffe: ['Almería', 'Gewächshaus', 'Bewässerungsfeldbau', 'Tröpfchenbewässerung', 'Grundwasserübernutzung', 'Winterhalbjahr', 'Spanien']
+  einfach: 'Im trockenen Süden Spaniens wachsen Tomaten und Paprika unter riesigen Plastikdächern. Sie werden in ganz Europa verkauft, auch im Winter. Das Wasser dafür ist knapp.'
+  text: 'In Almería fallen im Jahr nur rund 260 Millimeter Regen, der Winter bleibt mit etwa 12 Grad mild. Seit den 1950er-Jahren entstanden hier Gewächshäuser aus Folie, nach Schätzungen heute auf mehr als 40.000 Hektar. Sie liefern 2,5 bis 3,5 Millionen Tonnen Obst und Gemüse im Jahr. Sonne, Folie und Tropfbewässerung erlauben Ernten, wenn es in Mitteleuropa kalt ist. Das hat eine arme Gegend wohlhabend gemacht. Der Preis ist hoch: Es wurde mehr Grundwasser entnommen, als nachkam, an der Küste dringt Salzwasser nach. Alte Folie landet in der Landschaft. Viele Beschäftigte sind zugewandert, manche arbeiten für wenig Geld und wohnen in Hütten ohne Strom und Wasser. Abhilfe versprechen strengere Kontrollen, aufbereitetes Wasser und fairere Preise.'
+  zeige: { text: Handel und Verkehr in Spanien, feld: handel, land: ESP, wege: strassen, nah: true }
+  verweis: { text: 'Bewässerung und Versalzung', pfad: '/wasser#bewaesserung' }
+  quellen:
+    - { titel: 'NASA: Almería’s Sea of Greenhouses', url: 'https://science.nasa.gov/?p=1062081' }
+    - { titel: 'CIDOB: Almería’s sea of plastic', url: 'https://www.cidob.org/en/publications/almerias-sea-plastic-where-state-has-gone-missing' }
+    - { titel: 'BBC Mundo: El controvertido Mar de Plástico', url: 'https://www.elobservador.com.uy/espana/bbc-news-mundo/el-controvertido-mar-plastico-que-convirtio-la-region-mas-arida-espana-la-huerta-europa-n6012753' }
 - id: standortfaktoren
   abschnitt: 'Industrie und Standorte'
   titel: Harte und weiche Standortfaktoren
@@ -221,6 +254,16 @@
     - { titel: 'Destatis: Wirtschaftsstärkste EU-Regionen 2024', url: https://www.destatis.de/Europa/DE/Thema/Allgemeines-Regionales/regionales-bip.html }
     - { titel: 'Eurostat: Regionen, politischer Kontext', url: https://ec.europa.eu/eurostat/de/web/regions/information-data/policy-context }
     - { titel: 'Umweltbundesamt: Europäische Kohäsionspolitik', url: https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/strukturpolitik/europaeische-kohaesionspolitik }
+- id: europa-gefaelle
+  titel: 'Rumänien und Deutschland'
+  begriffe: ['Disparitäten', 'strukturschwach', 'strukturstark', 'Rumänien', 'Bulgarien', 'Abwanderung', 'Braindrain', 'Kaufkraftstandard']
+  einfach: 'In der EU leben nicht alle gleich gut. In Rumänien verdienen die Menschen im Schnitt weniger als in Deutschland, und viele junge Leute ziehen weg. Der Abstand ist aber kleiner geworden.'
+  text: 'Nach Kaufkraft kam Rumänien 2025 auf rund 32.400 Einheiten je Kopf, Deutschland auf 48.000, die EU im Mittel auf 41.600. Frauen werden in Rumänien im Schnitt 80,3 Jahre alt, in Deutschland 83,5. Gut 26 Prozent der jungen Erwerbspersonen sind dort ohne Arbeit, hier 7. In der Landwirtschaft arbeiteten 2021 noch 18,6 Prozent, oft auf kleinen Höfen. Viele Junge und gut Ausgebildete sind fortgezogen, die Bevölkerung von heute 19 Millionen könnte bis 2100 auf gut 14 Millionen sinken. Für das Land spricht das Wachstum seit dem Beitritt 2007: Fabriken, etwa für Autoteile, und Softwarefirmen kamen, die EU zahlt Straßen und Klärwerke mit. Der Gewinn sammelt sich in Bukarest und wenigen großen Städten, der Nordosten bleibt zurück.'
+  zeige: { text: Rumänien und Deutschland, feld: bipp, land: ROU, mit: DEU, nah: true }
+  verweis: { text: 'Beide Länder vergleichen', pfad: '/vergleich?laender=DEU,ROU,BGR' }
+  quellen:
+    - { titel: 'Statistisches Bundesamt: Rumänien im EU-Vergleich', url: 'https://www.destatis.de/Europa/DE/Staat/EU-Staaten/Rumaenien.html' }
+    - { titel: 'Statistisches Bundesamt: Regionales BIP in der EU', url: 'https://www.destatis.de/Europa/DE/Thema/Allgemeines-Regionales/regionales-bip.html' }
 - id: finnland
   titel: 'Finnland: Wald, Telefone, neue Ideen'
   begriffe: [Forstwirtschaft, Holzindustrie, Zellstoff, Bioökonomie, Nokia, Strukturwandel im Norden]
@@ -282,6 +325,18 @@
   zeige: { text: 'Strom aus Kohle, Öl und Gas', feld: fossil, land: NOR, mit: POL }
   quellen:
     - { titel: 'Ember: Global Electricity Review 2026', url: https://ember-energy.org/latest-insights/global-electricity-review-2026/ }
+- id: sibirien
+  titel: 'Norilsk: Bodenschätze in der Kälte'
+  begriffe: ['Sibirien', 'Norilsk', 'Ungunstraum', 'Dauerfrost', 'Permafrost', 'Polarnacht', 'Nickel', 'Schwefeldioxid']
+  einfach: 'In Nordsibirien liegt viel Metall im Boden. Darum baute man dort eine Stadt, obwohl es extrem kalt ist und die Sonne im Winter wochenlang nicht aufgeht. Die Luft ist stark verschmutzt.'
+  text: 'Norilsk liegt etwa 300 Kilometer nördlich des Polarkreises. Im kältesten Monat sind es im Mittel minus 27 Grad, im wärmsten 13. Der Boden ist dauerhaft gefroren. Trotzdem leben dort rund 175.000 Menschen, denn in der Gegend lagern Nickel, Kupfer und Palladium. Die Stadt begann in den 1930er-Jahren als Straflager der Sowjetunion. Häuser stehen auf Pfählen, damit ihre Wärme den Frostboden nicht auftaut. Bau, Heizung und Versorgung sind teuer. Beim Schmelzen der Erze entstand so viel Schwefeldioxid wie sonst an kaum einem Ort der Erde, Wälder in der Umgebung starben. Im Mai 2020 liefen rund 21.000 Tonnen Diesel aus einem Tank in Flüsse. Der Betreiber nannte tauenden Permafrost als Grund, die Umweltaufsicht sah Fehler bei Bau und Betrieb.'
+  zeige: { text: Energie und Bahnen in Russland, feld: energie, land: RUS, wege: bahnen, nah: true }
+  verweis: { text: 'Permafrost und seine Formen', pfad: '/geologie#permafrost' }
+  quellen:
+    - { titel: 'NASA: A Manmade Volcano over Norilsk', url: 'https://science.nasa.gov/earth/earth-observatory/a-manmade-volcano-over-norilsk-92246/' }
+    - { titel: 'NASA: Sulfur Dioxide from Norilsk', url: 'https://science.nasa.gov/earth/earth-observatory/sulfur-dioxide-from-norilsk-russia-36063/' }
+    - { titel: 'Business and Human Rights Centre: Aufsicht zur Ursache des Unglücks', url: 'https://www.business-humanrights.org/fr/derni%C3%A8res-actualit%C3%A9s/russia-environmental-watchdog-links-norilsk-diesel-spill-to-poor-construction/' }
+    - { titel: 'Down To Earth: Russia oil spill and permafrost', url: 'https://www.downtoearth.org.in/news/climate-change/what-does-the-russia-oil-spill-mean-for-permafrost-71573' }
 - id: energiewende
   titel: Die Energiewende in Deutschland
   begriffe: [Energiewende, Kohleausstieg, Atomausstieg, erneuerbare Energien, Netzausbau, Stromspeicher, Klimaneutralität, EEG]
@@ -330,6 +385,25 @@
   zeige: { text: Außenhandel gemessen an der Wirtschaft, feld: handel, land: SGP, mit: USA }
   quellen:
     - { titel: 'Weltbank: Handel in Prozent des BIP', url: https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS }
+- id: smartphone
+  titel: 'Der Weg eines Smartphones'
+  begriffe: ['Smartphone', 'Wertschöpfungskette', 'Lieferkette', 'Kobalt', 'Seltene Erden', 'Elektroschrott', 'Global Player', 'Recycling']
+  einfach: 'In einem Handy stecken Metalle aus vielen Ländern. Entworfen, gebaut und verkauft wird es oft auf drei verschiedenen Erdteilen. Am besten für die Umwelt ist es, das Gerät lange zu benutzen.'
+  text: 'Die Kette beginnt im Bergwerk, etwa beim Kobalt aus dem Kongo. Es folgen Hütten, Chipfabriken und die Montage, meist in Asien. Entwicklung und Marke liegen oft in den USA oder Südkorea, dort bleibt auch viel vom Gewinn. Solche weltweit tätigen Konzerne heißen Global Player. Beim Abbau kommt es zu Kinderarbeit und Umweltschäden, in Fabriken zu langen Schichten. Der größte Teil der Umweltlast entsteht beim Herstellen, nicht beim Laden. Je nach Gerät und Rechnung sind es 16 bis 110 Kilogramm Treibhausgase. 2022 fielen weltweit 62 Millionen Tonnen Elektroschrott an, nachweislich gesammelt und recycelt wurden 22 Prozent. Ein Teil gelangt in arme Länder, wo Menschen Metalle ohne Schutz herauslösen. Längere Nutzung, Reparatur, Gebrauchtkauf und Rückgabe helfen, dazu Regeln für Lieferketten.'
+  zeige: { text: Häfen in Ostasien, feld: handel, land: CHN, wege: haefen, nah: true }
+  verweis: { text: 'Rohstoffe und ihre Herkunft', pfad: '/wirtschaft#rohstoffe' }
+  quellen:
+    - { titel: 'Umweltbundesamt: Smartphone', url: 'https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/elektrogeraete/smartphone' }
+    - { titel: 'Öko-Institut: Ressourcen bei Smartphones und Tablets (PDF)', url: 'https://www.oeko.de/fileadmin/oekodoc/Effizienz_Resourcen_ICT-Sektor_zsmfsg.pdf' }
+    - { titel: 'Vereinte Nationen, UNITAR: Global E-waste Monitor 2024', url: 'https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling' }
+- id: digitalisierung
+  titel: 'Digitalisierung und die Welt der Daten'
+  begriffe: ['Digitalisierung', 'digitale Kluft', 'Internet', 'Plattform', 'Homeoffice', 'Dimensionen der Globalisierung']
+  einfach: 'Über das Internet können Menschen auf der ganzen Welt zusammenarbeiten, einkaufen und sich austauschen. Aber etwa jeder vierte Mensch ist noch nicht online, vor allem in armen Ländern.'
+  text: 'Globalisierung hat mehrere Seiten: Handel und Produktion, Politik, Kultur, Umwelt und Kommunikation. Die Digitalisierung treibt sie alle an. Lieferketten lassen sich in Echtzeit steuern, Programme entstehen in Teams auf mehreren Erdteilen, Filme und Trends erreichen sofort die ganze Welt. 2025 waren 6 Milliarden Menschen online, 2,2 Milliarden nicht. In reichen Ländern nutzen 94 Prozent das Internet, in armen 23. Diesen Abstand nennt man digitale Kluft. Er hat mit Stromnetz, Preis, Bildung und Sprache zu tun, nicht nur mit fehlenden Kabeln. Digitale Dienste sind nicht ortlos. Rechenzentren brauchen Strom und Kühlung, Seekabel laufen über wenige Engstellen, und einige große Plattformen bestimmen viele Regeln. Wo Arbeit von überall möglich ist, können Standorte auf dem Land gewinnen.'
+  verweis: { text: 'Internetnutzung auf der Weltkarte', pfad: '/karte?wert=internet' }
+  quellen:
+    - { titel: 'Internationale Fernmeldeunion: Facts and Figures 2025', url: 'https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx' }
 - id: freihandel
   titel: Freihandel oder Schutzzölle?
   begriffe: [Protektionismus, Zoll, komparativer Kostenvorteil, David Ricardo, Handelsblock, Subvention, Welthandelsorganisation]
@@ -357,6 +431,18 @@
   quellen:
     - { titel: 'UNCTAD: Seeverkehr 2025', url: https://unctad.org/news/stormy-seas-global-shipping-unctad-warns-uncertainty-volatility-and-rising-costs }
     - { titel: 'UNCTAD: Review of Maritime Transport 2025, Überblick (PDF)', url: https://unctad.org/system/files/official-document/rmt2025overview_en.pdf }
+- id: usa-china
+  titel: 'USA und China in der Weltwirtschaft'
+  begriffe: ['Neue Seidenstraße', 'Belt and Road Initiative', 'Weltmacht', 'Sonderwirtschaftszone', 'Handelskonflikt', 'Weltwirtschaft']
+  einfach: 'Die USA und China haben die beiden größten Volkswirtschaften der Welt. Zusammengezählt ist die der USA größer. Weil in China viel mehr Menschen leben, kommt auf jeden dort viel weniger.'
+  text: '2025 erwirtschafteten die USA 30,8 Billionen Dollar, China 19,5. Auf den Kopf gerechnet sind das rund 90.000 gegen 13.900 Dollar. Nach Kaufkraft schrumpft der Abstand, denn in China sind viele Dinge billiger. In den USA stammen 78 Prozent der Leistung aus Diensten, in China 58, die Industrie wiegt dort mit 36 Prozent doppelt so schwer. China öffnete sich ab 1978, zuerst in Sonderwirtschaftszonen an der Küste. Seit 2013 baut es mit der Neuen Seidenstraße Häfen, Bahnen und Kraftwerke in rund 140 Ländern. Für manche Staaten sind das dringend nötige Investitionen, andere sehen hohe Schulden und wachsenden Einfluss. Beide Mächte sind Handelspartner und Rivalen zugleich. Zölle und Ausfuhrverbote für Technik treffen deshalb auch Dritte, etwa Europa.'
+  zeige: { text: Handel im Verhältnis zur Wirtschaft, feld: handel, land: CHN, mit: USA }
+  verweis: { text: 'Beide Länder vergleichen', pfad: '/vergleich?laender=USA,CHN' }
+  quellen:
+    - { titel: 'Weltbank: Bruttoinlandsprodukt', url: 'https://data.worldbank.org/indicator/NY.GDP.MKTP.CD' }
+    - { titel: 'Weltbank: Industrie in Prozent des BIP', url: 'https://data.worldbank.org/indicator/NV.IND.TOTL.ZS' }
+    - { titel: 'bpb: China verkündet die Neue Seidenstraße', url: 'https://www.bpb.de/kurz-knapp/hintergrund-aktuell/539650/7-september-2013-china-verkuendet-die-plaene-zur-neuen-seidenstrasse/' }
+    - { titel: 'bpb: Chinas Entwicklungszusammenarbeit', url: 'https://www.bpb.de/shop/zeitschriften/apuz/entwicklungszusammenarbeit-2025/573515/chinas-entwicklungszusammenarbeit/' }
 - id: verkehr
   titel: Straßen, Schienen und Flughäfen
   einfach: 'Straßen und Bahnen verbinden Menschen, Städte und Häfen. Wo sie fehlen, sind Schule, Arzt und Markt oft weit weg. Manche alten Bahnlinien führen nur vom Bergwerk zum Hafen.'

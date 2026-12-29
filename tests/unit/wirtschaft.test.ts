@@ -54,7 +54,7 @@ describe('Dreiecksdiagramm', () => {
 });
 describe('Themen', () => {
   it('verweisen auf vorhandene Karten, Jahre, Länder und Netze', () => {
-    expect(wirtschaftsthemen.length).toBe(38);
+    expect(wirtschaftsthemen.length).toBe(46);
     for (const t of wirtschaftsthemen) if (t.zeige) { const z = t.zeige, i = FELDER[z.feld]; expect(i, t.id).toBeTruthy(); if (z.jahr) { expect(z.jahr).toBeGreaterThanOrEqual(i.ab); expect(z.jahr).toBeLessThanOrEqual(i.bis); } for (const id of [z.land, z.mit]) if (id) expect(Object.keys(karte.felder[z.feld]), t.id).toContain(id); for (const w of z.wege?.split(',') ?? []) expect(Object.keys(WEGE)).toContain(w); if (z.nah) expect(z.land, t.id).toBeTruthy(); }
   });
 });

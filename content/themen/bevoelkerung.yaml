@@ -48,6 +48,17 @@
   zeige: { text: Mittleres Alter weltweit, feld: median, land: JPN, mit: NGA }
   quellen:
     - { titel: 'Vereinte Nationen: World Population Prospects 2024', url: https://population.un.org/wpp/ }
+- id: altersformen
+  titel: 'Pyramide, Glocke, Urne'
+  begriffe: ['Bevölkerungspyramide', 'Altersaufbau', 'Pyramidenform', 'Bienenkorb', 'Glockenform', 'Urnenform', 'Pagodenform']
+  einfach: 'Zeichnet man Junge unten und Alte oben als Balken, entsteht eine Figur. Gibt es viele Kinder, sieht sie aus wie eine Pyramide. Gibt es wenige Kinder und viele Ältere, sieht sie aus wie eine Urne.'
+  text: 'Die Figur zeigt für jede Altersgruppe die Zahl der Männer links und der Frauen rechts. Vier Grundformen helfen beim Beschreiben. Bei der Pyramide ist jeder Jahrgang größer als der vorige, die Bevölkerung wächst. Schwingt die Basis noch weiter aus, spricht man von einer Pagode. Beim Bienenkorb sind die Jahrgänge lange fast gleich stark, erst im hohen Alter werden sie schmaler. Bei der Glocke bleibt die Bevölkerung etwa gleich groß. Bei der Urne ist die Basis schmaler als die Mitte, ohne Zuwanderung schrumpft die Bevölkerung. Schulbücher ziehen die Grenze zwischen Bienenkorb und Glocke verschieden. Wirkliche Länder passen selten genau: In Niger sind 46 Prozent der Menschen unter 15 Jahre alt, in Japan 11. Kerben und Beulen erzählen von Kriegen, Krisen und geburtenstarken Jahrgängen.'
+  zeige: { text: Niger und Japan im Vergleich, feld: median, land: NER, mit: JPN }
+  verweis: { text: 'Der demografische Übergang als Simulation', pfad: '/bevoelkerung#uebergang' }
+  quellen:
+    - { titel: 'Klett: Altersaufbau und Bevölkerungsentwicklung (PDF)', url: 'https://www2.klett.de/sixcms/media.php/82/nrw78gym_172.pdf' }
+    - { titel: 'Tirol Atlas: Formen des Altersaufbaus (PDF)', url: 'https://tirolatlas.uibk.ac.at/kids/areas/teachers/pdf/os1_loesungsblatt1.pdf' }
+    - { titel: 'Weltbank: Anteil der unter 15-Jährigen', url: 'https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS' }
 - id: migration
   abschnitt: 'Wanderung'
   titel: Warum Menschen wandern
@@ -117,6 +128,31 @@
     - { titel: 'Saskia Sassen: The Global City (PDF)', url: https://www.columbia.edu/~sjs2/PDFs/globalcity.introconcept.2005.pdf }
     - { titel: 'Klett: Demografische und entwicklungspolitische Begriffe (PDF)', url: https://www2.klett.de/sixcms/media.php/229/DOC_3-12-006928_u8cy64.pdf }
     - { titel: 'Vereinte Nationen: World Urbanization Prospects 2025', url: https://population.un.org/wup/ }
+- id: metropolen-europa
+  titel: 'Berlin, London, Paris'
+  begriffe: ['Metropole', 'Metropolregion', 'Umweltzone', 'ULEZ', 'Luftqualität', 'Berlin', 'London', 'Paris']
+  einfach: 'Metropolen sind besonders große und wichtige Städte. Dort sitzen Regierungen, Firmen, Theater und Universitäten. Viele Menschen und Autos auf engem Raum machen aber auch Lärm und schlechte Luft.'
+  text: 'Eine Metropole ist politisches, wirtschaftliches und kulturelles Zentrum eines Landes und wichtiger Verkehrsknoten. Paris bildet mit 12,4 Millionen Menschen die größte Metropolregion der EU, die von Berlin zählt 5,5 Millionen, Stand 2023. London gehört seit dem Austritt nicht mehr in diese Statistik. Alle drei sind Hauptstädte. In Paris bündelt sich fast alles, in Deutschland teilen sich mehrere Städte die Aufgaben: Berlin regiert, Frankfurt ist Finanzplatz, Hamburg Hafen. Dichter Verkehr, Müll, Lärm und teure Wohnungen sind gemeinsame Probleme. Gegen schlechte Luft helfen sauberere Autos, Busse und Bahnen, Radwege und Zufahrtsregeln. In Paris sank die Belastung mit Stickstoffdioxid von 2014 bis 2024 um 45 Prozent. Der größte Teil geht auf neuere Fahrzeuge zurück, ein kleinerer auf Regeln der Stadt. London hielt 2024 erstmals die eigenen Grenzwerte ein.'
+  zeige: { text: Städte in Frankreich, feld: dichte, land: FRA, nah: true, staedte: true }
+  verweis: { text: 'Was eine Global City ist', pfad: '/bevoelkerung#global-city' }
+  quellen:
+    - { titel: 'Eurostat: Metropolregionen 2023', url: 'https://ec.europa.eu/eurostat/de/web/products-eurostat-news/-/ddn-20240318-2' }
+    - { titel: 'Spektrum Lexikon der Geographie: Metropole', url: 'https://www.spektrum.de/lexikon/geographie/metropole/5071' }
+    - { titel: 'Stadt Paris: Entwicklung der Luftqualität', url: 'https://www.paris.fr/pages/depuis-vingt-ans-la-qualite-de-l-air-s-est-largement-amelioree-a-paris-selon-une-etude-32197' }
+    - { titel: 'Greater London Authority: Stickstoffdioxid 2024', url: 'https://www.london.gov.uk/london-meets-legal-limits-toxic-no2-pollution-first-time-almost-200-years-earlier-predicted' }
+- id: staedte-usa-china
+  titel: 'Städte in den USA und in China'
+  begriffe: ['Verstädterung', 'Suburbanisierung', 'Downtown', 'Suburb', 'urban sprawl', 'Hukou', 'Wanderarbeiter', 'Megastadt', 'Reformpolitik']
+  einfach: 'In den USA leben schon lange die meisten Menschen in Städten, viele davon in Häusern weit draußen. In China zogen in wenigen Jahrzehnten Hunderte Millionen Menschen vom Land in die Stadt.'
+  text: 'In den USA lebten 2020 rund 80 Prozent der Menschen in Städten. Prägend ist das Wachstum in die Fläche: Hochhäuser im Zentrum, darum Vororte mit Einfamilienhäusern, Einkaufszentren und breiten Straßen. 2022 fuhren fast 69 Prozent der Beschäftigten allein im Auto zur Arbeit. Das kostet Fläche und Energie. China verstädterte erst nach den Wirtschaftsreformen ab 1978, dafür sehr schnell. 1980 lebten 19 Prozent in Städten, 2025 waren es fast 68. Fabriken an der Küste zogen Arbeitskräfte an. Rund 358 Millionen Menschen zählt die Statistik als Zugewanderte, die nicht am Ort ihrer Meldung leben. Das Meldesystem Hukou erschwert ihnen oft den Zugang zu Schule und Krankenkasse. Beide Länder kämpfen mit Verkehr, teuren Wohnungen und Hitze, China außerdem mit Leerstand in manchen Neubaugebieten.'
+  zeige: { text: Dichte in China, feld: dichte, land: CHN, nah: true, staedte: true }
+  verweis: { text: 'Beide Länder vergleichen', pfad: '/vergleich?laender=USA,CHN' }
+  quellen:
+    - { titel: 'US Census Bureau: Stadt und Land 2020', url: 'https://www.census.gov/newsroom/press-releases/2022/urban-rural-populations.html' }
+    - { titel: 'US Census Bureau: Wege zur Arbeit', url: 'https://census.gov/newsroom/press-releases/2024/travel-to-work-since-pandemic.html' }
+    - { titel: 'Statistikamt China: Bevölkerung 2025', url: 'https://www.stats.gov.cn/english/PressRelease/202605/t20260522_1963789.html' }
+    - { titel: 'Statistikamt China: Jahresbericht 2025', url: 'https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html' }
+    - { titel: 'Education Bureau Hongkong: Verstädterung und Megastädte (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_09-mega_cities-eng.pdf' }
 - id: sao-paulo
   titel: 'São Paulo, eine Stadt der Mauern'
   begriffe: [Favela, Gated Community, bewachte Wohnanlage, Segregation, Marginalisierung, Fragmentierung, Alphaville, Paraisópolis]
@@ -255,6 +291,16 @@
   verweis: { text: Wie das Klima vor Ort entsteht, pfad: '/klima' }
   quellen:
     - { titel: 'Deutscher Wetterdienst: Städtische Wärmeinsel', url: https://www.dwd.de/DE/klimaumwelt/klimaforschung/klimawirk/stadtpl/projekt_waermeinseln/projekt_waermeinseln_node.html }
+- id: nachhaltige-stadt
+  titel: 'Nachhaltige Stadt und Smart City'
+  begriffe: ['nachhaltige Stadt', 'Smart City', 'Vauban', 'Freiburg', 'Passivhaus', 'Stadt der kurzen Wege', 'autoreduziert']
+  einfach: 'In einer nachhaltigen Stadt sind Schule, Läden und Arbeit nah. Häuser brauchen wenig Energie, und es gibt viel Grün. Eine Smart City nutzt außerdem Computer und Messgeräte, um besser zu planen.'
+  text: 'Das Freiburger Viertel Vauban entstand auf einem 41 Hektar großen früheren Kasernengelände. Rund 5.500 Menschen leben dort dicht beieinander, viele in Baugemeinschaften. Passivhäuser und ein Blockheizkraftwerk sparen Energie, seit 2006 fährt eine Straßenbahn. Auf 1.000 Menschen kommen 172 Autos, in Saarbrücken sind es 441 private. Das Viertel ist kein Muster für alles: Neu zu bauen ist leichter als umzubauen, und Wohnungen dort sind begehrt und teuer. Eine Smart City steuert mit Daten: Ampeln passen sich dem Verkehr an, Sensoren melden volle Müllbehälter, Karten zeigen Hitzeinseln. Ob das nachhaltig ist, hängt vom Ziel ab. Die deutsche Smart City Charta von 2017 verlangt, dass Technik dem Gemeinwohl dient. Offen bleibt oft, wem die Daten gehören und wer überwacht wird.'
+  verweis: { text: 'Eine Stadt selbst planen: Simulation Stadtentwicklung', pfad: '/simulation/stadtentwicklung' }
+  quellen:
+    - { titel: 'Stadt Freiburg: Infotafeln Vauban (PDF)', url: 'https://freiburg.de/pb/site/Freiburg/get/params_E975311539/647912/Infotafeln_Vauban_de.pdf' }
+    - { titel: 'BBSR: Smart City Charta', url: 'https://www.bbsr.bund.de/BBSR/EN/publications/SpecialPublication/2017/smart-city-charta-de-eng.html' }
+    - { titel: 'Landeshauptstadt Saarbrücken: Zahlen und Stadtgeschichte (PDF)', url: 'https://www.saarbruecken.de/media/download-69e22851a8954' }
 - id: laendliche-raeume
   abschnitt: 'Land und Beispiele'
   titel: Ländliche Räume
@@ -272,3 +318,15 @@
   quellen:
     - { titel: 'UNFPA: Indien im Weltbevölkerungsbericht 2025 (PDF)', url: https://asro.unfpa.org/sites/default/files/pub-pdf/2025-06/India%20Insight%20SOWP%202025.pdf }
     - { titel: 'Weltbank: Städtische Bevölkerung in Prozent', url: https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS }
+- id: australien
+  titel: 'Australien: viel Land, wenige Menschen'
+  begriffe: ['Australien', 'Outback', 'White Australia Policy', 'Einwanderungsland', 'Punktesystem', 'Bevölkerungspolitik']
+  einfach: 'Australien ist riesig, aber fast leer. Im Inneren ist es heiß und trocken. Die meisten Menschen wohnen in Städten nah am Meer. Viele Familien sind aus anderen Ländern eingewandert.'
+  text: 'Rund 27,6 Millionen Menschen leben in Australien, im Mittel 3,5 auf einem Quadratkilometer. Mehr als 87 Prozent wohnen höchstens 50 Kilometer von der Küste entfernt. In Sydney fallen über 1.000 Millimeter Regen im Jahr, in Alice Springs rund 300, die dort in der Hitze rasch verdunsten. Eine Frau bekommt im Schnitt 1,5 Kinder. Trotzdem wächst die Bevölkerung, vor allem durch Zuwanderung. Diese steuert der Staat seit Langem, auch mit Ausgrenzung: Ein Gesetz von 1901 sollte Menschen fernhalten, die nicht als weiß galten. Die Reste dieser White Australia Policy verschwanden erst in den 1970er-Jahren. Für 2025/26 sind 185.000 dauerhafte Plätze vorgesehen, gut 70 Prozent für Fachkräfte, die nach Punkten ausgewählt werden können. Die Aborigines und Torres-Strait-Insulaner leben seit Zehntausenden Jahren im Land.'
+  zeige: { text: Bevölkerungsdichte in Australien, feld: dichte, land: AUS, nah: true, staedte: true }
+  verweis: { text: 'Wüstentypen und ihre Ursachen', pfad: '/geologie#wuestentypen' }
+  quellen:
+    - { titel: 'Geoscience Australia: Küste und Meeresspiegel', url: 'https://www.ga.gov.au/scientific-topics/marine-and-coastal/showcase/sea-level-rise' }
+    - { titel: 'National Museum of Australia: White Australia Policy', url: 'https://www.nma.gov.au/defining-moments/resources/white-australia-policy' }
+    - { titel: 'Department of Home Affairs: Migration Program 2025/26 (PDF)', url: 'https://www.homeaffairs.gov.au/research-and-stats/files/report-migration-program-2025-26.pdf' }
+    - { titel: 'Weltbank: Bevölkerungsdichte', url: 'https://data.worldbank.org/indicator/EN.POP.DNST' }

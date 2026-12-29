@@ -31,6 +31,16 @@
   quellen:
     - { titel: 'bpb, Aus Politik und Zeitgeschichte: Agrarökologische Probleme der Tropen', url: https://www.bpb.de/shop/zeitschriften/apuz/archiv/535832/agraroekologische-probleme-der-tropen/ }
     - { titel: 'Faszination Regenwald: Mykorrhiza-Gemeinschaften', url: 'https://www.faszination-regenwald.de/?p=8138' }
+- id: savannen
+  titel: 'Drei Arten von Savanne'
+  begriffe: ['Feuchtsavanne', 'Trockensavanne', 'Dornstrauchsavanne', 'Dornsavanne', 'Regenzeit', 'Trockenzeit', 'Baobab', 'Galeriewald']
+  einfach: 'Savannen liegen zwischen Regenwald und Wüste. Es gibt eine Regenzeit und eine Trockenzeit. Je länger die Trockenzeit dauert, desto niedriger ist das Gras und desto weniger Bäume wachsen.'
+  text: 'Vom Regenwald zur Wüste hin folgen drei Typen aufeinander. In der Feuchtsavanne wächst mannshohes Gras, an Flüssen stehen Galeriewälder. In der Trockensavanne wird das Gras niedriger, Bäume werfen in der Trockenzeit ihr Laub ab oder speichern Wasser im Stamm wie der Baobab. In der Dornstrauchsavanne wachsen nur noch Büschelgras und dornige Sträucher. Westafrika zeigt die Abfolge deutlich: Nach den Klimadaten sind in Abidjan 11 Monate feucht, in Tamale 7, in Ouagadougou und Niamey 4, in Agadez keiner. Ursache ist die wandernde Regenzone am Äquator. Der Regen erklärt aber nicht alles. Boden, Feuer, große Pflanzenfresser und Beweidung formen die Savanne mit, und an manchen Orten ist sie erst entstanden, nachdem Menschen Wald gerodet oder abgebrannt haben.'
+  zeige: { text: 'Vom Regenwald zur Sahara', feld: biom, ort: [-1.5, 12.4, Ouagadougou] }
+  verweis: { text: 'Passatkreislauf und Regenzeiten', pfad: '/klima#passatkreislauf' }
+  quellen:
+    - { titel: 'Lernhelfer: Savannentypen', url: 'https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/savannentypen' }
+    - { titel: 'wissen.de: Savannen, Grasländer und Trockenwälder', url: 'https://www.wissen.de/bildwb/savannen-graslaender-und-trockenwaelder' }
 - id: tierreiche
   titel: Grenzen in der Tierwelt
   einfach: 'Kängurus gibt es nur in Australien und Neuguinea, Tiger nur in Asien. Meere und Gebirge trennen die Tierwelt der Erdteile. So konnten überall andere Arten entstehen.'

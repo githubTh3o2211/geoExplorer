@@ -288,3 +288,56 @@ aufgaben:
       - { text: 'Die Preise sinken, weil weniger Straßen gebaut werden müssen', warum: 'Gespart wird bei der Erschließung. Entscheidend ist aber, dass weniger Bauland zur Verfügung steht. Das hebt den Preis.' }
       - { text: 'Nur am Rand ändert sich etwas, im Zentrum bleibt alles gleich', warum: 'Der Wohnungsmarkt hängt zusammen. Wer draußen nichts findet, sucht weiter innen, dadurch steigen die Preise überall.' }
     erklaerung: 'Das Modell zeigt einen Zielkonflikt: weniger Flächenverbrauch und kürzere Wege gegen höhere Wohnkosten. Dichter bauen zu erlauben, mildert ihn.'
+  - id: urnenform
+    stufe: 2
+    thema: altersformen
+    art: wahl
+    frage: 'Bei einem Altersaufbau ist die Basis schmaler als die Mitte. Was folgt daraus?'
+    antworten:
+      - { text: 'Ohne Zuwanderung wird die Bevölkerung kleiner', richtig: true }
+      - { text: 'Die Bevölkerung wächst sehr schnell', warum: 'Schnelles Wachstum erkennst du an einer breiten Basis, also an der Pyramidenform.' }
+      - { text: 'In dem Land sterben besonders viele Kinder', warum: 'Die schmale Basis kommt heute meist von wenigen Geburten. Viele Todesfälle bei Kindern ließen die Figur gleich über der Basis schrumpfen.' }
+      - { text: 'Es gab früher weniger alte Menschen als heute Kinder', warum: 'Über frühere Zeiten sagt eine einzelne Figur wenig. Sie zeigt den Aufbau an einem Stichtag.' }
+    erklaerung: 'Das ist die Urnenform. Jeder neue Jahrgang ist kleiner als der seiner Eltern. Zuwanderung kann den Rückgang bremsen oder ausgleichen.'
+  - id: luft-in-paris
+    stufe: 3
+    thema: metropolen-europa
+    art: wahl
+    frage: 'In Paris sank die Belastung mit Stickstoffdioxid von 2014 bis 2024 um 45 Prozent. Jemand sagt: „Das liegt allein an den Fahrverboten der Stadt.“ Was ist daran falsch?'
+    antworten:
+      - { text: 'Neuere, sauberere Autos trugen am meisten bei', richtig: true }
+      - { text: 'Stickstoffdioxid entsteht gar nicht im Verkehr', warum: 'Der Verkehr ist in Großstädten eine Hauptquelle, vor allem ältere Dieselmotoren.' }
+      - { text: 'Die Luft in Paris ist in Wirklichkeit schlechter geworden', warum: 'Die Messungen zeigen eine deutliche Verbesserung, auch wenn Grenzwerte an manchen Straßen noch überschritten werden.' }
+      - { text: 'Zufahrtsregeln haben grundsätzlich nie eine Wirkung', warum: 'Die Untersuchung schreibt auch ihnen einen Anteil zu, nur einen kleineren.' }
+    erklaerung: 'Wenn zwei Dinge gleichzeitig passieren, ist das eine nicht automatisch die einzige Ursache des anderen. Studien trennen die Einflüsse mit Modellen.'
+  - id: china-stadt
+    stufe: 2
+    thema: staedte-usa-china
+    art: zahl
+    frage: 'In China lebten 1980 rund 19 Prozent der Menschen in Städten, 2025 rund 68 Prozent. Um wie viele Prozentpunkte stieg der Anteil im Mittel je Jahrzehnt?'
+    loesung: 10.9
+    toleranz: 0.3
+    einheit: 'Prozentpunkte'
+    erklaerung: '68 minus 19 sind 49 Prozentpunkte in 45 Jahren, also 4,5 Jahrzehnten. 49 geteilt durch 4,5 ergibt 10,9.'
+  - id: vauban-autos
+    stufe: 3
+    thema: nachhaltige-stadt
+    art: wahl
+    frage: 'Im Freiburger Viertel Vauban gibt es viel weniger Autos je Einwohner als in den meisten Städten. Welche Erklärung passt am besten?'
+    antworten:
+      - { text: 'Läden, Schule und Straßenbahn sind gut zu Fuß erreichbar', richtig: true }
+      - { text: 'Autos sind in Freiburg gesetzlich verboten', warum: 'Ein solches Verbot gibt es nicht. Wer dort ein Auto hat, stellt es meist in einer Sammelgarage am Rand ab.' }
+      - { text: 'Das Viertel liegt so abgelegen, dass keine Straße hinführt', warum: 'Vauban ist gut angebunden, auch an das Straßennetz.' }
+      - { text: 'Dort wohnen fast nur Menschen, die nicht arbeiten', warum: 'Viele Berufstätige leben dort. Sie fahren mit Bahn oder Rad.' }
+    erklaerung: 'Weniger Autos entstehen aus dem Zusammenspiel: kurze Wege, Straßenbahn, Radwege und Parkplätze am Rand. Ein einzelner Baustein reicht selten.'
+  - id: australien-leer
+    stufe: 1
+    thema: australien
+    art: wahl
+    frage: 'Warum leben im Inneren Australiens so wenige Menschen?'
+    antworten:
+      - { text: 'Es ist dort heiß und sehr trocken', richtig: true }
+      - { text: 'Das Innere besteht aus hohen Eisbergen', warum: 'Australien ist der flachste und trockenste bewohnte Erdteil. Eis gibt es dort nicht.' }
+      - { text: 'Es ist verboten, dort zu wohnen', warum: 'Es gibt dort Orte, Bergwerke, riesige Farmen und Gemeinschaften der Aborigines.' }
+      - { text: 'Dort wächst zu dichter Regenwald', warum: 'Regenwald gibt es nur im Nordosten nah an der Küste.' }
+    erklaerung: 'In Alice Springs fallen nur rund 300 Millimeter Regen, und in der Hitze verdunstet er schnell. Ackerbau ist dort kaum möglich.'

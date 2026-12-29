@@ -156,3 +156,36 @@ aufgaben:
     frage: Zu welchem Weg gehört die Maßnahme?
     paare: [[Ein Sperrwerk schließt bei Sturmflut die Flussmündung, Schutz], [Neue Häuser stehen auf Pfählen, Anpassung], [Ein Dorf wird ins höhere Hinterland verlegt, Rückzug]]
     erklaerung: 'Schutz hält das Wasser fern, Anpassung verringert den Schaden, Rückzug räumt die gefährdete Fläche. Oft werden alle drei an derselben Küste verbunden.'
+  - id: waermespeicher
+    stufe: 2
+    thema: klimapuffer
+    art: wahl
+    frage: 'Das Meer nimmt rund 90 Prozent der zusätzlichen Wärme auf. Welche Folge hat das direkt?'
+    antworten:
+      - { text: 'Das Wasser dehnt sich aus, der Meeresspiegel steigt', richtig: true }
+      - { text: 'Das Klima bleibt dadurch unverändert', warum: 'Das Meer bremst die Erwärmung der Luft, es verhindert sie nicht.' }
+      - { text: 'Warmes Wasser kann mehr Sauerstoff lösen', warum: 'Umgekehrt: Je wärmer das Wasser, desto weniger Gas löst sich darin.' }
+      - { text: 'Die Wärme verschwindet nach wenigen Wochen im All', warum: 'Im Meer bleibt sie sehr lange gespeichert, zum Teil über Jahrhunderte.' }
+    erklaerung: 'Warmes Wasser braucht mehr Platz. Diese Ausdehnung trägt neben schmelzendem Eis einen großen Teil zum Anstieg bei.'
+  - id: knollen
+    stufe: 3
+    thema: meeresnutzung
+    art: wahl
+    frage: 'Manganknollen enthalten Metalle, die für Batterien gebraucht werden. Warum fordern viele Fachleute trotzdem, mit dem Abbau zu warten?'
+    antworten:
+      - { text: 'Die Tiefsee ist kaum erforscht und erholt sich sehr langsam', richtig: true }
+      - { text: 'Die Knollen liegen im flachen Wasser vor Badestränden', warum: 'Sie liegen in 4.000 bis 6.000 Metern Tiefe, weit weg von den Küsten.' }
+      - { text: 'Die Knollen wachsen in wenigen Jahren nach und werden dann größer', warum: 'Sie wachsen nur wenige Millimeter in einer Million Jahren.' }
+      - { text: 'In den Knollen sind die Metalle radioaktiv verseucht und wertlos', warum: 'Nickel, Kupfer, Kobalt und Mangan sind begehrt. Gerade deshalb gibt es das Interesse.' }
+    erklaerung: 'Zwischen Klimaschutz durch Batterien und Schutz der Tiefsee gibt es einen echten Zielkonflikt. Über Regeln verhandelt die Internationale Meeresbodenbehörde.'
+  - id: kreuzfahrt-anteil
+    stufe: 1
+    thema: kreuzfahrt
+    art: wahl
+    frage: 'Ein großes Kreuzfahrtschiff legt für sechs Stunden in einer kleinen Hafenstadt an. Was ist typisch?'
+    antworten:
+      - { text: 'Es wird voll, aber viele essen und schlafen an Bord', richtig: true }
+      - { text: 'Alle Gäste übernachten in den Hotels der Stadt', warum: 'Betten haben die Gäste auf dem Schiff. Abends fährt es meist weiter.' }
+      - { text: 'Die Stadt bemerkt davon nichts', warum: 'Kommen Tausende Menschen auf einmal, sind Gassen, Busse und Strände schnell überfüllt.' }
+      - { text: 'Das Schiff liefert der Stadt Strom', warum: 'Oft ist es umgekehrt sinnvoll: Mit Landstrom kann das Schiff im Hafen seine Motoren abstellen.' }
+    erklaerung: 'Darum begrenzen manche Städte die Zahl oder die Größe der Schiffe. Venedig und Barcelona sind Beispiele.'

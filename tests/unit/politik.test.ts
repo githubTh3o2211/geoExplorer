@@ -60,9 +60,9 @@ describe('Meereszonen und Antarktis', () => {
 });
 describe('Texte', () => {
   it('Themen verweisen auf vorhandene Länder und erlaubte Jahre', () => {
-    expect(politikthemen.length).toBe(15); for (const t of politikthemen) if (t.zeige) { const z = t.zeige; if (z.land) expect(ids, t.id).toContain(z.land); if (z.feld === 'bund') expect(bund(z.bund!), t.id).toBeTruthy(); if (z.jahr) { expect(['bund', 'grenzen']).toContain(z.feld); expect(z.jahr).toBeGreaterThanOrEqual(z.feld === 'bund' ? bund(z.bund!).seit : GRENZEN_AB); expect(z.jahr).toBeLessThanOrEqual(z.feld === 'bund' ? HEUTE : GRENZEN_BIS); } }
+    expect(politikthemen.length).toBe(16); for (const t of politikthemen) if (t.zeige) { const z = t.zeige; if (z.land) expect(ids, t.id).toContain(z.land); if (z.feld === 'bund') expect(bund(z.bund!), t.id).toBeTruthy(); if (z.jahr) { expect(['bund', 'grenzen']).toContain(z.feld); expect(z.jahr).toBeGreaterThanOrEqual(z.feld === 'bund' ? bund(z.bund!).seit : GRENZEN_AB); expect(z.jahr).toBeLessThanOrEqual(z.feld === 'bund' ? HEUTE : GRENZEN_BIS); } }
   });
   it('Umstrittene Gebiete nennen mindestens zwei Sichten und liegen auf der Karte', () => {
-    expect(konflikte.length).toBe(14); expect(new Set([...konflikte, ...politikthemen].map((k) => k.id)).size).toBe(29); for (const k of konflikte) { for (const id of k.laender) expect(ids, k.id).toContain(id); expect(Math.abs(k.ort[0])).toBeLessThanOrEqual(180); expect(Math.abs(k.ort[1])).toBeLessThan(85); expect(k.ort[2]).toBeGreaterThan(1); expect(new Set(k.sichten.map((s) => s.wer)).size).toBe(k.sichten.length); }
+    expect(konflikte.length).toBe(14); expect(new Set([...konflikte, ...politikthemen].map((k) => k.id)).size).toBe(30); for (const k of konflikte) { for (const id of k.laender) expect(ids, k.id).toContain(id); expect(Math.abs(k.ort[0])).toBeLessThanOrEqual(180); expect(Math.abs(k.ort[1])).toBeLessThan(85); expect(k.ort[2]).toBeGreaterThan(1); expect(new Set(k.sichten.map((s) => s.wer)).size).toBe(k.sichten.length); }
   });
 });

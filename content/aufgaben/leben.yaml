@@ -193,3 +193,12 @@ aufgaben:
       - { text: 'Es gilt ausschließlich für die Forstwirtschaft, aus der es stammt', warum: 'Aus der Forstwirtschaft stammt der Begriff Nachhaltigkeit. Das Modell gilt für alle Bereiche.' }
       - { text: 'Es stellt die Umwelt über alles und verbietet damit jede Nutzung', warum: 'Den Vorrang der Umwelt betonen andere Modelle. Hier stehen die Säulen gleichrangig nebeneinander.' }
     erklaerung: 'Stehen die Säulen unabhängig nebeneinander, kann eine schwach sein, solange die anderen tragen. Vorrangmodelle sehen die Umwelt deshalb als Grundlage der beiden anderen.'
+  - id: savannen-folge
+    stufe: 1
+    thema: savannen
+    art: folge
+    frage: 'Du reist in Westafrika vom Meer nach Norden zur Sahara. In welcher Reihenfolge kommst du durch diese Landschaften?'
+    von: 'Am Meer'
+    bis: 'In der Sahara'
+    reihe: ['Tropischer Regenwald', 'Feuchtsavanne', 'Trockensavanne', 'Dornstrauchsavanne', 'Wüste']
+    erklaerung: 'Nach Norden wird die Regenzeit kürzer. Darum werden die Bäume weniger und das Gras niedriger, bis die Wüste beginnt.'

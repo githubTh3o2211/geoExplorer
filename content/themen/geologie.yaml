@@ -1,5 +1,14 @@
 # Themen des Geologie-Explorers. `gruppe` ordnet sie: innen = Kräfte aus dem Erdinneren, aussen = Kräfte an der Oberfläche.
 # `zeige` stellt die Plattenkarte oder den Schnitt ein, `ort` führt auf die Weltkarte zu einem Beispiel.
+- id: schalenbau
+  gruppe: innen
+  titel: 'Kruste, Mantel, Kern'
+  begriffe: ['Schalenbau', 'Erdkruste', 'Erdmantel', 'Erdkern', 'Lithosphäre', 'Asthenosphäre', 'Moho', 'Erdbebenwellen']
+  einfach: 'Die Erde ist wie ein Pfirsich aufgebaut. Außen liegt eine dünne harte Schale, darunter der dicke Mantel, innen der Kern aus Metall. Dort ist es sehr heiß.'
+  text: 'Nach dem Stoff unterscheidet man drei Schalen. Die Kruste ist unter den Ozeanen rund 5 Kilometer dick, unter den Kontinenten im Mittel 30 und unter hohen Gebirgen deutlich mehr. Der Mantel aus festem Gestein reicht bis etwa 2.900 Kilometer Tiefe. Der Kern besteht vor allem aus Eisen, außen ist er flüssig, innen ab etwa 5.100 Kilometern fest. Nach dem Verhalten teilt man anders ein: Kruste und oberster Mantel bilden zusammen die starre Lithosphäre, sie ist im Mittel mindestens 80 Kilometer dick und in Platten zerbrochen. Darunter folgt die Asthenosphäre. Ihr Gestein ist heiß und so weich, dass es sehr langsam fließt, geschmolzen ist es kaum. Gesehen hat das niemand. Man weiß es aus Erdbebenwellen, die in verschiedenen Schichten verschieden schnell laufen und im flüssigen Kern teils verschwinden.'
+  verweis: { text: 'Platten bewegen: Simulation Plattentektonik', pfad: '/simulation/plattentektonik' }
+  quellen:
+    - { titel: 'USGS: Inside the Earth', url: 'https://pubs.usgs.gov/gip/dynamic/inside.html' }
 - id: plattentektonik
   gruppe: innen
   titel: Plattentektonik
@@ -86,6 +95,17 @@
     - { titel: 'USGS: Magnitude Types', url: https://www.usgs.gov/programs/earthquake-hazards/magnitude-types }
     - { titel: 'USGS: Can you predict earthquakes?', url: https://www.usgs.gov/faqs/can-you-predict-earthquakes }
     - { titel: 'British Geological Survey: Where do earthquakes occur?', url: https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/where-do-earthquakes-occur/ }
+- id: leben-mit-erdbeben
+  gruppe: innen
+  titel: 'Leben mit Erdbeben in Japan'
+  begriffe: ['Japan', 'erdbebensicheres Bauen', 'Frühwarnung', 'Tsunami', 'Kobe', 'Vulnerabilität', 'Risiko']
+  einfach: 'In Japan bebt die Erde sehr oft. Neue Häuser sind so gebaut, dass sie schwanken und nicht einstürzen. Kinder üben in der Schule, was sie bei einem Beben tun müssen.'
+  text: 'Bei Japan treffen vier Platten aufeinander, starke Beben und Tsunamis gehören dazu. Wie schlimm ein Beben wird, hängt nicht nur von der Stärke ab, sondern auch davon, wie Menschen vorbereitet sind. Nach dem Beben von Kobe 1995 zeigte sich: Gebäude nach der Baunorm von 1981 hielten deutlich besser als ältere. Seither wurden viele alte Häuser verstärkt. Ein Beben lässt sich nicht vorhersagen, aber eine Frühwarnung ist möglich. Messgeräte erkennen die ersten, schwächeren Wellen und schlagen Alarm, bevor die zerstörerischen ankommen. Das bringt Sekunden, in denen Züge bremsen und Aufzüge halten. Nahe am Epizentrum reicht die Zeit oft nicht. Übungen, Notvorräte und Fluchtwege vor Tsunamis kommen hinzu. In ärmeren Ländern fordern ähnlich starke Beben oft viel mehr Opfer.'
+  zeige: { text: Plattengrenzen und Beben, ebenen: [grenzen, beben] }
+  verweis: { text: 'Was Verwundbarkeit bedeutet', pfad: '/bevoelkerung#vulnerabilitaet' }
+  quellen:
+    - { titel: 'Japanische Wetterbehörde: Erdbeben-Frühwarnung', url: 'https://www.jma.go.jp/jma/en/Activities/eew1.html' }
+    - { titel: 'PreventionWeb: Das Beben von Kobe 1995', url: 'https://www.preventionweb.net/news/1995-kobe-earthquake-reflecting-past-lessons-and-assessing-modern-resilience' }
 - id: vulkanismus
   gruppe: innen
   titel: Vulkane

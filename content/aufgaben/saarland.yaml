@@ -115,3 +115,14 @@ aufgaben:
     toleranz: 0.06
     einheit: '% pro Jahr'
     erklaerung: 'Das Verhältnis ist 102.410 geteilt durch 131.230, also 0,780. Die 22. Wurzel daraus ist 0,9888. Das entspricht einem Rückgang von rund 1,12 Prozent im Jahr. Teilt man einfach 22 Prozent durch 22 Jahre, erhält man 1,00 und übersieht, dass die Ausgangszahl jedes Jahr kleiner wird.'
+  - id: grundfunktionen
+    stufe: 1
+    thema: landeshauptstadt
+    art: zuordnung
+    frage: 'Welche Daseinsgrundfunktion gehört zu welchem Ort in Saarbrücken?'
+    paare:
+      - ['Sich bilden', 'Universität']
+      - ['Sich versorgen', 'Läden in der Bahnhofstraße']
+      - ['Sich erholen', 'Wiesen am Staden']
+      - ['Unterwegs sein', 'Haltestelle der Saarbahn']
+    erklaerung: 'Eine Stadt bietet Orte für alle Daseinsgrundfunktionen. Manche Orte dienen mehreren zugleich: Für das Personal ist ein Laden der Arbeitsplatz.'

@@ -145,6 +145,16 @@
     - { titel: 'bpb: Welttag für die Bekämpfung von Wüstenbildung und Dürre', url: https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292601/welttag-fuer-die-bekaempfung-von-wuestenbildung-und-duerre/ }
     - { titel: 'UNCCD: What Is Desertification, and Where Is It Happening?', url: https://www.unccd.int/resources/unccd-library/what-desertification-and-where-it-happening }
     - { titel: 'Warnsignal Klima: Extreme Trockenheit und Desertifikation', url: https://www.klima-warnsignale.uni-hamburg.de/wp-content/uploads/pdf/de/extremereignisse/warnsignal_klima-extremereignisse-kapitel-3_6.pdf }
+- id: wuestenstadt
+  titel: 'Dubai: Millionenstadt in der Wüste'
+  begriffe: ['Dubai', 'Meerwasserentsalzung', 'Oase', 'Salzlauge', 'Vereinigte Arabische Emirate', 'Wasserversorgung']
+  einfach: 'In Dubai regnet es fast nie, und es ist sehr heiß. Das Trinkwasser kommt aus dem Meer. Große Anlagen holen das Salz heraus. Das kostet viel Energie.'
+  text: 'In Dubai fallen rund 115 Millimeter Regen im Jahr, nach den Klimadaten ist kein Monat feucht. Früher lebten die Menschen von Oasen, Brunnen, Fischfang und Handel. Heute stammt das Wasser der Stadt fast ganz aus der Entsalzung, 2025 nur noch rund 0,3 Prozent aus dem Grundwasser. Damit werden auch Parks und Golfplätze möglich. Entsalzung braucht viel Energie, die lange aus Erdgas kam, zunehmend liefert auch Solarstrom sie. Zurück bleibt eine stark salzige Lauge, die ins Meer fließt und dort Lebewesen schaden kann, wenn sie sich nicht schnell verteilt. Eine Stadt, die an wenigen Anlagen hängt, ist zudem verwundbar. Ärmere Trockengebiete können sich diesen Weg kaum leisten. Dort helfen eher sparsame Bewässerung, dichte Leitungen und das Sammeln von Regenwasser.'
+  zeige: { text: 'Abfluss rund um den Persischen Golf', feld: abfluss, ort: [55.3, 25.2, Dubai], nah: true }
+  verweis: { text: 'Golfstaaten nach dem Öl', pfad: '/wirtschaft#golfstaaten' }
+  quellen:
+    - { titel: 'DEWA: Jahresstatistik 2025 (PDF)', url: 'https://dewa.gov.ae/-/media/Files/About-DEWA/Annual-Statistics/DEWA_Annual_Statistics_Booklet_2025_EN.ashx' }
+    - { titel: 'UNEP: Five things to know about desalination', url: 'https://www.unep.org/news-and-stories/story/five-things-know-about-desalination' }
 - id: syndromansatz
   titel: Krankheitsbilder der Erde
   begriffe: [Syndromansatz, Syndromkonzept, WBGU, Aralsee-Syndrom, Sahel-Syndrom, Raubbau-Syndrom, globaler Wandel]

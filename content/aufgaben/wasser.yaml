@@ -197,3 +197,14 @@ aufgaben:
       - { text: Weil Regen im Sommer schneller fällt und deshalb nicht zählt, warum: 'Auch Regen aus einem Gewitter zählt zur Bilanz. Entscheidend ist, wie viel davon wieder verdunstet.' }
       - { text: Weil das Grundwasser im Sommer gefriert, warum: 'Grundwasser gefriert bei uns nicht, schon gar nicht im Sommer.' }
     erklaerung: 'Im Sommer ist der Verdunstungsbedarf größer als der Regen. Der Boden trocknet aus, es sickert nichts nach, und die Bäche leben vom schwindenden Grundwasser. Im Herbst füllt sich erst der Boden, dann steigen die Bäche wieder.'
+  - id: entsalzung
+    stufe: 2
+    thema: wuestenstadt
+    art: wahl
+    frage: 'Welcher Nachteil gehört wirklich zur Entsalzung von Meerwasser?'
+    antworten:
+      - { text: 'Übrig bleibt eine sehr salzige Lauge', richtig: true }
+      - { text: 'Das Meer wird dadurch bald leer', warum: 'Das entnommene Wasser kehrt über Abwasser und Regen zurück. Leer wird das Meer nicht.' }
+      - { text: 'Das gewonnene Wasser kann man nicht trinken', warum: 'Es ist sauberes Trinkwasser. Meist gibt man sogar wieder etwas Mineralstoffe zu.' }
+      - { text: 'Es funktioniert nur, wenn es regnet', warum: 'Die Anlagen nutzen Meerwasser und sind vom Regen unabhängig.' }
+    erklaerung: 'Aus Meerwasser entstehen Trinkwasser und eine stark salzige Restlauge. Außerdem braucht das Verfahren viel Energie.'

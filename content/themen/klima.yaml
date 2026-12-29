@@ -16,6 +16,15 @@
   quellen:
     - { titel: 'Beck et al. (2023), Scientific Data', url: https://doi.org/10.1038/s41597-023-02549-6 }
     - { titel: 'Peel et al. (2007), Hydrology and Earth System Sciences', url: https://hess.copernicus.org/articles/11/1633/2007/ }
+- id: klimadiagramm
+  titel: 'Ein Klimadiagramm lesen'
+  begriffe: ['Klimadiagramm', 'Walter und Lieth', 'humid', 'arid', 'Jahresniederschlag', 'Jahresmitteltemperatur']
+  einfach: 'Ein Klimadiagramm zeigt das Klima eines Ortes für alle zwölf Monate. Die rote Linie steht für die Temperatur, Blau für den Regen. So siehst du sofort, wann es warm, kalt, nass oder trocken ist.'
+  text: 'Lies zuerst Ort, Höhe, Jahresmittel und Jahressumme. Suche dann den wärmsten und den kältesten Monat und schau, wie sich der Regen über das Jahr verteilt. Im Diagramm nach Walter und Lieth stehen 10 Grad Celsius auf derselben Höhe wie 20 Millimeter Niederschlag. Liegt der Niederschlag über der Temperatur, gilt der Monat als feucht, das Fachwort ist humid. Liegt er darunter, gilt er als trocken, also arid. Viele Diagramme stauchen die Skala oberhalb von 100 Millimetern, sonst passten tropische Orte nicht aufs Blatt. Aus Temperaturgang und Regenverteilung schließt du auf die Klimazone. Die Regel 1 zu 2 ist ein Schätzverfahren: Wie viel Wasser an einem Ort wirklich verdunsten kann, hängt auch von Wind, Sonne und Luftfeuchte ab.'
+  zeige: { text: 'Berlin und Agadez im Vergleich', feld: p, monat: 0, orte: [[13.4, 52.52, Berlin], [7.99, 16.97, Agadez]] }
+  verweis: { text: 'Klimadiagramme dem richtigen Ort zuordnen', pfad: '/quiz/klimadiagramme' }
+  quellen:
+    - { titel: 'Klett: Klimadiagramme auswerten (PDF)', url: 'https://www2.klett.de/sixcms/media.php/266/27110_130_131.pdf' }
 - id: ursachen-klimazonen
   titel: Warum es Klimazonen gibt
   begriffe: [Strahlungsbilanz, Albedo, Eis-Albedo-Rückkopplung, Wärmetransport, Einfallswinkel, Milanković-Zyklen, solare Klimazonen, Strahlungsklimazonen]
@@ -75,6 +84,16 @@
   quellen:
     - { titel: 'UCAR: Change in the Atmosphere with Altitude', url: https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude }
     - { titel: 'National Geographic: All About Climate', url: https://education.nationalgeographic.org/resource/all-about-climate/ }
+- id: kontinentalitaet
+  titel: 'Seeklima und Landklima'
+  begriffe: ['maritimes Klima', 'Seeklima', 'kontinentales Klima', 'Kontinentalität', 'Jahresamplitude', 'Temperaturamplitude']
+  einfach: 'Am Meer sind die Sommer kühl und die Winter mild. Weit weg vom Meer sind die Sommer heiß und die Winter eiskalt. Das liegt daran, dass Wasser sich langsam erwärmt und langsam abkühlt.'
+  text: 'Der Unterschied zwischen dem wärmsten und dem kältesten Monat heißt Jahresamplitude. In den Klimadaten dieser Seite wächst sie in Eurasien von West nach Ost: In Dublin beträgt sie 10 Grad, in Berlin 19, in Warschau 21, in Moskau 27 und im sibirischen Omsk 36. Alle diese Orte liegen in ähnlicher Breite. Wasser speichert viel Wärme und gibt sie im Winter wieder ab. In Westeuropa tragen Westwinde die Meeresluft weit ins Land. Im Inneren des Kontinents fehlt dieser Ausgleich, dort heizt sich das Land im Sommer rasch auf und kühlt im Winter stark aus. Oft fällt auch weniger Niederschlag. Küstenlage allein genügt nicht: In Wladiwostok am Pazifik sind es 32 Grad, weil im Winter kalte Luft aus dem Landesinneren zum Meer strömt.'
+  zeige: { text: 'Dublin und Omsk im Vergleich', feld: t, monat: 1, orte: [[-6.26, 53.35, Dublin], [73.37, 54.99, Omsk]] }
+  verweis: { text: 'Warum Druck und Wind im Winter anders sind', pfad: '/klima#monsun' }
+  quellen:
+    - { titel: 'wetter.net: Amplitude', url: 'https://www.wetter.net/lexikon/amplitude.html' }
+    - { titel: 'Studyflix: Kontinentales und maritimes Klima', url: 'https://studyflix.de/erdkunde/kontinentales-und-maritimes-klima-5206' }
 - id: niederschlag
   titel: Niederschlag
   einfach: Warme Luft steigt auf und kühlt ab. Dabei wird aus unsichtbarem Wasserdampf Regen. Wo Luft absinkt, bleibt es trocken. Darum liegen viele Wüsten rechts und links der Tropen.
@@ -201,6 +220,40 @@
   quellen:
     - { titel: 'MedECC 2020: Klima- und Umweltveränderungen im Mittelmeerbecken, Zusammenfassung', url: https://www.medecc.org/wp-content/uploads/2020/11/MedECC_MAR1_SPM_GER.pdf }
     - { titel: 'wetter.net: Mittelmeerklima', url: https://www.wetter.net/lexikon/mittelmeerklima.html }
+- id: wirbelstuerme
+  titel: 'Hurrikane und Tornados'
+  begriffe: ['Hurrikan', 'Taifun', 'Zyklon', 'tropischer Wirbelsturm', 'Tornado', 'Superzelle', 'Katrina']
+  einfach: 'Ein Hurrikan ist riesig, entsteht über warmem Meer und zieht tagelang umher. Ein Tornado ist viel kleiner, entsteht an einem Gewitter und ist meist nach Minuten vorbei. Beide drehen sich sehr schnell.'
+  text: 'Ein tropischer Wirbelsturm bezieht seine Energie aus warmem Meer. Nötig sind mindestens etwa 26,5 Grad warmes Wasser, feuchte Luft und ein Wind, der sich mit der Höhe wenig ändert. Außerdem braucht er Abstand zum Äquator, denn dort ist die ablenkende Corioliskraft zu schwach für einen Wirbel. Im Atlantik heißt er Hurrikan, im Nordwestpazifik Taifun, im Indischen Ozean Zyklon. Über Land verliert er Kraft. Gefährlich sind Wind, Starkregen und vor allem die Sturmflut. Katrina tötete 2005 nach amtlicher Zählung 1.392 Menschen. In den USA gibt es außerdem rund 1.200 Tornados im Jahr. Die stärksten kommen aus Superzellen, das sind große, rotierende Gewitter. Wie sie genau entstehen, ist noch nicht vollständig verstanden. Darum bleiben für Warnungen oft nur Minuten.'
+  zeige: { text: 'Lufttemperatur im September', feld: t, monat: 9, orte: [[-80.19, 25.76, Miami], [-97.52, 35.47, Oklahoma City]] }
+  verweis: { text: 'Hitze, Dürre und Überschwemmung', pfad: '/klima#extremwetter' }
+  quellen:
+    - { titel: 'NOAA: Fragen und Antworten zu Hurrikanen', url: 'https://www.aoml.noaa.gov/hrd-faq/' }
+    - { titel: 'NOAA: Tornados', url: 'https://nssl.noaa.gov/education/svrwx101/tornadoes/' }
+    - { titel: 'NOAA: Tornado FAQ', url: 'https://www.noaa.gov/tornado-faq' }
+    - { titel: 'UPI: Hurrikan Katrina in Zahlen', url: 'https://www.upi.com/Top_News/US/2025/08/20/Hurricane-Katrina-by-the-numbers-20-years-later/9501755710973/' }
+- id: klima-usa
+  titel: 'USA: nasse Küste, trockener Westen'
+  begriffe: ['USA', 'Luv', 'Lee', 'Regenschatten', 'Great Plains', 'Rocky Mountains', 'Appalachen', 'Küstengebirge', '100. Längengrad']
+  einfach: 'An der Westküste der USA regnen sich die Wolken an hohen Bergen ab. Dahinter liegen trockene Gebiete und Wüsten. Weiter im Osten bringt feuchte Luft vom Golf von Mexiko wieder mehr Regen.'
+  text: 'Die Großlandschaften der USA verlaufen meist von Nord nach Süd: Küstengebirge und Sierra Nevada, trockene Becken, Rocky Mountains, die weiten Great Plains, das Tiefland am Mississippi, die Appalachen und die Küstenebene. Westwinde drücken Meeresluft gegen die Gebirge im Westen. An der Küste von Washington fallen in den Klimadaten rund 2.260 Millimeter im Jahr, in Yakima hinter der Kaskadenkette nur 230. Das Death Valley liegt sogar hinter vier Gebirgsketten. Nach Osten nehmen die Niederschläge wieder zu. Als Grenze zwischen trockenem Westen und feuchtem Osten gilt seit dem 19. Jahrhundert der 100. Längengrad. Quer verlaufende Gebirge fehlen, deshalb kann im Winter arktische Luft bis zum Golf vordringen und im Frühjahr auf feuchtwarme Luft treffen.'
+  zeige: { text: 'Küste und Lee in Washington', feld: p, monat: 0, wind: true, orte: [[-123.8, 46.98, Aberdeen], [-120.5, 46.6, Yakima]] }
+  verweis: { text: 'Steigungsregen, Frontregen, Zenitalregen', pfad: '/klima#regenarten' }
+  quellen:
+    - { titel: 'National Park Service: Wetter und Klima im Death Valley', url: 'https://www.nps.gov/deva/learn/nature/weather-and-climate.htm' }
+    - { titel: 'National Park Service: Großlandschaften der USA', url: 'https://www.nps.gov/subjects/geology/physiographic-provinces.htm' }
+    - { titel: 'Columbia University: Der 100. Längengrad', url: 'https://lamont.columbia.edu/news/100th-meridian-where-great-plains-begin-may-be-shifting' }
+- id: klima-china
+  titel: 'China: drei Stufen und der Monsun'
+  begriffe: ['China', 'Hochland von Tibet', 'Nordchinesische Ebene', 'Heihe-Tengchong-Linie', 'Hu-Linie', 'Monsun']
+  einfach: 'China fällt wie eine Treppe von Westen nach Osten ab. Oben liegt das kalte Hochland von Tibet, unten liegen die Ebenen am Meer. Im Süden und Osten regnet es viel, im Nordwesten liegt Wüste.'
+  text: 'Das Relief bildet drei Stufen. Die oberste ist das Hochland von Tibet, im Mittel mehr als 4.000 Meter hoch. Darunter folgen Hochländer und Becken wie das Tarimbecken, das Lössplateau und das Becken von Sichuan. Die unterste Stufe bilden im Osten große Ebenen und Hügelländer. Der Sommermonsun bringt feuchte Luft vom Meer, je weiter ein Ort im Nordwesten liegt, desto weniger kommt an. In den Klimadaten sind es in Guangzhou 2.130 Millimeter im Jahr, in Schanghai 1.450, in Peking 550 und in Ürümqi 300. Die Linie für 400 Millimeter trennt den feuchten vom trockenen Teil. Sie prägt auch, wo Menschen leben: Südöstlich der Linie von Heihe nach Tengchong wohnen auf rund 43 Prozent der Fläche etwa 94 Prozent der Bevölkerung.'
+  zeige: { text: 'Guangzhou und Ürümqi im Juli', feld: p, monat: 7, wind: true, orte: [[113.26, 23.13, Guangzhou], [87.62, 43.83, Ürümqi]] }
+  verweis: { text: 'Wo in China Menschen leben', pfad: '/bevoelkerung#staedte-usa-china' }
+  quellen:
+    - { titel: 'Education Bureau Hongkong: Relief Chinas (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_02-relief-eng.pdf' }
+    - { titel: 'Education Bureau Hongkong: Niederschlag in China (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_14-precipitation-eng.pdf' }
+    - { titel: 'Education Bureau Hongkong: Bevölkerungsverteilung in China (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_05-population_distribution-eng.pdf' }
 - id: el-nino
   titel: El Niño und La Niña
   einfach: Alle paar Jahre wird das Wasser im Pazifik am Äquator ungewöhnlich warm. Dann regnet es an manchen Orten viel mehr als sonst und an anderen viel weniger.

@@ -109,12 +109,33 @@
   quellen:
     - { titel: 'Umweltbundesamt: Meeresspiegel an deutschen Küsten', url: https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/kuesten-meeresschutz/km-i-2/indikator }
     - { titel: 'IPCC 2019: Sea Level Rise and Implications for Low-Lying Islands, Coasts and Communities', url: https://www.ipcc.ch/srocc/chapter/chapter-4-sea-level-rise-and-implications-for-low-lying-islands-coasts-and-communities/ }
+- id: klimapuffer
+  titel: 'Das Meer bremst den Klimawandel'
+  begriffe: ['Wärmespeicher', 'Kohlenstoffsenke', 'Kohlenstoffpumpe', 'Meereserwärmung', 'marine Hitzewelle']
+  einfach: 'Das Meer nimmt viel Wärme und viel Kohlendioxid auf. Dadurch wird die Luft langsamer wärmer. Dem Meer selbst schadet das, denn es wird wärmer, saurer und bekommt weniger Sauerstoff.'
+  text: 'Rund 90 Prozent der Wärme, die sich durch zusätzliche Treibhausgase auf der Erde ansammelt, stecken im Meer. Wasser speichert Wärme viel besser als Luft und mischt sie in die Tiefe. Außerdem hat das Meer im letzten Jahrzehnt etwa 29 Prozent des ausgestoßenen Kohlendioxids aufgenommen. Es löst sich in kaltem Wasser, und Algen bauen es ein, ein Teil sinkt mit ihnen ab. Diese Hilfe hat Grenzen. Warmes Wasser löst weniger Gas und Sauerstoff, dehnt sich aus und lässt den Meeresspiegel steigen. Wo Eis schmilzt oder viel Regen fällt, sinkt der Salzgehalt, wo mehr verdunstet, steigt er. Beides verändert die Dichte und damit die Strömungen in der Tiefe. Die gespeicherte Wärme bleibt sehr lange, auch wenn der Ausstoß auf null sinkt.'
+  zeige: { text: Temperatur an der Oberfläche, feld: temperatur, monat: 8, strom: true }
+  verweis: { text: 'Umwälzung bis in die Tiefe', pfad: '/ozeane#umwaelzzirkulation' }
+  quellen:
+    - { titel: 'NASA: Ocean Warming', url: 'https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/' }
+    - { titel: 'Global Carbon Budget 2025', url: 'https://globalcarbonbudget.org/fossil-fuel-co2-emissions-hit-record-high-in-2025/' }
 - id: versauerung
   titel: Versauerung
   einfach: Das Meer nimmt einen Teil des Kohlendioxids aus der Luft auf. Dadurch wird das Wasser etwas saurer. Muscheln und Korallen können ihre Schalen dann schlechter aufbauen.
   text: 'Etwa 30 Prozent des ausgestoßenen Kohlendioxids nimmt das Meer auf. Im Wasser entsteht daraus Kohlensäure, der pH-Wert sinkt. Meerwasser bleibt dabei leicht basisch. Entscheidend ist, dass weniger Karbonat gelöst ist, das Korallen, Muscheln und viele Planktonarten für ihren Kalk brauchen. Das trifft auch Nahrungsketten und Fischerei.'
   quellen:
     - { titel: 'NOAA: What is ocean acidification?', url: https://oceanservice.noaa.gov/facts/acidification.html }
+- id: meeresnutzung
+  titel: 'Was wir aus dem Meer holen'
+  begriffe: ['Offshore-Windpark', 'Manganknollen', 'Tiefseebergbau', 'Gezeitenkraftwerk', 'Seeverkehr', 'Nutzungskonflikt']
+  einfach: 'Menschen fischen im Meer, fahren darauf, baden darin und holen Öl, Gas, Sand und Strom daraus. Oft wollen mehrere dieselbe Stelle nutzen. Dann gibt es Streit, auch mit dem Naturschutz.'
+  text: 'Das Meer ist Nahrungsquelle, Verkehrsweg, Erholungsraum, Rohstofflager und Energiequelle. Öl und Gas kommen seit Jahrzehnten vom Schelf. Windparks auf See hatten Ende 2025 weltweit rund 92 Gigawatt Leistung, gut die Hälfte davon in China. Gezeitenkraftwerke sind selten, denn sie brauchen einen großen Tidenhub. Das an der Rance in Frankreich läuft seit 1966. In 4.000 bis 6.000 Metern Tiefe liegen Manganknollen, wenige Zentimeter große Klumpen mit Nickel, Kupfer, Kobalt und Mangan. Die Internationale Meeresbodenbehörde verhandelt noch über Regeln für den Abbau. Er könnte Metalle für Batterien liefern, würde aber einen kaum erforschten Lebensraum zerstören. Fischerei, Schifffahrt, Windparks und Schutzgebiete liegen oft dicht beieinander, deshalb planen Staaten ihre Meeresgebiete ähnlich wie Flächen an Land.'
+  zeige: { text: Tiefen der Ozeane, feld: tiefe, monat: 0, strom: false }
+  verweis: { text: 'Wem das Meer gehört', pfad: '/politik#seerecht' }
+  quellen:
+    - { titel: 'Internationale Meeresbodenbehörde: Manganknollen', url: 'https://www.isa.org.jm/exploration-contracts/polymetallic-nodules/' }
+    - { titel: 'GWEC: Global Offshore Wind Report 2026 (PDF)', url: 'https://tethys.pnnl.gov/sites/default/files/publications/GWEC-2026.pdf' }
+    - { titel: 'EDF: Gezeitenkraftwerk Rance', url: 'https://www.edf.fr/usine-maremotrice-rance' }
 - id: fischerei
   titel: Fischerei und Aquakultur
   begriffe: [Überfischung, Fischbestand, Aquakultur, Fangquote, Fischzucht, Beifang, nachhaltige Fischerei]
@@ -124,6 +145,16 @@
     - { titel: 'FAO: Weltbericht Fischerei und Aquakultur 2026, Mitteilung', url: https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/en }
     - { titel: 'FAO: Weltbericht Fischerei und Aquakultur 2026, Zusammenfassung', url: https://www.fao.org/3/cd8357en/online/sofia-2026/executive-summary.html }
     - { titel: 'NOAA: Was fressen Zuchtfische?', url: https://www.fisheries.noaa.gov/insight/feeds-aquaculture }
+- id: kreuzfahrt
+  titel: 'Kreuzfahrten: schwimmende Städte'
+  begriffe: ['Kreuzfahrt', 'Overtourism', 'Landstrom', 'Venedig', 'Tagesgast']
+  einfach: 'Auf großen Kreuzfahrtschiffen reisen mehrere Tausend Menschen. Sie bringen Geld in die Häfen. Wenn viele Schiffe gleichzeitig kommen, wird es dort aber sehr voll, und die Schiffe machen Abgase.'
+  text: '2025 machten 37,3 Millionen Menschen eine Kreuzfahrt, davon 2,8 Millionen aus Deutschland. Im Mittel dauert eine Reise sieben Tage. Häfen verdienen an Gebühren, Ausflügen und Versorgung. Weil Essen und Betten an Bord sind, geben Tagesgäste an Land aber meist weniger aus als Menschen, die dort übernachten. Die Schiffe verbrennen viel Treibstoff und lassen ihre Motoren oft auch im Hafen laufen, weil Anschlüsse für Landstrom fehlen. Dazu kommen Abwasser und Müll, für die es Regeln gibt, die auf hoher See schwer zu überwachen sind. Orte wehren sich gegen Gedränge: In Venedig dürfen Schiffe über 25.000 Tonnen seit August 2021 nicht mehr durch den Giudecca-Kanal am Markusplatz fahren. Barcelona will bis 2030 die Zahl seiner Kreuzfahrtterminals von sieben auf fünf senken.'
+  verweis: { text: 'Formen des Tourismus', pfad: '/wirtschaft#tourismusformen' }
+  quellen:
+    - { titel: 'CLIA: Kreuzfahrtmarkt 2025 (PDF)', url: 'https://cruising.org/sites/default/files/2026-05/CLIA%20001%20Overview%20Global.pdf' }
+    - { titel: 'Tiroler Tageszeitung: Venedig verbannt große Schiffe', url: 'https://www.tt.com/artikel/18291749/grosse-kreuzfahrtschiffe-aus-venedig-verbannt' }
+    - { titel: 'Maritime Executive: Barcelona verringert Kreuzfahrtterminals', url: 'https://maritime-executive.com/article/port-of-barcelona-reduces-cruise-terminals-to-limit-overtourism' }
 - id: plastik
   titel: Plastik im Meer
   einfach: In den großen Meereswirbeln sammelt sich Müll. Eine feste Insel ist das nicht. Das meiste sind kleine Plastikteile im Wasser.

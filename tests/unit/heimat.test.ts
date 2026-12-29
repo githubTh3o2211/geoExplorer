@@ -66,7 +66,7 @@ describe('Saarland', () => {
 describe('Themen und Suche', () => {
   it('Themen stellen nur ein, was die Karte kennt', () => {
     for (const [themen, bereich] of [[deutschlandthemen, 'deutschland'], [saarlandthemen, 'saarland']] as const) for (const t of themen) if (t.zeige) { const z = t.zeige; for (const id of [z.gebiet, z.mit]) if (id) { expect(alle.has(id), `${t.id} ${id}`).toBe(true); if (bereich === 'saarland') expect(id.startsWith('10')).toBe(true); } for (const l of z.lagen?.split(',') ?? []) expect(LAGEN_VON[bereich] as string[], t.id).toContain(l); if (z.feld && z.ebene === 'gemeinden') expect(FELDINFO[z.feld].grob, t.id).toBeUndefined(); if (bereich === 'saarland' && z.feld) expect(FELDINFO[z.feld].grob, t.id).toBeUndefined(); }
-    expect([deutschlandthemen.length, saarlandthemen.length]).toEqual([11, 12]);
+    expect([deutschlandthemen.length, saarlandthemen.length]).toEqual([15, 13]);
   });
   it('findet Kreise, Gemeinden und Ortsteile', () => {
     const f = sucheAus([], [], [], [], [], [], json<Heimatverzeichnis>('deutschland/suche.json')); expect(f('Bosen')[0]).toMatchObject({ titel: 'Bosen', art: 'Ortsteil' }); expect(f('Bosen')[0].url).toContain('/saarland?ort=7.0'); expect(f('Nohfelden')[0].url).toBe('/saarland?gebiet=10046114'); expect(f('Saarland')[0]).toMatchObject({ url: '/deutschland?gebiet=10', art: 'Bundesland' }); expect(f('Berlin').filter((t) => t.titel === 'Berlin')).toHaveLength(1);

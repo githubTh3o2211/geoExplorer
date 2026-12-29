@@ -118,6 +118,17 @@
   verweis: { text: Zentrale Orte und Zentralität, pfad: '/bevoelkerung#stadtbegriff' }
   quellen:
     - { titel: 'bpb: Land Saarland', url: https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/ }
+- id: landeshauptstadt
+  titel: 'Saarbrücken, die Landeshauptstadt'
+  begriffe: ['Saarbrücken', 'Landeshauptstadt', 'Daseinsgrundfunktionen', 'Landtag', 'Universität des Saarlandes', 'Sankt Arnual']
+  einfach: 'In Saarbrücken sitzen der Landtag und die Regierung des Saarlandes. Viele Menschen fahren jeden Tag dorthin, um zu arbeiten, zu lernen, einzukaufen oder Freunde zu treffen.'
+  text: 'Saarbrücken ist seit 1948 Landeshauptstadt. Alle Ministerien und die meisten Landesbehörden haben dort ihren Sitz. Ende 2023 lebten rund 186.000 Menschen in der Stadt. Was Menschen überall brauchen, nennt die Geografie Daseinsgrundfunktionen: wohnen, arbeiten, sich versorgen, sich bilden, sich erholen, unterwegs sein und in Gemeinschaft leben. In einer Stadt hat jede davon ihre Orte. In Saarbrücken stehen dafür zum Beispiel die Innenstadt mit Läden und Ämtern, die Universität im Stadtwald mit über 16.000 Studierenden, Bahnhof und Saarbahn oder die Wege am Staden. Allein im Gesundheits- und Sozialwesen arbeiten mehr als 16.000 Menschen. Oft liegen Wohnung und Arbeit nicht am selben Ort, daraus entsteht Verkehr. Prüfe es an deinem Wohnort: Welche Funktion ist gut erreichbar, für welche musst du wegfahren?'
+  zeige: { text: Saarbrücken und Umgebung, ort: [6.99, 49.24, 11.3], lagen: 'nutzung,orte,bahnen,strassen,gewaesser' }
+  verweis: { text: 'Saarbrücken in der Kartenwerkstatt', pfad: '/karten?blatt=saarbruecken' }
+  quellen:
+    - { titel: 'Landeshauptstadt Saarbrücken: Zahlen und Stadtgeschichte (PDF)', url: 'https://www.saarbruecken.de/media/download-69e22851a8954' }
+    - { titel: 'Digital Learning Lab: Daseinsgrundfunktionen kartieren', url: 'https://digitallearninglab.de/unterrichtsbausteine/daseinsgrundfunktionen-kartieren-mit-umap' }
+    - { titel: 'Spektrum Lexikon der Kartographie: Daseinsgrundfunktion', url: 'https://www.spektrum.de/lexikon/kartographie-geomatik/daseinsgrundfunktion/821' }
 - id: bevoelkerung
   titel: Auf und Ab um eine Million
   begriffe: [Bevölkerungsentwicklung, Geburtendefizit, Zuwanderung, Alterung, Zensus]

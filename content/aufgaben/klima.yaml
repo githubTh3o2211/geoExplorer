@@ -217,3 +217,54 @@ aufgaben:
     bis: Zuletzt
     reihe: ['Die Luft wird etwas wärmer', 'Schnee und Eis schmelzen', 'Dunkles Meer und dunkler Boden liegen frei', 'Die Fläche nimmt mehr Sonnenlicht auf', 'Es wird noch wärmer']
     erklaerung: 'Das ist die Eis-Albedo-Rückkopplung. Sie wirkt auch umgekehrt: Wird es kälter, wächst das Eis und kühlt weiter. Sie ist ein Grund, warum sich die Arktis schneller erwärmt als der Rest der Erde.'
+  - id: humid-arid
+    stufe: 2
+    thema: klimadiagramm
+    art: wahl
+    frage: 'Im Klimadiagramm steht für einen Monat: 20 Grad und 25 Millimeter Niederschlag. Ist der Monat feucht oder trocken?'
+    antworten:
+      - { text: 'Trocken, denn 25 ist weniger als 40', richtig: true }
+      - { text: 'Feucht, denn 25 ist mehr als 20', warum: 'Verglichen wird nicht Zahl mit Zahl. 10 Grad entsprechen 20 Millimetern, die Temperatur muss also verdoppelt werden.' }
+      - { text: 'Feucht, denn es hat ja geregnet', warum: 'Etwas Regen genügt nicht. Entscheidend ist, ob mehr fällt, als bei dieser Wärme verdunsten kann.' }
+      - { text: 'Das hängt davon ab, wie es im Vormonat war', warum: 'Das Verfahren betrachtet jeden Monat für sich.' }
+    erklaerung: 'Bei 20 Grad liegt die Grenze bei 40 Millimetern. 25 Millimeter liegen darunter, die blaue Linie verläuft also unter der roten.'
+  - id: jahresamplitude
+    stufe: 2
+    thema: kontinentalitaet
+    art: zahl
+    frage: 'In Irkutsk sind es im kältesten Monat im Mittel −20 Grad, im wärmsten 18 Grad. Wie groß ist die Jahresamplitude?'
+    loesung: 38
+    toleranz: 0
+    einheit: 'Grad'
+    erklaerung: '18 minus −20 ergibt 38. In Dublin sind es nur 10 Grad. Irkutsk liegt weit im Inneren des Kontinents, dort fehlt der Ausgleich durch das Meer.'
+  - id: hurrikan-tornado
+    stufe: 2
+    thema: wirbelstuerme
+    art: wahl
+    frage: 'Ein Hurrikan trifft auf Land. Warum wird er dort schwächer?'
+    antworten:
+      - { text: 'Ihm fehlt das warme Wasser als Energiequelle', richtig: true }
+      - { text: 'Der Boden saugt den Wind auf', warum: 'Reibung bremst den Wind, aber aufgesaugt wird er nicht. Wichtiger ist, dass der Nachschub an Wasserdampf fehlt.' }
+      - { text: 'An Land gibt es keine Corioliskraft', warum: 'Die Corioliskraft wirkt überall außer genau am Äquator, über Land genauso wie über dem Meer.' }
+      - { text: 'Er verwandelt sich in viele kleine Tornados', warum: 'Am Rand können Tornados entstehen. Der Sturm löst sich aber nicht in sie auf.' }
+    erklaerung: 'Die Energie eines Hurrikans stammt aus dem Wasserdampf, der über warmem Meer verdunstet. An Land versiegt diese Quelle, und Reibung bremst den Wind.'
+  - id: kaskaden
+    stufe: 2
+    thema: klima-usa
+    art: folge
+    frage: 'Feuchte Luft weht vom Pazifik über das Gebirge in Washington. Bringe die Schritte in die richtige Reihenfolge.'
+    von: 'Zuerst'
+    bis: 'Zuletzt'
+    reihe: ['Westwind bringt feuchte Meeresluft an die Küste', 'Die Luft steigt am Gebirge auf und kühlt ab', 'Wolken bilden sich, auf der Luvseite regnet es viel', 'Die Luft sinkt auf der Leeseite und erwärmt sich', 'Hinter dem Gebirge bleibt es trocken']
+    erklaerung: 'An der Küste fallen mehr als 2.000 Millimeter im Jahr, hinter dem Gebirge nur gut ein Zehntel davon. Das Trockengebiet im Lee heißt Regenschatten.'
+  - id: china-regen
+    stufe: 1
+    thema: klima-china
+    art: zuordnung
+    frage: 'Ordne den Städten den Niederschlag im Jahr zu.'
+    paare:
+      - ['Guangzhou, Südküste', '2.130 Millimeter']
+      - ['Schanghai, Ostküste', '1.450 Millimeter']
+      - ['Peking, Norden', '550 Millimeter']
+      - ['Ürümqi, Nordwesten', '300 Millimeter']
+    erklaerung: 'Der Sommermonsun bringt feuchte Luft vom Meer. Guangzhou liegt im Süden nah an der Küste, Ürümqi weit im Nordwesten, wohin kaum etwas davon gelangt.'

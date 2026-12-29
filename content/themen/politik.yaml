@@ -121,6 +121,17 @@
   quellen:
     - { titel: 'Natural Earth: Umgang mit umstrittenen Grenzen', url: https://www.naturalearthdata.com/about/disputed-boundaries-policy/ }
     - { titel: 'CShapes 2.0, ETH Zürich', url: https://icr.ethz.ch/data/cshapes/ }
+- id: afrikabilder
+  titel: 'Welches Bild hast du von Afrika?'
+  begriffe: ['Afrikabild', 'Stereotyp', 'Perspektive', 'Kolonialismus', 'Eurozentrismus', 'Vielfalt']
+  einfach: 'Viele denken bei Afrika an Hunger, Krieg oder wilde Tiere. Der Erdteil hat aber 54 Länder, große Städte, Hunderte Sprachen und sehr verschiedene Landschaften. Ein einziges Bild passt nicht.'
+  text: 'Bilder im Kopf entstehen aus Nachrichten, Spendenplakaten, Filmen und Schulbüchern. Oft erscheint Afrika darin als ein einziger Krisenort oder als Safaripark. Beides lässt das meiste weg, vor allem den Alltag. Der Kontinent ist über 30 Millionen Quadratkilometer groß, auf vielen Weltkarten sieht er zu klein aus. Menschen sprechen dort Hunderte Sprachen. Zwischen Kairo, Lagos, einem Dorf im Hochland von Äthiopien und einem Weingut am Kap liegen Welten. Das Bild vom Kontinent ohne Geschichte stammt aus der Kolonialzeit und sollte die Eroberung rechtfertigen. Armut und Kriege gibt es, sie sind aber nicht überall und haben Ursachen. Frage bei jedem Bild: Wer hat es gemacht, für wen und wozu? Was ist nicht zu sehen? Würde man so auch über Europa sprechen?'
+  zeige: { text: Staaten der Afrikanischen Union, feld: bund, bund: au }
+  verweis: { text: 'Wie Kartenentwürfe Größen verzerren', pfad: '/quiz/kartenkunde' }
+  quellen:
+    - { titel: 'bpb: Den kolonialen Blick überwinden', url: 'https://www.bpb.de/shop/zeitschriften/apuz/277735/den-kolonialen-blick-ueberwinden/' }
+    - { titel: 'bpb: Ein Afrika gibt es nicht', url: 'https://www.bpb.de/shop/zeitschriften/izpb/afrika-schwerpunktthemen-303/7929/ein-afrika-gibt-es-nicht/' }
+    - { titel: 'bpb: Unser Bild von Afrika', url: 'https://www.bpb.de/shop/lernen/themenblaetter/36696/unser-bild-von-afrika' }
 - id: raumkonzepte
   titel: Vier Blicke auf denselben Raum
   begriffe: [Raumkonzepte, Containerraum, Beziehungsraum, Wahrnehmungsraum, konstruierter Raum, Wardenga, Raumanalyse]

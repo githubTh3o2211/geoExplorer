@@ -29,6 +29,28 @@
   verweis: { text: Dem Weg eines Regentropfens folgen, pfad: '/wasser' }
   quellen:
     - { titel: 'Umweltbundesamt: Flüsse', url: https://www.umweltbundesamt.de/themen/wasser/fluesse }
+- id: alpen
+  titel: 'Die Alpen, ein junges Hochgebirge'
+  begriffe: ['Alpen', 'Hochgebirge', 'Zugspitze', 'Lawine', 'Mure', 'Bergsturz', 'Permafrost', 'Höhenstufen', 'Schutzwald']
+  einfach: 'In den Alpen wird es nach oben immer kälter. Unten wächst Wald, darüber liegen Wiesen, ganz oben Fels und Eis. Die steilen Hänge sind gefährlich, weil Schnee, Schlamm und Steine abrutschen können.'
+  text: 'Deutschland hat nur am Südrand Anteil an den Alpen, mit der Zugspitze als höchstem Berg. Im ganzen Gebirge leben fast 15 Millionen Menschen, vor allem in den Tälern. Mit der Höhe sinkt die Temperatur, darum folgen Laubwald, Nadelwald, Matten, Fels und Eis aufeinander. Steile Hänge bringen Gefahren. Lawinen sind abrutschende Schneemassen. Muren sind Ströme aus Schlamm und Geröll, die nach starkem Regen oder bei Schneeschmelze ins Tal schießen. In den Alpen war es 1991 bis 2020 rund 2 Grad wärmer als im späten 19. Jahrhundert. Gletscher schmelzen, und Permafrost, der Fels zusammenhält, taut. Felsstürze werden dadurch häufiger. Bergwald, Verbauungen am Hang und Warndienste schützen Orte und Straßen, ganz sicher machen sie das Gebirge nicht.'
+  zeige: { text: Der deutsche Alpenrand, feld: hoehe, ebene: kreise, ort: [11.1, 47.55, 8.5], lagen: 'gewaesser,landschaften,orte' }
+  verweis: { text: 'Höhenstufen selbst ansehen', pfad: '/leben#hoehenstufen' }
+  quellen:
+    - { titel: 'Deutscher Alpenverein: Klimakrise im Alpenraum', url: 'https://www.alpenverein.de/artikel/die-klimakrise-im-alpenraum_f31acb6e-6397-4c12-a81f-41fc2c613861' }
+    - { titel: 'Schweizer Bundesamt für Umwelt: Instabiler Permafrost', url: 'https://www.bafu.admin.ch/de/instabiler-permafrost-fuehrt-zu-haeufigeren-bergstuerzen' }
+    - { titel: 'WSL-Institut für Schnee- und Lawinenforschung: Lawinen', url: 'https://www.slf.ch/de/lawinen/' }
+    - { titel: 'Alpenkonvention: Alpenzustandsbericht (PDF)', url: 'https://www.alpconv.org/fileadmin/user_upload/Publications/RSA/RSA10_DE_web.pdf' }
+- id: kueste
+  titel: 'Nordsee, Ostsee und Wattenmeer'
+  begriffe: ['Nordsee', 'Ostsee', 'Wattenmeer', 'Watt', 'Priel', 'Gezeiten', 'Tidenhub', 'Deich', 'Hallig', 'Warft', 'Sturmflut']
+  einfach: 'An der Nordsee kommt und geht das Wasser zweimal am Tag. Bei Ebbe kann man über den Meeresboden laufen, das ist das Watt. Deiche schützen das flache Land vor Sturmfluten.'
+  text: 'An der Nordsee schwankt der Wasserstand deutlich im Takt der Gezeiten. Die Ostsee ist fast ein Binnenmeer, dort ist davon kaum etwas zu merken. Vor der flachen Nordseeküste fällt bei Ebbe das Watt trocken. Das Wattenmeer von den Niederlanden bis Dänemark ist mit gut 11.400 Quadratkilometern Weltnaturerbe. Rund 10.000 Arten leben dort, und 10 bis 12 Millionen Zugvögel machen im Jahr Rast. Vor Nordfriesland liegen zehn Halligen, kleine Inseln, die bei Sturmflut überspült werden. Die Häuser stehen auf aufgeschütteten Hügeln, den Warften. Auf dem Festland schützen Deiche das tiefe Land, in Schleswig-Holstein sind es 433 Kilometer Landesschutzdeich. Steigt der Meeresspiegel, laufen Sturmfluten höher auf. Dann müssen Deiche verstärkt werden, und das Watt kann nur bestehen, wenn genug Schlick und Sand nachkommen.'
+  zeige: { text: Nordfriesisches Wattenmeer, ort: [8.7, 54.55, 9], lagen: 'gewaesser,orte,schutz' }
+  verweis: { text: 'Wie Ebbe und Flut entstehen', pfad: '/ozeane#gezeiten' }
+  quellen:
+    - { titel: 'Land Schleswig-Holstein: Wattenmeer', url: 'https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/landschaft-natur/wattenmeer' }
+    - { titel: 'Umweltbundesamt: Küstenschutz', url: 'https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/kuesten-meeresschutz/km-i-2/indikator' }
 - id: klima
   titel: Warum es im Osten trockener ist
   begriffe: [Übergangsklima, maritim, kontinental, Steigungsregen, Regenschatten]
@@ -152,6 +174,25 @@
   quellen:
     - { titel: 'Eurostat: Erwerbstätige nach Wirtschaftsbereichen in den Kreisen', url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3empers/default/table?lang=de }
     - { titel: 'Eurostat: Bruttoinlandsprodukt der Kreise', url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3gdp/default/table?lang=de }
+- id: alpentourismus
+  titel: 'Urlaub in den Alpen'
+  begriffe: ['Massentourismus', 'sanfter Tourismus', 'Skigebiet', 'Beschneiung', 'Schneesicherheit', 'Saison']
+  einfach: 'Viele Orte in den Alpen leben von Gästen. Skilifte, Hotels und Straßen brauchen aber viel Platz und Wasser. Weil es wärmer wird, fehlt unten oft der Schnee.'
+  text: 'Der Tourismus brachte Arbeit in Täler, aus denen früher viele wegzogen. Er kostet auch etwas: Pisten und Parkplätze verändern Hänge, an Wochenenden stauen sich Autos, Wohnungen werden teuer. Für Kunstschnee braucht man Wasser, Strom und Kälte. Fachleute rechneten 2013 für Bayern: Mit Beschneiung waren rund 90 Prozent der Skigebiete schneesicher, bei 1,5 Grad mehr wäre es nur noch etwa die Hälfte. Sanfter Tourismus will Natur und Alltag der Menschen schonen, etwa mit Anreise per Bahn, kleinen Betrieben, Wegen statt neuer Lifte und Angeboten für das ganze Jahr. Ein einfacher Ausweg ist das nicht. Wer weniger verdient als mit Skigästen, muss den Unterschied tragen, und auch Wandern und Radfahren stören Wildtiere, wenn sehr viele kommen.'
+  zeige: { text: Oberallgäu und Garmisch, ort: [10.7, 47.5, 9], lagen: 'orte,schutz,bahnen,strassen' }
+  verweis: { text: 'Formen des Tourismus', pfad: '/wirtschaft#tourismusformen' }
+  quellen:
+    - { titel: 'Deutscher Alpenverein: Zukunft des Wintertourismus', url: 'https://www.alpenverein.de/artikel/zukunft-wintertourismus_2bda5aa7-f1d7-471a-975a-64930b2bd44e' }
+    - { titel: 'Deutscher Alpenverein: Klimakrise im Alpenraum', url: 'https://www.alpenverein.de/artikel/die-klimakrise-im-alpenraum_f31acb6e-6397-4c12-a81f-41fc2c613861' }
+- id: haefen
+  titel: 'Hafen Hamburg'
+  begriffe: ['Hamburg', 'Seehafen', 'Container', 'TEU', 'Massengut', 'Stückgut', 'Hinterland', 'Elbe']
+  einfach: 'Hamburg liegt an der Elbe, weit weg vom offenen Meer. Trotzdem fahren große Schiffe bis in die Stadt. Dort werden Container auf Bahn, Lastwagen und kleine Schiffe umgeladen.'
+  text: 'Hamburg hat den größten deutschen Seehafen. 2025 wurden dort 114,6 Millionen Tonnen umgeschlagen, davon 32,4 Millionen Tonnen Massengut wie Erz, Kohle, Öl oder Getreide. Dazu kamen 8,3 Millionen Standardcontainer. Weil Container genormt sind, passen sie auf Schiff, Bahn und Lastwagen, und das Umladen geht schnell. Die Lage im Binnenland verkürzt Wege nach Mittel- und Osteuropa. Dieses Einzugsgebiet nennt man Hinterland. Der Nachteil: Große Schiffe müssen über 100 Kilometer durch die Elbe fahren, die dafür vertieft wurde. Die Vertiefung ist umstritten, denn sie verändert Strömung, Salzgehalt und Lebensräume im Fluss. Hamburg steht im Wettbewerb mit Rotterdam und Antwerpen, die näher am Meer liegen.'
+  zeige: { text: Hafen und Unterelbe, ort: [9.85, 53.6, 9.5], lagen: 'gewaesser,orte,bahnen,strassen' }
+  verweis: { text: 'Seehandel und Engstellen', pfad: '/wirtschaft#seehandel' }
+  quellen:
+    - { titel: 'Hafen Hamburg: Umschlagszahlen 2025', url: 'https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/' }
 - id: karten-pruefen
   titel: Wenn eine Karte in die Irre führt
   begriffe: [Choroplethenkarte, Einpendler, Kartenkritik, Mittelwert]

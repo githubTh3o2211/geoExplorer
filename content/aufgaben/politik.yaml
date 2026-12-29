@@ -157,3 +157,14 @@ aufgaben:
     frage: Zu welchem Raumkonzept passt die Frage?
     paare: [['Welche Böden, Flüsse und Gebäude gibt es hier?', Container], [Wie lange braucht man bis zum nächsten Flughafen?, Beziehungsraum], [Wo fühlen sich Jugendliche in der Stadt unsicher?, Wahrnehmungsraum], [Wer nennt das Viertel einen Problembezirk und warum?, konstruierter Raum]]
     erklaerung: 'Alle vier Fragen gelten demselben Ort. In einer Raumanalyse stellt man sie nacheinander und vergleicht die Antworten.'
+  - id: afrika-bild
+    stufe: 3
+    thema: afrikabilder
+    art: wahl
+    frage: 'Auf einem Spendenplakat sieht man ein weinendes Kind vor einer Lehmhütte, darüber steht „Hilfe für Afrika“. Welche Kritik trifft den Kern?'
+    antworten:
+      - { text: 'Ein einzelnes Bild steht für einen ganzen Kontinent', richtig: true }
+      - { text: 'In Afrika gibt es keine Armut', warum: 'Armut gibt es. Falsch wird das Bild, weil es so tut, als wäre überall alles gleich.' }
+      - { text: 'Spenden sind grundsätzlich schädlich', warum: 'Darum geht es nicht. Die Kritik gilt der Darstellung der Menschen.' }
+      - { text: 'Fotos dürfen auf Plakaten nicht verwendet werden', warum: 'Fotos sind erlaubt. Es kommt darauf an, was sie zeigen und was fehlt.' }
+    erklaerung: 'Das Foto kann echt sein und trotzdem ein schiefes Bild erzeugen. Entscheidend ist, was weggelassen wird und wie der Text verallgemeinert.'

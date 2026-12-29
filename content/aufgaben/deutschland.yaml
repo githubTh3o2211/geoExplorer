@@ -124,3 +124,45 @@ aufgaben:
       - { text: 'Verzerrung durch die Kartenprojektion', warum: 'Eine Projektion verzerrt Flächen oder Winkel auf der Karte. Hier ändern sich die Kennwerte durch die Zusammenfassung zu Gebieten.' }
       - { text: 'Messfehler der Statistikämter', warum: 'Die Daten sind dieselben. Nur ihre Zusammenfassung ist eine andere.' }
     erklaerung: 'Mittelwerte und Zusammenhänge hängen davon ab, wie groß Gebiete sind und wo ihre Grenzen liegen. Große Gebiete mitteln Unterschiede weg, der Zusammenhang wirkt dann oft stärker. Eine Aussage sollte deshalb immer die Ebene nennen.'
+  - id: mure
+    stufe: 2
+    thema: alpen
+    art: wahl
+    frage: 'Nach einem Sommergewitter schießt eine Masse aus Schlamm und Steinen durch ein Bachbett ins Tal. Wie heißt das?'
+    antworten:
+      - { text: 'Mure', richtig: true }
+      - { text: 'Lawine', warum: 'Eine Lawine besteht aus Schnee. Sie kann Steine mitreißen, entsteht aber nicht durch ein Sommergewitter.' }
+      - { text: 'Moräne', warum: 'Eine Moräne ist Schutt, den ein Gletscher abgelagert hat. Sie bewegt sich nicht plötzlich.' }
+      - { text: 'Priel', warum: 'Ein Priel ist ein Wasserlauf im Watt an der Nordsee.' }
+    erklaerung: 'Muren entstehen an steilen Hängen, wenn viel Wasser lockeres Gestein mitreißt. Taut Permafrost, liegt mehr loses Material bereit.'
+  - id: kuestenwoerter
+    stufe: 1
+    thema: kueste
+    art: zuordnung
+    frage: 'Was gehört zusammen?'
+    paare:
+      - ['Watt', 'Meeresboden, der bei Ebbe trocken liegt']
+      - ['Deich', 'Wall, der das Land vor Sturmfluten schützt']
+      - ['Warft', 'Aufgeschütteter Hügel, auf dem Häuser stehen']
+      - ['Priel', 'Wasserlauf im Watt']
+    erklaerung: 'Alle vier Wörter gehören zur Nordseeküste. An der Ostsee gibt es fast keine Gezeiten und deshalb auch kein Watt dieser Art.'
+  - id: schnee-kanone
+    stufe: 3
+    thema: alpentourismus
+    art: wahl
+    frage: 'Ein Skiort auf 1.000 Metern Höhe kauft neue Schneekanonen. Welches Argument spricht am stärksten dagegen, sich auf Dauer darauf zu verlassen?'
+    antworten:
+      - { text: 'Schneekanonen brauchen Kälte, und die wird seltener', richtig: true }
+      - { text: 'Kunstschnee besteht aus Plastik und verschmutzt die Wiesen', warum: 'Kunstschnee ist gefrorenes Wasser. Er ist allerdings dichter und taut später, das verändert die Wiesen.' }
+      - { text: 'Auf Kunstschnee kann man nicht richtig Ski fahren', warum: 'Viele Pisten bestehen längst überwiegend aus Kunstschnee. Fahren lässt es sich darauf gut.' }
+      - { text: 'Gäste kommen nur wegen der Hotels und nicht wegen des Schnees in den Skiort', warum: 'In Skiorten hängt der Winter meist am Schnee. Gerade deshalb ist die Abhängigkeit ein Problem.' }
+    erklaerung: 'Beschneiung verschiebt das Problem. Mit jedem Zehntelgrad gibt es unten weniger kalte Stunden, während Wasser, Strom und Geld weiter gebraucht werden.'
+  - id: massengut-anteil
+    stufe: 2
+    thema: haefen
+    art: zahl
+    frage: '2025 schlug der Hafen Hamburg 114,6 Millionen Tonnen um, davon 32,4 Millionen Tonnen Massengut. Wie viel Prozent sind das?'
+    loesung: 28.3
+    toleranz: 0.5
+    einheit: 'Prozent'
+    erklaerung: '32,4 geteilt durch 114,6 ergibt 0,283. Der größere Teil ist Stückgut, und das steckt fast immer in Containern.'

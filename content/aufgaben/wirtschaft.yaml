@@ -398,3 +398,83 @@ aufgaben:
       - { text: 'Die Landwirtschaft erzeugt zu wenig, um das Land zu ernähren', warum: 'Die Anteile messen Arbeit und Geldwert. Indien führt sogar Getreide aus.' }
       - { text: 'Die Statistik enthält einen Fehler, denn beide Anteile müssten gleich sein', warum: 'Gleich wären sie nur, wenn jede Arbeit gleich viel Wert schaffen würde.' }
     erklaerung: 'Viele kleine Felder, wenig Maschinen und versteckte Arbeitslosigkeit drücken die Leistung je Person. In der Informationstechnik ist es umgekehrt: wenige Menschen, viel Umsatz.'
+  - id: durchschnitt-taeuscht
+    stufe: 3
+    thema: laendergruppen
+    art: wahl
+    frage: 'Die Weltbank zählt ein Land zu den Ländern mit hohem Einkommen. Was darfst du daraus schließen?'
+    antworten:
+      - { text: 'Das mittlere Einkommen je Kopf liegt über einer festen Grenze', richtig: true }
+      - { text: 'Dort gibt es keine Armut mehr', warum: 'Ein Durchschnitt sagt nichts über die Verteilung. Auch in reichen Ländern sind Menschen arm.' }
+      - { text: 'Bildung und Gesundheit sind dort sehr gut', warum: 'Das misst die Weltbank hier nicht. Dafür gibt es etwa den Index der menschlichen Entwicklung.' }
+      - { text: 'Das Land ist hoch industrialisiert', warum: 'Einige reiche Länder leben vor allem von Öl, Finanzen oder Tourismus.' }
+    erklaerung: 'Die Einteilung beruht auf einem Durchschnitt. Für die Verteilung braucht man andere Maße, etwa den Gini-Index oder die Armutsquote.'
+  - id: oda-luecke
+    stufe: 3
+    thema: entwicklungszusammenarbeit
+    art: zahl
+    frage: 'Deutschland gab 2025 rund 29,1 Milliarden Dollar für Entwicklungszusammenarbeit aus, das waren 0,56 Prozent des Nationaleinkommens. Wie viele Milliarden Dollar wären 0,7 Prozent gewesen?'
+    loesung: 36.4
+    toleranz: 0.5
+    einheit: 'Milliarden Dollar'
+    erklaerung: '29,1 geteilt durch 0,56 ergibt 51,96, das ist ein Hundertstel des Nationaleinkommens. Mal 0,7 sind es 36,4 Milliarden Dollar, also gut 7 Milliarden mehr.'
+  - id: handy-lebensweg
+    stufe: 2
+    thema: smartphone
+    art: folge
+    frage: 'Ordne den Lebensweg eines Smartphones.'
+    von: 'Anfang'
+    bis: 'Ende'
+    reihe: ['Erz wird im Bergwerk abgebaut', 'Hütten gewinnen daraus reines Metall', 'Fabriken stellen Chips, Akku und Bildschirm her', 'Das Gerät wird montiert und verschickt', 'Jemand benutzt es einige Jahre', 'Metalle werden aus dem Altgerät zurückgewonnen']
+    erklaerung: 'Die größte Umweltlast fällt an, bevor du das Gerät zum ersten Mal einschaltest. Darum hilft es am meisten, die Nutzung zu verlängern.'
+  - id: digitale-kluft
+    stufe: 2
+    thema: digitalisierung
+    art: wahl
+    frage: 'In armen Ländern nutzen 23 Prozent der Menschen das Internet, in reichen 94. Welche Aussage über die Gründe trifft zu?'
+    antworten:
+      - { text: 'Preis, Strom, Bildung und Sprache spielen mit', richtig: true }
+      - { text: 'Allein fehlende Kabel sind schuld', warum: 'Viele Menschen ohne Internet leben in Gebieten mit Mobilfunk. Gerät oder Tarif sind zu teuer, oder Inhalte in ihrer Sprache fehlen.' }
+      - { text: 'Die Menschen dort haben kein Interesse', warum: 'Das ist ein Vorurteil. Wo Zugang günstig wird, steigt die Nutzung schnell.' }
+      - { text: 'Das Internet ist in den meisten dieser Länder verboten', warum: 'Manche Staaten sperren Dienste zeitweise. Der große Abstand lässt sich damit nicht erklären.' }
+    erklaerung: 'Die Internationale Fernmeldeunion unterscheidet zwischen fehlendem Netz und fehlender Nutzung. Auch wo es Empfang gibt, bleiben viele offline.'
+  - id: usa-china-kopf
+    stufe: 2
+    thema: usa-china
+    art: zahl
+    frage: 'China erwirtschaftete 2025 rund 19,5 Billionen Dollar und hat 1,407 Milliarden Einwohner. Wie viel Dollar sind das je Kopf?'
+    loesung: 13860
+    toleranz: 150
+    einheit: 'Dollar'
+    erklaerung: '19.500 Milliarden geteilt durch 1,407 Milliarden ergibt rund 13.860 Dollar. In den USA sind es rund 90.000, obwohl die gesamte Wirtschaft nur gut anderthalbmal so groß ist.'
+  - id: norilsk-pfaehle
+    stufe: 2
+    thema: sibirien
+    art: wahl
+    frage: 'Warum stehen viele Häuser in Norilsk auf Pfählen über dem Boden?'
+    antworten:
+      - { text: 'Damit ihre Wärme den gefrorenen Boden nicht auftaut', richtig: true }
+      - { text: 'Damit sie vor Hochwasser geschützt sind', warum: 'Pfahlbauten gibt es auch gegen Hochwasser. In Norilsk geht es um den Dauerfrost.' }
+      - { text: 'Damit Autos darunter parken können', warum: 'Dieser Platz bleibt frei, damit kalte Luft hindurchwehen kann.' }
+      - { text: 'Damit Erdbeben sie nicht zerstören', warum: 'Starke Erdbeben sind dort kein Hauptproblem.' }
+    erklaerung: 'Zwischen Haus und Boden weht kalte Luft hindurch. Taut der Dauerfrost doch auf, etwa durch die Erwärmung der Arktis, bekommen Häuser Risse und Leitungen brechen.'
+  - id: almeria-abwaegen
+    stufe: 4
+    thema: almeria
+    art: wahl
+    frage: 'Tomaten aus Almería brauchen im Winter weniger Heizenergie als Tomaten aus beheizten Gewächshäusern bei uns. Welche Schlussfolgerung ist gut begründet?'
+    antworten:
+      - { text: 'Beim Klima können sie besser abschneiden, beim Wasser nicht', richtig: true }
+      - { text: 'Sie sind in jeder Hinsicht nachhaltig', warum: 'Heizenergie ist nur ein Gesichtspunkt. Grundwasser, Plastik und Arbeitsbedingungen gehören dazu.' }
+      - { text: 'Der Transport macht sie immer zur schlechtesten Wahl', warum: 'Der Lastwagen verursacht oft weniger Treibhausgase als ein mit Gas beheiztes Gewächshaus.' }
+      - { text: 'Ein Vergleich ist grundsätzlich unmöglich', warum: 'Ökobilanzen vergleichen genau so etwas. Man muss nur sagen, welche Größen man betrachtet.' }
+    erklaerung: 'Ein einzelnes Maß entscheidet nicht über Nachhaltigkeit. Am günstigsten für die Umwelt ist oft Gemüse, das bei uns gerade Saison hat.'
+  - id: rumaenien-kaufkraft
+    stufe: 2
+    thema: europa-gefaelle
+    art: zahl
+    frage: '2025 kam Rumänien nach Kaufkraft auf 32.353 Einheiten je Kopf, die EU im Mittel auf 41.566. Wie viel Prozent des EU-Mittels sind das?'
+    loesung: 77.8
+    toleranz: 0.6
+    einheit: 'Prozent'
+    erklaerung: '32.353 geteilt durch 41.566 ergibt 0,778. Solche Prozentwerte entscheiden mit, welche Regionen besonders viel EU-Förderung bekommen.'

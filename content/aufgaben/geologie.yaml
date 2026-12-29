@@ -343,3 +343,23 @@ aufgaben:
     toleranz: 0.1
     einheit: Meter
     erklaerung: '5 Kubikkilometer geteilt durch 2.570 Quadratkilometer sind 0,00195 Kilometer, also 1,95 Meter. Als lockere Asche und Bims wäre die Schicht mehrmals so hoch, weil zwischen den Teilchen viel Luft ist.'
+  - id: schalen-ordnen
+    stufe: 1
+    thema: schalenbau
+    art: folge
+    frage: 'Du bohrst in Gedanken von der Oberfläche bis zur Mitte der Erde. In welcher Reihenfolge kommst du durch die Schichten?'
+    von: 'Außen'
+    bis: 'Innen'
+    reihe: ['Erdkruste', 'Oberster, starrer Mantel', 'Asthenosphäre', 'Unterer Mantel', 'Flüssiger äußerer Kern', 'Fester innerer Kern']
+    erklaerung: 'In Wirklichkeit kam noch keine Bohrung durch die Kruste. Den Aufbau kennt man aus Erdbebenwellen.'
+  - id: fruehwarnung
+    stufe: 2
+    thema: leben-mit-erdbeben
+    art: wahl
+    frage: 'Wie kann eine Erdbeben-Frühwarnung funktionieren, wenn sich Beben nicht vorhersagen lassen?'
+    antworten:
+      - { text: 'Sie meldet ein Beben, das schon begonnen hat', richtig: true }
+      - { text: 'Sie berechnet einige Tage vorher Ort und Uhrzeit', warum: 'Das kann bisher niemand. Möglich sind nur Wahrscheinlichkeiten über viele Jahre.' }
+      - { text: 'Sie beobachtet, ob Tiere unruhig werden', warum: 'Dafür gibt es keinen zuverlässigen Beleg.' }
+      - { text: 'Sie verhindert, dass sich die Platten bewegen', warum: 'Plattenbewegungen lassen sich nicht aufhalten.' }
+    erklaerung: 'Die Warnung läuft fast mit Lichtgeschwindigkeit, die zerstörerischen Wellen nur wenige Kilometer in der Sekunde. Je weiter weg, desto mehr Zeit bleibt.'
