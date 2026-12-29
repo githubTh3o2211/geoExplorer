@@ -1,6 +1,163 @@
 # Abgleich mit Lehrplänen für Erdkunde im Saarland. Die Inhalte stehen in eigenen Worten, maßgeblich ist der Plan selbst.
 # stand: da = Text und Belege decken den Inhalt ab, teils = ein genannter Teil fehlt, fehlt = nichts vorhanden.
 # Bei „teils“ und „fehlt“ sagt `luecke`, was fehlt. `pfade` führen zu Seiten, Themen, Quiz und Simulationen.
+- id: klasse-5
+  titel: Klasse 5
+  klasse: die fünfte Klasse am Gymnasium
+  stand: Lehrplan Erdkunde von 2023 mit Änderungen vom Juli 2024
+  beleg: { titel: 'Bildungsserver Saarland: Lehrpläne Gymnasium, Erdkunde Klasse 5', url: 'https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gymnasium.lehrplaene' }
+  felder:
+    - id: k5-karten
+      titel: 'Sich orientieren mit Atlas und Karten'
+      umfang: rund 40 % der Zeit
+      inhalte:
+        - { text: 'Womit sich Erdkunde beschäftigt und wie man arbeitet', stand: da, pfade: ['/karten#geographie', '/karten#material-auswerten'] }
+        - { text: 'Gestalt der Erde und ihre Stellung im Weltall', stand: da, pfade: ['/karten#erde-im-weltall', { text: 'Globus', pfad: '/globus' }] }
+        - { text: 'Kontinente und Ozeane', stand: da, pfade: [{ text: 'Kontinente', pfad: '/kontinente' }, '/quiz/kontinente', '/ozeane#weltmeer', { text: 'Globus', pfad: '/globus' }] }
+        - { text: 'Himmelsrichtungen', stand: da, pfade: ['/karten#himmelsrichtungen', '/quiz/kartenkunde'] }
+        - { text: 'Was eine Karte ist und wie sie entsteht, Legende und Signaturen', stand: da, pfade: ['/karten#was-ist-eine-karte', '/karten', '/karten#digitale-karten'] }
+        - { text: 'Physische und thematische Karten', stand: da, pfade: ['/karten#kartenarten', { text: 'Bevölkerungsdichte auf der Weltkarte', pfad: '/karte?wert=dichte' }] }
+        - { text: 'Farbstufen, Höhenlinien und Höhenprofil', stand: da, pfade: ['/karten#hoehenlinien', { text: 'Höhenprofil am Schaumberg zeichnen', pfad: '/karten?blatt=schaumberg' }] }
+        - { text: 'Maßstab, Maßstabsleiste und Luftlinie', stand: da, pfade: ['/karten#massstab', '/quiz/kartenkunde'] }
+        - { text: 'Mit dem Atlas arbeiten: Register und Planquadrate', stand: teils, pfade: ['/karten#gradnetz', { text: 'Alle Länder', pfad: '/laender' }], luecke: 'Register und Planquadrate. Das übst du am besten mit dem gedruckten Atlas.' }
+    - id: k5-deutschland
+      titel: 'Deutschland und seine Großlandschaften'
+      umfang: rund 50 % der Zeit
+      inhalte:
+        - { text: 'Großlandschaften, Mittelgebirge und Flüsse', stand: da, pfade: ['/deutschland#naturraeume', '/deutschland#fluesse', '/quiz/gelaende?bereich=deutschland'] }
+        - { text: 'Bundesländer, Landeshauptstädte und große Städte', stand: da, pfade: ['/deutschland#verwaltung', '/politik#gliederung', '/quiz/staedte'] }
+        - { text: 'Das Saarland: Erhebungen, Flüsse und Städte', stand: da, pfade: ['/saarland#landschaften', '/saarland#saarschleife', '/saarland#siedlung', '/saarland', '/karten'] }
+        - { text: 'Wetter und Klima, Klimawerte aus der Heimat', stand: da, pfade: ['/klima#wetter-und-klima', '/klima#klimadiagramm', '/deutschland#klima'] }
+        - { text: 'Stadt und Land im Vergleich', stand: da, pfade: ['/deutschland#stadt-und-land', '/bevoelkerung#stadtbegriff', '/bevoelkerung#laendliche-raeume'] }
+        - { text: 'Die Landeshauptstadt und die Daseinsgrundfunktionen', stand: da, pfade: ['/saarland#landeshauptstadt', { text: 'Saarbrücken in der Kartenwerkstatt', pfad: '/karten?blatt=saarbruecken' }] }
+        - { text: 'Wirtschaftssektoren im Wandel, etwa im Saarland', stand: da, pfade: ['/wirtschaft#sektoren', '/saarland#kohle-und-stahl', '/saarland#wirtschaft-heute'] }
+        - { text: 'Nationalpark und Biosphärenreservat', stand: da, pfade: ['/saarland#schutzgebiete', '/deutschland#schutzgebiete'] }
+        - { text: 'Wahlthema Alpen: Naturraum, Gefahren, Höhenstufen, Tourismus, Klimawandel', stand: da, pfade: ['/deutschland#alpen', '/deutschland#alpentourismus', '/leben#hoehenstufen', '/simulation/gletscherschmelze'] }
+        - { text: 'Wahlthema Küste: Gezeiten, Watt, Deiche, Häfen, Fischerei, Klimawandel', stand: da, pfade: ['/deutschland#kueste', '/deutschland#haefen', '/ozeane#gezeiten', '/ozeane#kuestenschutz', '/ozeane#fischerei', '/simulation/meeresspiegel'] }
+    - id: k5-metropolen
+      titel: 'Leben in europäischen Metropolen'
+      umfang: rund 10 % der Zeit
+      inhalte:
+        - { text: 'Topographie Europas: Länder, Hauptstädte, Flüsse, Gebirge', stand: da, pfade: ['/quiz/laender?bereich=europa', '/quiz/staedte?bereich=europa', '/quiz/gelaende?bereich=europa', '/quiz/hauptstaedte?bereich=europa'] }
+        - { text: 'Was eine Metropole ausmacht: Berlin, London, Paris', stand: da, pfade: ['/bevoelkerung#metropolen-europa', '/bevoelkerung#global-city'] }
+        - { text: 'Folgen für die Umwelt und Lösungen', stand: da, pfade: ['/bevoelkerung#metropolen-europa', '/bevoelkerung#stadtklima', '/bevoelkerung#nachhaltige-stadt', '/simulation/stadtentwicklung'] }
+
+- id: klasse-7
+  titel: Klasse 7
+  klasse: die siebte Klasse am Gymnasium
+  stand: Lehrplan Erdkunde von 2023 mit Änderungen vom Juli 2024
+  beleg: { titel: 'Bildungsserver Saarland: Lehrpläne Gymnasium, Erdkunde Klasse 7', url: 'https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gymnasium.lehrplaene' }
+  felder:
+    - id: k7-raster
+      titel: 'Sich auf der Erde orientieren'
+      umfang: rund 25 % der Zeit
+      inhalte:
+        - { text: 'Topographie der Erde', stand: da, pfade: ['/quiz/laender?bereich=welt', '/quiz/gelaende?bereich=welt', '/quiz/kontinente', { text: 'Globus', pfad: '/globus' }] }
+        - { text: 'Gradnetz und Ortsbestimmung', stand: da, pfade: ['/karten#gradnetz', '/quiz/koordinaten', { text: 'Globus', pfad: '/globus' }] }
+        - { text: 'Tag und Nacht, Drehung der Erde', stand: da, pfade: ['/karten#tag-und-nacht'] }
+        - { text: 'Jahreszeiten und Beleuchtungszonen', stand: da, pfade: ['/klima#jahreszeiten', '/simulation/klimazonen'] }
+        - { text: 'Klimadiagramme lesen und zeichnen', stand: teils, pfade: ['/klima#klimadiagramm', '/quiz/klimadiagramme', '/klima'], luecke: 'Das Zeichnen von Hand. Die Werte dafür liefert die Klimaseite für jeden Ort.' }
+        - { text: 'Solare und thermische Klimazonen', stand: da, pfade: ['/klima#ursachen-klimazonen', '/klima#klimazonen', '/klima#klimaklassifikation', '/simulation/klimazonen'] }
+    - id: k7-tropen
+      titel: 'Die tropische Zone'
+      umfang: rund 50 % der Zeit
+      inhalte:
+        - { text: 'Bilder von Afrika hinterfragen', stand: da, pfade: ['/politik#afrikabilder', '/karten#kartenarten', '/politik#entkolonialisierung'] }
+        - { text: 'Regen- und Trockenzeiten: Zenitstand, Passat und innertropische Konvergenzzone', stand: da, pfade: ['/klima#passatkreislauf', '/klima#tropenklima', '/klima#regenarten', { text: 'Niederschlag in Afrika im Juli', pfad: '/klima?feld=p&monat=7' }] }
+        - { text: 'Tropischer Regenwald: Aufbau, Nährstoffkreislauf, Nutzung', stand: da, pfade: ['/leben#naehrstoffkreislauf', '/leben#artenvielfalt', '/leben#wanderfeldbau'] }
+        - { text: 'Feucht-, Trocken- und Dornstrauchsavanne', stand: da, pfade: ['/leben#savannen', '/leben#klima-und-pflanzen'] }
+        - { text: 'Wüste: Formen und Leben', stand: da, pfade: ['/geologie#wuesten', '/geologie#wuestentypen', '/geologie#duenen'] }
+        - { text: 'Zerstörung des Regenwalds und nachhaltige Entwicklung', stand: da, pfade: ['/leben#regenwaldverlust', '/leben#nachhaltigkeit', '/leben#agroforst', '/leben#palmoel'] }
+        - { text: 'Wahlthema Desertifikation', stand: da, pfade: ['/wasser#desertifikation', '/wasser#syndromansatz'] }
+        - { text: 'Wahlthema Wasser in der Wüste, etwa Dubai', stand: da, pfade: ['/wasser#wuestenstadt', '/wasser#bewaesserung', '/wirtschaft#golfstaaten'] }
+    - id: k7-norden
+      titel: 'Von den Subtropen bis zur Polarzone'
+      umfang: rund 25 % der Zeit
+      inhalte:
+        - { text: 'Klima Eurasiens von Nord nach Süd und von West nach Ost', stand: da, pfade: ['/klima#kontinentalitaet', '/klima#mittelmeerklima', '/klima#klimazonen'] }
+        - { text: 'Vegetationszonen', stand: da, pfade: ['/leben#klima-und-pflanzen', '/leben', '/leben#anbaugrenzen'] }
+        - { text: 'Wahlthema Sibirien: Leben und Wirtschaften in der Kälte', stand: da, pfade: ['/wirtschaft#sibirien', '/geologie#permafrost'] }
+        - { text: 'Wahlthema Almería: Gemüse aus dem Trockenraum', stand: da, pfade: ['/wirtschaft#almeria', '/wasser#bewaesserung'] }
+
+- id: klasse-8
+  titel: Klasse 8
+  klasse: die achte Klasse am Gymnasium
+  stand: Lehrplan Erdkunde von 2024
+  beleg: { titel: 'Bildungsserver Saarland: Lehrpläne Gymnasium, Erdkunde Klasse 8', url: 'https://www.saarland.de/mbk/DE/portale/bildungsserver/schulen-und-bildungswege/lehrplaene/lehrplaene.allgemeinbildende/gymnasium.lehrplaene' }
+  felder:
+    - id: k8-natur
+      titel: 'USA oder China: Naturraum'
+      umfang: rund 30 % der Zeit
+      inhalte:
+        - { text: 'USA: Großlandschaften, Temperatur und Niederschlag, Luv und Lee', stand: da, pfade: ['/klima#klima-usa', '/klima#regenarten', { text: 'USA', pfad: '/land/USA' }] }
+        - { text: 'USA: Tornados und Hurrikane', stand: da, pfade: ['/klima#wirbelstuerme', '/klima#extremwetter'] }
+        - { text: 'China: Großlandschaften, Niederschlag und Monsun', stand: da, pfade: ['/klima#klima-china', '/klima#monsun', { text: 'China', pfad: '/land/CHN' }] }
+    - id: k8-mensch
+      titel: 'USA und China: Städte und Wirtschaft'
+      umfang: rund 30 % der Zeit
+      inhalte:
+        - { text: 'Stadt und Verstädterung mit ihren Folgen', stand: da, pfade: ['/bevoelkerung#staedte-usa-china', '/bevoelkerung#verstaedterung', '/bevoelkerung#stadt-umland', '/bevoelkerung#megastaedte'] }
+        - { text: 'Nachhaltige Stadt und Smart City', stand: da, pfade: ['/bevoelkerung#nachhaltige-stadt', '/bevoelkerung#leitbilder', '/simulation/stadtentwicklung'] }
+        - { text: 'Wirtschaftsleistung, Pro-Kopf-Werte und Sektoren', stand: da, pfade: ['/wirtschaft#wohlstand', '/wirtschaft#sektoren', { text: 'USA und China vergleichen', pfad: '/vergleich?laender=USA,CHN' }] }
+        - { text: 'Rolle in der Weltwirtschaft, Neue Seidenstraße', stand: da, pfade: ['/wirtschaft#usa-china', '/wirtschaft#seehandel', '/wirtschaft#freihandel'] }
+    - id: k8-endogen
+      titel: 'Kräfte aus dem Erdinneren'
+      umfang: rund 30 % der Zeit
+      inhalte:
+        - { text: 'Schalenbau der Erde, Lithosphäre und Asthenosphäre', stand: da, pfade: ['/geologie#schalenbau'] }
+        - { text: 'Plattentektonik und ihr Antrieb', stand: da, pfade: ['/geologie#plattentektonik', '/geologie#kontinentaldrift', '/simulation/plattentektonik'] }
+        - { text: 'Plattengrenzen und das Relief, das dort entsteht', stand: da, pfade: ['/geologie#spreizung', '/geologie#subduktion', '/geologie#gebirgsbildung', '/geologie#transform'] }
+        - { text: 'Wahlthema Vulkanismus und Leben am Vulkan', stand: da, pfade: ['/geologie#vulkanismus', '/geologie#leben-am-vulkan', '/geologie#ausbruchsarten', '/simulation/vulkanausbruch'] }
+        - { text: 'Wahlthema Erdbeben und Leben in einer Erdbebenregion', stand: da, pfade: ['/geologie#erdbeben', '/geologie#leben-mit-erdbeben', '/simulation/erdbebenwellen'] }
+    - id: k8-aktuell
+      titel: 'Aktuelle Themen'
+      umfang: rund 10 % der Zeit
+      inhalte:
+        - { text: 'Ein aktuelles Ereignis mit räumlichem Bezug untersuchen', stand: teils, pfade: ['/karten#raumanalyse', '/karten#material-auswerten', '/politik#raumkonzepte'], luecke: 'Aktuelle Ereignisse selbst. Vorhanden sind nur Methode und Hintergrund.' }
+        - { text: 'Aktuelle Meldungen und Quellen auswählen', stand: fehlt, luecke: 'Tagesaktuelle Inhalte sind nicht vorgesehen, weil die Anwendung ohne Datenabruf aus dem Netz arbeitet.' }
+
+- id: klasse-10
+  titel: Klasse 10
+  klasse: die zehnte Klasse am Gymnasium
+  stand: Lehrplan Erdkunde von 2024
+  beleg: { titel: 'Ministerium für Bildung und Kultur: Lehrplan Erdkunde Klasse 10 (PDF)', url: 'https://www.saarland.de/SharedDocs/Downloads/DE/mbk/Lehrplaene/Lehrplaene_Gymnasium_neunjaehriges_23/Erdkunde/lp_ek_10_g9_gy.pdf?__blob=publicationFile&v=1' }
+  felder:
+    - id: k10-global
+      titel: 'Globalisierte Lebenswelten'
+      umfang: rund 40 % der Zeit
+      inhalte:
+        - { text: 'Globalisierung, ihre Dimensionen und die Digitalisierung', stand: da, pfade: ['/wirtschaft#globalisierung', '/wirtschaft#digitalisierung'] }
+        - { text: 'Warenströme und Handel', stand: da, pfade: ['/wirtschaft#seehandel', '/wirtschaft#freihandel', '/wirtschaft#verkehr'] }
+        - { text: 'Ein Alltagsprodukt vom Rohstoff bis zur Entsorgung, Global Player', stand: da, pfade: ['/wirtschaft#smartphone', '/wirtschaft#rohstoffe'] }
+        - { text: 'Fairer Handel', stand: da, pfade: ['/leben#palmoel', '/wirtschaft#terms-of-trade'] }
+        - { text: 'HDI und Ländergruppen', stand: da, pfade: ['/wirtschaft#hdi-gini', '/wirtschaft#laendergruppen', { text: 'HDI auf der Weltkarte', pfad: '/karte?wert=hdi' }] }
+        - { text: 'Agenda 2030 und Nachhaltigkeitsziele', stand: da, pfade: ['/wirtschaft#agenda-2030', '/leben#nachhaltigkeit'] }
+        - { text: 'Entwicklungszusammenarbeit Deutschlands und des Saarlandes', stand: da, pfade: ['/wirtschaft#entwicklungszusammenarbeit', { text: 'Benin', pfad: '/land/BEN' }] }
+    - id: k10-ozeane
+      titel: 'Ozeane'
+      umfang: rund 30 % der Zeit
+      inhalte:
+        - { text: 'Gliederung und Relief', stand: da, pfade: ['/ozeane#weltmeer', '/ozeane#meeresboden', '/ozeane#tiefsee'] }
+        - { text: 'Temperatur, Salz und thermohaline Zirkulation', stand: da, pfade: ['/ozeane#umwaelzzirkulation', '/ozeane#schichtung', '/ozeane#salzgehalt', '/ozeane#oberflaechenstroemungen'] }
+        - { text: 'Nutzung: Fischerei, Rohstoffe, Energie, Verkehr, Kreuzfahrt', stand: da, pfade: ['/ozeane#meeresnutzung', '/ozeane#fischerei', '/ozeane#kreuzfahrt'] }
+        - { text: 'Belastung durch Plastik', stand: da, pfade: ['/ozeane#plastik'] }
+        - { text: 'Rolle im Klimasystem und Folgen der Erwärmung', stand: da, pfade: ['/ozeane#klimapuffer', '/ozeane#versauerung', '/ozeane#meeresspiegel', '/simulation/meeresspiegel'] }
+    - id: k10-bevoelkerung
+      titel: 'Bevölkerung'
+      umfang: rund 20 % der Zeit
+      inhalte:
+        - { text: 'Wachstum und Verteilung der Weltbevölkerung', stand: da, pfade: ['/bevoelkerung#weltbevoelkerung', '/bevoelkerung#verteilung', '/bevoelkerung#uebergang', '/simulation/bevoelkerungswachstum'] }
+        - { text: 'Tragfähigkeit und ökologischer Fußabdruck', stand: da, pfade: ['/bevoelkerung#tragfaehigkeit', '/wirtschaft#fussabdruck'] }
+        - { text: 'Grundformen des Altersaufbaus', stand: da, pfade: ['/bevoelkerung#altersformen', '/bevoelkerung#altern'] }
+        - { text: 'Wahlthema Indien', stand: da, pfade: ['/bevoelkerung#indien-bevoelkerung', '/wirtschaft#indien-dienste', { text: 'Indien', pfad: '/land/IND' }] }
+        - { text: 'Wahlthema Australien mit Bevölkerungspolitik', stand: da, pfade: ['/bevoelkerung#australien', { text: 'Australien', pfad: '/land/AUS' }] }
+    - id: k10-aktuell
+      titel: 'Aktuelle Themen'
+      umfang: rund 10 % der Zeit
+      inhalte:
+        - { text: 'Ein aktuelles Ereignis mit räumlichem Bezug untersuchen', stand: teils, pfade: ['/karten#raumanalyse', '/karten#material-auswerten', '/politik#raumkonzepte'], luecke: 'Aktuelle Ereignisse selbst. Vorhanden sind nur Methode und Hintergrund.' }
+        - { text: 'Aktuelle Meldungen und Quellen auswählen', stand: fehlt, luecke: 'Tagesaktuelle Inhalte sind nicht vorgesehen, weil die Anwendung ohne Datenabruf aus dem Netz arbeitet.' }
+
 - id: einfuehrungsphase
   titel: Einführungsphase der Oberstufe
   klasse: das Schuljahr vor den beiden Jahren der Hauptphase
@@ -42,6 +199,90 @@
         - { text: 'Verdichtungsräume sowie Aktiv- und Passivräume in Deutschland und Europa', stand: da, pfade: ['/wirtschaft#aktivraeume', '/deutschland#stadt-und-land', '/deutschland#wirtschaftsraeume', '/saarland#siedlung', '/bevoelkerung#laendliche-raeume', '/bevoelkerung#verteilung'] }
         - { text: 'Fossile und erneuerbare Energieträger, Energiewende', stand: da, pfade: ['/wirtschaft#energiewende', '/wirtschaft#energie', '/wirtschaft#strom'] }
         - { text: 'CO₂-Fußabdruck und ökologischer Fußabdruck', stand: da, pfade: ['/wirtschaft#fussabdruck'] }
+
+- id: grundkurs
+  titel: Grundkurs der Hauptphase
+  klasse: die beiden letzten Schuljahre vor dem Abitur
+  stand: Lehrplan Erdkunde Grundkurs von 2019 in der Fassung von 2020
+  beleg: { titel: 'Ministerium für Bildung und Kultur: Lehrplan Erdkunde Grundkurs', url: 'https://www.saarland.de/SharedDocs/Downloads/DE/mbk/Lehrplaene/Lehrplaene_GOS_ab_2019_2020/Erdkunde/LP_EK_HP_GOS_GK_Stand_2020.html' }
+  felder:
+    - id: gk-grundlagen
+      titel: 'Einführung, Klima und Vegetation'
+      umfang: 18 Stunden
+      inhalte:
+        - { text: 'Teilgebiete der Geographie, Raumanalyse und nachhaltige Entwicklung', stand: da, pfade: ['/karten#geographie', '/karten#raumanalyse', '/leben#nachhaltigkeit'] }
+        - { text: 'Mit Operatoren arbeiten und Material auswerten', stand: da, pfade: ['/karten#material-auswerten'] }
+        - { text: 'Druck- und Windgürtel der Erde', stand: da, pfade: ['/klima#luftdruck-und-wind', '/klima#passatkreislauf', '/klima#jetstream', '/klima#druckgebiete'] }
+        - { text: 'Klimaklassifikation', stand: da, pfade: ['/klima#klimaklassifikation', '/klima#klimazonen', '/simulation/klimazonen', '/quiz/klimadiagramme'] }
+        - { text: 'Vegetationszonen, Anpassung und Anbaugrenzen', stand: da, pfade: ['/leben#klima-und-pflanzen', '/leben#anbaugrenzen', '/leben#naturvegetation', '/leben#savannen'] }
+    - id: gk-tropen
+      titel: 'Die Tropen und Eingriffe des Menschen'
+      umfang: 14 Stunden
+      inhalte:
+        - { text: 'Regenwald und kurzgeschlossener Nährstoffkreislauf', stand: da, pfade: ['/leben#naehrstoffkreislauf', '/leben#artenvielfalt'] }
+        - { text: 'Wanderfeldbau, Plantagen und Agroforstwirtschaft', stand: da, pfade: ['/leben#wanderfeldbau', '/leben#palmoel', '/leben#agroforst'] }
+        - { text: 'Zerstörung des Regenwalds, Ursachen und Folgen', stand: da, pfade: ['/leben#regenwaldverlust', '/leben#waelder'] }
+    - id: gk-arid
+      titel: 'Trockene Räume und Umgang mit Wasser'
+      umfang: 8 Stunden
+      inhalte:
+        - { text: 'Wüstentypen und Trockengrenze', stand: da, pfade: ['/geologie#wuestentypen', '/leben#anbaugrenzen'] }
+        - { text: 'Aralsee: Bewässerung und Versalzung', stand: da, pfade: ['/wasser#aralsee', '/wasser#bewaesserung', '/wasser#syndromansatz'] }
+        - { text: 'Nachhaltig mit Wasser umgehen, virtuelles Wasser', stand: da, pfade: ['/wasser#wasserknappheit', '/wasser#virtuelles-wasser', '/wasser#wuestenstadt'] }
+    - id: gk-wirtschaft
+      titel: 'Wirtschaftsräume im Wandel'
+      umfang: 6 Stunden
+      inhalte:
+        - { text: 'Strukturwandel in einem alten Industrieraum', stand: da, pfade: ['/wirtschaft#ruhrgebiet', '/saarland#kohle-und-stahl', '/saarland#wirtschaft-heute'] }
+        - { text: 'Standortfaktoren, lange Wellen und neue Standorte', stand: da, pfade: ['/wirtschaft#standortfaktoren', '/wirtschaft#lange-wellen', '/wirtschaft#innovationsstandorte', '/wirtschaft#strukturdreieck'] }
+    - id: gk-stadt
+      titel: 'Städte im Wandel'
+      umfang: 8 Stunden
+      inhalte:
+        - { text: 'City und innere Gliederung der Stadt', stand: da, pfade: ['/bevoelkerung#city', '/bevoelkerung#bodenpreise', '/bevoelkerung#stadttypen'] }
+        - { text: 'Suburbanisierung, Segregation und Gentrifizierung', stand: da, pfade: ['/bevoelkerung#stadt-umland', '/bevoelkerung#gentrifizierung', '/simulation/stadtentwicklung'] }
+        - { text: 'Stadtökologie und nachhaltige Stadtentwicklung, etwa Freiburg-Vauban', stand: da, pfade: ['/bevoelkerung#nachhaltige-stadt', '/bevoelkerung#stadtklima', '/bevoelkerung#leitbilder'] }
+    - id: gk-europa
+      titel: 'Unterschiede in Europa'
+      umfang: 6 Stunden
+      inhalte:
+        - { text: 'Ein strukturschwaches und ein strukturstarkes Land vergleichen', stand: da, pfade: ['/wirtschaft#europa-gefaelle', '/wirtschaft#finnland', { text: 'Deutschland, Rumänien und Bulgarien vergleichen', pfad: '/vergleich?laender=DEU,ROU,BGR' }] }
+        - { text: 'Ausgleich durch die Förderung der EU', stand: da, pfade: ['/wirtschaft#regionalfoerderung', '/politik#einigung'] }
+    - id: gk-entwicklung
+      titel: 'Globale Unterschiede in der Entwicklung'
+      umfang: 12 Stunden
+      inhalte:
+        - { text: 'Entwicklung messen: HDI, Gini und Ländergruppen', stand: da, pfade: ['/wirtschaft#hdi-gini', '/wirtschaft#laendergruppen', '/wirtschaft#wohlstand'] }
+        - { text: 'Agenda 2030 und SDG-Index', stand: da, pfade: ['/wirtschaft#agenda-2030'] }
+        - { text: 'Formen des Altersaufbaus und demografischer Übergang', stand: da, pfade: ['/bevoelkerung#altersformen', '/bevoelkerung#uebergang', '/simulation/bevoelkerungswachstum'] }
+        - { text: 'Ursachen ungleicher Entwicklung und Theorien dazu', stand: da, pfade: ['/wirtschaft#entwicklungstheorien', '/wirtschaft#terms-of-trade', '/politik#entkolonialisierung'] }
+    - id: gk-ernaehrung
+      titel: 'Ernährung der Weltbevölkerung'
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Hunger, Mangelernährung und Tragfähigkeit', stand: da, pfade: ['/wirtschaft#versteckter-hunger', '/bevoelkerung#tragfaehigkeit'] }
+        - { text: 'Konventionelle und ökologische Landwirtschaft', stand: da, pfade: ['/wirtschaft#oekolandbau', '/wirtschaft#agrarregionen', '/wirtschaft#landwirtschaft'] }
+        - { text: 'Grüne Revolution, Gentechnik und Landgrabbing', stand: da, pfade: ['/wirtschaft#gruene-revolution', '/wirtschaft#gentechnik', '/wirtschaft#landgrabbing'] }
+    - id: gk-metropolen
+      titel: 'Metropolisierung und Marginalisierung'
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Verstädterung, Megastädte und Global Cities', stand: da, pfade: ['/bevoelkerung#verstaedterung', '/bevoelkerung#megastaedte', '/bevoelkerung#global-city'] }
+        - { text: 'Raumanalyse São Paulo', stand: da, pfade: ['/bevoelkerung#sao-paulo', '/bevoelkerung#wohnen', '/bevoelkerung#vulnerabilitaet'] }
+    - id: gk-tourismus
+      titel: 'Tourismus'
+      umfang: 10 Stunden
+      inhalte:
+        - { text: 'Entwicklung und Formen des Tourismus', stand: da, pfade: ['/wirtschaft#tourismus', '/wirtschaft#tourismusformen'] }
+        - { text: 'Raumanalyse Bali: Massentourismus und Effekte auf die Entwicklung', stand: da, pfade: ['/wirtschaft#tourismusformen', '/politik#raumkonzepte', '/wasser#syndromansatz'] }
+    - id: gk-wahl
+      titel: 'Wahlmodule'
+      umfang: je Modul 6 bis 8 Stunden
+      inhalte:
+        - { text: 'Globalisierung mit Triade und BRICS', stand: da, pfade: ['/wirtschaft#globalisierung', '/wirtschaft#laendergruppen', '/wirtschaft#usa-china', '/politik#buendnisse'] }
+        - { text: 'Nutzung und Gefährdung der Ozeane', stand: da, pfade: ['/ozeane#meeresnutzung', '/ozeane#fischerei', '/ozeane#plastik', '/ozeane#klimapuffer', '/politik#seerecht'] }
+        - { text: 'Migration', stand: da, pfade: ['/bevoelkerung#push-pull', '/bevoelkerung#migration', '/bevoelkerung#flucht', '/bevoelkerung#migrationsfolgen'] }
+        - { text: 'Energie und der Nahe Osten', stand: da, pfade: ['/wirtschaft#reserven-reichweite', '/wirtschaft#oelmacht', '/wirtschaft#golfstaaten', '/wirtschaft#energiewende'] }
 
 - id: leistungskurs
   titel: Leistungskurs der Hauptphase

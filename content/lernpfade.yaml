@@ -97,3 +97,36 @@
     - { text: Was von der Teilung geblieben ist, pfad: /deutschland#ost-west }
     - { text: Wenn eine Karte in die Irre führt, pfad: /deutschland#karten-pruefen }
     - { text: Löse Aufgaben zu Deutschland, pfad: /quiz/deutschland }
+- id: karten-lesen
+  titel: Karten lesen von Anfang an
+  stufe: 1
+  satz: 'Von der Himmelsrichtung bis zum Höhenprofil, mit echten Höhen aus dem Saarland.'
+  schritte:
+    - { text: Wo Norden ist und wie du es findest, pfad: /karten#himmelsrichtungen }
+    - { text: Was auf jede Karte gehört, pfad: /karten#was-ist-eine-karte }
+    - { text: Wie weit es wirklich ist, pfad: /karten#massstab }
+    - { text: Was Höhenlinien verraten, pfad: /karten#hoehenlinien }
+    - { text: Zeichne ein Höhenprofil am Schaumberg, pfad: '/karten?blatt=schaumberg' }
+    - { text: Löse Aufgaben zu Karten, pfad: /quiz/kartenkunde }
+- id: durch-die-tropen
+  titel: Vom Regenwald zur Wüste
+  stufe: 2
+  satz: Eine Reise durch Afrika mit Regenzeiten, Savannen und der Frage nach dem Wasser.
+  schritte:
+    - { text: Welches Bild du von Afrika hast, pfad: /politik#afrikabilder }
+    - { text: Ein Klimadiagramm lesen, pfad: /klima#klimadiagramm }
+    - { text: Warum es Regen- und Trockenzeiten gibt, pfad: /klima#passatkreislauf }
+    - { text: Warum der Regenwald auf armem Boden wächst, pfad: /leben#naehrstoffkreislauf }
+    - { text: Drei Arten von Savanne, pfad: /leben#savannen }
+    - { text: Wenn Land zur Wüste wird, pfad: /wasser#desertifikation }
+    - { text: Löse Aufgaben zu Lebensräumen, pfad: /quiz/leben }
+- id: usa-und-china
+  titel: USA und China vergleichen
+  stufe: 3
+  satz: 'Naturraum, Städte und Wirtschaft zweier Weltmächte.'
+  schritte:
+    - { text: Warum der Westen der USA trocken ist, pfad: /klima#klima-usa }
+    - { text: Chinas drei Stufen und der Monsun, pfad: /klima#klima-china }
+    - { text: Wie die Städte wuchsen, pfad: /bevoelkerung#staedte-usa-china }
+    - { text: Zwei Mächte in der Weltwirtschaft, pfad: /wirtschaft#usa-china }
+    - { text: Vergleiche beide Länder in Zahlen, pfad: '/vergleich?laender=USA,CHN' }

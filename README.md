@@ -8,7 +8,8 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 
 - **Globus** mit Relief über und unter Wasser. Der Meeresspiegel lässt sich von −11 000 bis +80 m verschieben. Dazu kommen Klimazonen, Platten, Erdbeben, Vulkane und ein Höhenprofil entlang jedes Breitenkreises.
 - **Weltkarte** mit 20 Ebenen, drei Kartenbildern, Kugelansicht und räumlichem Gelände. Sie misst Strecken und Flächen auf dem Ellipsoid, zeigt Höhe und Koordinaten, färbt Länder nach Kennzahlen, speichert Punkte und Ansichten und exportiert PNG und GeoJSON.
-- **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und 20 Themen vom Passat bis zum Klimawandel.
+- **Karte und Erde** mit einer Kartenwerkstatt: fünf Blätter aus dem Saarland mit Höhenlinien, Farbstufen, Maßstab, Legende und selbst gezogenem Höhenprofil.
+- **Klima** mit Monatskarten zu Temperatur, Niederschlag, Luftdruck und Wind, Klimadiagrammen für jeden Ort der Erde und 26 Themen vom Passat bis zum Klimawandel.
 - **Geologie** mit Plattengrenzen, Plattenbewegung, Erdbeben und Vulkanen, Schnitten durch Subduktionszonen und dem Aufbau der Erde bis zum Mittelpunkt.
 - **Erdgeschichte** mit Karten der letzten 540 Millionen Jahre. Zu jedem heutigen Ort zeigt sie, wo er damals lag.
 - **Ozeane** mit Wassertemperatur, Salzgehalt, Meeresboden und Strömungen aus Bojendaten. Jede Stelle im Meer zeigt, wie warm und salzig es dort bis in die Tiefe ist.
@@ -21,7 +22,7 @@ Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, O
 - **Saarland** bis zum Ortsteil, mit feinem Relief, Gewässern, Wald, Gewerbe, Bergbau und Verkehr. Der Landkreis St. Wendel und der Bostalsee mit seinen Orten haben eigene Abschnitte.
 - **Simulationen** zu Plattentektonik, Vulkanausbrüchen, Erdbebenwellen, Klimazonen, Treibhauseffekt, Gletschern, Flüssen, Wasserkreislauf, Meeresspiegel, Bevölkerung und Stadtentwicklung: Werte einstellen, abspielen, Ergebnis verfolgen. Jedes Modell nennt seine Gleichungen und Grenzen.
 - **Lernen** in vier Stufen: Länder, Hauptstädte, Flaggen und Umrisse üben, Klimadiagramme deuten, Aufgaben zu jedem Modul lösen. Jede Antwort wird erklärt, Falsches kommt wieder.
-- **Lehrplan** Erdkunde Saarland: Einführungsphase und Leistungskurs Punkt für Punkt mit Themen, Karten und Übungsrunden verknüpft.
+- **Lehrplan** Erdkunde Saarland am Gymnasium: Klassen 5, 7, 8 und 10, Einführungsphase, Grund- und Leistungskurs Punkt für Punkt mit Themen, Karten und Übungsrunden verknüpft.
 - **Länderseiten** für 193 UN-Mitglieder, 2 Beobachterstaaten, Kosovo, Taiwan und 42 Gebiete. Jeder Wert trägt Jahr und Quelle.
 - **Kontinente** in zwei Schwierigkeitsstufen, **Ländervergleich** für bis zu fünf Länder und eine **Suche** nach Ländern, Städten, deutschen Kreisen und Gemeinden, Ortsteilen im Saarland, Gipfeln, Themen und Koordinaten.
 

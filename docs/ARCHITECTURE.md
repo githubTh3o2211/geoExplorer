@@ -23,6 +23,7 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 | `src/leben` | Lebensräume, Klimaraum, Landnutzung, Artenfunde |
 | `src/mensch` | Bevölkerungskarte, Altersaufbau, Städte und Wanderung |
 | `src/wirtschaft` | Wirtschaftskarte mit Verkehrsnetz, Anteile je Jahr als gestapelte Säulen |
+| `src/werkstatt` | Kartenwerkstatt: Höhenlinien, Farbstufen, Maßstab, Höhenprofil |
 | `src/politik` | Mitgliedschaften, Staatsformen, historische Grenzen, Meereszonen, Antarktis |
 | `src/simulation` | Rechenmodelle ohne Oberfläche, in `modelle` ihre Bilder, Regler und Messwerte |
 | `src/lernen` | Aufgabenarten, Quiz aus den Daten, Karteikasten, stumme Karte |
@@ -58,6 +59,8 @@ Zur Laufzeit gibt es einen kleinen Node-Server ohne Abhängigkeiten und eine Rea
 **Plattenbewegung ohne Bezugsplatte.** PB2002 gibt Bewegungen gegenüber der Pazifischen Platte an. Für die Pfeile sind sie so umgerechnet, dass sich die Drehung der gesamten Erdoberfläche aufhebt (No-Net-Rotation). Bewegungen an den Grenzen hängen davon nicht ab.
 
 **Klimazone aus den angezeigten Werten.** Unter jedem Klimadiagramm steht die Zone, die aus genau diesen zwölf Monaten folgt, samt Begründung. Ein Test vergleicht das Verfahren mit der veröffentlichten Karte von Beck et al. Abweichungen entstehen durch Zeitraum, Auflösung und Datengrundlage.
+
+**Kartenwerkstatt ohne Kartenbibliothek.** Die Blätter der Seite Karte und Erde sollen wie eine gedruckte Karte aussehen und einen festen Maßstab haben. `src/werkstatt/blatt.ts` liest deshalb die Höhenkacheln des Saarlands selbst, glättet sie und berechnet Höhenlinien und Profil. Gezeichnet wird auf eine Zeichenfläche mit Schrift als SVG darüber.
 
 **Strömungen gestaucht gezeichnet.** Der Golfstrom ist rund zwanzigmal so schnell wie das offene Meer. Die Teilchen auf der Karte bewegen sich deshalb mit der Wurzel des Tempos, die Richtung bleibt unverändert. Zahlen in Texten und Tabellen sind immer die wahren Werte, die Seite weist darauf hin. `Stroemung` in `src/karte` zeichnet Wind und Meer mit demselben Verfahren.
 

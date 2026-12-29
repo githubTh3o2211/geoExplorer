@@ -12,7 +12,7 @@ export default function Lehrplan() {
   return (
     <div className="seite lernen">
       <header className="block"><h1>Lehrplan Saarland</h1><p className="vorspann">Welche Inhalte des Fachs Erdkunde findest du hier, und was fehlt noch? Zu jedem Themenfeld gibt es Seiten zum Nachlesen und Aufgaben zum Üben.</p>
-        <p>Die Inhalte sind in eigenen Worten zusammengefasst und nicht vom Ministerium geprüft. Im Zweifel gilt der Lehrplan. Für die Klassen 5 bis 9 und für den Grundkurs steht der Abgleich noch aus.</p></header>
+        <p>Die Inhalte sind in eigenen Worten zusammengefasst und nicht vom Ministerium geprüft. Im Zweifel gilt der Lehrplan. Verglichen sind die Pläne des Gymnasiums. Für die Klassen 6 und 9 lag kein Plan für Erdkunde vor. Die Pläne der Gemeinschaftsschule und der Grundschule sind nicht abgeglichen.</p></header>
       {lehrplaene.map((p) => { const z = zaehle(p.felder.flatMap((f) => f.inhalte)), alle = z.da + z.teils + z.fehlt; return (
         <section key={p.id} className="block" id={p.id} aria-labelledby={`h-${p.id}`}><h2 id={`h-${p.id}`}>{p.titel}</h2><p>{p.stand}, für {p.klasse}. <a href={p.beleg.url} target="_blank" rel="noreferrer">Zum Lehrplan</a></p>
           <p>{z.da} von {alle} Inhalten sind vorhanden, {z.teils} teilweise, {z.fehlt} fehlen noch.</p>

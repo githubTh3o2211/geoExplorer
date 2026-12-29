@@ -26,7 +26,7 @@ Diese Datei wird mit \`npm run doku\` aus \`content/lehrplan.yaml\` erzeugt. Än
 
 Die Inhalte sind in eigenen Worten zusammengefasst und nicht vom Ministerium geprüft. „Vorhanden“ heißt, dass Text und Belege den Inhalt abdecken. Es heißt nicht, dass Umfang und Tiefe des Unterrichts erreicht sind.
 
-Noch nicht abgeglichen sind der Grundkurs der Hauptphase, die Klassen 5 bis 9 am Gymnasium, Gesellschaftswissenschaften an der Gemeinschaftsschule und der Sachunterricht der Grundschule.
+Nicht abgeglichen sind die Klassen 6 und 9 am Gymnasium, für die kein Plan für Erdkunde vorlag, Gesellschaftswissenschaften an der Gemeinschaftsschule und der Sachunterricht der Grundschule.
 
 ${plaene.map((p) => `## ${p.titel}\n\n${p.stand}, für ${p.klasse}. Quelle: [${p.beleg.titel}](${p.beleg.url})\n\nVon ${inhalte(p).length} Inhalten sind ${anzahl(inhalte(p), 'da')} vorhanden, ${anzahl(inhalte(p), 'teils')} teilweise, ${anzahl(inhalte(p), 'fehlt')} fehlen.\n\n${p.felder.map((f) => `### ${f.titel} (${f.umfang})\n\n| Inhalt | Stand | Was fehlt |\n|---|---|---|\n${f.inhalte.map((i) => `| ${i.text} | ${STAND[i.stand]} | ${i.luecke ?? ''} |`).join('\n')}\n`).join('\n')}`).join('\n')}`);
 

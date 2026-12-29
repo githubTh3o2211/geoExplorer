@@ -2,6 +2,10 @@
 
 ## Unveröffentlicht
 
+- Lehrplan Saarland: Klassen 5, 7, 8 und 10 am Gymnasium und Grundkurs Inhalt für Inhalt abgeglichen. Nicht abgedeckt sind aktuelle Ereignisse in Klasse 8 und 10, denn die Anwendung enthält keine Nachrichten. Atlasregister und das Zeichnen von Hand gehören auf Papier
+- Neue Seite Karte und Erde mit Kartenwerkstatt: fünf Kartenblätter aus dem Saarland mit echten Höhendaten, Höhenlinien, Farbstufen, Maßstab, Legende und Höhenprofil zwischen zwei Punkten. Dazu zwölf Themen und zehn Aufgaben
+- 31 neue Themen mit je einer Aufgabe: Klimadiagramm, Seeklima und Landklima, Wirbelstürme, Klima der USA und Chinas, Savannen, Alpen, Küste, Hafen Hamburg, Saarbrücken, Altersformen, Metropolen, nachhaltige Stadt, Australien, Ländergruppen, Entwicklungszusammenarbeit, Smartphone, Digitalisierung, Norilsk, Almería, Rumänien, Dubai, Meeresnutzung, Kreuzfahrt, Schalenbau, Leben mit Erdbeben, Afrikabilder und mehr
+- Drei neue Lernpfade: Karten lesen von Anfang an, Vom Regenwald zur Wüste, USA und China vergleichen
 - Simulation Stadtentwicklung: Eine Stadt wächst von 1950 bis 2025, je nach Wohlstand, Auto, Schnellbahn, Baugrenze und Einwohnerzahl. Mit Stadtplan, Schnitt, Wohnkosten und Dichte. Neues Thema zu Bodenpreisen mit drei Aufgaben
 - Behoben: Die Linkprüfung schnitt Adressen am Komma ab
 - Deutschland: Karte der Länder, Kreise und Gemeinden mit 18 Kennwerten aus Zensus 2022, Eurostat, Wetterdienst und amtlichen Geodaten, Vergleich zweier Gebiete mit Zeitreihen, Ranglisten, elf Themen und 13 Aufgaben

@@ -60,13 +60,14 @@
     - { titel: 'Weltbank: Einkommensgruppen im Wandel', url: 'https://blogs.worldbank.org/en/opendata/understanding-country-income--world-bank-group-income-classifica/' }
 - id: agenda-2030
   titel: Die 17 Nachhaltigkeitsziele
-  begriffe: [SDG, Agenda 2030, Sustainable Development Goals, nachhaltige Entwicklung, Vereinte Nationen]
+  begriffe: [SDG, SDG-Index, Agenda 2030, Sustainable Development Goals, nachhaltige Entwicklung, Vereinte Nationen]
   einfach: 'Im Jahr 2015 haben sich alle Staaten der Vereinten Nationen auf 17 Ziele geeinigt. Bis 2030 soll zum Beispiel niemand mehr hungern. Das meiste davon wird wohl nicht rechtzeitig geschafft.'
-  text: 'Die Agenda 2030 verbindet Armut, Bildung, Klima und Wirtschaft in 17 Zielen mit 169 Unterzielen. Neu war, dass sie für alle Länder gelten, nicht nur für arme. Der Bericht von 2026 zieht Bilanz: Fast eine Milliarde Menschen bekam seit 2015 sicheres Trinkwasser, 92 Prozent haben Strom. Doch von 139 Unterzielen mit ausreichenden Daten sind nur 36 Prozent auf Kurs oder kommen mäßig voran, 49 Prozent gehen zu langsam und 15 Prozent sind hinter den Stand von 2015 zurückgefallen. Ziele können sich auch widersprechen, etwa wenn neue Fabriken Arbeit schaffen und das Klima belasten. Rechtlich bindend ist die Agenda nicht.'
+  text: 'Die Agenda 2030 verbindet Armut, Bildung, Klima und Wirtschaft in 17 Zielen mit 169 Unterzielen. Neu war, dass sie für alle Länder gelten, nicht nur für arme. Der Bericht von 2026 zieht Bilanz: Fast eine Milliarde Menschen bekam seit 2015 sicheres Trinkwasser, 92 Prozent haben Strom. Doch von 139 Unterzielen mit ausreichenden Daten sind nur 36 Prozent auf Kurs oder kommen mäßig voran, 49 Prozent gehen zu langsam und 15 Prozent sind hinter den Stand von 2015 zurückgefallen. Der SDG-Index fasst den Stand eines Landes zu einer Zahl bis 100 zusammen. 2026 lagen Finnland, Schweden und Dänemark vorn, Deutschland auf Platz 5. Umweltschäden, die reiche Länder durch Importe anderswo verursachen, treten darin leicht in den Hintergrund. Ziele können sich auch widersprechen, etwa wenn neue Fabriken Arbeit schaffen und das Klima belasten. Rechtlich bindend ist die Agenda nicht.'
   verweis: { text: Zugang zu Trinkwasser weltweit, pfad: '/karte?wert=wasser' }
   quellen:
     - { titel: 'Vereinte Nationen: Pressemitteilung zum SDG-Bericht 2026', url: https://www.un.org/sustainabledevelopment/blog/2026/07/press-release-sdgs-report-2026/ }
     - { titel: 'Vereinte Nationen: Die 17 Ziele', url: https://sdgs.un.org/goals }
+    - { titel: 'Sustainable Development Report 2026: SDG-Index', url: https://dashboards.sdgindex.org/chapters/part-2-the-sdg-index-and-dashboards }
 - id: entwicklungstheorien
   titel: Warum sind Länder unterschiedlich reich?
   begriffe: [Modernisierungstheorie, Dependenztheorie, fragmentierende Entwicklung, Fred Scholz, globale Orte, globalisierte Orte, neue Peripherie, Unterentwicklung]

@@ -113,7 +113,7 @@ describe('Lehrplan', () => {
   const namen = { module: MODULE, simulationen, quiz: [...QUIZ, ...aufgabensaetze] }, felder = lehrplaene.flatMap((p) => p.felder);
   it('verweist nur auf Ziele, die es gibt, und nennt jedes beim Namen', () => {
     expect(new Set(felder.map((f) => f.id)).size).toBe(felder.length);
-    const seiten = new Set(['/karte', '/vergleich', '/globus', ...MODULE.map((m) => m.pfad)]);
+    const seiten = new Set(['/karte', '/vergleich', '/globus', '/kontinente', '/laender', ...MODULE.map((m) => m.pfad)]);
     for (const f of felder) for (const i of f.inhalte) for (const x of i.pfade ?? []) {
       if (typeof x === 'string') { expect(zielname(x, namen), `${f.id}: ${x}`).toBeTruthy(); const [, art, id] = x.split('?')[0].split('/'); if (art === 'quiz') expect(quizVon(id) ?? aufgabensaetze.find((s) => s.id === id), x).toBeTruthy(); continue; }
       const u = new URL(x.pfad, 'http://x'), [, art, id] = u.pathname.split('/'); if (art === 'land') expect(laender, x.pfad).toContain(id); else expect(seiten, x.pfad).toContain(u.pathname);
