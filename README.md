@@ -2,7 +2,7 @@
 
 Geografie auf Globus und Karte, von der Grundschule bis zur Universität. Die Anwendung läuft vollständig auf dem eigenen Rechner, ohne Konto und nach der Einrichtung ohne Internet.
 
-Stand 0.1.0: Der Geografie-Kern und die Module Klima, Geologie, Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Bevölkerung, Wirtschaft und Verkehr Politische Geografie sowie Deutschland und Saarland sind fertig, dazu das Lernsystem mit Quiz, Aufgaben und Lernpfaden und zwölf Simulationen. Was bis Version 1.0 fehlt, steht in der [Roadmap](docs/ROADMAP.md).
+Version 1.0.0 enthält den Geografie-Kern, zwölf Module von Karte und Erde bis Saarland mit 257 Themen, ein Lernsystem mit Quiz, 292 Aufgaben und Lernpfaden sowie elf Simulationen. Lehrkräfte haben die Texte und Aufgaben noch nicht gegengelesen. Bekannte Lücken stehen in der [Roadmap](docs/ROADMAP.md).
 
 ## Was es gibt
 

@@ -9,11 +9,11 @@ Stand: 29. Dezember 2026. „Fertig“ heißt gebaut, getestet und im Browser an
 | 3 Grundanwendung | fertig |
 | 4 Geografie-Kern | fertig bis auf die Lücken unten |
 | 5 Wissenschaftliche Module | fertig bis auf die Lücken unten: Klima, Geologie mit Erdgeschichte, Ozeane, Wasser an Land, Lebensräume, Humangeografie und Politische Geografie |
-| 6 Simulationen | 12 fertig, alle für Version 1.0. Sechs weitere sind zurückgestellt |
+| 6 Simulationen | 11 fertig, alle für Version 1.0. Flussentwicklung und Erosion teilen sich ein Modell. Sechs weitere sind zurückgestellt |
 | 7 GIS-Labor | zurückgestellt, Messen und GeoJSON-Export gibt es auf der Karte |
 | 8 Regionale Module | Deutschland und Saarland fertig bis auf die Lücken unten, andere Regionen zurückgestellt |
-| 9 Lernsystem und Quiz | fertig bis auf die Lücken unten |
-| 10 Qualitätssicherung | für Phase 1 bis 5 und 9 erledigt, läuft mit jeder Phase weiter |
+| 9 Lernsystem und Quiz | fertig bis auf die Lücken unten, Lehrplan Gymnasium abgeglichen |
+| 10 Qualitätssicherung | Schlussprüfung für Version 1.0 erledigt, Gegenlesen durch eine Lehrkraft offen |
 
 ## Lücken in Phase 4
 
@@ -96,8 +96,8 @@ Die berechneten Klimazonen stimmen auf 85 % der Landfläche mit der Karte von Be
 
 ## Lücken im Lernsystem
 
-- Es gibt 251 geschriebene Aufgaben, je Modul 11 bis 41. Nicht jedes Thema hat eine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
-- Zugeordnet sind Themen und Aufgaben bisher nur der Einführungsphase und dem Leistungskurs im Saarland, siehe [LEHRPLAN.md](LEHRPLAN.md). Lehrkräfte haben die Aufgaben nicht geprüft.
+- Es gibt 292 geschriebene Aufgaben, je Modul 11 bis 49. Von 257 Themen haben 39 noch keine eigene Aufgabe. Für ein ganzes Schuljahr oder ein Semester reicht das nicht.
+- Zugeordnet sind Themen und Aufgaben dem Gymnasium im Saarland: Klassen 5, 7, 8 und 10, Einführungsphase, Grund- und Leistungskurs, siehe [LEHRPLAN.md](LEHRPLAN.md). Die Pläne der Gemeinschaftsschule und der Grundschule sind nicht abgeglichen. Lehrkräfte haben die Aufgaben nicht geprüft.
 - Offene Aufgaben mit freiem Text, eigene Karten zeichnen und Aufgaben mit eigenen Daten fehlen. Die letzten beiden passen zum GIS-Labor in Phase 7.
 - Das Kartenquiz zu Flüssen und Gebirgen zeigt nur Flüsse, die in Natural Earth stehen. Lech, Havel, Lahn, Werra und Fulda fehlen dort oder sind nicht brauchbar.
 - Es gibt einen Lernstand je Installation, keine Konten für mehrere Personen.
@@ -129,10 +129,9 @@ Grenzen der fertigen Modelle stehen auf jeder Seite. Zusätzlich gilt:
 
 ## Version 1.0
 
-Der ursprüngliche Auftrag umfasst mehr, als der Unterricht braucht. Am 28. Dezember 2026 ist er deshalb gekürzt worden. Zu Version 1.0 fehlen noch:
+Der ursprüngliche Auftrag umfasst mehr, als der Unterricht braucht. Am 28. Dezember 2026 ist er deshalb gekürzt worden. Der gekürzte Umfang ist gebaut und geprüft: alle Module, elf Simulationen, Deutschland und Saarland, das Lernsystem und der Abgleich mit den Lehrplänen des Gymnasiums.
 
-1. **Lehrplan Erdkunde Saarland, Klassen 5 bis 10 und Grundkurs.** Das geht, sobald die Pläne als PDF vorliegen: saarland.de liefert sie nicht an Skripte aus. Einführungsphase und Leistungskurs sind abgeglichen, siehe [LEHRPLAN.md](LEHRPLAN.md).
-2. **Schlussprüfung** der ganzen Anwendung. Dazu soll eine Lehrkraft Themen und Aufgaben gegenlesen.
+Eine Prüfung kann das Projekt nicht selbst leisten: **Eine Lehrkraft hat Themen und Aufgaben noch nicht gegengelesen.** Bis dahin sind sie Lernmaterial mit Belegen, kein geprüftes Schulbuch.
 
 ## Zurückgestellt
 

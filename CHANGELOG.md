@@ -1,6 +1,6 @@
 # Änderungen
 
-## Unveröffentlicht
+## 1.0.0 (29. Dezember 2026)
 
 - Lehrplan Saarland: Klassen 5, 7, 8 und 10 am Gymnasium und Grundkurs Inhalt für Inhalt abgeglichen. Nicht abgedeckt sind aktuelle Ereignisse in Klasse 8 und 10, denn die Anwendung enthält keine Nachrichten. Atlasregister und das Zeichnen von Hand gehören auf Papier
 - Neue Seite Karte und Erde mit Kartenwerkstatt: fünf Kartenblätter aus dem Saarland mit echten Höhendaten, Höhenlinien, Farbstufen, Maßstab, Legende und Höhenprofil zwischen zwei Punkten. Dazu zwölf Themen und zehn Aufgaben

@@ -319,6 +319,7 @@ test('Lehrplan: vom Themenfeld zum Thema und zur Übungsrunde', async ({ page })
   await page.getByRole('link', { name: 'Alle Inhalte dieses Themenfelds im Lehrplan' }).click(); await expect(page.locator('details#ep-klima')).toHaveAttribute('open', ''); await page.locator('details#ep-klima').getByRole('link', { name: 'Treibhauseffekt', exact: true }).click(); await expect(page).toHaveURL(/\/klima#treibhauseffekt$/); expect(fehler).toEqual([]);
 });
 test('Quiz: Flüsse und Gebirge auf der stummen Karte, Gebiet Deutschland', async ({ page }) => {
+  test.slow(); // zehn Kartenrunden, unter Last mehr als 90 Sekunden
   const fehler = fehlerliste(page); await mitStand(page, { ruhig: true }); await page.goto('/quiz/gelaende?bereich=deutschland'); await expect(page.getByLabel('Gebiet', { exact: true }).locator('option')).toHaveText(['Ganze Welt', 'Deutschland', 'Europa']);
   const frage = page.locator('.aufgabe h2'), karte = page.locator('.klimakarte'), loesung = page.locator('.aufloesung'); let geklickt = 0;
   for (let i = 1; i <= 10; i++) {

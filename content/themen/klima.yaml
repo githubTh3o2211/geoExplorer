@@ -251,7 +251,7 @@
   zeige: { text: 'Guangzhou und Ürümqi im Juli', feld: p, monat: 7, wind: true, orte: [[113.26, 23.13, Guangzhou], [87.62, 43.83, Ürümqi]] }
   verweis: { text: 'Wo in China Menschen leben', pfad: '/bevoelkerung#staedte-usa-china' }
   quellen:
-    - { titel: 'Education Bureau Hongkong: Relief Chinas (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_02-relief-eng.pdf' }
+    - { titel: 'IKCEST: Karte der drei Geländestufen Chinas', url: 'https://ikcest-drr.data.ac.cn/map/mb976' }
     - { titel: 'Education Bureau Hongkong: Niederschlag in China (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_14-precipitation-eng.pdf' }
     - { titel: 'Education Bureau Hongkong: Bevölkerungsverteilung in China (PDF)', url: 'https://www.edb.gov.hk/attachment/en/curriculum-development/kla/pshe/national-geography/national-geography-resource-portal/Info_Sheet_05-population_distribution-eng.pdf' }
 - id: el-nino

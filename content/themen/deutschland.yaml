@@ -33,14 +33,14 @@
   titel: 'Die Alpen, ein junges Hochgebirge'
   begriffe: ['Alpen', 'Hochgebirge', 'Zugspitze', 'Lawine', 'Mure', 'Bergsturz', 'Permafrost', 'Höhenstufen', 'Schutzwald']
   einfach: 'In den Alpen wird es nach oben immer kälter. Unten wächst Wald, darüber liegen Wiesen, ganz oben Fels und Eis. Die steilen Hänge sind gefährlich, weil Schnee, Schlamm und Steine abrutschen können.'
-  text: 'Deutschland hat nur am Südrand Anteil an den Alpen, mit der Zugspitze als höchstem Berg. Im ganzen Gebirge leben fast 15 Millionen Menschen, vor allem in den Tälern. Mit der Höhe sinkt die Temperatur, darum folgen Laubwald, Nadelwald, Matten, Fels und Eis aufeinander. Steile Hänge bringen Gefahren. Lawinen sind abrutschende Schneemassen. Muren sind Ströme aus Schlamm und Geröll, die nach starkem Regen oder bei Schneeschmelze ins Tal schießen. In den Alpen war es 1991 bis 2020 rund 2 Grad wärmer als im späten 19. Jahrhundert. Gletscher schmelzen, und Permafrost, der Fels zusammenhält, taut. Felsstürze werden dadurch häufiger. Bergwald, Verbauungen am Hang und Warndienste schützen Orte und Straßen, ganz sicher machen sie das Gebirge nicht.'
+  text: 'Deutschland hat nur am Südrand Anteil an den Alpen, mit der Zugspitze als höchstem Berg. Im ganzen Gebirge leben rund 14 Millionen Menschen, vor allem in den Tälern. Mit der Höhe sinkt die Temperatur, darum folgen Laubwald, Nadelwald, Matten, Fels und Eis aufeinander. Steile Hänge bringen Gefahren. Lawinen sind abrutschende Schneemassen. Muren sind Ströme aus Schlamm und Geröll, die nach starkem Regen oder bei Schneeschmelze ins Tal schießen. In den Alpen war es 1991 bis 2020 rund 2 Grad wärmer als im späten 19. Jahrhundert. Gletscher schmelzen, und Permafrost, der Fels zusammenhält, taut. Felsstürze werden dadurch häufiger. Bergwald, Verbauungen am Hang und Warndienste schützen Orte und Straßen, ganz sicher machen sie das Gebirge nicht.'
   zeige: { text: Der deutsche Alpenrand, feld: hoehe, ebene: kreise, ort: [11.1, 47.55, 8.5], lagen: 'gewaesser,landschaften,orte' }
   verweis: { text: 'Höhenstufen selbst ansehen', pfad: '/leben#hoehenstufen' }
   quellen:
     - { titel: 'Deutscher Alpenverein: Klimakrise im Alpenraum', url: 'https://www.alpenverein.de/artikel/die-klimakrise-im-alpenraum_f31acb6e-6397-4c12-a81f-41fc2c613861' }
     - { titel: 'Schweizer Bundesamt für Umwelt: Instabiler Permafrost', url: 'https://www.bafu.admin.ch/de/instabiler-permafrost-fuehrt-zu-haeufigeren-bergstuerzen' }
     - { titel: 'WSL-Institut für Schnee- und Lawinenforschung: Lawinen', url: 'https://www.slf.ch/de/lawinen/' }
-    - { titel: 'Alpenkonvention: Alpenzustandsbericht (PDF)', url: 'https://www.alpconv.org/fileadmin/user_upload/Publications/RSA/RSA10_DE_web.pdf' }
+    - { titel: 'Statista: Bevölkerung im Alpenraum', url: 'https://de.statista.com/statistik/daten/studie/1148637/umfrage/bevoelkerung-im-alpenraum-nach-laendern' }
 - id: kueste
   titel: 'Nordsee, Ostsee und Wattenmeer'
   begriffe: ['Nordsee', 'Ostsee', 'Wattenmeer', 'Watt', 'Priel', 'Gezeiten', 'Tidenhub', 'Deich', 'Hallig', 'Warft', 'Sturmflut']

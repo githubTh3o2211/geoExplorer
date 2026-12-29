@@ -5,7 +5,7 @@ services:
     build:
       context: ..
       dockerfile: docker/Dockerfile
-    image: geography-explorer:0.1.0
+    image: geography-explorer:1.0.0
     ports:
       # Nur auf diesem Rechner erreichbar
       - "127.0.0.1:4573:4573"

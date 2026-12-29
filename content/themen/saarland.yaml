@@ -127,7 +127,7 @@
   verweis: { text: 'Saarbrücken in der Kartenwerkstatt', pfad: '/karten?blatt=saarbruecken' }
   quellen:
     - { titel: 'Landeshauptstadt Saarbrücken: Zahlen und Stadtgeschichte (PDF)', url: 'https://www.saarbruecken.de/media/download-69e22851a8954' }
-    - { titel: 'Digital Learning Lab: Daseinsgrundfunktionen kartieren', url: 'https://digitallearninglab.de/unterrichtsbausteine/daseinsgrundfunktionen-kartieren-mit-umap' }
+    - { titel: 'Statistik NRW: Unterrichtsmaterial zu Daseinsgrundfunktionen (PDF)', url: 'https://statistik.nrw/sites/default/files/2025-06/L19_Wohnortentscheidung_Lehrpersonen_Stufen_5-7.pdf' }
     - { titel: 'Spektrum Lexikon der Kartographie: Daseinsgrundfunktion', url: 'https://www.spektrum.de/lexikon/kartographie-geomatik/daseinsgrundfunktion/821' }
 - id: bevoelkerung
   titel: Auf und Ab um eine Million
