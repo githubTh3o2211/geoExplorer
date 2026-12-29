@@ -133,7 +133,7 @@
   begriffe: ['Metropole', 'Metropolregion', 'Umweltzone', 'ULEZ', 'Luftqualität', 'Berlin', 'London', 'Paris']
   einfach: 'Metropolen sind besonders große und wichtige Städte. Dort sitzen Regierungen, Firmen, Theater und Universitäten. Viele Menschen und Autos auf engem Raum machen aber auch Lärm und schlechte Luft.'
   text: 'Eine Metropole ist politisches, wirtschaftliches und kulturelles Zentrum eines Landes und wichtiger Verkehrsknoten. Paris bildet mit 12,4 Millionen Menschen die größte Metropolregion der EU, die von Berlin zählt 5,5 Millionen, Stand 2023. London gehört seit dem Austritt nicht mehr in diese Statistik. Alle drei sind Hauptstädte. In Paris bündelt sich fast alles, in Deutschland teilen sich mehrere Städte die Aufgaben: Berlin regiert, Frankfurt ist Finanzplatz, Hamburg Hafen. Dichter Verkehr, Müll, Lärm und teure Wohnungen sind gemeinsame Probleme. Gegen schlechte Luft helfen sauberere Autos, Busse und Bahnen, Radwege und Zufahrtsregeln. In Paris sank die Belastung mit Stickstoffdioxid von 2014 bis 2024 um 45 Prozent. Der größte Teil geht auf neuere Fahrzeuge zurück, ein kleinerer auf Regeln der Stadt. London hielt 2024 erstmals die eigenen Grenzwerte ein.'
-  zeige: { text: Städte in Frankreich, feld: dichte, land: FRA, nah: true, staedte: true }
+  zeige: { text: "Berlin, London und Paris", feld: dichte, land: DEU, nah: true, staedte: true }
   verweis: { text: 'Was eine Global City ist', pfad: '/bevoelkerung#global-city' }
   quellen:
     - { titel: 'Eurostat: Metropolregionen 2023', url: 'https://ec.europa.eu/eurostat/de/web/products-eurostat-news/-/ddn-20240318-2' }

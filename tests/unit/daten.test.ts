@@ -14,6 +14,7 @@ describe('Ländergrenzen', () => {
 });
 const bei = staatSuche(flaechenVon(json<StaatenTopo>('karten/staaten.json'))), jahr = new Date().getFullYear();
 describe('Länder', () => {
+  it('rahmt Länder ohne ferne Überseegebiete', () => { const breit = (id: string) => { const r = nach.get(id)!.rahmen; return r[2] - r[0]; }; for (const id of ['FRA', 'NLD', 'CHL']) expect(breit(id), id).toBeLessThan(16); expect(nach.get('NOR')!.rahmen[1]).toBeGreaterThan(55); expect(breit('USA')).toBeGreaterThan(100); expect(breit('KIR')).toBeGreaterThan(20); });
   it('sind 193 Mitglieder, zwei Beobachter und zwei weitere Staaten', () => { const n = (a: string) => l.filter((x) => x.art === a).length; expect([n('un'), n('beobachter'), n('weitere')]).toEqual([193, 2, 2]); expect(l.filter(istStaat).length).toBe(197); expect(nach.size).toBe(l.length); });
   it('haben alle Hauptstadt, Sprache, Währung und Staatsform', () => expect(l.filter(istStaat).filter((x) => !x.hauptstadt.length || !x.sprachen.length || !x.waehrung.length || !x.staatsform).map((x) => x.id)).toEqual([]));
   it('haben eine Flagge oder den Vermerk, dass sie fehlt', () => expect(l.filter((x) => !x.ohneFlagge && !da(`flaggen/${x.id}.svg`)).map((x) => x.id)).toEqual([]));

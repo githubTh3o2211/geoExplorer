@@ -1,7 +1,7 @@
 // Länderdaten: Stammdaten, Kennzahlen, Zeitreihen, Klima- und Höhenanteile aus den Rastern.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { geoCentroid } from 'd3-geo';
+import { geoArea, geoCentroid, geoDistance } from 'd3-geo';
 import { fromFile } from 'geotiff';
 import { INDIKATOREN } from './indikatoren.mjs';
 import { HB, HH, ROH, WURZEL, ZIEL, isoVon, kB, ladeHoehen, liesConfig, liesJson, ne, rastere, roh, runde, schreibe } from './werkzeug.mjs';
@@ -91,7 +91,7 @@ const fehlt = [], laender = features.map((f, i) => {
   const g = b?.Geography, nr = (g?.['Natural resources']?.text ?? '').replace(/<[^>]+>/g, ' ').replace(/.*note:.*/s, (t) => t.split('note:')[0]), grenzen = g?.['Land boundaries'];
   const nachbarn = [...(grenzen?.['border countries']?.text ?? grenzen?.['border countries ']?.text ?? '').replace(/<[^>]+>/g, ' ').matchAll(/([A-Z][^;\d]*?)\s([\d,.]+) km/g)].map(([, n, km]) => [fbName[n.trim()] ?? n.trim(), Number(km.replace(/,/g, ''))]);
   const hoch = /^(.*?)\s(-?[\d,]+)\s?m\b/.exec((g?.Elevation?.['highest point']?.text ?? '').replace(/<[^>]+>/g, '')), m = hoch && Number(hoch[2].replace(/,/g, '')), deutsch = m && berge[id]?.find(([, h]) => Math.abs(h - m) <= Math.max(5, m * 0.01));
-  const [lon, lat] = Number.isFinite(p.LABEL_X) ? [p.LABEL_X, p.LABEL_Y] : geoCentroid(f), xs = f.geometry.coordinates.flat(f.geometry.type === 'Polygon' ? 1 : 2);
+  const [lon, lat] = Number.isFinite(p.LABEL_X) ? [p.LABEL_X, p.LABEL_Y] : geoCentroid(f), xs = kern(f.geometry).flat(2);
   return {
     id, iso2, name: C.namen[id] ?? w.name ?? p.NAME_DE, art, ...(st?.text && { status: st.text }), ...(art === 'gebiet' && p.SOV_A3 !== p.ADM0_A3 && !st && { zuName: p.SOVEREIGNT }),
     kontinent: kontinentVon(p, id), region: SUBREGION[p.SUBREGION], hauptstadt, ...(C.hauptstadtHinweis[id] && { hauptstadtHinweis: C.hauptstadtHinweis[id] }),
@@ -102,6 +102,12 @@ const fehlt = [], laender = features.map((f, i) => {
     rohstoffe: C.rohstoffe.filter(([x]) => new RegExp(x, 'i').test(nr)).map(([, n]) => n), werte: v,
   };
 });
+/** Flächen ohne weit entfernte Teile, sonst reichte der Rahmen Frankreichs von Guayana bis Réunion. Inselstaaten ohne Hauptteil bleiben ganz. */
+function kern(g) {
+  const teile = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).map((c) => { const p = { type: 'Polygon', coordinates: c }; return { c, a: geoArea(p), m: geoCentroid(p) }; });
+  const haupt = teile.reduce((x, y) => (y.a > x.a ? y : x)), summe = teile.reduce((s, t) => s + t.a, 0), weit = Math.max(0.35, Math.sqrt(haupt.a) * 2.2);
+  return teile.filter((t) => haupt.a < summe / 2 || geoDistance(t.m, haupt.m) < weit).map((t) => t.c);
+}
 function rahmen(punkte) {
   // Breitengrade direkt, Längengrade über die größte Lücke, damit Russland und Fidschi nicht die ganze Welt umspannen.
   let s = 90, n = -90; const xs = []; for (const [x, y] of punkte) { s = Math.min(s, y); n = Math.max(n, y); xs.push(x); }
